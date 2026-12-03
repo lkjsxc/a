@@ -14,3 +14,8 @@ export const groups: Record<string, string> = {
 };
 export const escapeHTML = (value: string): string => value.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 export const route = (source: string): string => source.replace(/(^|\/)README\.md$/, '$1index.html').replace(/\.md$/, '.html');
+
+export const attributedArchives = new Map([
+  ['social-studies/downloads/social-studies-complete.zip', 'social-studies/'],
+  ['social-studies/anki/social-studies.apkg', ''],
+]);

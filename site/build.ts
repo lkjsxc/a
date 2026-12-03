@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { parse } from 'csv-parse/sync';
 import sharp from 'sharp';
 import { clean, render } from './render.ts';
-import { type Page, type Deck, route, escapeHTML } from './model.ts';
+import { type Page, type Deck, attributedArchives, route, escapeHTML } from './model.ts';
 import { templates } from './templates.ts';
 
 const root = path.resolve(import.meta.dirname, '..'), out = path.join(root, '_site');
@@ -24,10 +24,10 @@ async function walk(dir: string) {
   }
 }
 await walk('social-studies'); await walk('000005');
-files.push('000001.csv', '000002.csv', '000003.csv', '000004.json', 'LICENSE');
+files.push('000001.csv', '000002.csv', '000003.csv', '000004.json', 'LICENSE', 'NOTICE');
 const markdown = files.filter(f => f.endsWith('.md'));
 const sources = new Set(markdown);
-const copied = files.filter(f => /\.(csv|tsv|txt|json|apkg|zip|svg|png|jpe?g|webp)$/.test(f) || /(^|\/)LICENSE$/.test(f));
+const copied = files.filter(f => /\.(csv|tsv|txt|json|apkg|zip|svg|png|jpe?g|webp)$/.test(f) || /(^|\/)(LICENSE|NOTICE)$/.test(f));
 // Publish only an explicit allowlist, never the repository, tools, tokens, or git metadata.
 await rm(out, { recursive: true, force: true }); await mkdir(out, { recursive: true });
 const put = async (name: string, content: string | Uint8Array) => { await mkdir(path.dirname(path.join(out, name)), { recursive: true }); await writeFile(path.join(out, name), content); };
@@ -35,7 +35,9 @@ const sizes = new Map<string, number>();
 for (const name of copied) {
   await mkdir(path.dirname(path.join(out, name)), { recursive: true });
   await copyFile(path.join(root, name), path.join(out, name));
-  sizes.set(name, (await stat(path.join(root, name))).size);
+  const prefix = attributedArchives.get(name);
+  if (prefix !== undefined) execFileSync('python3', ['site/download-notice.py', 'add', name, prefix], { cwd: root });
+  sizes.set(name, (await stat(path.join(out, name))).size);
 }
 const images = new Map<string, string>();
 for (const name of copied.filter(f => /\.(png|jpe?g)$/.test(f))) {

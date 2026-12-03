@@ -2,8 +2,9 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { parseHTML } from 'linkedom';
-import { route } from './model.ts';
+import { attributedArchives, route } from './model.ts';
 import { glossary, stripRuby } from './ruby.ts';
 const root = path.resolve(import.meta.dirname, '..'), out = path.join(root, '_site');
 const report = JSON.parse(await readFile(path.join(out, 'build.json'), 'utf8'));
@@ -17,6 +18,10 @@ async function walk(dir: string) {
   }
 }
 await walk('');
+assert.deepEqual(await readFile(path.join(out, 'NOTICE')), await readFile(path.join(root, 'NOTICE')));
+for (const [file, prefix] of attributedArchives) {
+  execFileSync('python3', ['site/download-notice.py', 'check', file, prefix], { cwd: root });
+}
 const documents = new Map<string, ReturnType<typeof parseHTML>['document']>();
 const errors: string[] = [];
 for (const file of [...files].filter(f => f.endsWith('.html'))) {
@@ -71,7 +76,7 @@ const digest = (value: Uint8Array) => createHash('sha256').update(value).digest(
 let downloads = 0;
 for (const file of files) {
   if (/(^|\/)(source|tools|node_modules|\.git|\.env)(\/|$)/.test(file)) errors.push(`Unexpected published path: ${file}`);
-  if (/\.(csv|tsv|txt|xlsx|apkg|zip)$/.test(file)) {
+  if (/\.(csv|tsv|txt|xlsx|apkg|zip)$/.test(file) && !attributedArchives.has(file)) {
     assert.equal(digest(await readFile(path.join(out, file))), digest(await readFile(path.join(root, file))), `Original download changed: ${file}`);
     downloads++;
   }

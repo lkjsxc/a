@@ -29,7 +29,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 
 ## 編集・検証
 
-Webサイトの生成はNode.js 24とTypeScriptを使用します。これらは開発時だけの依存関係で、閲覧時にはHTML・CSS・画像しか読み込みません。
+Webサイトの生成はNode.js 24、TypeScript、Python 3を使用します。これらは開発時だけの依存関係で、閲覧時にはHTML・CSS・画像しか読み込みません。
 
 ```sh
 npm ci
