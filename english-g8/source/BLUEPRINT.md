@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U07 staged; the rest planned in this order)
+## Route (S00–U08 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U05 | 助動詞 must / have to / should / may・会話の表現 (63 min, staged) | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
 | U06 | 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B (63 min, staged) | 中2 第2部 | look / sound / feel / become / get + adj, look like + noun, give / show / tell / teach / send / buy / make + 人 + 物 (to / for, it / them), call / name + O + C, make + O + adj | U14, U16, U17A, 中2 U03 | SS P5 Oct; NH-type U4/U8 |
 | U07 | It is ～ (for ～) to ～・how to ～ (63 min, staged) | 中2 第2部 | It is easy / difficult / hard / important / necessary (for + object pronoun) to ~, Is it ~ for you to ~?, the same meaning as a gerund subject; how / what / where to ~ after know / learn / decide; tell / teach / show + 人 + how to ~; asking and giving the way (get to, Go straight, turn left / right, on your left) | U14, U17A, 中2 U02–U04, U06 | NH-type U5; SS P5/P7 |
-| U08 | 比較① -er / -est・as ~ as | 中2 第2部 | spelling (bigger, easier), than, the -est in / of, as ~ as, not as ~ as, Which is ~er, A or B? | U10, U13, U16 | SS P6 Nov; NH-type U7 |
+| U08 | 比較①　-er / -est・as ～ as (63 min, staged) | 中2 第2部 | spelling (bigger, easier, larger), than, the -est in / of, as ~ as, not as ~ as, Which / Who is ~er, A or B? — A is. / A does. | U10, U13, U14, U15, U16 | SS P6 Nov; NH-type U7 |
 | U09 | 比較② more / most・better / best | 中2 第2部 | more / most, good / well → better / best, like A better than B, like ~ the best, survey-graph reading | U08, U15A | SS P6–P7; NH-type U7 |
 | R02 | 中2 2学期のまとめテスト | 中2 第2部 | cumulative U01–U09, data task, story, opinion writing with reasons | all above | end of Term 2 |
 | U10 | 受け身（先取り） | 中2 第3部 | be + past participle, by ~, made in / of, irregular past participles from the 36 Grade 7 past forms, Is ~ spoken ~? | U17, U17A, U17B | SS P8 Feb; others Grade 8–9 |
@@ -251,3 +251,39 @@ instruction asks for a sentence with a subject and a verb. The first letter-plus
 Green's reply; Tom's problem is only in the letter and its count only in the table, worded differently) and the first how-to e-mail
 (steps with First / Then / After that; two models). 28 cards append the U07 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06,
 u07]). Next: U08 comparison ① -er / -est and as ~ as, opening with S00 第2問-1 and 第3問A-2.
+
+## U08 comparison ① -er / -est and as ~ as (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-tlttb1r4, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第2問-1 (third-person -s, written fresh), 第3問A-2
+(mine), Grade 7 U13 `Which ~, A or B?` with one, and a Grade 7 adjective (tall), so `My sister runs faster than me`, `bigger than
+mine` and `Which is bigger, ~ or ~? — The blue one is.` build on known forms. Four explanation sections: -er than with the four
+spelling rules (+er, e → +r, consonant + y → ier, short vowel + one consonant doubled) and the possessive after than when things
+are compared; the + -est with in (a place or one group) versus of (all, the + number, the + plural with a number); as ~ as / not as
+~ as (the plain form between; not as ~ as = the other is more, rewritten with -er than); Which / Who is ~er, A or B? answered
+with is / does / did. Teaching decisions: -er versus -est is decided by than or by the + in / of, never both possible; a missing
+the is tested only before a noun (is tallest in his class is defensible) and never before an adverb superlative, which accepts
+both forms; in and of are offered only where the noun allows one; a choice between than me and than I is never offered, and
+person comparisons accept both; Who is for people and Which and Who never share an item about people (Which is taller, Ken or
+Tom? is not wrong), and the one 人を比べる translation accepts Which; not as ~ as rewrites accept both the -er and the opposite
+-er sentence unless the first word is given; translations never accept an antonym rewrite, and the 昨日ほど寒くない item names as
+~ as. Only short adjectives take -er / -est; long adjectives appear in as ~ as only, and more / most, better / best and like ~
+better stay in U09 (not even as distractors). Real-world facts are limited to true ones (Mt. Fuji highest, Lake Biwa largest
+and larger than Lake Kasumigaura, the Shinano River longest and longer than the Tone River, Mt. Takao lower than Mt. Fuji, Canada
+bigger than Japan, giraffes the tallest animals); numbers above 100 appear only as digits in tables and the menu. New words:
+than, tall, long, short, young, high, large, slow, mountain, river, lake, world, country, the same. Kept out: much / far +
+comparative, twice as ~ as, one of the ~est, the second ~est, than any other, as ~ as possible, the same as ~, the + comparative.
+Editor changes: katakana place names made みどり / 北 (course style), `How long will ~?` (not taught) made `How many minutes ~?`,
+the `short` card rewritten (the draft leaked a self-correction), card hints rewritten in the course style and card examples that
+repeated the reading replaced, model (2)'s `easier to get to` made `it is easy for her to get there` (U07), an order item that
+put the name Tom in lower case rebuilt. Builder: the lone `than` card is voiced with the strong form /ðˈæn/ (eSpeak gave the weak
+/ðɐn/, heard as "then"); the rule is now in AUTHORING (cards). Audio reviews: five isolated card words (the tallest in → "Inn",
+run faster than → "then" before the silent slot, tall → "stall", high → "Hi", lake → "Like"; each heard exactly in a sentence)
+and Tone → "Ton" in the second play of u08-l2 only. Blind solve (fresh Sonnet, rendered page + transcripts): all 33 choice and T/F
+keys matched (mechanical diff); from its flags, the L3 lead line no longer misquotes the audio, the bike dialogue was rewritten
+(Your bike is nice. It's bigger than mine.), the Ken's blank and the reading write item are pinned, and the scene items accept
+more forms; declined: `Tom is younger than Ken.` as a second key for `Ken is not as old as Tom.` (it reverses the relation;
+the note now says so). The first comparison data reading (a time-and-price table and Tom's blog: the way is only in the blog, its
+minutes only in the table) and the first recommendation e-mail comparing two places (should + -er + -est + as ~ as; two models).
+28 cards append the U08 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08]). Next: U09 comparison ② more /
+most, better / best, like A better than B, like ~ the best, survey-graph reading.

@@ -41,7 +41,7 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
   Speakers: Narrator, Mika, Ken, Emma, Mr. Brown, Ms. Green, Mom, Dad, Tom, Lisa, Clerk, Daniel, Yuki.
 - `reading`: `id` `<unit>-r1`, `title`, `voice`, `text` (paragraph list), `glossary`, `questions`, `chunks` [[en, ja]], `translation`.
 - `speak`: `id` `<unit>-s1`, `title`, `lines` [{s, en, ja}], `tip`. Produces a full track and a repeat-after-me track.
-- `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit. In `en`, `~` marks a slot and `~ing` an -ing slot; both are silent in the card audio (`be good at ~` is read "be good at", `enjoy ~ing` "enjoy"). Use `say` to voice something else. Keep slots out of the middle of a pattern card: `It is ~ to ~.` is voiced "it is to", so write it concrete up to the last slot (`It is fun to ~.`).
+- `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit. In `en`, `~` marks a slot and `~ing` an -ing slot; both are silent in the card audio (`be good at ~` is read "be good at", `enjoy ~ing` "enjoy"). Use `say` to voice something else. Keep slots out of the middle of a pattern card: `It is ~ to ~.` is voiced "it is to", so write it concrete up to the last slot (`It is fun to ~.`). A card that is a lone function word (`if`, `than`, `I'll`) gets eSpeak's weak form (/ðɐn/, heard as "then"); add a strong-form `PRONUNCIATION` override in `build.py` scoped to that card's `-w` id.
 
 ## Content rules
 - Japanese: warm, precise, plain style (です・ます), for a student who has just entered junior high. No childish address, no hype.

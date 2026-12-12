@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 463,
- "exact": 432,
+ "files": 525,
+ "exact": 488,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -157,6 +157,41 @@
    "words": 2,
    "review": "Japanese loanword alone with no context. Synthesized as /mˈiːsoʊ sˈuːp/ with the English first-syllable stress (build.py override; eSpeak gave /mɪsˈoʊ/, heard as \"Misso\"; phonemes reviewed); Whisper split the word into \"Me so\". The card example (\"My grandfather has miso soup every morning.\") and both uses in u07-l1 are heard exactly."
   },
+  "eg8-u08-002-w": {
+   "expected": "the tallest in",
+   "heard": "The Tallest Inn",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase with no context. Synthesized as /ðə tˈɔːlɪst ˈɪn/ (phonemes reviewed); Whisper chose the homophone \"Inn\" for the stranded \"in\"."
+  },
+  "eg8-u08-008-w": {
+   "expected": "run faster than",
+   "heard": "Run faster then.",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase ending before a silent slot. Synthesized as /ɹˈʌn fˈæstɚ ðɐn/ (phonemes reviewed); \"than\" keeps its natural weak form before the compared noun, as in eg8-u08-001-w (\"taller than\", heard exactly), and Whisper chose \"then\"."
+  },
+  "eg8-u08-010-w": {
+   "expected": "tall",
+   "heard": "stall",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /tˈɔːl/ (phonemes reviewed); Whisper added an s. The same word is heard exactly in u08-l1 (\"Who is this tall boy?\") and in the card example eg8-u08-010-s."
+  },
+  "eg8-u08-014-w": {
+   "expected": "high",
+   "heard": "Hi",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /hˈaɪ/ (phonemes reviewed); \"high\" and \"hi\" are homophones. The card example eg8-u08-014-s (\"a high mountain\") is heard exactly."
+  },
+  "eg8-u08-026-w": {
+   "expected": "lake",
+   "heard": "Like",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /lˈeɪk/ (phonemes reviewed); Whisper chose a near minimal pair. The same word is heard exactly in u08-l3 (\"skate on the lake near my house\", both plays) and in the card example eg8-u08-026-s."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -220,6 +255,13 @@
    "errors": 1,
    "words": 96,
    "review": "Whisper writes \"I\" twice at the speaker change before Ken's line \"I can show you how to make it on Saturday.\" The audio has that \"I\" once: the miso override changed the phonemes of lines 1 and 6 only, Ken's line is synthesized from the same text and voice as before, and the previous build heard it exactly. Every other scripted word matches."
+  },
+  "u08-l2": {
+   "expected": "one which is longer the shinano river or the tone river the shinano river is it is the longest river in japan i see i want to see it someday question which river is the longest in japan two which is cheaper the blue t shirt or the yellow one the yellow one is but the blue one is larger i want a large one for my brother i will take the blue one question why will mika buy the blue t shirt three is your cat older than your dog daniel no my cat is not as old as my dog my dog is ten and my cat is five question which is older daniel's cat or his dog one which is longer the shinano river or the tone river the shinano river is it is the longest river in japan i see i want to see it someday question which river is the longest in japan two which is cheaper the blue t shirt or the yellow one the yellow one is but the blue one is larger i want a large one for my brother i will take the blue one question why will mika buy the blue t shirt three is your cat older than your dog daniel no my cat is not as old as my dog my dog is ten and my cat is five question which is older daniel's cat or his dog",
+   "heard": "1. Which is longer, the Shinano River or the Tone River? The Shinano River is. It's the longest river in Japan. I see I want to see it someday. Question. Which river is the longest in Japan? 2. Which is cheaper, the blue t-shirt or the yellow one? The yellow one is, but the blue one is larger. I want a large one for my brother. I'll take the blue one. Question. Why will Mika buy the blue t-shirt? Number three. Is your cat older than your dog, Daniel? No, my cat isn't as old as my dog. My dog is ten and my cat is five. Question. Which is older, Daniel's cat or his dog? Number one. Which is longer, the Shinano River or the Ton River? The Shinano River is. It's the longest river in Japan. I see I want to see it someday question which river is the longest in Japan number two which is cheaper the blue t-shirt or the yellow one the yellow one is but the blue one is larger I want a large one for my brother I'll take the blue one question why will Mika buy the blue t-shirt number three is your cat older than your dog Daniel no my cat isn't as old as my dog my dog is ten and my cat is five question which is older Daniel's cat or his dog",
+   "errors": 1,
+   "words": 240,
+   "review": "Whisper heard \"Ton River\" in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly (\"the Tone River\", /ðə tˈoʊn ɹˈɪvɚ/, phonemes reviewed), and the second play is otherwise word-for-word."
   }
  },
  "unresolved": {},

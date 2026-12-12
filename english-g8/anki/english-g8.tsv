@@ -209,3 +209,31 @@ g8-u07-025	mistake	まちがい	I found one mistake in my notebook.	ノートに
 g8-u07-026	conversation	会話	We had a long conversation after class.	私たちは授業のあと、長い時間話をしました。	c で始まる12文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
 g8-u07-027	advice	アドバイス・助言	Thank you for your kind advice.	親切なアドバイスをありがとうございます。	a で始まる6文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
 g8-u07-028	at first	最初は	I was nervous at first, but I enjoyed the match.	最初は緊張しましたが、試合を楽しみました。	a と f で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u08-001	taller than ~	〜より背が高い	My sister is taller than my mother.	姉は母より背が高いです。	tall の比較級 ＋ than		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-002	the tallest in ~	〜の中で一番背が高い	Mr. Brown is the tallest in our school.	ブラウン先生は私たちの学校で一番背が高いです。	the ＋ tall の最上級 ＋ in		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-003	the oldest of ~	〜の中で一番年上の・一番古い	This cup is the oldest of the five.	このカップは5つの中で一番古いです。	the ＋ old の最上級 ＋ of		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-004	as tall as ~	〜と同じくらい背が高い	That building is as tall as our school.	あの建物は私たちの学校と同じくらいの高さです。	as と as のあいだはもとの形		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-005	not as old as ~	〜ほど年上ではない・〜ほど古くない	This temple is not as old as that one.	このお寺はあのお寺ほど古くありません。	not as ＋ もとの形 ＋ as		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-006	Which is bigger, this one or that one?	こちらとあちらでは、どちらが大きいですか。	Which is bigger, the red box or the blue one? — The red one is.	赤い箱と青い箱では、どちらが大きいですか。—赤いほうです。	Which is で始め、big の比較級		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::sentence
+g8-u08-007	Who runs the fastest in your class?	あなたのクラスで一番速く走るのはだれですか。	Who runs the fastest on your team? — Tom does.	あなたのチームで一番速く走るのはだれですか。—トムです。	Who runs で始め、the ＋ fast の最上級		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::sentence
+g8-u08-008	run faster than ~	〜より速く走る	My dog can run faster than me.	私の犬は私より速く走れます。	fast の比較級		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-009	than	〜よりも	My cat is smaller than my dog.	私のねこは犬より小さいです。	t で始まる4文字（then とまちがえない）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-010	tall	背が高い・高い	There is a tall tree near my house.	私の家の近くに背の高い木があります。	t で始まる4文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-011	long	長い	We had a long summer vacation.	私たちの夏休みは長かったです。	l で始まる4文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-012	short	短い・背が低い	My hair is short now.	私の髪は今、短いです。	s で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-013	young	若い	My English teacher is very young.	私の英語の先生はとても若いです。	y で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-014	high	高い	There is a high mountain near our city.	私たちの市の近くに高い山があります。	h で始まる4文字（gh は発音しない）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-015	large	大きい・広い	Our school has a large library.	私たちの学校には大きな図書室があります。	l で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-016	slow	おそい	This bus is very slow today.	このバスは今日はとてもおそいです。	s で始まる4文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-017	bigger	より大きい	My room is bigger than my brother&#x27;s.	私の部屋は兄の部屋より大きいです。	big の比較級（g を重ねる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-018	the biggest	一番大きい	This is the biggest apple in the box.	これは箱の中で一番大きいりんごです。	the ＋ big の最上級（g を重ねる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::phrase
+g8-u08-019	easier	より簡単な	Math is easier than science for me.	私にとって、数学は理科より簡単です。	easy の比較級（y を i にかえる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-020	hotter	より暑い・より熱い	August is hotter than June.	8月は6月より暑いです。	hot の比較級（t を重ねる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-021	heavier	より重い	Your bag is heavier than mine.	あなたのかばんは私のより重いです。	heavy の比較級（y を i にかえる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-022	earlier	より早く・より早い	I arrived at school earlier than Yuki.	私はユキより早く学校に着きました。	early の比較級（y を i にかえる）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-023	larger	より大きい・より広い	This room is larger than that one.	この部屋はあの部屋より広いです。	large の比較級（r だけをつける）		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-024	mountain	山	I can see a mountain from my room.	私の部屋から山が見えます。	m で始まる8文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-025	river	川	I often walk my dog near the river.	私はよく川の近くで犬を散歩させます。	r で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-026	lake	湖	We saw many birds at the lake yesterday.	私たちは昨日、その湖でたくさんの鳥を見ました。	l で始まる4文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-027	world	世界	I want to visit many countries in the world.	私は世界のたくさんの国を訪ねたいです。	w で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u08-028	country	国	Canada is a very big country.	カナダはとても大きな国です。	c で始まる7文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word

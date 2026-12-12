@@ -133,23 +133,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u08",
+   "title": "比較①　-er / -est・as ～ as",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 9,
-  "cards": 206,
-  "ankiCards": 412,
-  "apkgMedia": 412,
-  "siteAudio": 51,
-  "siteAudioSeconds": 2951.3,
-  "diagrams": 20,
-  "listening_tracks": 25,
-  "practice_basic": 109,
-  "practice_exam": 125,
-  "practice_items": 469,
-  "practice_standard": 84,
-  "reading_passages": 10,
-  "speaking_tracks": 16
+  "units": 10,
+  "cards": 234,
+  "ankiCards": 468,
+  "apkgMedia": 468,
+  "siteAudio": 57,
+  "siteAudioSeconds": 3299.9,
+  "diagrams": 24,
+  "listening_tracks": 28,
+  "practice_basic": 124,
+  "practice_exam": 140,
+  "practice_items": 527,
+  "practice_standard": 96,
+  "reading_passages": 11,
+  "speaking_tracks": 18
  },
  "audio": [
   {
@@ -559,6 +574,54 @@
    "duration": 62.54,
    "key": "c5f84bf79be569bf13745416f522d2b00ea112fc84a1eeb8608a0e00f2ad85b3",
    "transcript": "Excuse me, Yuki. Could you tell me how to get to the new bookstore? Sure. Go straight from here. Turn right at the second corner. It's on your left. Is it easy to find? Yes. It's a big white building. Thank you. I want to buy a book about Japanese food. That sounds interesting. Have a nice day, Mr. Brown! You too, Yuki. See you tomorrow."
+  },
+  {
+   "id": "u08-l1",
+   "file": "audio/u08-l1.mp3",
+   "kind": "listening",
+   "duration": 34.46,
+   "key": "653ffec6584dd83ac4f7c40d0318e4cd91a98833523f164b6f8c735e2b124f6c",
+   "transcript": "Look at this photo of my family, Emma. Oh, nice! Who is this tall boy? That's my brother. He's sixteen. He's taller than my father. Really? Who is the tallest in your family? My brother is. My father is taller than me, and my mother isn't as tall as me. I see. And who is this girl? That's my sister. She's ten. She's so cute! She's the youngest in my family, but she runs the fastest of all of us. Wow! You have a wonderful family, Ken."
+  },
+  {
+   "id": "u08-l2",
+   "file": "audio/u08-l2.mp3",
+   "kind": "listening",
+   "duration": 89.42,
+   "key": "0672d3ef2d56f1b623512f5978b7f34d861288755ede4a89de5ad1f9b8749849",
+   "transcript": "Number one. Which is longer, the Shinano River or the Tone River? The Shinano River is. It's the longest river in Japan. I see. I want to see it someday. Question. Which river is the longest in Japan? Number two. Which is cheaper, the blue T-shirt or the yellow one? The yellow one is. But the blue one is larger. I want a large one for my brother. I'll take the blue one. Question. Why will Mika buy the blue T-shirt? Number three. Is your cat older than your dog, Daniel? No. My cat isn't as old as my dog. My dog is ten, and my cat is five. Question. Which is older, Daniel's cat or his dog? Number one. Which is longer, the Shinano River or the Tone River? The Shinano River is. It's the longest river in Japan. I see. I want to see it someday. Question. Which river is the longest in Japan? Number two. Which is cheaper, the blue T-shirt or the yellow one? The yellow one is. But the blue one is larger. I want a large one for my brother. I'll take the blue one. Question. Why will Mika buy the blue T-shirt? Number three. Is your cat older than your dog, Daniel? No. My cat isn't as old as my dog. My dog is ten, and my cat is five. Question. Which is older, Daniel's cat or his dog?"
+  },
+  {
+   "id": "u08-l3",
+   "file": "audio/u08-l3.mp3",
+   "kind": "listening",
+   "duration": 82.22,
+   "key": "b5954cd7b04527faa20401a62e68398111d83918825cc31756211a01268f9530",
+   "transcript": "Hello, everyone. I'm from a small town in Canada. Canada is bigger than Japan, but my town is smaller than Midori City. Winter in my town is longer and colder than winter here. January is the coldest month there. In January, many people skate on the lake near my house. My brother skates faster than me, so he often teaches me. I love my town, and I like Midori City too, because people here are very kind. Question one. Which is colder in winter, Emma's town or Midori City? Question two. What is the coldest month in Emma's town? Hello, everyone. I'm from a small town in Canada. Canada is bigger than Japan, but my town is smaller than Midori City. Winter in my town is longer and colder than winter here. January is the coldest month there. In January, many people skate on the lake near my house. My brother skates faster than me, so he often teaches me. I love my town, and I like Midori City too, because people here are very kind. Question one. Which is colder in winter, Emma's town or Midori City? Question two. What is the coldest month in Emma's town?"
+  },
+  {
+   "id": "u08-r1",
+   "file": "audio/u08-r1.mp3",
+   "kind": "reading",
+   "duration": 46.78,
+   "key": "38cf57df619229ce3a1e4698e32ab3b3f60466493bedbb3506fb3710d2bb98d2",
+   "transcript": "Next Sunday, I'm going to go to Midori Zoo with Ken and Daniel. It is the biggest zoo in our city. There are four ways to get there from Midori Station. The train is the fastest, but it isn't the cheapest. Walking is the cheapest, but it's the longest way. Ken said, \"Let's walk! It's fun.\" Daniel said, \"I don't want to walk for a long time.\" So we decided to take the bus. It isn't as fast as the train, but it's cheaper. At the zoo, I want to see the elephants. Momo is the oldest elephant in the zoo, and she is older than my father. Daniel wants to see the giraffes because they are the tallest animals in the world. Ken wants to see the baby lion because it is the youngest animal in the zoo. We are very excited about our trip."
+  },
+  {
+   "id": "u08-s1",
+   "file": "audio/u08-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.74,
+   "key": "04097bb9a03adf069ad91dec3070ce71ada746165157f5c998df882fd56d110a",
+   "transcript": "I want to buy an English dictionary for school. How about these two? Which is cheaper, this one or that one? This one is. It's smaller, too. That one is bigger, but it's heavier. Do you carry your dictionary to school every day? Yes, so I don't want a heavy one. This small one isn't as heavy as that one. Then the small one is good for you. You're right. I'll take this one."
+  },
+  {
+   "id": "u08-s1-r",
+   "file": "audio/u08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 68.9,
+   "key": "09740fe4f79d4f845f485fbcacc838e1d359bd55493a43cd3e91c74b12de44c1",
+   "transcript": "I want to buy an English dictionary for school. How about these two? Which is cheaper, this one or that one? This one is. It's smaller, too. That one is bigger, but it's heavier. Do you carry your dictionary to school every day? Yes, so I don't want a heavy one. This small one isn't as heavy as that one. Then the small one is good for you. You're right. I'll take this one."
   }
  ],
  "spellingUnknown": [],
@@ -679,6 +742,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアエイエアウイウエアウイエアウイアウエイアアエイイウアイウ"
+  },
+  "source/units/u08.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 7,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエイエウアイイエアウウイエアイイウアエイアアイエイウアアウ"
   }
  },
  "tts": {
