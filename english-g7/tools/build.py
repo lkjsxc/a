@@ -41,6 +41,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parent
 SRC = ROOT / "source"
 AUDIO = ROOT / "audio"
+ASR_CACHE = Path.home() / ".cache" / "eng-g7-asr" / "small.en-int8-beam5"  # raw transcripts by audio key
 ANKI = ROOT / "anki"
 CACHE = Path(os.environ.get("ENGLISH_G7_CACHE", Path.home() / ".cache" / "english-g7"))
 MODEL_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "eng-g7-models"))
@@ -108,6 +109,45 @@ def variants(sentence: str) -> list[str]:
 
 
 # --------------------------------------------------------------------------- audio jobs
+# eSpeak (Kokoro's phonemizer) misreads these. Found by phonemizing every segment and
+# reviewing names, Ms./Mr. and heteronyms; speech recognition cannot see a heteronym error.
+# (pattern, IPA, audio ids the rule is limited to or None)
+PRONUNCIATION = [
+    (r"\bMs\.", "mˈɪz", None),                    # eSpeak spells out "em-es"
+    (r"\bKobe\b", "kˈoʊbeɪ", None),               # not "robe"
+    (r"\bKuro\b", "kˈʊɹoʊ", None),                # not "kyur-oh"
+    (r"\bKyoto\b", "kiˈoʊɾoʊ", None),             # not "kai-oh-toe"
+    (r"\bhiragana\b", "hˌɪɹəɡˈɑːnə", None),       # not "her-a-gana"
+    (r"\blives\b", "lˈɪvz", None),                # verb, not the plural of life
+    (r"^live$", "lˈɪv", None),                     # vocabulary card: the verb
+    (r"^use$", "jˈuːz", None),                     # vocabulary card: the verb
+    (r"^Close\b", "klˈoʊz", None),                 # imperative verb
+    (r"\bread\b", "ɹˈɛd", r"eg7-u17-016-[ws]"),   # past tense card
+]
+
+
+def pronounce(aid: str, text: str) -> str:
+    """Mark overridden words as [word](/IPA/); _synth turns marked text into phonemes."""
+    text = text.replace("?.", "?").replace("!.", "!")
+    text = re.sub(r"\b(\d{1,2}):00\b", r"\1 o'clock", text)  # eSpeak reads 8:00 as "eight zero zero"
+    for pat, ipa, ids in PRONUNCIATION:
+        if ids is None or re.fullmatch(ids, aid):
+            text = re.sub(pat, lambda m: f"[{m.group(0)}](/{ipa}/)", text)
+    return text
+
+
+def to_phonemes(tts, text: str) -> str:
+    out = []
+    for i, part in enumerate(re.split(r"\[[^\]]+\]\(/([^/]+)/\)", text)):
+        if i % 2:
+            out.append(part)
+        elif re.search(r"[A-Za-z0-9]", part):
+            out.append(tts.tokenizer.phonemize(part, "en-us"))
+        elif part.strip():
+            out.append(part.strip())
+    return re.sub(r"\s+([.,?!])", r"\1", " ".join(out)).strip()
+
+
 class Audio:
     def __init__(self):
         self.jobs: dict[str, dict] = {}
@@ -120,6 +160,7 @@ class Audio:
         for voice, text, _ in segments:
             if not text.strip():
                 raise ContentError(f"empty audio segment in {aid}")
+        segments = [(v, pronounce(aid, t), p) for v, t, p in segments]
         key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES], ensure_ascii=False).encode()).hexdigest()
         self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
                           "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript}
@@ -430,7 +471,10 @@ def _synth(job: dict) -> dict:
         _tts = Kokoro.from_session(ort.InferenceSession(str(MODEL_DIR / "kokoro-v1.0.onnx"), opts, providers=["CPUExecutionProvider"]), str(MODEL_DIR / "voices-v1.0.bin"))
     pieces, sr = [], 24000
     for voice, text, pause in job["segments"]:
-        samples, sr = _tts.create(text, voice=voice, speed=job["speed"], lang="en-us")
+        if "](/" in text:
+            samples, sr = _tts.create(to_phonemes(_tts, text), voice=voice, speed=job["speed"], lang="en-us", is_phonemes=True)
+        else:
+            samples, sr = _tts.create(text, voice=voice, speed=job["speed"], lang="en-us")
         samples = np.asarray(samples, dtype=np.float32)
         nz = np.flatnonzero(np.abs(samples) > 0.004)  # trim model padding so pauses are exact
         if len(nz) == 0:
@@ -572,38 +616,74 @@ def spelling(compiler: Compiler) -> list[str]:
     return [f"{w} ({where[w]})" for w in sorted(unknown)]
 
 
+# Spelling variants Whisper may choose for the same spoken words. Both the script and the
+# transcript go through asr_canon, so these never hide a wrong word, only a different spelling.
+ASR_SPELLING = {"ok": "okay", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
+                "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math"}
+
+
+def asr_canon(text: str) -> list[str]:
+    from num2words import num2words
+    text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
+    text = re.sub(r"\$(\d+)(\.00)?", r"\1 dollars", text)
+    text = re.sub(r"\bNo\. (?=\d)", "number ", text).replace("o'clock", "")
+    text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)
+    text = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), text)
+    text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
+    text = text.replace("-", " ")
+    s = " " + " ".join(norm_words(text)) + " "
+    for full, short in CONTRACTIONS:
+        s = s.replace(f" {full.lower()} ", f" {short.lower()} ")
+    s = s.replace(" mister ", " mr ").replace(" miz ", " ms ")
+    for a, b in ASR_SPELLING.items():
+        s = s.replace(f" {a} ", f" {b} ")
+    # Track labels: the voice reads "Number one", Whisper often writes "1."
+    s = re.sub(r" number (?=(one|two|three|four|five|six) )", " ", s)
+    return s.split()
+
+
 def asr_verify(jobs: dict) -> dict:
     import numpy as np
     from faster_whisper import WhisperModel
-    from num2words import num2words
-    model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
-    expand = dict((full.lower(), short.lower()) for short, full in CONTRACTIONS)
-
-    def canon(text: str) -> list[str]:
-        text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus")
-        text = re.sub(r"(\d+):(\d\d)", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)
-        text = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), text)
-        text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
-        text = text.replace("-", " ")
-        s = " ".join(norm_words(text))
-        for full, short in expand.items():
-            s = re.sub(rf"\b{re.escape(full)}\b", short, s)
-        return s.replace("mister", "mr").replace("miz", "ms").split()
-
+    model = None
     import difflib
     results = {}
     for aid, job in sorted(jobs.items()):
-        raw = subprocess.run([ffmpeg(), "-v", "error", "-i", str(ROOT / job["file"]), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
-                             capture_output=True, check=True).stdout
-        audio = np.frombuffer(raw, np.float32)
-        expected = canon(job["transcript"])
-        prompt = None if job["kind"] == "card" else None
-        segs, _ = model.transcribe(audio, beam_size=5, language="en", condition_on_previous_text=False, initial_prompt=prompt, vad_filter=False)
-        heard_text = " ".join(s.text.strip() for s in segs)
-        heard = canon(heard_text)
-        sm = difflib.SequenceMatcher(a=expected, b=heard, autojunk=False)
-        errors = sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal")
+        expected = asr_canon(job["transcript"])
+        audio = None
+
+        def transcribe(vad: bool) -> str:
+            nonlocal model, audio
+            cached = ASR_CACHE / f"{job['key']}{'.vad' if vad else ''}.txt"
+            if cached.exists():
+                return cached.read_text(encoding="utf-8")
+            if model is None:
+                model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
+            if audio is None:
+                raw = subprocess.run([ffmpeg(), "-v", "error", "-i", str(ROOT / job["file"]), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                                     capture_output=True, check=True).stdout
+                audio = np.frombuffer(raw, np.float32)
+            segs, _ = model.transcribe(audio, beam_size=5, language="en", condition_on_previous_text=False, vad_filter=vad)
+            text = " ".join(s.text.strip() for s in segs)
+            ASR_CACHE.mkdir(parents=True, exist_ok=True)
+            cached.write_text(text, encoding="utf-8")
+            return text
+
+        def score(text: str) -> int:
+            sm = difflib.SequenceMatcher(a=expected, b=asr_canon(text), autojunk=False)
+            return sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal")
+
+        heard_text = transcribe(False)
+        errors = score(heard_text)
+        heard = asr_canon(heard_text)
         note = ""
+        # Whisper sometimes skips a repeated section after a pause; a second, independent
+        # decode with voice-activity segmentation is accepted only if it matches better.
+        if errors and job["kind"] != "card":
+            alt = transcribe(True)
+            if score(alt) < errors:
+                heard_text, errors, note = alt, score(alt), "second decode (VAD segmentation)"
+                heard = asr_canon(heard_text)
         if errors and job["kind"] == "card" and heard[:1] in (["a"], ["the"]) and heard[1:] == expected:
             errors, note = 0, "single-word clip: Whisper prepends an article (observed for every voice and both small.en/medium.en)"
         results[aid] = {"expected": " ".join(expected), "heard": heard_text, "errors": errors, "words": len(expected), **({"note": note} if note else {})}

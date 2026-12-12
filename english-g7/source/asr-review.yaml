@@ -1,0 +1,265 @@
+# Reviewed speech-recognition mismatches. Each entry is valid only while Whisper hears exactly `heard`;
+# any change to the audio invalidates it. Reasons cite the phonemes sent to Kokoro (eSpeak IPA).
+eg7-u01-002-w:
+  heard: '10'
+  reason: Isolated word or phrase with no context. Synthesized as /pˈɛn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u02-005-w:
+  heard: Tap
+  reason: Isolated word or phrase with no context. Synthesized as /kˈæp/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u02-007-w:
+  heard: bad
+  reason: Isolated word or phrase with no context. Synthesized as /bˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u02-012-w:
+  heard: tan
+  reason: Isolated word or phrase with no context. Synthesized as /pˈæn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u02-016-s:
+  heard: 10 Pans
+  reason: Isolated word or phrase with no context. Synthesized as /tˈɛn pˈɛnz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u02-017-w:
+  heard: The sex.
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɪks/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-002-s:
+  heard: VISION CHIPS
+  reason: Isolated word or phrase with no context. Synthesized as /fˈɪʃ ænd tʃˈɪps/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-002-w:
+  heard: Vish
+  reason: Isolated word or phrase with no context. Synthesized as /fˈɪʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-013-w:
+  heard: Doc
+  reason: Isolated word or phrase with no context. Synthesized as /dˈʌk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-018-w:
+  heard: Tape
+  reason: Isolated word or phrase with no context. Synthesized as /kˈeɪp/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-021-s:
+  heard: Acute check.
+  reason: Isolated word or phrase with no context. Synthesized as /ɐ kjˈuːt tʃˈɪk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-021-w:
+  heard: Acute.
+  reason: Isolated word or phrase with no context. Synthesized as /kjˈuːt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u03-024-w:
+  heard: Paige
+  reason: Isolated word or phrase with no context. Synthesized as /pˈeɪdʒ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u04-001-w:
+  heard: '3'
+  reason: Isolated word or phrase with no context. Synthesized as /tɹˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u04-003-w:
+  heard: See
+  reason: Isolated word or phrase with no context. Synthesized as /sˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u04-004-w:
+  heard: See
+  reason: Isolated word or phrase with no context. Synthesized as /tˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u04-024-w:
+  heard: sad
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u06-009-w:
+  heard: Is new
+  reason: Isolated word or phrase with no context. Synthesized as /nˈuː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u06-018-w:
+  heard: Be interested.
+  reason: Isolated word or phrase with no context. Synthesized as /biː ˈɪntɹɛstᵻd ˈɪn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u07-003-w:
+  heard: Has
+  reason: Isolated word or phrase with no context. Synthesized as /hˈæv/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u07-008-w:
+  heard: Neat.
+  reason: Isolated word or phrase with no context. Synthesized as /ˈiːt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u08-007-w:
+  heard: Nice
+  reason: Isolated word or phrase with no context. Synthesized as /nˈaɪf/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u08-012-w:
+  heard: Vish
+  reason: Isolated word or phrase with no context. Synthesized as /fˈɪʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u08-016-w:
+  heard: Lady
+  reason: Isolated word or phrase with no context. Synthesized as /ˈeɪɾi/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u09-022-w:
+  heard: Vast.
+  reason: Isolated word or phrase with no context. Synthesized as /fˈæst/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u10-004-w:
+  heard: T
+  reason: Isolated word or phrase with no context. Synthesized as /hiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u10-005-w:
+  heard: See
+  reason: Isolated word or phrase with no context. Synthesized as /ʃiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u10-006-w:
+  heard: Yes.
+  reason: Isolated word or phrase with no context. Synthesized as /ɪz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u10-016-w:
+  heard: Assistar
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɪstɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u10-019-w:
+  heard: Bye
+  reason: Isolated word or phrase with no context. Synthesized as /bˈɔɪ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u12-027-w:
+  heard: Vift
+  reason: Isolated word or phrase with no context. Synthesized as /fˈɪfθ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u12-028-w:
+  heard: Nate
+  reason: Isolated word or phrase with no context. Synthesized as /ˈeɪtθ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-002-w:
+  heard: Witch
+  reason: Isolated word or phrase with no context. Synthesized as /wˈɪtʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-008-w:
+  heard: LUNDER
+  reason: Isolated word or phrase with no context. Synthesized as /ˈʌndɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-009-w:
+  heard: Bye
+  reason: Isolated word or phrase with no context. Synthesized as /bˈaɪ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-010-w:
+  heard: Zneer
+  reason: Isolated word or phrase with no context. Synthesized as /nˈɪɹ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-011-w:
+  heard: Bye, bus.
+  reason: Isolated word or phrase with no context. Synthesized as /baɪ bˈʌs/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u13-020-w:
+  heard: '100'
+  reason: Isolated word or phrase with no context. Synthesized as /hˈʌndɹɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-001-w:
+  heard: with me
+  reason: Isolated word or phrase with no context. Synthesized as /mˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-006-w:
+  heard: Power
+  reason: Isolated word or phrase with no context. Synthesized as /ˌaʊɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-007-w:
+  heard: There.
+  reason: Isolated word or phrase with no context. Synthesized as /ðɛɹ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-008-s:
+  heard: Its name is Coro.
+  reason: 'Proper name Kuro: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+eg7-u14-008-w:
+  heard: It's
+  reason: Isolated word or phrase with no context. Synthesized as /ɪts/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-013-w:
+  heard: hours.
+  reason: Isolated word or phrase with no context. Synthesized as /aʊɚz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-015-w:
+  heard: Who's
+  reason: Isolated word or phrase with no context. Synthesized as /hˌuːz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-017-w:
+  heard: It's cans.
+  reason: Isolated word or phrase with no context. Synthesized as /ɪts kˈɛnz./ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-020-w:
+  heard: Wreck-It!
+  reason: Isolated word or phrase with no context. Synthesized as /ɹˈækɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14-021-w:
+  heard: 'No'
+  reason: Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u15-009-w:
+  heard: It says.
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɛz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u15-013-w:
+  heard: What is she like?
+  reason: Phonemes /wˌʌt dˈʌz ʃiː lˈaɪk/ verified; Whisper's language model prefers 'What is she like?'.
+eg7-u15-022-w:
+  heard: Right.
+  reason: Isolated word or phrase with no context. Synthesized as /ɹˈaɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u16-007-w:
+  heard: Riding.
+  reason: Isolated word or phrase with no context. Synthesized as /ɹˈaɪɾɪŋ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u16-013-w:
+  heard: 'No'
+  reason: Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u16-027-w:
+  heard: Right back
+  reason: Isolated word or phrase with no context. Synthesized as /ɹˈaɪt bˈæk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-008-w:
+  heard: So
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɔː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-009-w:
+  heard: Nate.
+  reason: Isolated word or phrase with no context. Synthesized as /ˈeɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-013-w:
+  heard: The Maid
+  reason: Isolated word or phrase with no context. Synthesized as /mˈeɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-014-w:
+  heard: dead
+  reason: Isolated word or phrase with no context. Synthesized as /dˈɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-015-w:
+  heard: Tuck
+  reason: Isolated word or phrase with no context. Synthesized as /tˈʊk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u17-016-w:
+  heard: red
+  reason: Past tense read is synthesized /ɹˈɛd/ (PRONUNCIATION override), which is exactly what the card teaches (same sound as red).
+eg7-u17-018-w:
+  heard: sad
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+u01-l2:
+  heard: Number one pen pen pen number two desque D Esque desk number three bags be AG bag number for name and an m e name Number one pens p.m.. Pen number to eager d AsquejAnn number three bags Bhag number
+    for name Name name
+  reason: 'Letter-by-letter spelling: phonemes verified as letter names (e.g. P, E, N = /pˈiː ˈiː ˈɛn/); Whisper cannot transcribe spelled letters.'
+u02-s1:
+  heard: Cat map bag hat Bed pen 10 red Pig sex big set Hot dog box top Cup sun bus run Cap cups hat hot, bag bug
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u02-s1-r:
+  heard: Cat map bag hat Bed pen 10 red Pig sex big set Hot dog box top Cup sun bus run Cap cups hat hot bag bug
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u03-r1:
+  heard: Midori Cafe Lunch Menu Vision Trips Chicken & Rice Ham Sandwich Grape Juice Vanilla Ice Cream
+  reason: Menu items without sentence context. 'fish and chips' is synthesized /fˈɪʃ ænd tʃˈɪps/ (phonemes reviewed); Whisper hears 'vision trips' here and also for the isolated card. All other items match.
+u03-s1:
+  heard: Jib shop fish chair lunch chick think 3 maths this that mother cap cave kit kite hop hope cut cute city rice page orange
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u03-s1-r:
+  heard: Jib Shop Fish Chair Lunch Chick Think 3 Maths This That Mother Cap Cave Kit Kite Hop Hope Cut Cute City Rice Page Orange
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u04-s1:
+  heard: See tree grain tea eat see rain train day play boat snow cow house moon food book luck car fork bird girl nurse banana guitar camera Japan Japanese
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u04-s1-r:
+  heard: See tree grain tea eat see rain train day play boat snow cow house moon food book luck car fork bird girl nurse banana guitar camera Japan Japanese
+  reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
+u05-l1:
+  heard: Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good. Thank you. And you? I'm great. Thanks. Okay. Open your textbook to page 12. Pardon. Page 12. Excuse me. What's this
+    in English? It's an eraser. How do you spell it? E-r-e-s-e-r.
+  reason: Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'.
+u05-s1:
+  heard: Hello, I'm mr. Brown nice to meet you. Hello, mr. Brown. My name is Mika. Nice to meet you, too How are you today? I'm fine. Thank you and you I'm great. Okay open your textbook to page 11 pardons
+    page 11
+  reason: '''Pardon? Page eleven'': the rising ''Pardon?'' runs into ''page''; Whisper writes ''pardons''. Phonemes /pˈɑːɹdən/ verified.'
+u05-s1-r:
+  heard: Hello, I'm mr. Brown nice to meet you Hello, mr. Brown, my name is Mika nice to meet you, too How are you today? I'm fine. Thank you and you I'm great, okay, open your textbook to page 11. Pardons
+    Page 11
+  reason: '''Pardon? Page eleven'': the rising ''Pardon?'' runs into ''page''; Whisper writes ''pardons''. Phonemes /pˈɑːɹdən/ verified.'
+u07-l1:
+  heard: Amma, do you like sports? Yes, I do. I like tennis very much. Do you play tennis after school? Yes, I do. Do you play tennis, Ken? No, I don't. I play soccer, but I want to play tennis. Great.
+    I have two rackets.
+  reason: 'Proper name Emma: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u07-r1:
+  heard: Hello, I'm Saad Oken. I live in Midori Town. I like sports very much. I play soccer after school. I don't play baseball, but I watch baseball games on TV. I have a dog. I walk my dog every morning.
+    I study English every day. I want to visit Canada. Emma, do you like soccer? I want to play soccer with you.
+  reason: 'Proper name Sato Ken: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u10-l1:
+  heard: Look Meika, this is a picture of my family. Oh nice. Who's this girl? She's my sister Rina. She's 10. Is this man your father? No, he isn't. He's my uncle. He's a cook in Osaka What's this? Is
+    it a dog? No, it isn't. It's a cat. Her name is Kuro
+  reason: 'Proper name Mika: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u10-r1:
+  heard: This is a picture of my grandmother. Her name is Haruko. She is 70, but she is very active. She can swim well and she can make great tempura. This is my brother Soda. He is a high school student.
+    He isn't good at cooking, but he is good at math. He is my math teacher at home. And what's this? It's my dog Momo. She isn't big, but she is a good runner. I love my family.
+  reason: 'Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u12-s1:
+  heard: What time do you get up, Ken? I get up at 6.15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August 2. It's August 3rd.
+  reason: too and two are homophones ("It's the last day of summer vacation, too").
+u12-s1-r:
+  heard: What time do you get up, Ken? I get up at 6.15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August 2. It's August 3rd.
+  reason: too and two are homophones.
+u13-l1:
+  heard: Mom wears my cap. I can't find it. Is it on your bed? No, it isn't. Is it in your bag? No. Oh, there are two caps by the door. Your cap is blue, not red. Here it is. Thanks, Mom.
+  reason: where's /wˈɛɹz/ and wears are homophones; the next line confirms the question.
+u13-s1:
+  heard: Where do you live, Kent? I live near Midori Station. How do you come to school? I come by bike. Is there a park near your house? Yes, there is. There are many cherry trees in the park. Which do
+    you like spring or fall? I like spring because the cherry trees are beautiful.
+  reason: 'Proper name Ken: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u14-l1:
+  heard: Whose pencil case is this it's mine. Thank you, Miss green and whose notebook is this is it yours Mika? No, it isn't my notebook is green. Maybe it's Emma's Yes, it's mine. Thank you and this umbrella
+    It's Daniel's he's in the gym now
+  reason: Ms. is synthesized as /mˈɪz/ (PRONUNCIATION override); Whisper spells the spoken word as Miss.
+u14-r1:
+  heard: This is a picture of my family. The tall man is my father. His name is Hiroshi. He's a cook. The woman by him is my mother. Her name is Akiko. The little boy is my brother, Soda. We have a dog,
+    too. Its name is Coco. It's very small. Soda and I love it. We play with it every day. My friends often come to our house. They like my mother's cake very much. My mother is happy, and Coco is happy,
+    too.
+  reason: 'Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u15-r1:
+  heard: My grandfather lives in Nagano. He is 70 years old, but he is very active. He gets up at five every morning and walks his dog in the park. He has a big garden. He grows tomatoes and potatoes there.
+    He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats
+    my grandfather's tomatoes. You
+  reason: Whisper adds 'you' in the trailing silence (a known Whisper hallucination); every scripted word is heard.

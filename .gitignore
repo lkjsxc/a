@@ -4,3 +4,4 @@ playwright-report/
 test-results/
 .verification/
 .DS_Store
+__pycache__/

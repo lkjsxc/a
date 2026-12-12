@@ -302,7 +302,7 @@
   "ankiCards": 906,
   "apkgMedia": 906,
   "siteAudio": 95,
-  "siteAudioSeconds": 2409.8,
+  "siteAudioSeconds": 2408.1,
   "diagrams": 53,
   "listening_tracks": 41,
   "practice_basic": 199,
@@ -341,8 +341,8 @@
    "id": "r02-l1",
    "file": "audio/r02-l1.mp3",
    "kind": "listening",
-   "duration": 87.91,
-   "key": "71e2e670e2251bb7479e1df4ebb57610f23a3d95901a4bdb76ac27e07dfd6fc2",
+   "duration": 86.98,
+   "key": "b777b88751be9c721b1794672221fb6a93b93dc35aebd1c7463de1873daf78e1",
    "transcript": "Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket? Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket?"
   },
   {
@@ -734,7 +734,7 @@
    "file": "audio/u09-r1.mp3",
    "kind": "reading",
    "duration": 21.12,
-   "key": "2e89739bce2b6d26cef9fd078d0c714739424252aa260bdc645a23e4d25ba16b",
+   "key": "7b97d6d233321c01027be055f5f41cfd72ef9e4c5d1131fe0ea955a462c2c88c",
    "transcript": "Hi, Mika. Thank you for your letter. I can read hiragana now, but I can't read kanji. Can you teach me kanji? I can play the violin. I can't play the piano, but I want to play the piano. You can play the piano very well! Can you play music with me at the school festival? Your friend, Emma."
   },
   {
@@ -757,8 +757,8 @@
    "id": "u10-l1",
    "file": "audio/u10-l1.mp3",
    "kind": "listening",
-   "duration": 21.43,
-   "key": "4b91c65662443039aff0baab5509f6ab1ab7883e61c60e9968ea4338cbddd632",
+   "duration": 21.29,
+   "key": "4c955809d604c388029fa8a1ffa081b2a4c812a7f33bea15426b3f32c2f5d1ba",
    "transcript": "Look, Mika. This is a picture of my family. Oh, nice. Who's this girl? She's my sister, Rina. She's ten. Is this man your father? No, he isn't. He's my uncle. He's a cook in Osaka. What's this? Is it a dog? No, it isn't. It's a cat. Her name is Kuro."
   },
   {
@@ -781,16 +781,16 @@
    "id": "u10-s1",
    "file": "audio/u10-s1.mp3",
    "kind": "speaking",
-   "duration": 15.31,
-   "key": "360583498a5422dce984d51152557708e6206bd9b72f0190a0dcf83a7a1865ea",
+   "duration": 15.24,
+   "key": "4ac285d9e957ed43740876bef3aaddc57bf30d23ae8ddb256d8508b150c49461",
    "transcript": "This is a picture of my family. This is my sister. Her name is Rina. She's ten. She can dance well. This is my uncle. He's a cook. And what's this? It's my cat, Kuro."
   },
   {
    "id": "u10-s1-r",
    "file": "audio/u10-s1-r.mp3",
    "kind": "repeat",
-   "duration": 34.13,
-   "key": "fb2372ca54cc9f92ebe0f9757e138663ae62e6c8a36f621fea323357a08123f8",
+   "duration": 34.06,
+   "key": "3671f42198d7d13634867ed7fe38c1bf64844d499a37d40e632bdcd9c838b3af",
    "transcript": "This is a picture of my family. This is my sister. Her name is Rina. She's ten. She can dance well. This is my uncle. He's a cook. And what's this? It's my cat, Kuro."
   },
   {
@@ -917,8 +917,8 @@
    "id": "u14-l1",
    "file": "audio/u14-l1.mp3",
    "kind": "listening",
-   "duration": 19.58,
-   "key": "3ddda093223d5ee0197ad7f02bc7ebb5df100afcc517affc2f15876f0d5ddfee",
+   "duration": 19.18,
+   "key": "9f876ebed6bdb84e4d0a2a872cc617787f55d0a93c791ce5a94777ba89f1aa62",
    "transcript": "Whose pencil case is this? It's mine. Thank you, Ms. Green. And whose notebook is this? Is it yours, Mika? No, it isn't. My notebook is green. Maybe it's Emma's. Yes, it's mine. Thank you. And this umbrella? It's Daniel's. He's in the gym now."
   },
   {
@@ -973,8 +973,8 @@
    "id": "u15-r1",
    "file": "audio/u15-r1.mp3",
    "kind": "reading",
-   "duration": 30.48,
-   "key": "3f80257b12eb85a6631895f58ce3aeb08a3bcec81f8c877bd7c122670a735927",
+   "duration": 30.43,
+   "key": "18851bb8ba15b782fb1ace3a1174a7c58a879fb53cd363d009547f269fb15c82",
    "transcript": "My grandfather lives in Nagano. He is seventy years old, but he is very active. He gets up at five every morning and walks his dog in the park. He has a big garden. He grows tomatoes and potatoes there. He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats my grandfather's tomatoes!"
   },
   {

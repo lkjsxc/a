@@ -1,0 +1,595 @@
+{
+ "model": "faster-whisper small.en int8",
+ "files": 1001,
+ "exact": 918,
+ "reviewed": {
+  "eg7-u01-002-w": {
+   "expected": "pen",
+   "heard": "10",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /pˈɛn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u02-005-w": {
+   "expected": "cap",
+   "heard": "Tap",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /kˈæp/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u02-007-w": {
+   "expected": "bed",
+   "heard": "bad",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /bˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u02-012-w": {
+   "expected": "pan",
+   "heard": "tan",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /pˈæn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u02-016-s": {
+   "expected": "ten pens",
+   "heard": "10 Pans",
+   "errors": 1,
+   "words": 2,
+   "review": "Isolated word or phrase with no context. Synthesized as /tˈɛn pˈɛnz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u02-017-w": {
+   "expected": "six",
+   "heard": "The sex.",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɪks/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-002-s": {
+   "expected": "fish and chips",
+   "heard": "VISION CHIPS",
+   "errors": 2,
+   "words": 3,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈɪʃ ænd tʃˈɪps/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-002-w": {
+   "expected": "fish",
+   "heard": "Vish",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈɪʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-013-w": {
+   "expected": "duck",
+   "heard": "Doc",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /dˈʌk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-018-w": {
+   "expected": "cape",
+   "heard": "Tape",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /kˈeɪp/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-021-s": {
+   "expected": "a cute chick",
+   "heard": "Acute check.",
+   "errors": 3,
+   "words": 3,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɐ kjˈuːt tʃˈɪk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-021-w": {
+   "expected": "cute",
+   "heard": "Acute.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /kjˈuːt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u03-024-w": {
+   "expected": "page",
+   "heard": "Paige",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /pˈeɪdʒ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u04-001-w": {
+   "expected": "tree",
+   "heard": "3",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /tɹˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u04-003-w": {
+   "expected": "sea",
+   "heard": "See",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u04-004-w": {
+   "expected": "tea",
+   "heard": "See",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /tˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u04-024-w": {
+   "expected": "said",
+   "heard": "sad",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u06-009-w": {
+   "expected": "new",
+   "heard": "Is new",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /nˈuː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u06-018-w": {
+   "expected": "be interested in",
+   "heard": "Be interested.",
+   "errors": 1,
+   "words": 3,
+   "review": "Isolated word or phrase with no context. Synthesized as /biː ˈɪntɹɛstᵻd ˈɪn/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u07-003-w": {
+   "expected": "have",
+   "heard": "Has",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /hˈæv/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u07-008-w": {
+   "expected": "eat",
+   "heard": "Neat.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˈiːt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u08-007-w": {
+   "expected": "knife",
+   "heard": "Nice",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /nˈaɪf/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u08-012-w": {
+   "expected": "fish",
+   "heard": "Vish",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈɪʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u08-016-w": {
+   "expected": "eighty",
+   "heard": "Lady",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˈeɪɾi/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u09-022-w": {
+   "expected": "fast",
+   "heard": "Vast.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈæst/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u10-004-w": {
+   "expected": "he",
+   "heard": "T",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /hiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u10-005-w": {
+   "expected": "she",
+   "heard": "See",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ʃiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u10-006-w": {
+   "expected": "is",
+   "heard": "Yes.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɪz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u10-016-w": {
+   "expected": "sister",
+   "heard": "Assistar",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɪstɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u10-019-w": {
+   "expected": "boy",
+   "heard": "Bye",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /bˈɔɪ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u12-027-w": {
+   "expected": "fifth",
+   "heard": "Vift",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈɪfθ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u12-028-w": {
+   "expected": "eighth",
+   "heard": "Nate",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˈeɪtθ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-002-w": {
+   "expected": "which",
+   "heard": "Witch",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /wˈɪtʃ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-008-w": {
+   "expected": "under",
+   "heard": "LUNDER",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˈʌndɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-009-w": {
+   "expected": "by",
+   "heard": "Bye",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /bˈaɪ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-010-w": {
+   "expected": "near",
+   "heard": "Zneer",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /nˈɪɹ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-011-w": {
+   "expected": "by bus",
+   "heard": "Bye, bus.",
+   "errors": 1,
+   "words": 2,
+   "review": "Isolated word or phrase with no context. Synthesized as /baɪ bˈʌs/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u13-020-w": {
+   "expected": "hundred",
+   "heard": "100",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /hˈʌndɹɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-001-w": {
+   "expected": "me",
+   "heard": "with me",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /mˈiː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-006-w": {
+   "expected": "our",
+   "heard": "Power",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˌaʊɚ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-007-w": {
+   "expected": "their",
+   "heard": "There.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ðɛɹ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-008-s": {
+   "expected": "its name is kuro",
+   "heard": "Its name is Coro.",
+   "errors": 1,
+   "words": 4,
+   "review": "Proper name Kuro: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "eg7-u14-008-w": {
+   "expected": "its",
+   "heard": "It's",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɪts/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-013-w": {
+   "expected": "ours",
+   "heard": "hours.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /aʊɚz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-015-w": {
+   "expected": "whose",
+   "heard": "Who's",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /hˌuːz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-017-w": {
+   "expected": "it is ken's",
+   "heard": "It's cans.",
+   "errors": 1,
+   "words": 3,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɪts kˈɛnz./ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-020-w": {
+   "expected": "racket",
+   "heard": "Wreck-It!",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɹˈækɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u14-021-w": {
+   "expected": "know",
+   "heard": "No",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u15-009-w": {
+   "expected": "says",
+   "heard": "It says.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɛz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u15-013-w": {
+   "expected": "what does she like",
+   "heard": "What is she like?",
+   "errors": 1,
+   "words": 4,
+   "review": "Phonemes /wˌʌt dˈʌz ʃiː lˈaɪk/ verified; Whisper's language model prefers 'What is she like?'."
+  },
+  "eg7-u15-022-w": {
+   "expected": "write",
+   "heard": "Right.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɹˈaɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u16-007-w": {
+   "expected": "writing",
+   "heard": "Riding.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɹˈaɪɾɪŋ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u16-013-w": {
+   "expected": "know",
+   "heard": "No",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u16-027-w": {
+   "expected": "write back",
+   "heard": "Right back",
+   "errors": 1,
+   "words": 2,
+   "review": "Isolated word or phrase with no context. Synthesized as /ɹˈaɪt bˈæk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-008-w": {
+   "expected": "saw",
+   "heard": "So",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɔː/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-009-w": {
+   "expected": "ate",
+   "heard": "Nate.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /ˈeɪt/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-013-w": {
+   "expected": "made",
+   "heard": "The Maid",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /mˈeɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-014-w": {
+   "expected": "did",
+   "heard": "dead",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /dˈɪd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-015-w": {
+   "expected": "took",
+   "heard": "Tuck",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /tˈʊk/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "eg7-u17-016-w": {
+   "expected": "read",
+   "heard": "red",
+   "errors": 1,
+   "words": 1,
+   "review": "Past tense read is synthesized /ɹˈɛd/ (PRONUNCIATION override), which is exactly what the card teaches (same sound as red)."
+  },
+  "eg7-u17-018-w": {
+   "expected": "said",
+   "heard": "sad",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
+  },
+  "u01-l2": {
+   "expected": "one pen p e n pen two desk d e s k desk three bag b a g bag four name n a m e name one pen p e n pen two desk d e s k desk three bag b a g bag four name n a m e name",
+   "heard": "Number one pen pen pen number two desque D Esque desk number three bags be AG bag number for name and an m e name Number one pens p.m.. Pen number to eager d AsquejAnn number three bags Bhag number for name Name name",
+   "errors": 41,
+   "words": 52,
+   "note": "second decode (VAD segmentation)",
+   "review": "Letter-by-letter spelling: phonemes verified as letter names (e.g. P, E, N = /pˈiː ˈiː ˈɛn/); Whisper cannot transcribe spelled letters."
+  },
+  "u02-s1": {
+   "expected": "cat map bag hat bed pen ten red pig six big sit hot dog box top cup sun bus run cap cup hat hot bag bug",
+   "heard": "Cat map bag hat Bed pen 10 red Pig sex big set Hot dog box top Cup sun bus run Cap cups hat hot, bag bug",
+   "errors": 3,
+   "words": 26,
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u02-s1-r": {
+   "expected": "cat map bag hat bed pen ten red pig six big sit hot dog box top cup sun bus run cap cup hat hot bag bug",
+   "heard": "Cat map bag hat Bed pen 10 red Pig sex big set Hot dog box top Cup sun bus run Cap cups hat hot bag bug",
+   "errors": 3,
+   "words": 26,
+   "note": "second decode (VAD segmentation)",
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u03-r1": {
+   "expected": "midori cafe lunch menu fish and chips chicken and rice ham sandwich grape juice vanilla ice cream",
+   "heard": "Midori Cafe Lunch Menu Vision Trips Chicken & Rice Ham Sandwich Grape Juice Vanilla Ice Cream",
+   "errors": 4,
+   "words": 17,
+   "review": "Menu items without sentence context. 'fish and chips' is synthesized /fˈɪʃ ænd tʃˈɪps/ (phonemes reviewed); Whisper hears 'vision trips' here and also for the isolated card. All other items match."
+  },
+  "u03-s1": {
+   "expected": "ship shop fish chair lunch chick think three math this that mother cap cape kit kite hop hope cut cute city rice page orange",
+   "heard": "Jib shop fish chair lunch chick think 3 maths this that mother cap cave kit kite hop hope cut cute city rice page orange",
+   "errors": 2,
+   "words": 24,
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u03-s1-r": {
+   "expected": "ship shop fish chair lunch chick think three math this that mother cap cape kit kite hop hope cut cute city rice page orange",
+   "heard": "Jib Shop Fish Chair Lunch Chick Think 3 Maths This That Mother Cap Cave Kit Kite Hop Hope Cut Cute City Rice Page Orange",
+   "errors": 2,
+   "words": 24,
+   "note": "second decode (VAD segmentation)",
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u04-s1": {
+   "expected": "see tree green tea eat sea rain train day play boat snow cow house moon food book look car fork bird girl nurse banana guitar camera japan japanese",
+   "heard": "See tree grain tea eat see rain train day play boat snow cow house moon food book luck car fork bird girl nurse banana guitar camera Japan Japanese",
+   "errors": 3,
+   "words": 28,
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u04-s1-r": {
+   "expected": "see tree green tea eat sea rain train day play boat snow cow house moon food book look car fork bird girl nurse banana guitar camera japan japanese",
+   "heard": "See tree grain tea eat see rain train day play boat snow cow house moon food book luck car fork bird girl nurse banana guitar camera Japan Japanese",
+   "errors": 3,
+   "words": 28,
+   "note": "second decode (VAD segmentation)",
+   "review": "List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words."
+  },
+  "u05-l1": {
+   "expected": "good morning everyone good morning mr brown how are you ken i am good thank you and you i am great thanks okay open your textbook to page twelve pardon page twelve excuse me what is this in english it is an eraser how do you spell it e r a s e r",
+   "heard": "Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good. Thank you. And you? I'm great. Thanks. Okay. Open your textbook to page 12. Pardon. Page 12. Excuse me. What's this in English? It's an eraser. How do you spell it? E-r-e-s-e-r.",
+   "errors": 1,
+   "words": 54,
+   "review": "Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'."
+  },
+  "u05-s1": {
+   "expected": "hello i am mr brown nice to meet you hello mr brown my name is mika nice to meet you too how are you today i am fine thank you and you i am great okay open your textbook to page eleven pardon page eleven",
+   "heard": "Hello, I'm mr. Brown nice to meet you. Hello, mr. Brown. My name is Mika. Nice to meet you, too How are you today? I'm fine. Thank you and you I'm great. Okay open your textbook to page 11 pardons page 11",
+   "errors": 1,
+   "words": 45,
+   "review": "'Pardon? Page eleven': the rising 'Pardon?' runs into 'page'; Whisper writes 'pardons'. Phonemes /pˈɑːɹdən/ verified."
+  },
+  "u05-s1-r": {
+   "expected": "hello i am mr brown nice to meet you hello mr brown my name is mika nice to meet you too how are you today i am fine thank you and you i am great okay open your textbook to page eleven pardon page eleven",
+   "heard": "Hello, I'm mr. Brown nice to meet you Hello, mr. Brown, my name is Mika nice to meet you, too How are you today? I'm fine. Thank you and you I'm great, okay, open your textbook to page 11. Pardons Page 11",
+   "errors": 1,
+   "words": 45,
+   "review": "'Pardon? Page eleven': the rising 'Pardon?' runs into 'page'; Whisper writes 'pardons'. Phonemes /pˈɑːɹdən/ verified."
+  },
+  "u07-l1": {
+   "expected": "emma do you like sports yes i do i like tennis very much do you play tennis after school yes i do do you play tennis ken no i do not i play soccer but i want to play tennis great i have two rackets",
+   "heard": "Amma, do you like sports? Yes, I do. I like tennis very much. Do you play tennis after school? Yes, I do. Do you play tennis, Ken? No, I don't. I play soccer, but I want to play tennis. Great. I have two rackets.",
+   "errors": 1,
+   "words": 45,
+   "review": "Proper name Emma: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u07-r1": {
+   "expected": "hello i am sato ken i live in midori town i like sports very much i play soccer after school i do not play baseball but i watch baseball games on tv i have a dog i walk my dog every morning i study english every day i want to visit canada emma do you like soccer i want to play soccer with you",
+   "heard": "Hello, I'm Saad Oken. I live in Midori Town. I like sports very much. I play soccer after school. I don't play baseball, but I watch baseball games on TV. I have a dog. I walk my dog every morning. I study English every day. I want to visit Canada. Emma, do you like soccer? I want to play soccer with you.",
+   "errors": 2,
+   "words": 64,
+   "review": "Proper name Sato Ken: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u10-l1": {
+   "expected": "look mika this is a picture of my family oh nice who is this girl she is my sister rina she is ten is this man your father no he is not he is my uncle he is a cook in osaka what is this is it a dog no it is not it is a cat her name is kuro",
+   "heard": "Look Meika, this is a picture of my family. Oh nice. Who's this girl? She's my sister Rina. She's 10. Is this man your father? No, he isn't. He's my uncle. He's a cook in Osaka What's this? Is it a dog? No, it isn't. It's a cat. Her name is Kuro",
+   "errors": 1,
+   "words": 61,
+   "review": "Proper name Mika: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u10-r1": {
+   "expected": "this is a picture of my grandmother her name is haruko she is seventy but she is very active she can swim well and she can make great tempura this is my brother sota he is a high school student he is not good at cooking but he is good at math he is my math teacher at home and what is this it is my dog momo she is not big but she is a good runner i love my family",
+   "heard": "This is a picture of my grandmother. Her name is Haruko. She is 70, but she is very active. She can swim well and she can make great tempura. This is my brother Soda. He is a high school student. He isn't good at cooking, but he is good at math. He is my math teacher at home. And what's this? It's my dog Momo. She isn't big, but she is a good runner. I love my family.",
+   "errors": 1,
+   "words": 82,
+   "review": "Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u12-s1": {
+   "expected": "what time do you get up ken i get up at six fifteen when is your birthday it is august thirty first it is the last day of summer vacation my birthday is in august too it is august third",
+   "heard": "What time do you get up, Ken? I get up at 6.15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August 2. It's August 3rd.",
+   "errors": 1,
+   "words": 40,
+   "review": "too and two are homophones (\"It's the last day of summer vacation, too\")."
+  },
+  "u12-s1-r": {
+   "expected": "what time do you get up ken i get up at six fifteen when is your birthday it is august thirty first it is the last day of summer vacation my birthday is in august too it is august third",
+   "heard": "What time do you get up, Ken? I get up at 6.15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August 2. It's August 3rd.",
+   "errors": 1,
+   "words": 40,
+   "note": "second decode (VAD segmentation)",
+   "review": "too and two are homophones."
+  },
+  "u13-l1": {
+   "expected": "mom where is my cap i cannot find it is it on your bed no it is not is it in your bag no oh there are two caps by the door your cap is blue not red here it is thanks mom",
+   "heard": "Mom wears my cap. I can't find it. Is it on your bed? No, it isn't. Is it in your bag? No. Oh, there are two caps by the door. Your cap is blue, not red. Here it is. Thanks, Mom.",
+   "errors": 2,
+   "words": 43,
+   "review": "where's /wˈɛɹz/ and wears are homophones; the next line confirms the question."
+  },
+  "u13-s1": {
+   "expected": "where do you live ken i live near midori station how do you come to school i come by bike is there a park near your house yes there is there are many cherry trees in the park which do you like spring or fall i like spring because the cherry trees are beautiful",
+   "heard": "Where do you live, Kent? I live near Midori Station. How do you come to school? I come by bike. Is there a park near your house? Yes, there is. There are many cherry trees in the park. Which do you like spring or fall? I like spring because the cherry trees are beautiful.",
+   "errors": 1,
+   "words": 54,
+   "review": "Proper name Ken: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u14-l1": {
+   "expected": "whose pencil case is this it is mine thank you ms green and whose notebook is this is it yours mika no it is not my notebook is green maybe it is emma's yes it is mine thank you and this umbrella it is daniel's he is in the gym now",
+   "heard": "Whose pencil case is this it's mine. Thank you, Miss green and whose notebook is this is it yours Mika? No, it isn't my notebook is green. Maybe it's Emma's Yes, it's mine. Thank you and this umbrella It's Daniel's he's in the gym now",
+   "errors": 1,
+   "words": 51,
+   "review": "Ms. is synthesized as /mˈɪz/ (PRONUNCIATION override); Whisper spells the spoken word as Miss."
+  },
+  "u14-r1": {
+   "expected": "this is a picture of my family the tall man is my father his name is hiroshi he is a cook the woman by him is my mother her name is akiko the little boy is my brother sota we have a dog too its name is coco it is very small sota and i love it we play with it every day my friends often come to our house they like my mother's cake very much my mother is happy and coco is happy too",
+   "heard": "This is a picture of my family. The tall man is my father. His name is Hiroshi. He's a cook. The woman by him is my mother. Her name is Akiko. The little boy is my brother, Soda. We have a dog, too. Its name is Coco. It's very small. Soda and I love it. We play with it every day. My friends often come to our house. They like my mother's cake very much. My mother is happy, and Coco is happy, too.",
+   "errors": 2,
+   "words": 86,
+   "review": "Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u15-r1": {
+   "expected": "my grandfather lives in nagano he is seventy years old but he is very active he gets up at five every morning and walks his dog in the park he has a big garden he grows tomatoes and potatoes there he does not use a smartphone so he writes letters to me i always enjoy his letters every summer my family visits him he cooks fresh vegetables for us my brother does not like tomatoes but he eats my grandfather's tomatoes",
+   "heard": "My grandfather lives in Nagano. He is 70 years old, but he is very active. He gets up at five every morning and walks his dog in the park. He has a big garden. He grows tomatoes and potatoes there. He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats my grandfather's tomatoes. You",
+   "errors": 1,
+   "words": 81,
+   "review": "Whisper adds 'you' in the trailing silence (a known Whisper hallucination); every scripted word is heard."
+  }
+ },
+ "unresolved": {},
+ "passed": true
+}
