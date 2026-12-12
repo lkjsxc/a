@@ -25,6 +25,59 @@ ad-a01b-003	senior	シニア・高齢者	Is there a senior discount?	シニア�
 ad-a01b-004	Is there a ~ discount?	〜割引はありますか。	Is there a student discount?	学生割引はありますか。		student や senior を入れて使います。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::sentence
 ad-a01b-005	audio guide	音声ガイド	I&#x27;d like one audio guide, please.	音声ガイドを1つお願いします。	I&#x27;d like one ＿＿＿, please.	美術館や博物館で借りる、説明を聞く機械です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase
 ad-a01b-006	on the ~ floor	〜階に	The main exhibition is on the second floor.	メインの展示は2階にあります。		アメリカでは1階が first floor、2階が second floor です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase
+ad-a01c-001	Can I help you?	何かお探しですか。	Hi there. Can I help you?	こんにちは。何かお探しですか。	Hi there. ＿＿＿	店員が声をかけるときの決まった表現です。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-002	I&#x27;m just looking, thanks.	見ているだけです、ありがとうございます。	Oh, I&#x27;m just looking, thanks.	あ、見ているだけです、ありがとうございます。	Oh, ＿＿＿	Can I help you? と声をかけられて、買うものが決まっていないときに使います。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-003	Do you have this in ~?	これの〜はありますか。	Do you have this in black?	これの黒はありますか。		サイズは in a medium のように a をつけ、色は a をつけません。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::phrase
+ad-a01c-004	Can I try this on?	これを試着してもいいですか。	Excuse me, can I try this on?	すみません、これを試着してもいいですか。	Excuse me, ＿＿＿	最後の on まで言います。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-005	Where is the fitting room?	試着室はどこですか。	Excuse me, where is the fitting room?	すみません、試着室はどこですか。	Excuse me, ＿＿＿	店によっては dressing room とも言います。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-006	It&#x27;s too small.	小さすぎます。	It&#x27;s a little too small. Do you have a large?	少し小さすぎます。Lサイズはありますか。		too をつけると、合わないことがはっきり伝わります。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-007	It&#x27;s too big.	大きすぎます。	These pants are too big.	このパンツは大きすぎます。		big の代わりに large と言うこともあります。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-008	It fits.	（サイズが）ちょうどいいです。	Great, it fits.	よかった、ちょうどいいです。	Great, ＿＿＿	How does it fit?（サイズはいかがですか）への返事に使います。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-009	I&#x27;ll take it.	これにします。	It fits. I&#x27;ll take it.	ちょうどいいです。これにします。	It fits. ＿＿＿	買うと決めたときの決まった表現です。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-010	Can I exchange this?	これを交換できますか。	Excuse me. Can I exchange this? It&#x27;s too big.	すみません。これを交換できますか。大きすぎるんです。	Excuse me. ＿＿＿ It&#x27;s too big.	レシートを用意してから頼みます。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-011	Do you have the receipt?	レシートはお持ちですか。	Sure. Do you have the receipt?	かしこまりました。レシートはお持ちですか。	Sure. ＿＿＿	交換や返品のときに店員がよく尋ねます。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::sentence
+ad-a01c-012	size	サイズ	What size are you looking for?	どのサイズをお探しですか。	What s＿＿＿ are you looking for?	答えは small、medium、large などです。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::word
+ad-a01c-013	fitting room	試着室	The fitting room is over there.	試着室はあちらです。	The ＿＿＿ is over there.	店の表示では Fitting Room と書かれています。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::phrase
+ad-a01c-014	on sale	セール中で	This sweater is on sale today.	このセーターは今日セール中です。	This sweater is ＿＿＿ today.	値段の表示では now のあとにセール価格が書かれます。	A01C 衣料品店でサイズと色を尋ねる	english-adult::a01c english-adult::phrase
+ad-a01d-001	A ticket to ~, please.	〜までの切符を1枚お願いします。	Hi. A ticket to Northgate, please.	こんにちは。ノースゲートまでの切符を1枚お願いします。		〜に行き先を入れます。2枚なら Two tickets to ~, please. です。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-002	One way or round trip?	片道ですか、往復ですか。	Sure. One way or round trip?	かしこまりました。片道ですか、往復ですか。	Sure. ＿＿＿	窓口でほぼ必ず聞かれる質問です。	A01D 駅で切符を買う	english-adult::a01d english-adult::sentence
+ad-a01d-003	round trip	往復	Round trip, please.	往復でお願いします。	＿＿＿, please.	往復の切符は round trip ticket と言います。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-004	one way	片道	One way to Lakeview, please.	レイクビューまで片道でお願いします。	＿＿＿ to Lakeview, please.	round trip（往復）と対にして覚えます。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-005	What time is the next train to ~?	次の〜行きの電車は何時ですか。	Excuse me. What time is the next train to Lakeview?	すみません。次のレイクビュー行きの電車は何時ですか。		答えの時刻は ten fifteen のように数字を2つ続けて言います。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-006	Which platform?	何番ホームですか。	Thank you. Which platform?	ありがとうございます。何番ホームですか。	Thank you. ＿＿＿	答えは Platform four. のように、番号があとに来ます。	A01D 駅で切符を買う	english-adult::a01d english-adult::sentence
+ad-a01d-007	platform	（駅の）ホーム	The train leaves from platform four.	電車は4番ホームから出ます。	The train leaves from p＿＿＿＿＿＿＿ four.	駅の「ホーム」は英語では platform です。	A01D 駅で切符を買う	english-adult::a01d english-adult::word
+ad-a01d-008	Does this train stop at ~?	この電車は〜に停まりますか。	Excuse me. Does this train stop at Northgate?	すみません。この電車はノースゲートに停まりますか。		答えは Yes, it does. か No, it doesn&#x27;t. です。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-009	Is this the train to ~?	これは〜行きの電車ですか。	Excuse me. Is this the train to Riverside?	すみません。これはリバーサイド行きの電車ですか。		答えは Yes, it is. か No, it isn&#x27;t. です。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-010	The train is delayed.	電車が遅れています。	The ten thirty train is delayed.	10時30分発の電車が遅れています。		案内板では Delayed 15 min のように表示されます。	A01D 駅で切符を買う	english-adult::a01d english-adult::sentence
+ad-a01d-011	It&#x27;s running late.	（電車が）遅れています。	Sorry, the train is running late today.	すみません、今日は電車が遅れています。		delayed と同じ意味で、話し言葉でよく使われます。	A01D 駅で切符を買う	english-adult::a01d english-adult::sentence
+ad-a01d-012	How long does it take?	どのくらいかかりますか。	How long does it take to get to Riverside?	リバーサイドまではどのくらいかかりますか。		答えは About thirty-five minutes. のように about（〜ほど）をつけて言うことが多いです。	A01D 駅で切符を買う	english-adult::a01d english-adult::sentence
+ad-a01d-013	on time	定刻どおりに	The ten fifteen train is on time.	10時15分発の電車は定刻どおりです。	The ten fifteen train is ＿＿＿.	案内板では delayed（遅れ）や canceled（運休）と並んで表示されます。	A01D 駅で切符を買う	english-adult::a01d english-adult::phrase
+ad-a01d-014	canceled	運休の・取り消された	Sorry, the eleven o&#x27;clock train is canceled.	申し訳ありません、11時の電車は運休です。	Sorry, the eleven o&#x27;clock train is c＿＿＿＿＿＿＿.	イギリス英語では cancelled とつづります。	A01D 駅で切符を買う	english-adult::a01d english-adult::word
+ad-a01e-001	Excuse me, where is ~?	すみません、〜はどこですか。	Excuse me, where is the bank?	すみません、銀行はどこですか。		知らない人に道を尋ねるときの基本の形です。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::phrase
+ad-a01e-002	Is there a ~ near here?	この近くに〜はありますか。	Is there a bus stop near here?	この近くにバス停はありますか。		a を抜かさず、Is there a までをひとかたまりで言います。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::phrase
+ad-a01e-003	Go straight.	まっすぐ進んでください。	Go straight on Main Street.	Main Street をまっすぐ進んでください。		通りの名前は on のあとに続けます。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-004	Turn left.	左に曲がってください。	Turn left at the post office.	郵便局のところで左に曲がってください。		曲がる場所の目印は at のあとに続けます。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-005	Turn right.	右に曲がってください。	Turn right at the bank.	銀行のところで右に曲がってください。		right at は「ライラッ」のようにつながって聞こえます。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-006	It&#x27;s on your left.	左手にあります。	The pharmacy is on your left.	薬局は左手にあります。		in ではなく on を使います。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-007	It&#x27;s on your right.	右手にあります。	The cafe is on your right.	カフェは右手にあります。		歩く向きが変わると、左右も変わります。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-008	It&#x27;s next to ~.	〜の隣にあります。	It&#x27;s next to the post office.	郵便局の隣にあります。		すぐ横にある建物を目印にします。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::phrase
+ad-a01e-009	It&#x27;s across from ~.	〜の向かいにあります。	It&#x27;s across from the cafe.	カフェの向かいにあります。		通りをはさんだ反対側にあるときに使います。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::phrase
+ad-a01e-010	How far is it?	どれくらい遠いですか。	Thank you. How far is it?	ありがとうございます。どれくらい遠いですか。	Thank you. ＿＿＿	歩いて何分かで答えてもらえることが多い質問です。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-011	It&#x27;s about five minutes on foot.	歩いて5分くらいです。	The library? It&#x27;s about eight minutes on foot.	図書館ですか。歩いて8分くらいです。		数字を入れかえて、How far is it? に答えます。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::sentence
+ad-a01e-012	on foot	歩いて	Ten minutes on foot is okay.	歩いて10分なら大丈夫です。	Ten minutes ＿＿＿ is okay.	by foot も耳にしますが、on foot がふつうの言い方です。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::phrase
+ad-a01e-013	corner	角	Turn right at the second corner.	2つ目の角を右に曲がってください。	Turn right at the second c＿＿＿＿＿.	first corner、second corner のように順番をつけて使います。	A01E 道を尋ねる・道を案内する	english-adult::a01e english-adult::word
+ad-a01f-001	I&#x27;m sorry, I&#x27;ll be late.	すみません、遅れます。	Hi, this is Sam. I&#x27;m sorry, I&#x27;ll be late.	もしもし、Sam です。すみません、遅れます。	Hi, this is Sam. ＿＿＿	遅れる連絡で、最初に伝える表現です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-002	I&#x27;ll be there at ~.	〜時に着きます。	I&#x27;ll be there at ten thirty.	10時30分に着きます。		時刻の前には at を置きます。	A01F 職場で予定を伝える	english-adult::a01f english-adult::phrase
+ad-a01f-003	Can we meet at eleven instead?	代わりに11時に会えますか。	Sorry, ten is not good for me. Can we meet at two instead?	すみません、10時は都合が悪いんです。代わりに2時に会えますか。		時刻を入れかえて、別の時間を提案します。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-004	Is Wednesday okay for you?	水曜日で大丈夫ですか。	How about two thirty? Is that okay for you?	2時30分はどうですか。それで大丈夫ですか。		A01の Is ~ okay? に for you を足して、相手の都合を尋ねます。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-005	That works for me.	それで大丈夫です。	Wednesday at three? Yes, that works for me.	水曜日の3時ですか。はい、それで大丈夫です。	Wednesday at three? Yes, ＿＿＿	提案された予定を受け入れるときの自然な返事です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-006	Let me check.	確認させてください。	Let me check my schedule.	予定表を確認させてください。		すぐに答えられないときに、確かめる時間をもらう一言です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-007	See you then.	ではそのときに。	Okay. Eleven o&#x27;clock. See you then.	わかりました。11時ですね。ではそのときに。	Okay. Eleven o&#x27;clock. ＿＿＿	会う日時が決まったあとのあいさつです。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-a01f-008	The meeting is in Room ~.	打ち合わせは〜号室です。	The meeting is in Room three-oh-five.	打ち合わせは305号室です。		部屋の番号は1けたずつ、または区切って読みます。	A01F 職場で予定を伝える	english-adult::a01f english-adult::phrase
+ad-a01f-009	meeting	会議、打ち合わせ	The team meeting is at two.	チームの会議は2時です。	The team m＿＿＿＿＿＿ is at two.	職場の予定の連絡でよく使う語です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
+ad-a01f-010	tomorrow	明日	Can we meet tomorrow?	明日会えますか。	Can we meet t＿＿＿＿＿＿＿?	予定を決めるときによく使う語です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
+ad-a01f-011	online	オンラインで	Can we meet online instead?	代わりにオンラインで話せますか。	Can we meet o＿＿＿＿＿ instead?	meet online で「オンラインで打ち合わせる」の意味になります。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
+ad-a01f-012	Thanks for calling back.	折り返しありがとうございます。	Hi, Sam. Thanks for calling back.	やあ、Sam。折り返しありがとう。	Hi, Sam. ＿＿＿	電話をかけ直してもらったときのお礼です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
 ad-s01-001	V as in van	van の V（つづりを伝えるとき）	Was that V, as in van?	van の V でしたか。		上の前歯を下唇に軽く当て、声を出しながら息をこすります。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-002	R as in room	room の R（つづりを伝えるとき）	Was that R, as in room?	room の R でしたか。		舌先をどこにも触れさせず、少し後ろに引きます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-003	L as in lamp	lamp の L（つづりを伝えるとき）	Was that L, as in lamp?	lamp の L でしたか。		舌先を上の前歯の裏の付け根にしっかり当てます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase

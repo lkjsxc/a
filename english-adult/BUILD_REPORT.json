@@ -97,21 +97,96 @@
     "check": 2
    },
    "total": 30
+  },
+  {
+   "id": "a01c",
+   "title": "衣料品店でサイズと色を尋ねる",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 7,
+    "practice": 8,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 51
+  },
+  {
+   "id": "a01d",
+   "title": "駅で切符を買う",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 7,
+    "practice": 8,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 51
+  },
+  {
+   "id": "a01e",
+   "title": "道を尋ねる・道を案内する",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 8,
+    "practice": 8,
+    "listening": 8,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 14,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "a01f",
+   "title": "職場で予定を伝える",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 8,
+    "practice": 8,
+    "listening": 8,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 14,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "c01",
+   "title": "A1のまとめチェック",
+   "group": "A1 まとめ",
+   "minutes": {
+    "explain": 3,
+    "listening": 9,
+    "reading": 6,
+    "practice": 3,
+    "speaking": 8,
+    "writing": 7,
+    "check": 4
+   },
+   "total": 40
   }
  ],
  "counts": {
-  "units": 7,
-  "cards": 58,
-  "ankiCards": 116,
-  "apkgMedia": 116,
-  "siteAudio": 31,
-  "siteAudioSeconds": 1029.0,
-  "listening_tracks": 21,
-  "practice_basic": 30,
-  "practice_items": 144,
-  "practice_standard": 24,
-  "reading_passages": 6,
-  "speaking_tracks": 8
+  "units": 12,
+  "cards": 111,
+  "ankiCards": 222,
+  "apkgMedia": 222,
+  "siteAudio": 60,
+  "siteAudioSeconds": 2537.7,
+  "listening_tracks": 42,
+  "practice_basic": 54,
+  "practice_items": 265,
+  "practice_standard": 48,
+  "reading_passages": 12,
+  "speaking_tracks": 16
  },
  "audio": [
   {
@@ -201,6 +276,238 @@
    "duration": 56.04,
    "key": "e51f7c67ccab578752826d5f2eacc13ad2ecaa2cf565834b48b6ef91a5f7b631",
    "transcript": "Hello. Welcome to the City Art Museum. How many tickets? Are any of them for students or seniors? Would you like an audio guide? It's five dollars. Just so you know, the second floor is closed until two o'clock today. Is that okay? How would you like to pay? Here are your tickets. The exhibition starts on the first floor. Have a nice day."
+  },
+  {
+   "id": "a01c-l1",
+   "file": "audio/a01c-l1.mp3",
+   "kind": "listening",
+   "duration": 50.54,
+   "key": "812e250e914238c49cd7a10a5dc3dd87f5a6d484915699c8e410e032bf363165",
+   "transcript": "Hi there. Can I help you? Yes. Do you have this sweater in a medium? Let me see. Yes, here's a medium. This one is gray. Do you have this in blue? Yes, we do. Here's a medium in blue. Thanks. Can I try this on? Sure. The fitting room is over there. Excuse me. It's too small. Do you have a large? Sure. Here's a large. Let me know how it fits. This one fits. How much is it? It's on sale today. It's thirty-four ninety-nine. Great. I'll take it. Can I pay by card? Of course. Here's your receipt. You can exchange it within fourteen days with your receipt. Sorry, could you say that again? Sure. Keep this receipt. You have fourteen days to exchange it. Have a nice day. Thank you. You too."
+  },
+  {
+   "id": "a01c-l2",
+   "file": "audio/a01c-l2.mp3",
+   "kind": "listening",
+   "duration": 71.42,
+   "key": "75f3b11fb7dab1c1b38e126cc04410db19aa2719a4067329d989b91750f2838f",
+   "transcript": "Hi. Can I help you? Yes. Can I exchange these pants? They're too big. Sure. Do you have the receipt? Yes, here you go. I bought them last week. Thank you. What size would you like? Do you have a small in black? Let me check. I'm sorry, black is sold out in a small. We have navy in a small. Navy is okay. Do I need to pay more? No, it's the same price. Here you go. Your new receipt is in the bag. Thank you very much. Hi. Can I help you? Yes. Can I exchange these pants? They're too big. Sure. Do you have the receipt? Yes, here you go. I bought them last week. Thank you. What size would you like? Do you have a small in black? Let me check. I'm sorry, black is sold out in a small. We have navy in a small. Navy is okay. Do I need to pay more? No, it's the same price. Here you go. Your new receipt is in the bag. Thank you very much."
+  },
+  {
+   "id": "a01c-rp",
+   "file": "audio/a01c-rp.mp3",
+   "kind": "listening",
+   "duration": 56.28,
+   "key": "06d20ac946c6aae9058032aecedd88d3f825d63f8d8c19028c113d9b9ecaa18a",
+   "transcript": "Hi. Welcome to Hillside Clothing. Can I help you? Sure. What size are you looking for? Okay. We have it in blue and gray. Which color would you like? Oh, I'm sorry. That color is sold out in your size. We have the other color in your size. Is that okay? Here you go. The fitting room is over there. So, how does it fit? All right. Cash or card?"
+  },
+  {
+   "id": "a01c-rp2",
+   "file": "audio/a01c-rp2.mp3",
+   "kind": "listening",
+   "duration": 77.78,
+   "key": "dc9ba278c2731d032b09ecc15e4804d4be4c6286812ede94c62b75eb9bf17e7f",
+   "transcript": "Hi. Welcome to Hillside Clothing. Can I help you? Sure. What size are you looking for? Okay. We have it in blue and gray. Which color would you like? Oh, I'm sorry. That color is sold out in your size. We have the other color in your size. Is that okay? Here you go. The fitting room is over there. So, how does it fit? All right. Cash or card?"
+  },
+  {
+   "id": "a01c-s1",
+   "file": "audio/a01c-s1.mp3",
+   "kind": "speaking",
+   "duration": 17.69,
+   "key": "a2b92c339e39b2d3474447916931f8d7fb79a897d2dcadcd95741ba2ea4346ea",
+   "transcript": "Do you have this sweater in a medium? Do you have this in blue? Thanks. Can I try this on? Excuse me. It's too small. Do you have a large? This one fits. How much is it? Great. I'll take it. Can I pay by card?"
+  },
+  {
+   "id": "a01c-s1-r",
+   "file": "audio/a01c-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 41.33,
+   "key": "a499cd276211c8673b8b707cac73893f8c699765e0a72b6d7c43dae9529cc424",
+   "transcript": "Do you have this sweater in a medium? Do you have this in blue? Thanks. Can I try this on? Excuse me. It's too small. Do you have a large? This one fits. How much is it? Great. I'll take it. Can I pay by card?"
+  },
+  {
+   "id": "a01d-l1",
+   "file": "audio/a01d-l1.mp3",
+   "kind": "listening",
+   "duration": 39.62,
+   "key": "502d4b08099b37c3a0bf11356275dea352e9730609e26d2ac4d1c86c35c1478f",
+   "transcript": "Next, please. Hi. How can I help you? Hi. A ticket to Riverside, please. Sure. One way or round trip? Round trip, please. How much is it? That's sixteen fifty. Can I pay by card? Sure. Go ahead. Here's your ticket. Thank you. What time is the next train to Riverside? The next one leaves at ten fifteen from platform four. Sorry, could you say that again? Ten fifteen. Platform four. Thanks. How long does it take? About thirty-five minutes. Excuse me. Is this the train to Riverside? Yes, it is."
+  },
+  {
+   "id": "a01d-l2",
+   "file": "audio/a01d-l2.mp3",
+   "kind": "listening",
+   "duration": 69.55,
+   "key": "4ed292db2a7ace5460225fbee9d44cac9f0615ba403970edb2a4a2e692630d4e",
+   "transcript": "Attention, please. The ten thirty train to Lakeview is delayed fifteen minutes. It will leave from platform three. Excuse me. I'm taking the ten thirty train to Lakeview. Is it late? Yes, it's running about fifteen minutes late today. Okay. The board says platform two. Is that right? No, it changed. It's platform three now. Platform three. Thanks. How long does it take to get to Lakeview? About forty minutes. Okay. I have some time, so I'll get a coffee and come back. Sure. Have a good trip. Attention, please. The ten thirty train to Lakeview is delayed fifteen minutes. It will leave from platform three. Excuse me. I'm taking the ten thirty train to Lakeview. Is it late? Yes, it's running about fifteen minutes late today. Okay. The board says platform two. Is that right? No, it changed. It's platform three now. Platform three. Thanks. How long does it take to get to Lakeview? About forty minutes. Okay. I have some time, so I'll get a coffee and come back. Sure. Have a good trip."
+  },
+  {
+   "id": "a01d-rp",
+   "file": "audio/a01d-rp.mp3",
+   "kind": "listening",
+   "duration": 55.75,
+   "key": "25d5d22094db7bc31be3964059d8d06974be257a8fb500d4488a32d6787ba44f",
+   "transcript": "Hi. Welcome to Central Station. Where are you going today? Okay. One way or round trip? That's eighteen fifty. How would you like to pay? Oh, I'm sorry. The next train is canceled. The one after that is at eleven thirty, from platform six. Is that okay? Do you have any other questions? Here's your ticket. Have a good trip."
+  },
+  {
+   "id": "a01d-rp2",
+   "file": "audio/a01d-rp2.mp3",
+   "kind": "listening",
+   "duration": 77.4,
+   "key": "e9544e32131893446fd1c865555e93fd68c91f6f572cd716420c858c7ca5f74c",
+   "transcript": "Hi. Welcome to Central Station. Where are you going today? Okay. One way or round trip? That's eighteen fifty. How would you like to pay? Oh, I'm sorry. The next train is canceled. The one after that is at eleven thirty, from platform six. Is that okay? Do you have any other questions? Here's your ticket. Have a good trip."
+  },
+  {
+   "id": "a01d-s1",
+   "file": "audio/a01d-s1.mp3",
+   "kind": "speaking",
+   "duration": 16.73,
+   "key": "86596a2b0bbeb9f06888b3b597596fed958821b83ee3b7de37b06e7b477a366b",
+   "transcript": "Hi. A ticket to Riverside, please. Round trip, please. How much is it? Thank you. What time is the next train to Riverside? Thanks. How long does it take? Excuse me. Is this the train to Riverside?"
+  },
+  {
+   "id": "a01d-s1-r",
+   "file": "audio/a01d-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 38.95,
+   "key": "dc616e730590f3cf34408b530632d65fc4d414ab6921786e7512f814876b3cd3",
+   "transcript": "Hi. A ticket to Riverside, please. Round trip, please. How much is it? Thank you. What time is the next train to Riverside? Thanks. How long does it take? Excuse me. Is this the train to Riverside?"
+  },
+  {
+   "id": "a01e-l1",
+   "file": "audio/a01e-l1.mp3",
+   "kind": "listening",
+   "duration": 42.46,
+   "key": "dbc092f5a26e2279fe0c26b9288e1c8cde70a65178475e4401ef349451508470",
+   "transcript": "Excuse me. Is there a pharmacy near here? Yes, there's one on Main Street. Great. Where is it? Go straight and turn right at the bank. That's Main Street. The pharmacy is on your left, next to the post office. Sorry, could you say that again? Sure. Turn right at the bank. It's on your left, next to the post office. Next to the post office. Okay. How far is it? It's about five minutes on foot. Thank you very much. You're welcome. Have a nice day. You too."
+  },
+  {
+   "id": "a01e-l2",
+   "file": "audio/a01e-l2.mp3",
+   "kind": "listening",
+   "duration": 81.14,
+   "key": "bbc34b84dc107165bcc9eedbe873485ed9b7f3635e8eb69d9439f55c2c4fd5c7",
+   "transcript": "Excuse me, where is the City Library? Go straight on Pine Street and turn left at the second corner. The library is on your right, across from the cafe. Okay. Go straight, and turn right at the second corner. No, turn left at the second corner. Then it's on your right. Sorry. Turn left, and it's on my right. Across from the cafe? That's right. How far is it? It's about eight minutes on foot. Thank you very much. You're welcome. Excuse me, where is the City Library? Go straight on Pine Street and turn left at the second corner. The library is on your right, across from the cafe. Okay. Go straight, and turn right at the second corner. No, turn left at the second corner. Then it's on your right. Sorry. Turn left, and it's on my right. Across from the cafe? That's right. How far is it? It's about eight minutes on foot. Thank you very much. You're welcome."
+  },
+  {
+   "id": "a01e-rp",
+   "file": "audio/a01e-rp.mp3",
+   "kind": "listening",
+   "duration": 66.5,
+   "key": "76b6b9975ff35a36eea12e3d16c0b82b595b39ca246c1e51f707d910b9f39c88",
+   "transcript": "Hi, can I help you? You look lost. What are you looking for? Okay. Go straight on this street and turn right at the second corner. It's next to a flower shop, across from a small park. Oh, wait. I think it's closed today. There's another one on Pine Street. It's about ten minutes on foot. Do you want to go there? Okay. Have a good day."
+  },
+  {
+   "id": "a01e-rp2",
+   "file": "audio/a01e-rp2.mp3",
+   "kind": "listening",
+   "duration": 89.38,
+   "key": "03f7e81a570d358738dc5770ed7679485bde24564d80d4e44aa0631d0754df7b",
+   "transcript": "Hi, can I help you? You look lost. What are you looking for? Okay. Go straight on this street and turn right at the second corner. It's next to a flower shop, across from a small park. Oh, wait. I think it's closed today. There's another one on Pine Street. It's about ten minutes on foot. Do you want to go there? Okay. Have a good day."
+  },
+  {
+   "id": "a01e-s1",
+   "file": "audio/a01e-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.74,
+   "key": "88b35d4290731e9a359cdef2cc433a326386ca592fd125b4ab3c8e912c717df6",
+   "transcript": "Excuse me. Is there a pharmacy near here? Great. Where is it? Sorry, could you say that again? Next to the post office. Okay. How far is it? Thank you very much. You too."
+  },
+  {
+   "id": "a01e-s1-r",
+   "file": "audio/a01e-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 34.08,
+   "key": "cc700be058bd01a7b59260411f33775953edcbebc40cbd757768bba11c080e0f",
+   "transcript": "Excuse me. Is there a pharmacy near here? Great. Where is it? Sorry, could you say that again? Next to the post office. Okay. How far is it? Thank you very much. You too."
+  },
+  {
+   "id": "a01f-l1",
+   "file": "audio/a01f-l1.mp3",
+   "kind": "listening",
+   "duration": 41.95,
+   "key": "546489a2e03ee41a021f738f4c0a0f6f8489d8d3732a1681c5c3ef4a43f7d504",
+   "transcript": "Hello, this is Alex. Hi, Alex. This is Sam. I'm sorry, I'll be late. My train is late. Oh, okay. What time can you get here? I'll be there at ten thirty. The meeting is at ten. Can we meet at eleven instead? Sorry, could you say that again? Sure. Eleven o'clock. Is eleven okay for you? Yes, that works for me. Where is the meeting? The meeting is in Room three-oh-five. Room three-oh-five at eleven. Okay. Thank you. No problem. See you then. See you then."
+  },
+  {
+   "id": "a01f-l2",
+   "file": "audio/a01f-l2.mp3",
+   "kind": "listening",
+   "duration": 89.16,
+   "key": "ff14ecf90b57570b9111fd7a590fa384a2303f54b281a1b938106b3fa6d3c48c",
+   "transcript": "Hi, Sam, this is Alex. We moved the client meeting from Friday to Thursday. It's at one thirty, in Room two-ten. Please call me back. Hi, Alex. This is Sam. I got your message. Hi, Sam. Thanks for calling back. So the meeting is on Thursday at one thirty, in Room two-ten. Is that right? That's right. Oh, and the client's train arrives at one fifteen, so we may start fifteen minutes later. Okay. So maybe one forty-five? Yes, maybe. Is that okay for you? Yes, that works for me. See you on Thursday. See you then. Hi, Sam, this is Alex. We moved the client meeting from Friday to Thursday. It's at one thirty, in Room two-ten. Please call me back. Hi, Alex. This is Sam. I got your message. Hi, Sam. Thanks for calling back. So the meeting is on Thursday at one thirty, in Room two-ten. Is that right? That's right. Oh, and the client's train arrives at one fifteen, so we may start fifteen minutes later. Okay. So maybe one forty-five? Yes, maybe. Is that okay for you? Yes, that works for me. See you on Thursday. See you then."
+  },
+  {
+   "id": "a01f-rp",
+   "file": "audio/a01f-rp.mp3",
+   "kind": "listening",
+   "duration": 50.86,
+   "key": "ca165aac27e0f80c1c088420b4ae722a94bd83f6e3efbef1cf9822e01252fa93",
+   "transcript": "Hi. Do you have a minute? Can we meet tomorrow to talk about the new project? How about ten o'clock? Oh, sorry. Room two-oh-one isn't free then. Can we use Room three-oh-five, or meet online? Can you bring the project schedule? Great. See you tomorrow."
+  },
+  {
+   "id": "a01f-rp2",
+   "file": "audio/a01f-rp2.mp3",
+   "kind": "listening",
+   "duration": 71.66,
+   "key": "f0d178ecf479a0ae35a3322e379468af92df6554c160538fb2eb09ed33aa5e9a",
+   "transcript": "Hi. Do you have a minute? Can we meet tomorrow to talk about the new project? How about ten o'clock? Oh, sorry. Room two-oh-one isn't free then. Can we use Room three-oh-five, or meet online? Can you bring the project schedule? Great. See you tomorrow."
+  },
+  {
+   "id": "a01f-s1",
+   "file": "audio/a01f-s1.mp3",
+   "kind": "speaking",
+   "duration": 23.54,
+   "key": "0dc8d57f0c9b02c0796c7c82886a2de27a34e84c5beee0094a70bf0f8f6c98a0",
+   "transcript": "Hi, Alex. This is Sam. I'm sorry, I'll be late. I'll be there at ten thirty. Sorry, could you say that again? Yes, that works for me. Where is the meeting? Room three-oh-five at eleven. Okay. Thank you. See you then."
+  },
+  {
+   "id": "a01f-s1-r",
+   "file": "audio/a01f-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 47.95,
+   "key": "402d1f838a08dec71c4833e2ee7a990ebb2c7979f0b54bdf9ab11c75e203dd1e",
+   "transcript": "Hi, Alex. This is Sam. I'm sorry, I'll be late. I'll be there at ten thirty. Sorry, could you say that again? Yes, that works for me. Where is the meeting? Room three-oh-five at eleven. Okay. Thank you. See you then."
+  },
+  {
+   "id": "c01-l1",
+   "file": "audio/c01-l1.mp3",
+   "kind": "listening",
+   "duration": 35.78,
+   "key": "1f3aada6abf005b8693d831cfa8edb45baa2bc419f9a8e6db8abee43d57cde77",
+   "transcript": "Hi. Can I help you? Yes. Do you have this shirt in a medium? We have a medium in blue. It's twenty-four fifty. We also have a large in green for twenty-eight dollars. Can I try the blue one on? Sure. The fitting room is on your right. Hi. Can I help you? Yes. Do you have this shirt in a medium? We have a medium in blue. It's twenty-four fifty. We also have a large in green for twenty-eight dollars. Can I try the blue one on? Sure. The fitting room is on your right."
+  },
+  {
+   "id": "c01-l2",
+   "file": "audio/c01-l2.mp3",
+   "kind": "listening",
+   "duration": 52.27,
+   "key": "112a33caaec223b7496826338fbffcc832130051036b6d6739b6eb5d9ce0c66f",
+   "transcript": "A round trip ticket to Riverside, please. What time is the next train? There's a train at ten fifteen from platform four. Does this train stop at Riverside? No, it doesn't. It goes to Lakeview. The ten thirty train from platform two stops at Riverside. Okay. I'll take the ten thirty train. How long does it take? About twenty minutes. A round trip ticket to Riverside, please. What time is the next train? There's a train at ten fifteen from platform four. Does this train stop at Riverside? No, it doesn't. It goes to Lakeview. The ten thirty train from platform two stops at Riverside. Okay. I'll take the ten thirty train. How long does it take? About twenty minutes."
+  },
+  {
+   "id": "c01-l3",
+   "file": "audio/c01-l3.mp3",
+   "kind": "listening",
+   "duration": 37.63,
+   "key": "3901adfc5c823cc6f84372d7036cc128bb90f61e805eaa2f5303b1d7d340ac29",
+   "transcript": "Excuse me. Is there a post office near here? Yes. Go straight, and turn left at the bank. Is it on my left? No, it's on your right. It's across from Green Park. How far is it? It's about five minutes on foot. Excuse me. Is there a post office near here? Yes. Go straight, and turn left at the bank. Is it on my left? No, it's on your right. It's across from Green Park. How far is it? It's about five minutes on foot."
+  },
+  {
+   "id": "c01-l4",
+   "file": "audio/c01-l4.mp3",
+   "kind": "listening",
+   "duration": 50.06,
+   "key": "4ab5185ecfea52bf08d13015c98e2c698c2a1629fb4dca6dd0303c7423c5955e",
+   "transcript": "Number seven. For here or to go? Number eight. Here are your tickets. Anything else today? Number nine. Hi there. Can I help you? Number ten. One way or round trip? Number eleven. Excuse me. How far is the station? Number twelve. Is two thirty okay for you? Number seven. For here or to go? Number eight. Here are your tickets. Anything else today? Number nine. Hi there. Can I help you? Number ten. One way or round trip? Number eleven. Excuse me. How far is the station? Number twelve. Is two thirty okay for you?"
+  },
+  {
+   "id": "c01-rp",
+   "file": "audio/c01-rp.mp3",
+   "kind": "listening",
+   "duration": 66.48,
+   "key": "6b44f593fc34da2b3785f092e004bb15fb4678ff3db1747bf6b689e0a720e812",
+   "transcript": "Good morning. Are you checking out? What's your room number, please? Thank you. Your total is ninety-five dollars. How would you like to pay? I'm sorry, our card machine is not working right now. Is cash okay? Thank you. Here's your receipt. Is there anything else I can help you with? Central Station is close. Go straight on this street, and turn right at the park. The station is next to the post office. The next train to Lakeview is at eleven twenty, from platform three. Have a nice day."
   },
   {
    "id": "p00-l1",
@@ -389,6 +696,66 @@
    "limit": 0.42,
    "longestRun": 1,
    "sequence": "エアイウイウアイ"
+  },
+  "source/units/a01c.md": {
+   "items": 13,
+   "keys": {
+    "ア": 4,
+    "イ": 5,
+    "ウ": 4
+   },
+   "maxShare": 0.38,
+   "limit": 0.43,
+   "longestRun": 1,
+   "sequence": "イウアイアイウイウアイウア"
+  },
+  "source/units/a01d.md": {
+   "items": 13,
+   "keys": {
+    "ア": 4,
+    "イ": 5,
+    "ウ": 4
+   },
+   "maxShare": 0.38,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイアウイアイウウアイ"
+  },
+  "source/units/a01e.md": {
+   "items": 13,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 5
+   },
+   "maxShare": 0.38,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアウイアウウアウイアイ"
+  },
+  "source/units/a01f.md": {
+   "items": 13,
+   "keys": {
+    "ア": 5,
+    "イ": 4,
+    "ウ": 4
+   },
+   "maxShare": 0.38,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアアイイアウウイア"
+  },
+  "source/units/c01.md": {
+   "items": 21,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイイウアウウアアウアウイアイイウイウアイ"
   },
   "source/units/p00.md": {
    "items": 11,

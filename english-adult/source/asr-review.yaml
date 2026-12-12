@@ -36,3 +36,15 @@ s03-r1:
 s01-l2:
   heard: 1. V-E-S-T. 2. L-A-M-P. 3. M-E-N-U. 4. G-I-T-E.
   reason: 'Item 4 "G, A, T, E." is synthesized /dʒˈiː, ˈeɪ, tˈiː, ˈiː./ (phonemes reviewed: A is /ˈeɪ/); small.en writes the A as I. medium.en hears "G-A-T-E" with and without VAD (2026-12-13). The item''s options (GATE, JATE, GATI) do not turn on A versus I.'
+a01c-rp:
+  heard: Hi, welcome to Hillside Clothing, can I help you? Sure, what size are you looking for? Okay, we have it in blue and gray, which color would you like? Oh, I'm sorry. That color is sold out in your size. We have the other color in your size. Is that okay? Here you go. The fitting room is over there. So how does it fit? All right, cash your card.
+  reason: Last staff line "All right. Cash or card?" is synthesized /ˈɔːl ɹˈaɪt. kˈæʃ ɔːɹ kˈɑːɹd/ (phonemes reviewed); small.en writes the "or" as "your". medium.en without VAD hears "cash or card" (2026-12-13). Every other word is exact.
+a01d-l1:
+  heard: Next, please. Hi, how can I help you? Hi, a ticket to Riverside, please. Sure, one way around trip. Round trip, please. How much is it? That's $16.50. Can I pay by card? Sure, go ahead. Here's your ticket. Thank you. What time is the next train to Riverside? The next one leaves at $10.15 from Platform 4. Sorry, could you say that again? $10.15, Platform 4. Thanks, how long does it take? About thirty-five minutes. Excuse me, is this the train to Riverside? Yes, it is.
+  reason: The staff line "One way, or round trip?" is synthesized /wˈʌn wˈeɪ, ɔːɹ ɹˈaʊnd tɹˈɪp/ (phonemes reviewed); small.en merges "or round" into "around". medium.en hears "one way or round trip" with and without VAD (2026-12-13). Prices and times are digit-matched; every other word is exact.
+a01e-l2:
+  heard: Excuse me, where is the city library? Go straight on Pine Street. And turn left at the second corner. The library is on your right. Across from the cafe. Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then it's on your right. Sorry, turn left and it's on my right. across from the cafe That's right How far is it? It's about eight minutes on foot Thank you very much You're welcome Excuse me, where is the city library go straight on Pine Street and Turn left at the second corner The library is on your right across from the cafe Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then, it's on your right. Sorry, turn left and it's on my right, across from the café. That's right. How far is it? It's about eight minutes on foot. Thank you very much. You're welcome.
+  reason: Dialogue played twice; "cafe" is synthesized /kæfˈeɪ/ (phonemes reviewed) and small.en writes one of its four occurrences as "caf". medium.en hears "cafe" in every occurrence with and without VAD (2026-12-13). Every other word is exact.
+ead-a01e-013-w:
+  heard: Corn earth
+  reason: Card clip "corner" is synthesized /kˈɔːɹnɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into "Corn earth" (2026-12-13). The sentence clip "Turn right at the second corner." and the a01e tracks with corner pass.

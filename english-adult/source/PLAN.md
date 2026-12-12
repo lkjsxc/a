@@ -75,10 +75,14 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 Gemini drafts learner prose from public or original inputs. Opus owns the interface, integration and the
 educational check before anything is published. Lead decides sequencing and publication scope.
 
-Status (2026-12-13): published on main: P00 placement (11 receptive items + one written reply; routes to S01, A01, or A01's
-check then A01B), A01 café, A01A easier retry, A01B museum ticket counter (transfer). Branch work/a-english-adult-20261213 adds
-the A0 stage: S01 letter names and numbers (spelling a name, phone and room numbers, prices, times; an unscripted hotel check-in
-track with a deliberate wrong read-back), S02 sound pairs Japanese speakers merge (L/R, B/V, S/TH, F/H, SH/S, short and long
-vowels, word endings; a listener-verified pair task), S03 spelling patterns, syllables, word stress and phrase rhythm (leads into
-A01). P00's A0 route now stays in the adult room. Deck 大人の英語: subdecks A01, A01B, S01, S02, S03. Next: A01C-A01F and a
-cumulative A1 check. Lead decides publication scope.
+Status (2026-12-13): published on main (444ab8f): P00 placement (11 receptive items + one written reply; routes to S01, A01,
+or A01's check then A01B), the A0 stage S01-S03 (letter names and numbers; sound pairs Japanese speakers merge; spelling
+patterns, word stress and rhythm), A01 cafe, A01A easier retry, A01B museum ticket counter (transfer). Branch
+work/a-english-adult-20261213 adds four more A1 service scenes in the A01 format, each with its easier retry as an in-page
+subsection (slower audio, 9-second pauses, sentence frames): A01C clothing store (size, colour, fitting room, exchange), A01D
+station ticket window (round trip, next train, platform, delays), A01E asking and giving directions (one consistent map), A01F
+workplace schedule messages (late, reschedule, room numbers). C01 is the cumulative A1 check: 24 receptive items, each tagged
+with the lesson to revisit (target 20+ and at most one miss per lesson), an unscripted hotel checkout to station role-play and a
+written meeting message, both on the 4-criterion rubric, and honest routing (the next A1+ stage does not exist yet). Deck
+大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F. Next: an A1+ stage (past events, plans, simple problems
+and complaints) built on C01's routing data. Lead decides publication scope.

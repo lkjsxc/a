@@ -1,14 +1,42 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 147,
- "exact": 137,
+ "files": 282,
+ "exact": 268,
  "reviewed": {
+  "a01c-rp": {
+   "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
+   "heard": "Hi, welcome to Hillside Clothing, can I help you? Sure, what size are you looking for? Okay, we have it in blue and gray, which color would you like? Oh, I'm sorry. That color is sold out in your size. We have the other color in your size. Is that okay? Here you go. The fitting room is over there. So how does it fit? All right, cash your card.",
+   "errors": 1,
+   "words": 71,
+   "review": "Last staff line \"All right. Cash or card?\" is synthesized /ˈɔːl ɹˈaɪt. kˈæʃ ɔːɹ kˈɑːɹd/ (phonemes reviewed); small.en writes the \"or\" as \"your\". medium.en without VAD hears \"cash or card\" (2026-12-13). Every other word is exact."
+  },
+  "a01d-l1": {
+   "expected": "next please hi how can i help you hi a ticket to riverside please sure one way or round trip round trip please how much is it that is sixteen fifty can i pay by card sure go ahead here's your ticket thank you what time is the next train to riverside the next one leaves at ten fifteen from platform four sorry could you say that again ten fifteen platform four thanks how long does it take about thirty five minutes excuse me is this the train to riverside yes it is",
+   "heard": "Next, please. Hi, how can I help you? Hi, a ticket to Riverside, please. Sure, one way around trip. Round trip, please. How much is it? That's $16.50. Can I pay by card? Sure, go ahead. Here's your ticket. Thank you. What time is the next train to Riverside? The next one leaves at $10.15 from Platform 4. Sorry, could you say that again? $10.15, Platform 4. Thanks, how long does it take? About thirty-five minutes. Excuse me, is this the train to Riverside? Yes, it is.",
+   "errors": 2,
+   "words": 93,
+   "review": "The staff line \"One way, or round trip?\" is synthesized /wˈʌn wˈeɪ, ɔːɹ ɹˈaʊnd tɹˈɪp/ (phonemes reviewed); small.en merges \"or round\" into \"around\". medium.en hears \"one way or round trip\" with and without VAD (2026-12-13). Prices and times are digit-matched; every other word is exact."
+  },
+  "a01e-l2": {
+   "expected": "excuse me where is the city library go straight on pine street and turn left at the second corner the library is on your right across from the cafe okay go straight and turn right at the second corner no turn left at the second corner then it is on your right sorry turn left and it is on my right across from the cafe that is right how far is it it is about eight minutes on foot thank you very much you are welcome excuse me where is the city library go straight on pine street and turn left at the second corner the library is on your right across from the cafe okay go straight and turn right at the second corner no turn left at the second corner then it is on your right sorry turn left and it is on my right across from the cafe that is right how far is it it is about eight minutes on foot thank you very much you are welcome",
+   "heard": "Excuse me, where is the city library? Go straight on Pine Street. And turn left at the second corner. The library is on your right. Across from the cafe. Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then it's on your right. Sorry, turn left and it's on my right. across from the cafe That's right How far is it? It's about eight minutes on foot Thank you very much You're welcome Excuse me, where is the city library go straight on Pine Street and Turn left at the second corner The library is on your right across from the cafe Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then, it's on your right. Sorry, turn left and it's on my right, across from the café. That's right. How far is it? It's about eight minutes on foot. Thank you very much. You're welcome.",
+   "errors": 1,
+   "words": 172,
+   "review": "Dialogue played twice; \"cafe\" is synthesized /kæfˈeɪ/ (phonemes reviewed) and small.en writes one of its four occurrences as \"caf\". medium.en hears \"cafe\" in every occurrence with and without VAD (2026-12-13). Every other word is exact."
+  },
   "ead-a01-005-s": {
    "expected": "sure for here or to go",
    "heard": "Sure for hero to go",
    "errors": 2,
    "words": 6,
    "review": "Linked \"here or\" (the connected speech A01 teaches, for HERE or to GO) merged into \"hero\" by small.en. medium.en hears \"Sure, for here or to go.\" with and without VAD (2026-12-13)."
+  },
+  "ead-a01e-013-w": {
+   "expected": "corner",
+   "heard": "Corn earth",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"corner\" is synthesized /kˈɔːɹnɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into \"Corn earth\" (2026-12-13). The sentence clip \"Turn right at the second corner.\" and the a01e tracks with corner pass."
   },
   "ead-s01-002-w": {
    "expected": "r as in room",

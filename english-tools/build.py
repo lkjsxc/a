@@ -753,7 +753,7 @@ def spelling(compiler: Compiler) -> list[str]:
 
 # Spelling variants Whisper may choose for the same spoken words. Both the script and the
 # transcript go through asr_canon, so these never hide a wrong word, only a different spelling.
-ASR_SPELLING = {"ok": "okay", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
+ASR_SPELLING = {"ok": "okay", "cancelled": "canceled", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
                 "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math",
                 "harborview": "harbor view"}
 
@@ -1011,7 +1011,7 @@ def main():
         return re.sub(r"\s+", " ", text.replace("~", " ")).replace(" ?", "?").replace(" .", ".").strip()
     for c in comp.cards:
         voice = c.get("voice", CARD_VOICE)
-        comp.audio.add(media(c["id"], "w"), [(voice, c.get("say", spoken(c["en"])), 0.2)], spoken(c["en"]), "card", 0.85)
+        comp.audio.add(media(c["id"], "w"), [(voice, c.get("say", spoken(c["en"])), 0.2)], c.get("say", spoken(c["en"])), "card", 0.85)  # a card voiced with `say` is checked against what it says
         comp.audio.add(media(c["id"], "s"), [(voice, spoken(c["ex"]), 0.2)], spoken(c["ex"]), "card", 0.9)
     card_jobs = {k for k in comp.audio.jobs if k.startswith(COURSE["anki"]["media_prefix"] + "-")}
     for k in card_jobs:
