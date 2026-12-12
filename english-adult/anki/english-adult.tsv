@@ -78,6 +78,52 @@ ad-a01f-009	meeting	会議、打ち合わせ	The team meeting is at two.	チー�
 ad-a01f-010	tomorrow	明日	Can we meet tomorrow?	明日会えますか。	Can we meet t＿＿＿＿＿＿＿?	予定を決めるときによく使う語です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
 ad-a01f-011	online	オンラインで	Can we meet online instead?	代わりにオンラインで話せますか。	Can we meet o＿＿＿＿＿ instead?	meet online で「オンラインで打ち合わせる」の意味になります。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
 ad-a01f-012	Thanks for calling back.	折り返しありがとうございます。	Hi, Sam. Thanks for calling back.	やあ、Sam。折り返しありがとう。	Hi, Sam. ＿＿＿	電話をかけ直してもらったときのお礼です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-d01-001	What time do you get up?	何時に起きますか。	What time do you get up on weekdays?	平日は何時に起きますか。		get up を start work や get home に変えて使えます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::sentence
+ad-d01-002	I usually ~.	たいてい〜します。	I usually take the train on weekdays.	平日はたいてい電車に乗ります。		usually は動詞のすぐ前に置きます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-003	How do you get to work?	どうやって通勤していますか。	How do you get to work? I usually walk.	どうやって通勤していますか。私はたいてい歩いて行きます。	＿＿＿ I usually walk.	答えは I take the train. / I walk. / I drive. などです。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::sentence
+ad-d01-004	Yes, I do.	はい、します。	Do you take the train every day? Yes, I do.	毎日電車に乗りますか。はい、乗ります。	Do you take the train every day? ＿＿＿	Do you ~? への答えです。しないときは No, I don&#x27;t. と答えます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::sentence
+ad-d01-005	She works at ~.	彼女は〜で働いています。	My sister works at a bank.	姉は銀行で働いています。		主語が1人の人のときは work に s をつけます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-006	He doesn&#x27;t ~.	彼は〜しません。	He doesn&#x27;t eat breakfast at home.	彼は家で朝食を食べません。		doesn&#x27;t のうしろの動詞には s をつけません。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-007	How often do you ~?	どのくらい〜しますか。	How often do you go to the gym?	どのくらいジムに行きますか。		くり返すことの回数を尋ねる表現です。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-008	Twice a week.	週に2回です。	I swim twice a week.	私は週に2回泳ぎます。	I swim ＿＿＿	1回は once、2回は twice、3回からは three times と言います。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-009	usually	たいてい	I usually drink coffee in the morning.	私は朝、たいていコーヒーを飲みます。	I u＿＿＿＿＿＿ drink coffee in the morning.	動詞の前に置きます。am / is / are の文では、そのうしろに置きます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::word
+ad-d01-010	sometimes	ときどき	I sometimes eat lunch in the park.	私はときどき公園で昼食を食べます。	I s＿＿＿＿＿＿＿＿ eat lunch in the park.	動詞の前に置きます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::word
+ad-d01-011	never	一度も〜しない、〜することがない	She never drives to work.	彼女は車で通勤することはありません。	She n＿＿＿＿ drives to work.	never だけで「〜しない」の意味なので、not と一緒には使いません。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::word
+ad-d01-012	every day	毎日	I walk my dog every day.	私は毎日犬の散歩をします。	I walk my dog ＿＿＿.	文の最後に置くことが多い表現です。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-013	once a week	週に1回	I go to the library once a week.	私は週に1回図書館に行きます。	I go to the library ＿＿＿.	月に1回は once a month です。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-014	get up	起きる	I get up at six thirty.	私は6時30分に起きます。	I ＿＿＿ at six thirty.	主語が he / she なら gets up です。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-015	get home	家に帰る、家に着く	What time do you usually get home?	たいてい何時に家に帰りますか。	What time do you usually ＿＿＿?	home の前に to はつけません。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
+ad-d01-016	weekend	週末	I sleep late on weekends.	週末は遅くまで寝ます。		「週末に」は on weekends または on the weekend と言います。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::word
+ad-d02-001	How was your weekend? — It was great.	週末はどうでしたか。— とてもよかったです。	How was your weekend? — It was great, thanks.	週末はどうでしたか。— とてもよかったです、ありがとう。		great の代わりに good や nice も使えます。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::sentence
+ad-d02-002	What did you do?	何をしましたか。	What did you do on Saturday?	土曜日は何をしましたか。		後ろに on Saturday や yesterday を足せます。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::sentence
+ad-d02-003	I went to ~.	〜へ行きました。	I went to Hillside Market on Saturday.	土曜日に Hillside Market へ行きました。		go の過去形は went です。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::phrase
+ad-d02-004	I stayed home.	家にいました。	I stayed home and read a book.	家にいて本を読みました。		家でしたことを and で続けられます。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::sentence
+ad-d02-005	Did you ~? — Yes, I did. / No, I didn&#x27;t.	〜しましたか。— はい、しました。／いいえ、しませんでした。	Did you go out on Sunday? — No, I didn&#x27;t.	日曜日は出かけましたか。— いいえ、出かけませんでした。		Did の後ろの動詞は元の形です。答えにも did を使います。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::phrase
+ad-d02-006	I didn&#x27;t ~.	〜しませんでした。	I didn&#x27;t cook dinner last night.	昨日の夜は夕食を作りませんでした。		didn&#x27;t の後ろの動詞は過去形にしません。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::phrase
+ad-d02-007	~ ago	〜前	I bought this jacket two weeks ago.	2週間前にこのジャケットを買いました。		長さ（two weeks など）を ago の前に置きます。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::phrase
+ad-d02-008	That sounds fun.	楽しそうですね。	You went to the lake? That sounds fun.	湖へ行ったんですか。楽しそうですね。	You went to the lake? ＿＿＿	相手の話に反応するひとことです。続けて質問すると話が広がります。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::sentence
+ad-d02-009	went	行った（go）	I went to the library yesterday.	昨日、図書館へ行きました。	I w＿＿＿ to the library yesterday.	go の過去形です。goed という形はありません。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-010	had	持っていた、食べた（have）	We had lunch near the station.	駅の近くで昼ごはんを食べました。	We h＿＿ lunch near the station.	have lunch（昼ごはんを食べる）の過去は had lunch です。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-011	ate	食べた（eat）	I ate pasta for dinner last night.	昨日の夜は、夕食にパスタを食べました。	I a＿＿ pasta for dinner last night.	eat の過去形です。数字の eight と同じ音です。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-012	saw	見た（see）	We saw a movie on Sunday.	日曜日に映画を見ました。	We s＿＿ a movie on Sunday.	see の過去形です。saw a movie で「映画を見た」です。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-013	bought	買った（buy）	I bought a book for my daughter.	娘に本を買いました。	I b＿＿＿＿＿ a book for my daughter.	buy の過去形です。gh は発音しません。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-014	took	（乗り物に）乗った、取った（take）	I took the eight fifteen train.	8時15分の電車に乗りました。	I t＿＿＿ the eight fifteen train.	take の過去形です。took a train で「電車に乗った」です。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-015	met	会った（meet）	I met my friend at a cafe.	カフェで友人に会いました。	I m＿＿ my friend at a cafe.	meet の過去形です。meeted という形はありません。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d02-016	left	出発した、置き忘れた（leave）	I left my umbrella at the theater.	映画館に傘を置き忘れました。	I l＿＿＿ my umbrella at the theater.	leave の過去形です。「左」の left と同じつづりです。	D02 週末のことを話す（過去形）	english-adult::d02 english-adult::word
+ad-d03-001	Are you free on ~?	〜は空いていますか。	Are you free on Saturday?	土曜日は空いていますか。		on のあとに曜日を入れます。this weekend のときは on をつけません。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-002	I&#x27;m going to ~.	〜する予定です。	I&#x27;m going to visit my parents on Sunday.	日曜日に両親を訪ねる予定です。		すでに決めている予定に使います。to のあとは動詞のもとの形です。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-003	Would you like to ~?	〜しませんか。	Would you like to have lunch tomorrow?	明日、昼ごはんを食べませんか。		相手を丁寧に誘う表現です。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-004	I&#x27;d love to.	ぜひ。	Lunch on Saturday? I&#x27;d love to.	土曜日のお昼ですか。ぜひ。	Lunch on Saturday? ＿＿＿	誘いを喜んで受けるときの返事です。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::sentence
+ad-d03-005	Sorry, I can&#x27;t. I have to ~.	すみません、行けません。〜しなければならないんです。	Sorry, I can&#x27;t. I have to work late.	すみません、行けません。遅くまで仕事なんです。		断ったあと、すぐに理由を続けます。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::sentence
+ad-d03-006	How about ~?	〜はどうですか。	How about Friday night instead?	代わりに金曜日の夜はどうですか。		時刻、曜日、場所を気軽に提案するときに使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-007	I&#x27;ll ~.	〜しますね。	I&#x27;ll send you the map.	地図を送りますね。		その場で決めた申し出や約束に使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-008	Let&#x27;s meet at ~.	〜で会いましょう。	Let&#x27;s meet at the station at six.	6時に駅で会いましょう。		場所にも時刻にも使えます。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-009	tonight	今夜	I&#x27;m going to cook tonight.	今夜は料理をする予定です。	I&#x27;m going to cook t＿＿＿＿＿＿.	on や at をつけずにそのまま使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::word
+ad-d03-010	this weekend	今週末	What are you going to do this weekend?	今週末は何をする予定ですか。	What are you going to do ＿＿＿?	on をつけずにそのまま使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-011	next week	来週	I&#x27;ll call you next week.	来週、電話しますね。	I&#x27;ll call you ＿＿＿.	on をつけずにそのまま使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::phrase
+ad-d03-012	free	空いている、無料の	I&#x27;m free after twelve.	12時以降は空いています。	I&#x27;m f＿＿＿ after twelve.	予定が空いていることにも、入場無料（free entry）にも使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::word
+ad-d03-013	invite	誘う、招待する	Are you going to invite Jordan?	Jordan も誘う予定ですか。	Are you going to i＿＿＿＿＿ Jordan?	invite のすぐあとに誘う相手を置きます。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::word
+ad-d03-014	plan	予定、計画	What are your plans for next week?	来週の予定は何ですか。		予定を聞くときは複数形 plans をよく使います。	D03 予定を立てて誘う（be going to・will）	english-adult::d03 english-adult::word
 ad-s01-001	V as in van	van の V（つづりを伝えるとき）	Was that V, as in van?	van の V でしたか。		上の前歯を下唇に軽く当て、声を出しながら息をこすります。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-002	R as in room	room の R（つづりを伝えるとき）	Was that R, as in room?	room の R でしたか。		舌先をどこにも触れさせず、少し後ろに引きます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-003	L as in lamp	lamp の L（つづりを伝えるとき）	Was that L, as in lamp?	lamp の L でしたか。		舌先を上の前歯の裏の付け根にしっかり当てます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase

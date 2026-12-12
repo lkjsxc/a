@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 282,
- "exact": 268,
+ "files": 392,
+ "exact": 377,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -23,6 +23,14 @@
    "errors": 1,
    "words": 172,
    "review": "Dialogue played twice; \"cafe\" is synthesized /kæfˈeɪ/ (phonemes reviewed) and small.en writes one of its four occurrences as \"caf\". medium.en hears \"cafe\" in every occurrence with and without VAD (2026-12-13). Every other word is exact."
+  },
+  "d01-rp2": {
+   "expected": "hi there do you live near here nice what do you do i see what time do you usually get home how often do you come here oh my husband comes to the yoga class on thursdays does your family come here too nice talking to you see you around",
+   "heard": "Hi there, do you live near here? Nice, what do you do? I see. What time do you usually get home? Do you come here? My husband comes to the yoga class on Thursdays. Does your family come here too? He's talking to you. See you around.",
+   "errors": 5,
+   "words": 50,
+   "note": "second decode (VAD segmentation)",
+   "review": "Easier-retry track at speed 0.8 with 9-second pauses. After the long silences small.en's VAD second decode drops the start of three lines: \"How often\" /hˌaʊ ˈɔfən/, \"Oh,\" /ˈoʊ/ and \"Nice\" /nˈaɪs/ (\"Nice talking to you.\" heard as \"He's talking to you.\"); phonemes reviewed. medium.en without VAD hears every word of the track exactly (2026-12-13), and the same lines at normal speed in d01-rp pass."
   },
   "ead-a01-005-s": {
    "expected": "sure for here or to go",

@@ -75,14 +75,11 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 Gemini drafts learner prose from public or original inputs. Opus owns the interface, integration and the
 educational check before anything is published. Lead decides sequencing and publication scope.
 
-Status (2026-12-13): published on main (444ab8f): P00 placement (11 receptive items + one written reply; routes to S01, A01,
-or A01's check then A01B), the A0 stage S01-S03 (letter names and numbers; sound pairs Japanese speakers merge; spelling
-patterns, word stress and rhythm), A01 cafe, A01A easier retry, A01B museum ticket counter (transfer). Branch
-work/a-english-adult-20261213 adds four more A1 service scenes in the A01 format, each with its easier retry as an in-page
-subsection (slower audio, 9-second pauses, sentence frames): A01C clothing store (size, colour, fitting room, exchange), A01D
-station ticket window (round trip, next train, platform, delays), A01E asking and giving directions (one consistent map), A01F
-workplace schedule messages (late, reschedule, room numbers). C01 is the cumulative A1 check: 24 receptive items, each tagged
-with the lesson to revisit (target 20+ and at most one miss per lesson), an unscripted hotel checkout to station role-play and a
-written meeting message, both on the 4-criterion rubric, and honest routing (the next A1+ stage does not exist yet). Deck
-大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F. Next: an A1+ stage (past events, plans, simple problems
-and complaints) built on C01's routing data. Lead decides publication scope.
+Status (2026-12-13): published on main (737864c): P00 placement, A0 stage S01-S03, A1 service scenes A01, A01A (easier
+retry), A01B-A01F (each with an in-page easier retry), and C01, the cumulative A1 check (24 receptive items tagged by lesson,
+an unscripted role-play and a written message on the 4-criterion rubric). Branch work/a-english-adult-20261213 starts the
+A1+ stage planned in `BLUEPRINT.md`: D01 routines (present simple, he / she + -s, How often), D02 the weekend (past simple,
+16 irregular verbs, was / were), D03 plans and invitations (be going to, will for offers), each in the A1 lesson shape plus a
+short grammar section and a retrieval opener tied to C01's items; C01's pass row now continues into D01. Deck 大人の英語:
+subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01, D02, D03. Next: D04 phone calls, D05 problems and complaints,
+and C02, the A1+ check. Lead decides publication scope.

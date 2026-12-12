@@ -48,3 +48,6 @@ a01e-l2:
 ead-a01e-013-w:
   heard: Corn earth
   reason: Card clip "corner" is synthesized /kˈɔːɹnɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into "Corn earth" (2026-12-13). The sentence clip "Turn right at the second corner." and the a01e tracks with corner pass.
+d01-rp2:
+  heard: "Hi there, do you live near here? Nice, what do you do? I see. What time do you usually get home? Do you come here? My husband comes to the yoga class on Thursdays. Does your family come here too? He's talking to you. See you around."
+  reason: 'Easier-retry track at speed 0.8 with 9-second pauses. After the long silences small.en''s VAD second decode drops the start of three lines: "How often" /hˌaʊ ˈɔfən/, "Oh," /ˈoʊ/ and "Nice" /nˈaɪs/ ("Nice talking to you." heard as "He''s talking to you."); phonemes reviewed. medium.en without VAD hears every word of the track exactly (2026-12-13), and the same lines at normal speed in d01-rp pass.'

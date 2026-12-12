@@ -172,21 +172,67 @@
     "check": 4
    },
    "total": 40
+  },
+  {
+   "id": "d01",
+   "title": "毎日のことを話す（現在形）",
+   "group": "A1+ 毎日の暮らし",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "d02",
+   "title": "週末のことを話す（過去形）",
+   "group": "A1+ 毎日の暮らし",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "d03",
+   "title": "予定を立てて誘う（be going to・will）",
+   "group": "A1+ 毎日の暮らし",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 55
   }
  ],
  "counts": {
-  "units": 12,
-  "cards": 111,
-  "ankiCards": 222,
-  "apkgMedia": 222,
-  "siteAudio": 60,
-  "siteAudioSeconds": 2537.7,
-  "listening_tracks": 42,
-  "practice_basic": 54,
-  "practice_items": 265,
-  "practice_standard": 48,
-  "reading_passages": 12,
-  "speaking_tracks": 16
+  "units": 15,
+  "cards": 157,
+  "ankiCards": 314,
+  "apkgMedia": 314,
+  "siteAudio": 78,
+  "siteAudioSeconds": 3617.9,
+  "diagrams": 6,
+  "listening_tracks": 54,
+  "practice_basic": 99,
+  "practice_items": 382,
+  "practice_standard": 84,
+  "reading_passages": 15,
+  "speaking_tracks": 22
  },
  "audio": [
   {
@@ -510,6 +556,150 @@
    "transcript": "Good morning. Are you checking out? What's your room number, please? Thank you. Your total is ninety-five dollars. How would you like to pay? I'm sorry, our card machine is not working right now. Is cash okay? Thank you. Here's your receipt. Is there anything else I can help you with? Central Station is close. Go straight on this street, and turn right at the park. The station is next to the post office. The next train to Lakeview is at eleven twenty, from platform three. Have a nice day."
   },
   {
+   "id": "d01-l1",
+   "file": "audio/d01-l1.mp3",
+   "kind": "listening",
+   "duration": 54.91,
+   "key": "c296c00d7c30d3fa1c6b72ab89c5f0e70cbe50062dbcfd2a2a16fbad984b4ab4",
+   "transcript": "Good morning, Alex. How is your first week? Good, thanks. Everyone is very kind. What time do you usually get up on weekdays? I usually get up at six thirty. I take the train to work. Do you take the train every day? Yes, I do. On weekends, I sleep late and drink coffee at home. How do you get to work? I usually walk. My husband works at a hospital, and he starts at six. That's early. Does he eat breakfast at home? No, he doesn't. He only drinks tea. Do you go to a gym? No, I don't. How often do you go? Twice a week, on Tuesdays and Fridays. Sorry, could you say that again? Sure. Two times a week. Tuesdays and Fridays."
+  },
+  {
+   "id": "d01-l2",
+   "file": "audio/d01-l2.mp3",
+   "kind": "listening",
+   "duration": 104.3,
+   "key": "9c6e2c43db7a7e26970b3cdef2ac01f7d159039173e41819867106ae67d91c84",
+   "transcript": "Hi, Jordan. How do you like the new office? I really like it. I come to the office three days a week, on Tuesdays, Wednesdays, and Thursdays. Oh, so you work from home on Mondays and Fridays? Yes, I do. It saves a lot of time. What time do you usually get up? At five thirty. I run in the park before work. Five thirty? That's early. Does your wife run with you? No, she doesn't. She teaches at a school, and she doesn't drive. So I take her to the station at seven thirty. You have a busy morning. What about you, Sam? Do you run? I never run. I don't like it. But I swim on Saturdays. Swimming is great exercise, too. Hi, Jordan. How do you like the new office? I really like it. I come to the office three days a week, on Tuesdays, Wednesdays, and Thursdays. Oh, so you work from home on Mondays and Fridays? Yes, I do. It saves a lot of time. What time do you usually get up? At five thirty. I run in the park before work. Five thirty? That's early. Does your wife run with you? No, she doesn't. She teaches at a school, and she doesn't drive. So I take her to the station at seven thirty. You have a busy morning. What about you, Sam? Do you run? I never run. I don't like it. But I swim on Saturdays. Swimming is great exercise, too."
+  },
+  {
+   "id": "d01-rp",
+   "file": "audio/d01-rp.mp3",
+   "kind": "listening",
+   "duration": 57.07,
+   "key": "607a48ec1fabbcbd51d68d12706b5e68b01eebdb5aea76ee7c614e8b0eee869f",
+   "transcript": "Hi there. Do you live near here? Nice. What do you do? I see. What time do you usually get home? How often do you come here? Oh, my husband comes to the yoga class on Thursdays. Does your family come here too? Nice talking to you. See you around."
+  },
+  {
+   "id": "d01-rp2",
+   "file": "audio/d01-rp2.mp3",
+   "kind": "listening",
+   "duration": 78.43,
+   "key": "70b568369ba0f3b9b6f0762a3fd8a314b7d75b320a817da5931193ac95fb783f",
+   "transcript": "Hi there. Do you live near here? Nice. What do you do? I see. What time do you usually get home? How often do you come here? Oh, my husband comes to the yoga class on Thursdays. Does your family come here too? Nice talking to you. See you around."
+  },
+  {
+   "id": "d01-s1",
+   "file": "audio/d01-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.26,
+   "key": "b317dda1244ab47ef448312c9ec85c72416dcff2fc758a92e48e689142bc2bd9",
+   "transcript": "Good, thanks. Everyone is very kind. I usually get up at six thirty. I take the train to work. Yes, I do. On weekends, I sleep late and drink coffee at home. How do you get to work? That's early. Does he eat breakfast at home? No, I don't. How often do you go? Sorry, could you say that again?"
+  },
+  {
+   "id": "d01-s1-r",
+   "file": "audio/d01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 54.14,
+   "key": "e408ad0381da614f89061564529f4cf39f8e07fe144df72c996db43eca83e50a",
+   "transcript": "Good, thanks. Everyone is very kind. I usually get up at six thirty. I take the train to work. Yes, I do. On weekends, I sleep late and drink coffee at home. How do you get to work? That's early. Does he eat breakfast at home? No, I don't. How often do you go? Sorry, could you say that again?"
+  },
+  {
+   "id": "d02-l1",
+   "file": "audio/d02-l1.mp3",
+   "kind": "listening",
+   "duration": 50.69,
+   "key": "a975a637bec09c177994c74644e6eef943151c05ba6b317f23f16268eea5f607",
+   "transcript": "Good morning, Alex. How was your weekend? It was great, thanks. On Saturday, I went to Hillside Market and bought a jacket. Nice. Did you go out on Sunday too? No, I didn't. I stayed home and watched a movie. What did you do? I took a train to Lakeview with my sister. We had lunch by the lake. Sorry, could you say that again? Where did you have lunch? By the lake. Near the water. The weather was great. That sounds fun. How long did it take by train? About two hours. But the train was late on the way home, so I got home at ten. Oh no. Were you tired? Yes, I was. But it was a fun day."
+  },
+  {
+   "id": "d02-l2",
+   "file": "audio/d02-l2.mp3",
+   "kind": "listening",
+   "duration": 93.19,
+   "key": "b2afadaf8eb8f29b5c6683dd434f1f285ea9de3897172aa19e211d94bec77167",
+   "transcript": "Hi, Alex. How was your Sunday? Did you go hiking? No, I didn't. I planned to go hiking with two friends, but it rained all morning. Oh, too bad. What did you do instead? We met at a cafe near the station and had coffee. Then we saw a movie in the afternoon. Nice. How was the movie? It was good, but it was very long. Almost three hours. Three hours? That's long. Yes. And I left my umbrella at the theater, so I went back for it. Oh no. Did you get it back? Yes, I did. The staff had it. By the way, what movie did you see? Well, I don't remember the title. Sorry. Hi, Alex. How was your Sunday? Did you go hiking? No, I didn't. I planned to go hiking with two friends, but it rained all morning. Oh, too bad. What did you do instead? We met at a cafe near the station and had coffee. Then we saw a movie in the afternoon. Nice. How was the movie? It was good, but it was very long. Almost three hours. Three hours? That's long. Yes. And I left my umbrella at the theater, so I went back for it. Oh no. Did you get it back? Yes, I did. The staff had it. By the way, what movie did you see? Well, I don't remember the title. Sorry."
+  },
+  {
+   "id": "d02-rp",
+   "file": "audio/d02-rp.mp3",
+   "kind": "listening",
+   "duration": 49.46,
+   "key": "c5948ea3f2077a1c3c16ac95458bde2ae9815ed41d5dd877948640d9e2cd21c7",
+   "transcript": "Good morning. How was your weekend? Nice. What did you do on Saturday? Did you go out on Sunday too? Oh, I called you on Sunday afternoon, but you didn't answer. Where were you? What did you eat for dinner last night? Sounds good. Have a good week."
+  },
+  {
+   "id": "d02-rp2",
+   "file": "audio/d02-rp2.mp3",
+   "kind": "listening",
+   "duration": 69.82,
+   "key": "9a76e5bd0f0f7b7ec8b7c63b80f67c79c4b73e295aba27bac1400355236e22c8",
+   "transcript": "Good morning. How was your weekend? Nice. What did you do on Saturday? Did you go out on Sunday too? Oh, I called you on Sunday afternoon, but you didn't answer. Where were you? What did you eat for dinner last night? Sounds good. Have a good week."
+  },
+  {
+   "id": "d02-s1",
+   "file": "audio/d02-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.8,
+   "key": "bfb828b1541e0d6fac21958a28ef0eaeb66dbd36e4d4cd8e17bd54191a33955f",
+   "transcript": "It was great, thanks. On Saturday, I went to Hillside Market and bought a jacket. No, I didn't. I stayed home and watched a movie. What did you do? Sorry, could you say that again? Where did you have lunch? That sounds fun. How long did it take by train? Oh no. Were you tired?"
+  },
+  {
+   "id": "d02-s1-r",
+   "file": "audio/d02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 50.93,
+   "key": "6ca4cb32f68233cfbf3c9833ad7ba52d069f893a6f30c0368a51fe3a48e37b61",
+   "transcript": "It was great, thanks. On Saturday, I went to Hillside Market and bought a jacket. No, I didn't. I stayed home and watched a movie. What did you do? Sorry, could you say that again? Where did you have lunch? That sounds fun. How long did it take by train? Oh no. Were you tired?"
+  },
+  {
+   "id": "d03-l1",
+   "file": "audio/d03-l1.mp3",
+   "kind": "listening",
+   "duration": 47.74,
+   "key": "b3e4984a33522a86655a03f2581502b6b01bf9e6f4184a9c2047f88eb25bba51",
+   "transcript": "Hi, Sam. Are you free on Saturday? I'm going to visit my parents in the morning, but I'm free after twelve. Great. Would you like to have lunch at Blue Door Kitchen? It's a new restaurant. I'd love to. How about one o'clock? One o'clock works for me. Let's meet at the restaurant. Okay. Where is it? It's across from Riverside Station. Sorry, could you say that again? Sure. Riverside Station. The restaurant is across from the station. I'll send you the map. Thanks. Are you going to invite Jordan? I asked him, but he can't come. He's going to work on Saturday. Oh, that's too bad. Okay, see you on Saturday."
+  },
+  {
+   "id": "d03-l2",
+   "file": "audio/d03-l2.mp3",
+   "kind": "listening",
+   "duration": 116.5,
+   "key": "57cf4b481ae1792b592db1175ce6398dad246188b37175b66519b1561cec8234",
+   "transcript": "Part one. A phone message from Jordan. Hi, Sam. This is Jordan. I'm going to have a small birthday dinner for my wife next Friday at seven, at my house. Would you like to come? Please don't tell her. It's a surprise. Please call me back. Part two. Sam calls Jordan back. Hello, this is Jordan. Hi, Jordan. It's Sam. Thanks for the message. I'd love to come. And don't worry. I won't tell her. Great, thanks. Is seven o'clock okay for you? Sorry, I'm going to finish work late that day, so I'll be there at seven thirty. No problem. Seven thirty is fine. Great. I'll bring a cake. Thanks, but my sister is going to bring a cake. Oh, okay. Then I'll bring some flowers. See you next Friday. Part one. A phone message from Jordan. Hi, Sam. This is Jordan. I'm going to have a small birthday dinner for my wife next Friday at seven, at my house. Would you like to come? Please don't tell her. It's a surprise. Please call me back. Part two. Sam calls Jordan back. Hello, this is Jordan. Hi, Jordan. It's Sam. Thanks for the message. I'd love to come. And don't worry. I won't tell her. Great, thanks. Is seven o'clock okay for you? Sorry, I'm going to finish work late that day, so I'll be there at seven thirty. No problem. Seven thirty is fine. Great. I'll bring a cake. Thanks, but my sister is going to bring a cake. Oh, okay. Then I'll bring some flowers. See you next Friday."
+  },
+  {
+   "id": "d03-rp",
+   "file": "audio/d03-rp.mp3",
+   "kind": "listening",
+   "duration": 56.45,
+   "key": "c7d8dcecb1f4b3e72136d5bdda3e224c96af8faeb7767bd89636d46c5db9195d",
+   "transcript": "Hi. Are you free this weekend? What are you going to do on Saturday? Would you like to go to the night market with me? Oh, wait. It's going to rain on Saturday. How about Friday night instead? Great. What time should we meet? Okay. I'll see you at the station."
+  },
+  {
+   "id": "d03-rp2",
+   "file": "audio/d03-rp2.mp3",
+   "kind": "listening",
+   "duration": 77.98,
+   "key": "7f805aaad184e0f8b5bae49a95e66cb1ef0874c1cd89729bfd3b6398f7eead8b",
+   "transcript": "Hi. Are you free this weekend? What are you going to do on Saturday? Would you like to go to the night market with me? Oh, wait. It's going to rain on Saturday. How about Friday night instead? Great. What time should we meet? Okay. I'll see you at the station."
+  },
+  {
+   "id": "d03-s1",
+   "file": "audio/d03-s1.mp3",
+   "kind": "speaking",
+   "duration": 24.84,
+   "key": "a15e0802edfeee119053726217c4d99b936f02bb4b7ee6e8ff659227a6ea3c58",
+   "transcript": "I'm going to visit my parents in the morning, but I'm free after twelve. I'd love to. How about one o'clock? Okay. Where is it? Sorry, could you say that again? Thanks. Are you going to invite Jordan? Oh, that's too bad. Okay, see you on Saturday."
+  },
+  {
+   "id": "d03-s1-r",
+   "file": "audio/d03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 52.66,
+   "key": "9e4e24c1741beca0c1a227e9ad249219a26099548dd67d64f28fd45e8e5e414b",
+   "transcript": "I'm going to visit my parents in the morning, but I'm free after twelve. I'd love to. How about one o'clock? Okay. Where is it? Sorry, could you say that again? Thanks. Are you going to invite Jordan? Oh, that's too bad. Okay, see you on Saturday."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -756,6 +946,42 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "アイイウアウウアアウアウイアイイウイウアイ"
+  },
+  "source/units/d01.md": {
+   "items": 22,
+   "keys": {
+    "ア": 8,
+    "イ": 7,
+    "ウ": 7
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウアウイウアイアウイアウアイイウアウイア"
+  },
+  "source/units/d02.md": {
+   "items": 22,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 7
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアイウイアウイアウイイアウアウイアイ"
+  },
+  "source/units/d03.md": {
+   "items": 22,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 7
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイウアイウアイウアイウイアイイウアウア"
   },
   "source/units/p00.md": {
    "items": 11,
