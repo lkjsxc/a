@@ -148,23 +148,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u09",
+   "title": "比較②　more / most・better / best",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 10,
-  "cards": 234,
-  "ankiCards": 468,
-  "apkgMedia": 468,
-  "siteAudio": 57,
-  "siteAudioSeconds": 3299.9,
-  "diagrams": 24,
-  "listening_tracks": 28,
-  "practice_basic": 124,
-  "practice_exam": 140,
-  "practice_items": 527,
-  "practice_standard": 96,
-  "reading_passages": 11,
-  "speaking_tracks": 18
+  "units": 11,
+  "cards": 262,
+  "ankiCards": 524,
+  "apkgMedia": 524,
+  "siteAudio": 63,
+  "siteAudioSeconds": 3659.1,
+  "diagrams": 28,
+  "listening_tracks": 31,
+  "practice_basic": 139,
+  "practice_exam": 155,
+  "practice_items": 585,
+  "practice_standard": 108,
+  "reading_passages": 12,
+  "speaking_tracks": 20
  },
  "audio": [
   {
@@ -622,6 +637,54 @@
    "duration": 68.9,
    "key": "09740fe4f79d4f845f485fbcacc838e1d359bd55493a43cd3e91c74b12de44c1",
    "transcript": "I want to buy an English dictionary for school. How about these two? Which is cheaper, this one or that one? This one is. It's smaller, too. That one is bigger, but it's heavier. Do you carry your dictionary to school every day? Yes, so I don't want a heavy one. This small one isn't as heavy as that one. Then the small one is good for you. You're right. I'll take this one."
+  },
+  {
+   "id": "u09-l1",
+   "file": "audio/u09-l1.mp3",
+   "kind": "listening",
+   "duration": 37.99,
+   "key": "e6e3829329c40b63a5fca4c24148a8f8388b47c12d251187a17d225f992b8f27",
+   "transcript": "Mr. Brown, what sport do you like the best? I like baseball the best. I often watch baseball games on TV. Is baseball popular in your hometown? Yes, it is. In my hometown, baseball is more popular than soccer. Did you play baseball when you were a student? Yes, I did. I played on my school team, but my brother played better than me. Really? That's cool! How about you, Mika? Which do you like better, baseball or tennis? I like tennis better than baseball. I play tennis every weekend. That's great! Let's play tennis together someday."
+  },
+  {
+   "id": "u09-l2",
+   "file": "audio/u09-l2.mp3",
+   "kind": "listening",
+   "duration": 94.58,
+   "key": "58be5db6a915c0cae1f1d1463d71c649a8452637a3fe2c8898c1c12a91166374",
+   "transcript": "Number one. Which is more popular in your class, soccer or basketball? Basketball is. Many students play it after school. Really? In my class, soccer is the most popular. Question. Which sport is more popular in Mika's class? Number two. Which is better, the red umbrella or the black one? The red one is cheaper, but the black one is bigger and more useful. I walk to school every day, so I'll take the bigger one. Question. Which umbrella will Lisa buy? Number three. What subject do you like the best, Emma? I like music the best. I like it better than art. Really? I like math the best. Question. What subject does Emma like the best? Number one. Which is more popular in your class, soccer or basketball? Basketball is. Many students play it after school. Really? In my class, soccer is the most popular. Question. Which sport is more popular in Mika's class? Number two. Which is better, the red umbrella or the black one? The red one is cheaper, but the black one is bigger and more useful. I walk to school every day, so I'll take the bigger one. Question. Which umbrella will Lisa buy? Number three. What subject do you like the best, Emma? I like music the best. I like it better than art. Really? I like math the best. Question. What subject does Emma like the best?"
+  },
+  {
+   "id": "u09-l3",
+   "file": "audio/u09-l3.mp3",
+   "kind": "listening",
+   "duration": 76.3,
+   "key": "140f89fe092ff3de8bde2c43f7861858d7c9dc78d46f6db7d49d1520018cb831",
+   "transcript": "Hello, everyone. Today I want to talk about Japanese food. I like Japanese food very much. Ramen is delicious, but I think sushi is more delicious. So I like sushi better than ramen. But I like tempura the best of all Japanese food. The tempura at a restaurant near Midori Station is the best in our city. My mother can cook tempura, too. I want to cook it for my family in America someday. Question one. Which does Daniel like better, sushi or ramen? Question two. What Japanese food does Daniel like the best? Hello, everyone. Today I want to talk about Japanese food. I like Japanese food very much. Ramen is delicious, but I think sushi is more delicious. So I like sushi better than ramen. But I like tempura the best of all Japanese food. The tempura at a restaurant near Midori Station is the best in our city. My mother can cook tempura, too. I want to cook it for my family in America someday. Question one. Which does Daniel like better, sushi or ramen? Question two. What Japanese food does Daniel like the best?"
+  },
+  {
+   "id": "u09-r1",
+   "file": "audio/u09-r1.mp3",
+   "kind": "reading",
+   "duration": 47.62,
+   "key": "1443a7b26156a9d33fea3b204565c7808a4db9168223ad4e01161181993a7059",
+   "transcript": "Last week, I asked my classmates a question, \"Which season do you like the best?\" Then I made this graph from our survey results. Let's look at the graph together. Summer is the most popular season in our class. Many students like summer because they can swim in the sea and enjoy summer vacation. Spring is not as popular as summer, but many students like spring because the flowers are very beautiful and they can meet new friends. Winter is not as popular as fall in our class. I like fall the best of all seasons. In fall, the food is very delicious, and the mountains are beautiful. Fall is not as popular as spring in our class, but I think fall is the most beautiful season of the four. Please enjoy fall this year, everyone!"
+  },
+  {
+   "id": "u09-s1",
+   "file": "audio/u09-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.52,
+   "key": "c9ab9b3a58346728dc3246cc9972bdfbae53a97b631d3e9de73ad6c48311033d",
+   "transcript": "What subject do you like the best, Emma? I like science the best. I love animals and plants. Which do you like better, science or math? I like science better. It's more interesting than math for me. How about you, Ken? I like English the best of all subjects. I think it's the most useful subject. Why do you think so? I want to talk with many people in English someday. That's a good idea!"
+  },
+  {
+   "id": "u09-s1-r",
+   "file": "audio/u09-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 73.25,
+   "key": "f3f3e7faecda91cbc9c9086a2c6f35251923bfb62ffb6e4597a6595f09942748",
+   "transcript": "What subject do you like the best, Emma? I like science the best. I love animals and plants. Which do you like better, science or math? I like science better. It's more interesting than math for me. How about you, Ken? I like English the best of all subjects. I think it's the most useful subject. Why do you think so? I want to talk with many people in English someday. That's a good idea!"
   }
  ],
  "spellingUnknown": [],
@@ -755,6 +818,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアエイエウアイイエアウウイエアイイウアエイアアイエイウアアウ"
+  },
+  "source/units/u09.md": {
+   "items": 31,
+   "keys": {
+    "ア": 7,
+    "イ": 9,
+    "ウ": 9,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イエアウエアウイアエイウウアエイアイアウウエイウイエウイアウイ"
   }
  },
  "tts": {

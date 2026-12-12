@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 525,
- "exact": 488,
+ "files": 587,
+ "exact": 545,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -192,6 +192,34 @@
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /lˈeɪk/ (phonemes reviewed); Whisper chose a near minimal pair. The same word is heard exactly in u08-l3 (\"skate on the lake near my house\", both plays) and in the card example eg8-u08-026-s."
   },
+  "eg8-u09-001-w": {
+   "expected": "more interesting than",
+   "heard": "More interesting then.",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase ending before a silent slot. Synthesized as /mˈɔːɹ ˈɪntɹɛstɪŋ ðɐn/ (phonemes reviewed); \"than\" keeps its natural weak form before the compared noun, as with eg8-u08-008-w (\"run faster than\"), and Whisper chose \"then\". The card example (\"This story is more interesting than the last one.\") is heard exactly."
+  },
+  "eg8-u09-002-w": {
+   "expected": "the most popular in",
+   "heard": "The most popular inn.",
+   "errors": 1,
+   "words": 4,
+   "review": "Card phrase with no context. Synthesized as /ðə mˈoʊst pˈɑːpjʊlɚɹ ˈɪn/ (phonemes reviewed); Whisper chose the homophone \"inn\" for the stranded \"in\", as with eg8-u08-002-w (\"the tallest in\"). The card example (\"Curry is the most popular lunch in our school.\") is heard exactly."
+  },
+  "eg8-u09-025-w": {
+   "expected": "more books than",
+   "heard": "More books then",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase ending before a silent slot. Synthesized as /mˈɔːɹ bˈʊks ðɐn/ (phonemes reviewed); \"than\" keeps its weak form before the compared noun, as with eg8-u09-001-w, and Whisper chose \"then\"."
+  },
+  "eg8-u09-026-w": {
+   "expected": "sing better than",
+   "heard": "sing better",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase ending before a silent slot. Synthesized as /sˈɪŋ bˈɛɾɚ ðɐn/ (phonemes reviewed); Whisper dropped the final weak \"than\" (/ðɐn/), as it heard it as \"then\" in eg8-u09-001-w. The card example (\"Emma can sing better than Tom.\") and \"played better than me\" in u09-l1 are heard exactly."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -262,6 +290,14 @@
    "errors": 1,
    "words": 240,
    "review": "Whisper heard \"Ton River\" in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly (\"the Tone River\", /ðə tˈoʊn ɹˈɪvɚ/, phonemes reviewed), and the second play is otherwise word-for-word."
+  },
+  "u09-l2": {
+   "expected": "one which is more popular in your class soccer or basketball basketball is many students play it after school really in my class soccer is the most popular question which sport is more popular in mika's class two which is better the red umbrella or the black one the red one is cheaper but the black one is bigger and more useful i walk to school every day so i will take the bigger one question which umbrella will lisa buy three what subject do you like the best emma i like music the best i like it better than art really i like math the best question what subject does emma like the best one which is more popular in your class soccer or basketball basketball is many students play it after school really in my class soccer is the most popular question which sport is more popular in mika's class two which is better the red umbrella or the black one the red one is cheaper but the black one is bigger and more useful i walk to school every day so i will take the bigger one question which umbrella will lisa buy three what subject do you like the best emma i like music the best i like it better than art really i like math the best question what subject does emma like the best",
+   "heard": "1. Which is more popular in your class, soccer or basketball? Basketball is. Many students play it after school. Really? In my class, soccer is the most popular. Question. Which sport is more popular in Mika's class? 2. Which is better, the red umbrella or the black one? The red one is cheaper, but the black one is bigger and more useful. I walk to school every day, so I'll take the bigger one. question which umbrella will Lisa buy number three what subject do you like the best Emma I like music the best I like it better than art really I like math the best question what subject does Emma like the best number one which is more popular in your class soccer or basketball basketball is many students play it after school really in my class soccer is the most popular question which sport is more popular in mica's class number two which is better the red umbrella or the black one the red one is cheaper but the black one is bigger and more useful i walk to school every day so i'll take the bigger one question which umbrella will lisa buy number three what subject do you like the best I like music the best. I like it better than art. Really, I like math the best. Question. What subject does Emma like the best?",
+   "errors": 2,
+   "words": 230,
+   "note": "second decode (VAD segmentation)",
+   "review": "In the second play of the repeated track only, Whisper wrote \"Mika's\" as \"Mica's\" and dropped \"Emma\" from \"What subject do you like the best, Emma?\"; the first play of the same synthesized segments is heard exactly (/mˈiːkəz/ and /ˈɛmə/, phonemes reviewed), the previous build heard both plays of these unchanged segments exactly, and the second play is otherwise word-for-word."
   }
  },
  "unresolved": {},

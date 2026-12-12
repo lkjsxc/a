@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U08 staged; the rest planned in this order)
+## Route (S00–U09 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U06 | 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B (63 min, staged) | 中2 第2部 | look / sound / feel / become / get + adj, look like + noun, give / show / tell / teach / send / buy / make + 人 + 物 (to / for, it / them), call / name + O + C, make + O + adj | U14, U16, U17A, 中2 U03 | SS P5 Oct; NH-type U4/U8 |
 | U07 | It is ～ (for ～) to ～・how to ～ (63 min, staged) | 中2 第2部 | It is easy / difficult / hard / important / necessary (for + object pronoun) to ~, Is it ~ for you to ~?, the same meaning as a gerund subject; how / what / where to ~ after know / learn / decide; tell / teach / show + 人 + how to ~; asking and giving the way (get to, Go straight, turn left / right, on your left) | U14, U17A, 中2 U02–U04, U06 | NH-type U5; SS P5/P7 |
 | U08 | 比較①　-er / -est・as ～ as (63 min, staged) | 中2 第2部 | spelling (bigger, easier, larger), than, the -est in / of, as ~ as, not as ~ as, Which / Who is ~er, A or B? — A is. / A does. | U10, U13, U14, U15, U16 | SS P6 Nov; NH-type U7 |
-| U09 | 比較② more / most・better / best | 中2 第2部 | more / most, good / well → better / best, like A better than B, like ~ the best, survey-graph reading | U08, U15A | SS P6–P7; NH-type U7 |
+| U09 | 比較②　more / most・better / best (63 min, staged) | 中2 第2部 | more / most with long adjectives, good / well → better / best, many / much → more / most, like A better than B, like ~ the best, Which do you like better, A or B?, survey-graph reading | U08, U13, U15, U15A | SS P6–P7; NH-type U7 |
 | R02 | 中2 2学期のまとめテスト | 中2 第2部 | cumulative U01–U09, data task, story, opinion writing with reasons | all above | end of Term 2 |
 | U10 | 受け身（先取り） | 中2 第3部 | be + past participle, by ~, made in / of, irregular past participles from the 36 Grade 7 past forms, Is ~ spoken ~? | U17, U17A, U17B | SS P8 Feb; others Grade 8–9 |
 | R03 | 中2総まとめテスト | 中2 第3部 | cumulative Grade 8 final in the Tokyo format, error analysis by unit, Grade 9 plan | all | end of Term 3 |
@@ -287,3 +287,36 @@ the note now says so). The first comparison data reading (a time-and-price table
 minutes only in the table) and the first recommendation e-mail comparing two places (should + -er + -est + as ~ as; two models).
 28 cards append the U08 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08]). Next: U09 comparison ② more /
 most, better / best, like A better than B, like ~ the best, survey-graph reading.
+
+## U09 comparison ② more / most and better / best (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-oeda4fhd, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第2問-1 (third-person -s, Yuki likes ~, written
+fresh), 第3問A-2 (Ken's), U08 -er spelling (heavier) and U08 the -est of (fastest), so `Yuki likes math better than science`,
+`more useful than Ken's` and the contrast with -er build on known forms. Four explanation sections: more / the most with long
+adjectives (three or more syllables and most two-syllable words; consonant + y keeps -er; never both; as ~ as keeps the plain
+form), better / best from good and well and more / most from many and much (more books), like A better than B / like ~ the best
+with Which do you like better, A or B? and What ~ do you like the best? (he / she likes), and a summary that chooses the form
+from the word and the answer from the question's verb (is / can / like). Teaching decisions: -er versus more is decided by the
+word, and wrong options are more taller, interestinger, more good, gooder, the most good; a missing the is tested only before a
+noun and never before best after like; like ~ more than ~ and like ~ the most are named once (section 3) and accepted in
+written answers, but more / the most are never offered as options after like; good and well never share an item; I like A the
+best is never a wrong option for a two-choice question; in / of, Who / Which and not as ~ as follow U08; quiet, simple, friendly,
+fun and other two-form adjectives never take a comparative. Kept out: worse / worst, less / least, much / far + comparative,
+one of the most ~, more than + number, most meaning 大部分, prefer, more / most with adverbs, as well as. No real-world rankings:
+every comparison is about the course's people, Midori City places or the speaker's opinion. New words: popular, useful, season,
+subject, fall (秋), favorite (card), more, most, better, best. Editor changes: katakana place names made みどり (寺・モール・駅),
+practice and check items that repeated an explanation or example sentence rewritten (story / shop / movie / game / test / Ms.
+Green / cake), card examples with unknown words replaced (comfortable, bridge, area, café, jacket, health, leaves turn red) and
+card hints rewritten in the course style, sentence-card examples made different from the card sentence, the speaking dialogue reordered so Ken does not ask Emma to choose after she has named her favorite,
+the writing rubric given the course's 観点 form. Audio: the card example `Mika reads more books than Ken.` was heard as "Meeker
+... than can" and became `Lisa reads more books than her brother.`; four isolated card phrases are reviewed (more interesting
+than → "then", the most popular in → "inn", more books than → "then", sing better than → "than" dropped; each example heard
+exactly). Blind solve (fresh Sonnet, rendered page + transcripts): all 33 choice and T/F keys matched (mechanical diff); from its
+flags, the clerk's line names the bigger umbrella, each writing model has a comma (the rubric checks commas), the prerequisite
+line names U14, translate 4 no longer repeats order 3, 歌えます names can, わくわく gives a first letter and the speaking tip quotes
+a line in the dialogue; declined: will, when + past and umbrella as unknown (U01, U02, Grade 7), and `Spring is.` as too short
+(the instruction asks for a subject and a verb, as in U08). The first survey-graph reading (a bar table of 32 students and
+Lisa's report: her season is only in the report, its count only in the graph) and the first opinion writing with a reason
+(books or movies; two models). 28 cards append the U09 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08, u09]).
+Next: R02, the Term 2 cumulative test (U05–U09 with U01–U04 and Grade 7 recycling, data task, story, opinion writing).

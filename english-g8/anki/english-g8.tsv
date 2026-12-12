@@ -237,3 +237,31 @@ g8-u08-025	river	川	I often walk my dog near the river.	私はよく川の近�
 g8-u08-026	lake	湖	We saw many birds at the lake yesterday.	私たちは昨日、その湖でたくさんの鳥を見ました。	l で始まる4文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
 g8-u08-027	world	世界	I want to visit many countries in the world.	私は世界のたくさんの国を訪ねたいです。	w で始まる5文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
 g8-u08-028	country	国	Canada is a very big country.	カナダはとても大きな国です。	c で始まる7文字		U08 比較①　-er / -est・as ～ as	english-g8::u08 english-g8::word
+g8-u09-001	more interesting than ~	〜よりおもしろい	This story is more interesting than the last one.	この物語は前の物語よりおもしろいです。	interesting の前に more ＋ than		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-002	the most popular in ~	〜の中で一番人気がある	Curry is the most popular lunch in our school.	カレーは私たちの学校で一番人気のある給食です。	the most ＋ popular ＋ in		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-003	the most beautiful of ~	〜の中で一番美しい	This flower is the most beautiful of the four.	この花は4つの中で一番美しいです。	the most ＋ beautiful ＋ of		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-004	better than ~	〜よりよい・〜より上手に	Your idea is better than mine.	あなたの考えは私の考えよりいいです。	good / well の比較級 ＋ than		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-005	the best in ~	〜の中で一番よい・一番上手に	Lisa cooks the best in her family.	リサは家族の中で一番上手に料理をします。	the ＋ good / well の最上級 ＋ in		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-006	as popular as ~	〜と同じくらい人気がある	Tennis is as popular as basketball in our school.	私たちの学校では、テニスはバスケットボールと同じくらい人気があります。	as と as のあいだはもとの形		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-007	I like spring better than fall.	私は秋より春のほうが好きです。	My sister likes winter better than summer.	姉は夏より冬のほうが好きです。	I like spring で始め、good の比較級 ＋ than		U09 比較②　more / most・better / best	english-g8::u09 english-g8::sentence
+g8-u09-008	Which do you like better, apples or bananas?	りんごとバナナでは、どちらのほうが好きですか。	Which do you like better, soccer or tennis? — I like tennis better.	サッカーとテニスでは、どちらのほうが好きですか。—テニスのほうが好きです。	Which do you like で始め、good の比較級		U09 比較②　more / most・better / best	english-g8::u09 english-g8::sentence
+g8-u09-009	What food do you like the best?	あなたはどの食べ物が一番好きですか。	What color do you like the best? — I like blue the best.	あなたはどの色が一番好きですか。—青が一番好きです。	What food で始め、the ＋ good の最上級		U09 比較②　more / most・better / best	english-g8::u09 english-g8::sentence
+g8-u09-010	I like music the best of all subjects.	私はすべての教科の中で音楽が一番好きです。	Ken likes science the best of all subjects.	ケンはすべての教科の中で理科が一番好きです。	I like music で始め、the ＋ good の最上級 ＋ of all		U09 比較②　more / most・better / best	english-g8::u09 english-g8::sentence
+g8-u09-011	more	もっと〜（比較級を作る語）・もっと多くの	We need more chairs for the party.	パーティーのために、もっと多くのいすが必要です。	m で始まる4文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-012	most	一番〜（最上級を作る語）・一番多くの	Daniel has the most stamps in our class.	ダニエルは私たちのクラスで一番多くの切手を持っています。	m で始まる4文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-013	better	よりよい・より上手に	This pen is better than my old one.	このペンは私の古いペンよりいいです。	good / well の比較級（b で始まる6文字）		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-014	best	一番よい・一番上手に	Today was the best day of this week.	今日は今週で一番いい日でした。	good / well の最上級（b で始まる4文字）		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-015	popular	人気がある	That shop is very popular in our town.	あの店は私たちの町でとても人気があります。	p で始まる7文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-016	useful	役に立つ	This bag is very useful for school.	このかばんは学校でとても役に立ちます。	u で始まる6文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-017	season	季節	Spring is my favorite season.	春は私の一番好きな季節です。	s で始まる6文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-018	subject	教科	Math is a difficult subject for me.	数学は私にとって難しい教科です。	s で始まる7文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-019	fall	秋	We have a school trip in fall.	私たちは秋に修学旅行があります。	f で始まる4文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-020	favorite	一番好きな・お気に入りの	Blue is my favorite color.	青は私の一番好きな色です。	f で始まる8文字		U09 比較②　more / most・better / best	english-g8::u09 english-g8::word
+g8-u09-021	more expensive	より高い（値段が）	This cap is more expensive than that one.	この帽子はあの帽子より高いです。	expensive の前に more		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-022	more difficult	より難しい	Math is more difficult than English for me.	私にとって、数学は英語より難しいです。	difficult の前に more		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-023	the most important	一番大切な	My family is the most important to me.	私にとって、家族が一番大切です。	the most ＋ important		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-024	the most famous	一番有名な	That restaurant is the most famous in our town.	あのレストランは私たちの町で一番有名です。	the most ＋ famous		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-025	more books than ~	〜より多くの本	Lisa reads more books than her brother.	リサはお兄さんより多くの本を読みます。	many の比較級 ＋ books ＋ than		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-026	sing better than ~	〜より上手に歌う	Emma can sing better than Tom.	エマはトムより上手に歌えます。	well の比較級		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-027	more exciting	よりわくわくする	Soccer is more exciting than baseball for me.	私にとって、サッカーは野球よりわくわくします。	exciting の前に more		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u09-028	the best of all	すべての中で一番よい	This story is the best of all.	この物語はすべての中で一番いいです。	the ＋ good の最上級 ＋ of all		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
