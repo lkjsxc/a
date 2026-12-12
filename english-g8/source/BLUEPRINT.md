@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U10 staged; the rest planned in this order)
+## Route (S00–R03 staged; the whole Grade 8 route)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U09 | 比較②　more / most・better / best (63 min, staged) | 中2 第2部 | more / most with long adjectives, good / well → better / best, many / much → more / most, like A better than B, like ~ the best, Which do you like better, A or B?, survey-graph reading | U08, U13, U15, U15A | SS P6–P7; NH-type U7 |
 | R02 | 中2 2学期のまとめテスト (85 min, staged) | 中2 第2部 | cumulative U05–U09 + U01–U04 and Grade 7 recycling, written-answer listening, class table + e-mail, story, opinion writing with reasons | S00–U09 | end of Term 2 |
 | U10 | 受け身（先取り）　be ＋ 過去分詞・by ～ (63 min, staged) | 中2 第3部 | be + past participle (is / are / was / were by subject and time), regular -ed and irregular past participles from the 36 Grade 7 past forms (made, bought … / written, spoken, eaten, seen, taken, given, sung) plus build → built, by + object pronoun, by left out for people in general, made in / of / by, was given to me by ~, negatives, Is / Was ~ + pp?, When / Where was ~ + pp?, What language is spoken in ~?, active → passive in three steps, museum table + report | U06, U14, U17, U17A, U17B, 中2 U06 | SS P8 Feb; others Grade 8–9 |
-| R03 | 中2総まとめテスト | 中2 第3部 | cumulative Grade 8 final in the Tokyo format, error analysis by unit, Grade 9 plan | all | end of Term 3 |
+| R03 | 中2総まとめテスト (85 min, staged) | 中2 第3部 | cumulative Grade 8 final (U01–U10, extra weight on the U10 passive) in the R01 / R02 shape, written-answer listening, volunteer table + e-mail, story, opinion writing with a passive, error analysis by unit, Grade 9 plan | all | end of Term 3 |
 
 Minutes are set per unit when it is written. R01–R03 here are Grade 8 pages (english-g8/units/r01.md …); their labels
 read 中2 R01 and so on.
@@ -374,3 +374,32 @@ rewritten (order 2 at Midori Temple, translate 3 Australia), and the mechanical 
 plus report reading (Ken's favorite is only in the report, its material only in the table) and the first show-and-tell writing (two
 passives, by / made in / made of, a because-reason; two models). 28 cards append the U10 subdeck (deck_offsets [..., r02, u10]).
 Next: R03, the Grade 8 final test (U01–U10, R01 / R02 shape, error analysis by unit, Grade 9 plan).
+
+## R03 Grade 8 final test (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-r1yt0wtw, "4 Neon", Deeper analysis) from the editor's item-by-item design;
+a fresh agent converted the draft to source, and Opus edited it, kept the choice keys (ア4 イ4 ウ5 エ5, no four alike in a
+row) and wrote the answer table, the time plan and the integration. Shape and point split follow R01 / R02 (50-minute test
++ 35 minutes of marking and review, 85 min; listening 20, grammar 16, order 12, correction 8, table + text 12, story 16,
+writing 16). It covers U01–U10 with extra weight on the U10 passive (about a third of the points), so most items need a
+decision between the passive and the active, was and did in a passive question, written and wrote, will and the present
+after if, to and -ing after enjoy, had to and must for the past, more and -er, not as + plain form + as, or Could you +
+teach me how to ~. The U01–U10 teaching decisions hold: no choice item offers two fully correct forms; Who wrote ~? accepts
+the active (wrote them / did) and the passive (They were written by ~.); しなければならない accepts have to and must; Why
+accepts To ~. and Because ~. and both give patterns; 雨が降ったら accepts rains and is rainy, will and be going to, stay home
+and stay at home, the if-part in either place. Formats: written-answer listening (passives in a teacher's talk about letters
+from New Zealand; you / our → they / their, or we / our as a class member), a volunteer table + Daniel's e-mail where times
+are only in the table (the longest and the early start are only in the e-mail), a story read by its connectives (Last fall,
+Then, In December, After that, In March, Now) with a feeling and its cause and three passives that say who did what, and an
+opinion with four conditions (should, a passive, because, a comparison; two models, a river and a paper shop). Editor
+changes: the festival ends at 3:30 so the beach cleaning is the only longest; every test sentence that repeated an earlier
+page was rewritten (Did your mother buy it for you? with No, she didn't so Her mother is a heard distractor, Would you like
+something to drink with that?, the castle built about four hundred years ago, how to get to the castle, She didn't know what
+to buy, When was this bridge built?, My cat is not as big as yours, This box was made by my uncle, the option He will study
+at the library); the second listening question names Ms. Green's students; Daniel signs the e-mail; three cards that repeated
+earlier cards or U10 answers were rewritten (These chopsticks are made of wood, This river is not as long as that one, early
+in the morning); ミドリ → みどり; the score bands set no target. Blind solve (fresh Sonnet, test page cut at 3. 採点と復習): 18/18 keys and every written answer accepted; applied from its flags: for playing is named as wrong in the 第4問-4 note, and the second listening answer accepts at our school. Declined: the story-order item keeps ア〜エ events with ア〜エ options (the R01 / R02 / Grade 7 R03 format), 第7問A-2 already accepts will / be going to and stay (at) home, the 第6問 問2 question does not name the letter (that would give the answer), and the short-dialogue questions stay audio-only. 12 cards append the R03 subdeck (deck_offsets
+[..., u10, r03]); the 誤答分析表 links every item to its Grade 8 unit and, where the Grade 7 form is the root, the Grade 7
+unit; the plan ends with a Grade 9 table (passive continued, present perfect, want + 人 + to, relative pronouns) linked to
+the Grade 8 units it grows from. With R03 the whole Grade 8 route is staged. Next: Grade 9 planning, or a learner trial of
+Grade 8.

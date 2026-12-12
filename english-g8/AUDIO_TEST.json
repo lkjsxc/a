@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 680,
- "exact": 629,
+ "files": 711,
+ "exact": 660,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",

@@ -192,23 +192,37 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "r03",
+   "title": "中2総まとめテスト（3学期・50分・100点）",
+   "group": "中2 第3部 3学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 13,
-  "cards": 302,
-  "ankiCards": 604,
-  "apkgMedia": 604,
-  "siteAudio": 76,
-  "siteAudioSeconds": 4537.2,
+  "units": 14,
+  "cards": 314,
+  "ankiCards": 628,
+  "apkgMedia": 628,
+  "siteAudio": 83,
+  "siteAudioSeconds": 5069.9,
   "diagrams": 32,
-  "listening_tracks": 37,
+  "listening_tracks": 40,
   "practice_basic": 154,
-  "practice_exam": 190,
-  "practice_items": 678,
+  "practice_exam": 210,
+  "practice_items": 713,
   "practice_standard": 120,
-  "reading_passages": 15,
-  "speaking_tracks": 24
+  "reading_passages": 17,
+  "speaking_tracks": 26
  },
  "audio": [
   {
@@ -322,6 +336,62 @@
    "duration": 89.83,
    "key": "ba3d10e271bec44a0b90b42e0f5fa8933d677476b064cc23d39ba9b8c39e8468",
    "transcript": "When she tried to use it, it was difficult for her to read the small letters on the screen. Then Ken visited her every Sunday to teach her how to send messages and how to take pictures. At first, she had to ask him the same question again and again. One evening in October, she sent Ken a message with a photo of her cat. Now she sends messages to her friends every day, and she calls Ken \"my teacher.\" Ken thinks her messages are longer than his, and he thinks she is the busiest person in the family now."
+  },
+  {
+   "id": "r03-l1",
+   "file": "audio/r03-l1.mp3",
+   "kind": "listening",
+   "duration": 146.71,
+   "key": "acb9c6d0ea561be7f8fe42d58bb6251cd099de7d21dbac5cd4dce6947f855f6c",
+   "transcript": "Number one. That is a nice bag, Lisa. Did your mother buy it for you? No, she didn't. It was made by my aunt. She gave it to me on my birthday. Really? Can your mother make bags, too? No, she can't. She is good at making cakes. Question. Who made Lisa's bag? Number two. Mom, I'm going to play tennis with Tom tomorrow. The weather forecast says it will rain tomorrow. Will you watch TV at home? Really? If it rains, we'll go to the library to study. That sounds good. Don't forget your umbrella. Question. What will Ken do if it rains tomorrow? Number three. Would you like something to drink with that? Yes. Do you have orange juice? I'm sorry, we don't. We have apple juice, tea, and water. Then I'd like tea, please. OK. I'll bring it soon. Question. What will Emma drink? Number four. Is your brother taller than you, Yuki? No. He is as tall as me now. My father is the tallest in my family, and my mother is taller than me, too. Question. Who is the tallest in Yuki's family? Number one. That is a nice bag, Lisa. Did your mother buy it for you? No, she didn't. It was made by my aunt. She gave it to me on my birthday. Really? Can your mother make bags, too? No, she can't. She is good at making cakes. Question. Who made Lisa's bag? Number two. Mom, I'm going to play tennis with Tom tomorrow. The weather forecast says it will rain tomorrow. Will you watch TV at home? Really? If it rains, we'll go to the library to study. That sounds good. Don't forget your umbrella. Question. What will Ken do if it rains tomorrow? Number three. Would you like something to drink with that? Yes. Do you have orange juice? I'm sorry, we don't. We have apple juice, tea, and water. Then I'd like tea, please. OK. I'll bring it soon. Question. What will Emma drink? Number four. Is your brother taller than you, Yuki? No. He is as tall as me now. My father is the tallest in my family, and my mother is taller than me, too. Question. Who is the tallest in Yuki's family?"
+  },
+  {
+   "id": "r03-l2",
+   "file": "audio/r03-l2.mp3",
+   "kind": "listening",
+   "duration": 103.42,
+   "key": "daa2b58d7ef9fd9836eb5414cef49352c3faf1526b4c1c5a5fe4ad2d93592bfa",
+   "transcript": "Mika, I'm going to visit Midori Castle with my family next Sunday. That's great, Mr. Brown! It is the most famous place in Midori City. Really? When was it built? It was built about four hundred years ago. It is visited by many people in spring, and many pictures are taken there. I'm excited to see it. Could you tell me how to get to the castle? You should take the bus from Midori Station. Is the bus faster than the train? No, the train is faster than the bus, but the train station is not near the castle. You should take the bus because the bus stops near the castle. I see. And what time should we go there? If you go early, you can take good pictures. Oh, I'll make you a map and give it to you tomorrow. Thank you very much, Mika. That will be very useful. Mika, I'm going to visit Midori Castle with my family next Sunday. That's great, Mr. Brown! It is the most famous place in Midori City. Really? When was it built? It was built about four hundred years ago. It is visited by many people in spring, and many pictures are taken there. I'm excited to see it. Could you tell me how to get to the castle? You should take the bus from Midori Station. Is the bus faster than the train? No, the train is faster than the bus, but the train station is not near the castle. You should take the bus because the bus stops near the castle. I see. And what time should we go there? If you go early, you can take good pictures. Oh, I'll make you a map and give it to you tomorrow. Thank you very much, Mika. That will be very useful."
+  },
+  {
+   "id": "r03-l3",
+   "file": "audio/r03-l3.mp3",
+   "kind": "listening",
+   "duration": 76.34,
+   "key": "fc635a7fa057860863736e347c5794254b4e83a313639fd166d101cd6f8bf947",
+   "transcript": "Everyone, look at these letters. They were written by students of Green Hill School in New Zealand. English is spoken in New Zealand, so the letters are written in English. The students want to know about school life in Japan, so you are going to write letters to them. You have to write about your favorite thing at our school, for example a club, an event, or a place. It is important to write your name on your letter, and you don't have to write a long letter. Please give your letter to me next Friday. Question one. Who wrote the letters? Question two. What do Ms. Green's students have to write about? Everyone, look at these letters. They were written by students of Green Hill School in New Zealand. English is spoken in New Zealand, so the letters are written in English. The students want to know about school life in Japan, so you are going to write letters to them. You have to write about your favorite thing at our school, for example a club, an event, or a place. It is important to write your name on your letter, and you don't have to write a long letter. Please give your letter to me next Friday. Question one. Who wrote the letters? Question two. What do Ms. Green's students have to write about?"
+  },
+  {
+   "id": "r03-r1",
+   "file": "audio/r03-r1.mp3",
+   "kind": "reading",
+   "duration": 37.27,
+   "key": "eba10dab367fcfb0e8135fa41c3b29b2838c1f77259f111cc8a8a157f0b997a9",
+   "transcript": "Hi Ken, I found information about volunteer work for spring vacation. I want to try one with you. The picture books at the library are written in Japanese, and it is difficult for me to read Japanese well, so I won't choose it. Cleaning the beach is the longest of the four, and it starts early in the morning. Making a map sounds interesting, but I have to go to the airport with my family on that day. I want to help at the flower festival. The festival is visited by many families every year. It is fun to meet new people there. Shall we do it together? Which work do you want to do? Daniel"
+  },
+  {
+   "id": "r03-r2",
+   "file": "audio/r03-r2.mp3",
+   "kind": "reading",
+   "duration": 56.06,
+   "key": "fa1b9ba3ceee919442b3770fe0ce8ea762241ceafc25dfae4df6ae5a5f7f9b31",
+   "transcript": "Last fall, Mika's class decided to make a picture book for the children at Midori Hospital. The story was written by Mika, and the pictures were made by her classmates. Then Mika started writing. It was difficult for her to write a story for small children, and she had to write it again and again. In December, the class visited the hospital to give the book to the children. Mika was nervous, but the children looked happy when she read it to them. After that, one boy wanted to know how to make a picture book, and she showed him her notebook. In March, a letter was given to Mika's class by a nurse. It was written by the boy, and it said, \"Thank you. I made my first picture book.\" Mika was surprised and very glad. Now the book is read by many children at the hospital. Mika is going to write a second book. She wants to make it longer than the first one."
+  },
+  {
+   "id": "r03-s1",
+   "file": "audio/r03-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.46,
+   "key": "29c178897ea08b4dd5935b685231b2bbfde5b0e80bed9e1a275ac79143636622",
+   "transcript": "Last fall, Mika's class decided to make a picture book for the children at Midori Hospital. The story was written by Mika, and the pictures were made by her classmates. It was difficult for her to write a story for small children, and she had to write it again and again. In March, a letter was given to Mika's class by a nurse. It was written by the boy, and it said, \"Thank you. I made my first picture book.\" Now the book is read by many children at the hospital."
+  },
+  {
+   "id": "r03-s1-r",
+   "file": "audio/r03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 82.37,
+   "key": "c356d30ef2a4d7fad4fa9761f08fd1f1129154399bbca7415ff4caa78a131ba0",
+   "transcript": "Last fall, Mika's class decided to make a picture book for the children at Midori Hospital. The story was written by Mika, and the pictures were made by her classmates. It was difficult for her to write a story for small children, and she had to write it again and again. In March, a letter was given to Mika's class by a nurse. It was written by the boy, and it said, \"Thank you. I made my first picture book.\" Now the book is read by many children at the hospital."
   },
   {
    "id": "s00-l1",
@@ -847,6 +917,19 @@
    "limit": 0.35,
    "longestRun": 1,
    "sequence": "ウアエイエアウアイウアウエイエウアイ"
+  },
+  "source/units/r03.md": {
+   "items": 18,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 5,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "イエアウエウイアウエイアイウエウアエ"
   },
   "source/units/s00.md": {
    "items": 12,
