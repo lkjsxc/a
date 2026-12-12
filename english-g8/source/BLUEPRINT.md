@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U05 staged; the rest planned in this order)
+## Route (S00–U06 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） (60 min, staged) | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
 | R01 | 中2 1学期のまとめテスト (85 min, staged) | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
 | U05 | 助動詞 must / have to / should / may・会話の表現 (63 min, staged) | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
-| U06 | 文の形 SVC・SVOO・SVOC | 中2 第2部 | look / sound / feel / become / get + adj, give / show / tell / teach / send / buy / make + 人 + 物 (to / for), call / name / make + O + C | U14, U16, U17A | SS P5 Oct; NH-type U4/U8 |
+| U06 | 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B (63 min, staged) | 中2 第2部 | look / sound / feel / become / get + adj, look like + noun, give / show / tell / teach / send / buy / make + 人 + 物 (to / for, it / them), call / name + O + C, make + O + adj | U14, U16, U17A, 中2 U03 | SS P5 Oct; NH-type U4/U8 |
 | U07 | It is ~ (for ~) to ~・how to ~ | 中2 第2部 | It is easy / important / difficult (for me) to ~; how to / what to / where to; tell / teach + 人 + how to ~ | U06, U04 | NH-type U5; SS P5/P7 |
 | U08 | 比較① -er / -est・as ~ as | 中2 第2部 | spelling (bigger, easier), than, the -est in / of, as ~ as, not as ~ as, Which is ~er, A or B? | U10, U13, U16 | SS P6 Nov; NH-type U7 |
 | U09 | 比較② more / most・better / best | 中2 第2部 | more / most, good / well → better / best, like A better than B, like ~ the best, survey-graph reading | U08, U15A | SS P6–P7; NH-type U7 |
@@ -192,3 +192,30 @@ now says we → they, and the speaking tip no longer mentions have to (the dialo
 reading (a five-row camp rules table, one question needing the table and the report) and the first advice e-mail (should +
 because, two models). 28 cards append the U05 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05]). Next: U06 sentence
 patterns (SVC look / become + adj, SVOO give / show / tell + 人 + 物, SVOC call / name / make), opening with S00 第3問A-1 / A-2, B-1.
+
+## U06 sentence patterns (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-funu19r4, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第3問A-1 (object pronoun after a preposition),
+第3問A-2 (Whose — Lisa's), 第3問B-1 (gave + 人 + 物, written fresh) and Grade 7 U16 look + adjective. Four explanation sections:
+verb + adjective (look / sound / feel / become / get, look like + noun), verb + 人 + 物 with the to / for rewrite, call / name +
+A + B and make + A + adjective, and a shape-sorting table (A ＝ B versus 人 ≠ 物: make her a cake / make her happy, call me / call
+me Yuki). Teaching decisions: no choice item offers two of look / sound / feel, become with get before an adjective, or call with
+name; get is offered only as a wrong option before a noun (the page says get + noun means 〜を手に入れる, as in got a puppy, not that a noun cannot follow); to / for items use only give / show / tell / teach / send (to) and buy /
+make (for); when the thing is it / them only the to / for shape is correct (give me it is an error row); every translate item that
+allows both shapes lists both, and got / became before an adjective are both accepted; order items give the words of one shape
+only. became and sent are taught as new past forms. Kept out: make + 人 + base form (Grade 9), keep / find / leave + O + adj,
+sound like + noun, smell / taste, comparatives (no feel better), It is ~ to (U07), tell + 人 + how to (U07). Editor changes: a
+defensible distractor replaced (`No, I'm not. I'm tired.` after `You look sleepy.`), `You sound well.` replaced (well is also the
+adjective "healthy"), unknown past forms in cards removed (wore, blew), the survey speech no longer repeats the table's numbers
+(the sports and time-with-friends questions need the table), an order item that duplicated the explanation and allowed two
+orders replaced, the speaking tip rewritten (it claimed the h of her drops in named her; the audio has /nˈeɪmd hɜː/). Blind solve
+(fresh Sonnet, rendered page + transcripts): all 32 choice and T/F keys matched (mechanical diff); from its flags, the get + noun
+rule was reworded (above), `looks like new` (an idiom) was removed from a stem, 楽しい気持ち became うれしい気持ち (it invited makes me
+fun), the 名づけた item names the verb, `That sounds exciting` is accepted, model (1) gained the comma its rubric asks for, and
+section 3 shows What did you name ~?. Audio: the
+card example `Ken looks sleepy` was heard as "can look", Aomori as "Ayamori" and the nickname Dani as "Danny", so the sentences were
+changed (Mika looks, a big box of apples, Danny). Builder: the ASR canonicaliser drops a thousands comma before numbers ("2,000 yen"
+is "two thousand yen"). The first survey-plus-speech reading where one answer (Tom's) is only in the text and its count only in the
+table, and the first writing about a present (two models). 28 cards append the U06 subdeck (deck_offsets [u01, u02, u03, u04, r01,
+u05, u06]). Next: U07 It is ~ (for ~) to ~ and how / what / where to ~, opening with S00 第3問A-1 (for her) and U04 to-infinitives.

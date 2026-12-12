@@ -66,3 +66,15 @@ u05-l1:
 u05-l3:
   heard: Hello, everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? Question 2. What must Yuki's family not do at dinner? Hello everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? 2. What must Yuki's family not do at dinner?
   reason: In the second play only, Whisper dropped "Question" before "two"; the first play of the same synthesized segments is heard exactly, as with "Question two" in u03-l3, and the second play is otherwise word-for-word.
+eg8-u06-012-w:
+  heard: Sand.
+  reason: Isolated word with no context. Synthesized as /sˈɛnd/ (phonemes reviewed); Whisper chose a near minimal pair, as with "carry" heard as "Terry" in U01. The card example ("I will send a message to Emma tonight.") and "send her a postcard" in u06-l3 are heard exactly.
+eg8-u06-013-w:
+  heard: Ascent.
+  reason: Isolated word with no context. Synthesized as /sˈɛnt/ (phonemes reviewed); Whisper chose the longer word "ascent". The card example ("My uncle sent us a big box of apples.") and "sent me a big box" in u06-l3 are heard exactly.
+eg8-u06-014-w:
+  heard: by me.
+  reason: Card phrase alone with no context ("~" is silent). Synthesized as /bˈaɪ mˌiː/ (phonemes reviewed); buy and by are homophones. The card example ("My grandmother sometimes buys me warm bread.") and "Let's buy her the blue one." in u06-l1 are heard exactly.
+u06-s1-r:
+  heard: Look, Daniel, this is our new kitten. Oh, she looks very soft. What's her name? We named her Hana. That sounds nice. Who gave her that name? My little brother named her. We call her Hana-chan. She's very cute. Thank you. She makes our family happy every day. I want to meet her someday. You
+  reason: Whisper small.en appends "You" in the trailing repeat-after-me silence (a known hallucination, also reviewed in Grade 7); every scripted word matches.

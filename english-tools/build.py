@@ -749,6 +749,7 @@ def asr_canon(text: str) -> list[str]:
     text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
     text = re.sub(r"\$(\d+)(\.00)?", r"\1 dollars", text)
     text = re.sub(r"\bNo\. (?=\d)", "number ", text).replace("o'clock", "")
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen"
     text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)
     text = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), text)
     text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)

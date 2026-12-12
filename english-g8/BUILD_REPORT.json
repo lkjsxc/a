@@ -103,23 +103,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u06",
+   "title": "文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 7,
-  "cards": 150,
-  "ankiCards": 300,
-  "apkgMedia": 300,
-  "siteAudio": 39,
-  "siteAudioSeconds": 2305.8,
-  "diagrams": 13,
-  "listening_tracks": 19,
-  "practice_basic": 79,
-  "practice_exam": 95,
-  "practice_items": 353,
-  "practice_standard": 60,
-  "reading_passages": 8,
-  "speaking_tracks": 12
+  "units": 8,
+  "cards": 178,
+  "ankiCards": 356,
+  "apkgMedia": 356,
+  "siteAudio": 45,
+  "siteAudioSeconds": 2627.8,
+  "diagrams": 16,
+  "listening_tracks": 22,
+  "practice_basic": 94,
+  "practice_exam": 110,
+  "practice_items": 411,
+  "practice_standard": 72,
+  "reading_passages": 9,
+  "speaking_tracks": 14
  },
  "audio": [
   {
@@ -433,6 +448,54 @@
    "duration": 51.74,
    "key": "3cb3d1a50258b19b2fc8fbee49d36df3da77a21e42296e19120b25cd629a6035",
    "transcript": "Hello, Daniel. Please come in. Would you like something to drink? Yes, please. I'd like some tea. Shall we do our homework together first? Yes, let's. Could you teach me this math question? Sure. Look at this. May I use your pencil? Of course. Here you are. Thank you, Ken."
+  },
+  {
+   "id": "u06-l1",
+   "file": "audio/u06-l1.mp3",
+   "kind": "listening",
+   "duration": 37.92,
+   "key": "3c0d1efdf5c4adc082103c1c2178b2aff8e7dad2b623763a9f65808ea4d47d16",
+   "transcript": "Mika's birthday is next Friday. What should we buy for her? What did you give her last year, Ken? I gave her a nice book. I want to buy her something different this year. Look at this scarf. It looks very warm. Can I see it? Oh, it feels very soft! Mika likes blue. Let's buy her the blue one. That sounds good. Excuse me, how much is this scarf? It's two thousand yen. Great. We'll take it. I'll also make her a birthday card tonight. Nice idea! I think the present will make her very happy."
+  },
+  {
+   "id": "u06-l2",
+   "file": "audio/u06-l2.mp3",
+   "kind": "listening",
+   "duration": 87.84,
+   "key": "f94cd8b01d8199b4f1d7d2ade76409d105aba25e3c573a718e75944f413af244",
+   "transcript": "Number one. Hello, Tom? You sound sleepy. Hi, Lisa. Yes, I am. I got up at five to watch a soccer game on TV. Five o'clock? You should rest today. Question. Why does Tom sound sleepy? Number two. Can I help you? Could you show me that blue cap? Sure. Here you are. I'll take it. It's for my father. I'm going to give it to him on his birthday. Question. Who will Mika give the cap to? Number three. Mr. Brown, what do you call this in English? We call it a rice ball. Did you make it? No. My grandmother made it for me this morning. Question. Who made the rice ball? Number one. Hello, Tom? You sound sleepy. Hi, Lisa. Yes, I am. I got up at five to watch a soccer game on TV. Five o'clock? You should rest today. Question. Why does Tom sound sleepy? Number two. Can I help you? Could you show me that blue cap? Sure. Here you are. I'll take it. It's for my father. I'm going to give it to him on his birthday. Question. Who will Mika give the cap to? Number three. Mr. Brown, what do you call this in English? We call it a rice ball. Did you make it? No. My grandmother made it for me this morning. Question. Who made the rice ball?"
+  },
+  {
+   "id": "u06-l3",
+   "file": "audio/u06-l3.mp3",
+   "kind": "listening",
+   "duration": 77.52,
+   "key": "233e2e5a7fc444928b2acb00c71aca57813d70775e1aa95e03031888db16d9fa",
+   "transcript": "Hello, everyone. My name is Daniel, but my friends in America call me Dan. Here in Japan, my classmates call me Danny. I like both names. Last month, my grandmother in America sent me a big box. In the box, there were some cookies and a long letter. Her letter made me very happy. The next day, I showed the cookies to my classmates and gave them some. I think my grandmother is very kind, so I'm going to send her a postcard this weekend. Question one. What do Daniel's friends in America call him? Question two. What did Daniel's grandmother send him? Hello, everyone. My name is Daniel, but my friends in America call me Dan. Here in Japan, my classmates call me Danny. I like both names. Last month, my grandmother in America sent me a big box. In the box, there were some cookies and a long letter. Her letter made me very happy. The next day, I showed the cookies to my classmates and gave them some. I think my grandmother is very kind, so I'm going to send her a postcard this weekend. Question one. What do Daniel's friends in America call him? Question two. What did Daniel's grandmother send him?"
+  },
+  {
+   "id": "u06-r1",
+   "file": "audio/u06-r1.mp3",
+   "kind": "reading",
+   "duration": 43.42,
+   "key": "9ff33ced4bea4cd2cb33610670d46bbfa48d2386c34fe9cf570b3404447c4efb",
+   "transcript": "Last week, I did a survey in our class. I asked my classmates, \"What makes you happy?\" Look at the results. Eleven students said music. Music makes many students happy. Many students also said time with friends or good food. My answer was pets. Last spring, my family got a small puppy. He is brown like bread, so my little sister named him Pan. We call him Pan-chan. When I get home from school, Pan always runs to me. He makes me happy every day. Last month, my neighbor, Mr. Sato, gave me an old ball for Pan. Pan loves playing with it. From this survey, I learned something important. I think small things in our daily life can make us very happy. What makes you happy?"
+  },
+  {
+   "id": "u06-s1",
+   "file": "audio/u06-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.48,
+   "key": "056cb9f6ab40d07a441d34c6093c9de39fe493b59dccc200396dab186777019a",
+   "transcript": "Look, Daniel! This is our new kitten. Oh, she looks very soft. What's her name? We named her Hana. That sounds nice. Who gave her that name? My little brother named her. We call her Hana-chan. She's very cute. Thank you. She makes our family happy every day. I want to meet her someday!"
+  },
+  {
+   "id": "u06-s1-r",
+   "file": "audio/u06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 53.78,
+   "key": "b63f8f72cd8cbebe12d1ba1b23867daa16440e5a84b4cd337c2d1634784b698f",
+   "transcript": "Look, Daniel! This is our new kitten. Oh, she looks very soft. What's her name? We named her Hana. That sounds nice. Who gave her that name? My little brother named her. We call her Hana-chan. She's very cute. Thank you. She makes our family happy every day. I want to meet her someday!"
   }
  ],
  "spellingUnknown": [],
@@ -527,6 +590,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "イエアウアウエイウアイエイエアウウイアウエアイイエアウアイウイ"
+  },
+  "source/units/u06.md": {
+   "items": 30,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.27,
+   "limit": 0.37,
+   "longestRun": 1,
+   "sequence": "ウアエイウアエイアウエイウアエイウアイエアウイアエイウアイウ"
   }
  },
  "tts": {

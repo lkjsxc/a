@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 339,
- "exact": 317,
+ "files": 401,
+ "exact": 375,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -108,6 +108,27 @@
    "words": 8,
    "review": "Spelling only: Whisper wrote \"someday\" as two words (\"some day\"); synthesized as one word /sˈʌmdeɪ/ (phonemes reviewed), and the sentence is otherwise word-for-word."
   },
+  "eg8-u06-012-w": {
+   "expected": "send",
+   "heard": "Sand.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /sˈɛnd/ (phonemes reviewed); Whisper chose a near minimal pair, as with \"carry\" heard as \"Terry\" in U01. The card example (\"I will send a message to Emma tonight.\") and \"send her a postcard\" in u06-l3 are heard exactly."
+  },
+  "eg8-u06-013-w": {
+   "expected": "sent",
+   "heard": "Ascent.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /sˈɛnt/ (phonemes reviewed); Whisper chose the longer word \"ascent\". The card example (\"My uncle sent us a big box of apples.\") and \"sent me a big box\" in u06-l3 are heard exactly."
+  },
+  "eg8-u06-014-w": {
+   "expected": "buy me",
+   "heard": "by me.",
+   "errors": 1,
+   "words": 2,
+   "review": "Card phrase alone with no context (\"~\" is silent). Synthesized as /bˈaɪ mˌiː/ (phonemes reviewed); buy and by are homophones. The card example (\"My grandmother sometimes buys me warm bread.\") and \"Let's buy her the blue one.\" in u06-l1 are heard exactly."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -157,6 +178,13 @@
    "errors": 1,
    "words": 228,
    "review": "In the second play only, Whisper dropped \"Question\" before \"two\"; the first play of the same synthesized segments is heard exactly, as with \"Question two\" in u03-l3, and the second play is otherwise word-for-word."
+  },
+  "u06-s1-r": {
+   "expected": "look daniel this is our new kitten oh she looks very soft what is her name we named her hana that sounds nice who gave her that name my little brother named her we call her hana chan she is very cute thank you she makes our family happy every day i want to meet her someday",
+   "heard": "Look, Daniel, this is our new kitten. Oh, she looks very soft. What's her name? We named her Hana. That sounds nice. Who gave her that name? My little brother named her. We call her Hana-chan. She's very cute. Thank you. She makes our family happy every day. I want to meet her someday. You",
+   "errors": 1,
+   "words": 57,
+   "review": "Whisper small.en appends \"You\" in the trailing repeat-after-me silence (a known hallucination, also reviewed in Grade 7); every scripted word matches."
   }
  },
  "unresolved": {},

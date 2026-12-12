@@ -153,3 +153,31 @@ g8-u05-025	doctor	医者	My sister wants to become a doctor someday.	姉はい�
 g8-u05-026	have a cold	かぜをひいている	I have a cold, so I&#x27;ll rest at home today.	かぜをひいているので、今日は家で休みます。	cold は「かぜ」		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
 g8-u05-027	come in	中に入る	Please come in and sit down.	どうぞ入って座ってください。	come ＋ 前置詞		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
 g8-u05-028	be late for ~	〜に遅れる・遅刻する	Don&#x27;t be late for the first class.	1時間目の授業に遅れないでね。	late のうしろに for		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u06-001	look ~	〜に見える（うしろに形容詞）	Mika looks sleepy this morning.	ミカは今朝、眠そうです。	l で始まる動詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-002	look like ~	〜のように見える（うしろに名詞）	That big tree looks like an umbrella.	あの大きな木はかさのように見えます。	look のうしろに1語		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-003	sound ~	〜に聞こえる・〜そうだ	Her voice sounded tired on the phone.	電話での彼女の声は、疲れているように聞こえました。	s で始まる動詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-004	That sounds fun.	それは楽しそうですね。	Let&#x27;s cook pizza on Sunday. — That sounds fun.	日曜日にピザを作ろうよ。—それは楽しそうだね。	聞いた予定について言う		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::sentence
+g8-u06-005	feel ~	〜と感じる	I feel hungry after club practice.	部活の練習のあとは、おなかがすきます。	f で始まる動詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-006	become ~	〜になる（うしろに名詞・形容詞）	My brother wants to become a cook.	兄は料理人になりたいと思っています。	b で始まる動詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-007	became	become（〜になる）の過去形	The room became quiet when the teacher came in.	先生が入ってくると、部屋は静かになりました。	become の o が a に		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-008	get ~	〜になる（うしろに形容詞）	Don&#x27;t get angry, Ken.	怒らないで、ケン。	g で始まる3文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-009	get dark	暗くなる	It will get dark soon, so let&#x27;s go home.	もうすぐ暗くなるから、家に帰ろう。	get ＋「暗い」		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-010	show	見せる	Can you show your new eraser to me?	あなたの新しい消しゴムを私に見せてくれますか。	sh で始まる4文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-011	show me ~	私に〜を見せる	Please show me your family photo.	あなたの家族の写真を私に見せてください。	見せる ＋ 目的格		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-012	send	送る	I will send a message to Emma tonight.	今夜、エマにメッセージを送ります。	s で始まる4文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-013	sent	send（送る）の過去形	My uncle sent us a big box of apples.	おじが私たちに、りんごを大きな箱で送ってくれました。	send の d が t に		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-014	buy me ~	私に〜を買ってくれる	My grandmother sometimes buys me warm bread.	祖母はときどき、私に温かいパンを買ってくれます。	買う ＋ 目的格		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-015	give it to me	それを私にくれる・わたす	That&#x27;s my pen. Please give it to me.	それは私のペンです。私にわたしてください。	it のときは to を使う形		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-016	buy it for you	あなたにそれを買ってあげる	Do you want that notebook? I&#x27;ll buy it for you.	あのノートがほしいの？買ってあげるよ。	buy は for を使う		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-017	call him ~	彼を〜と呼ぶ	Everyone in our class calls him Tommy.	クラスのみんなは彼をトミーと呼んでいます。	呼ぶ ＋ 目的格		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-018	name it ~	それを〜と名づける	They named it Kuro because it was black.	黒かったので、彼らはそれをクロと名づけました。	n で始まる動詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-019	make me happy	私を幸せな気持ちにする	Good music always makes me happy.	いい音楽を聞くと、いつも幸せな気持ちになります。	make ＋ 目的格 ＋ 形容詞		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::phrase
+g8-u06-020	What do you call ~ in English?	〜を英語で何と呼びますか。	What do you call this vegetable in English?	この野菜を英語で何と呼びますか。	呼び方をたずねる文		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::sentence
+g8-u06-021	We call it ~.	私たちはそれを〜と呼びます。	What&#x27;s this in English? — We call it a lunch box.	これは英語で何ですか。—ランチボックスと呼びます。	呼び方を答える文		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::sentence
+g8-u06-022	nickname	あだ名	Do you have a nickname at school?	学校であだ名はありますか。	n で始まる8文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-023	dark	暗い	The street was very dark at eight o&#x27;clock.	8時には、その通りはとても暗かったです。	d で始まる4文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-024	soft	やわらかい	This bread is warm and soft.	このパンは温かくてやわらかいです。	s で始まる4文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-025	strong	強い	My father is tall and strong.	父は背が高くて力が強いです。	st で始まる6文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-026	scarf	マフラー	I always wear a scarf in winter.	私は冬はいつもマフラーをしています。	sc で始まる5文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-027	postcard	はがき・絵はがき	Lisa sent her grandmother a postcard from Kyoto.	リサは京都から祖母に絵はがきを送りました。	card で終わる8文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u06-028	neighbor	近所の人	Our neighbor is a kind English teacher.	うちの近所の人は、やさしい英語の先生です。	n で始まる8文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
