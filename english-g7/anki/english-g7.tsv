@@ -539,3 +539,32 @@ u17a-027	this morning	今朝	I walked to school this morning.	私は今朝、歩
 u17a-028	last month	先月	Emma visited Kyoto last month.	エマは先月、京都を訪れました。	in は付けない		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
 u17a-029	after that	そのあと	First, I washed my hands. After that, I ate dinner.	まず手を洗いました。そのあと、夕食を食べました。	文の最初ではうしろにコンマ		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
 u17a-030	felt happy	うれしくなった・幸せだった	Tom felt happy after the game.	トムは試合のあと、うれしくなりました。	過去の気持ちは felt ＋ 気持ちの語		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
+u17b-001	was	〜だった・〜にいた（am / is の過去形）	Ken was very tired last night.	ケンは昨夜、とても疲れていました。	I / he / she / it と使う		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-002	were	〜だった・〜にいた（are の過去形）	You were late for school yesterday.	あなたは昨日、学校に遅れました。	you / we / they と使う		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-003	wasn&#x27;t	〜ではなかった・〜にいなかった（was not）	He wasn&#x27;t at school this morning.	彼は今朝、学校にいませんでした。	He w＿＿＿＿＿ at school this morning.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-004	weren&#x27;t	〜ではなかった・〜にいなかった（were not）	They weren&#x27;t tired after the walk.	彼らは散歩のあと、疲れていませんでした。	They w＿＿＿＿＿＿ tired after the walk.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-005	There was	〜があった・〜がいた（1つ・1人）	There was a red bike near the gate.	門の近くに赤い自転車が1台ありました。	あとは1つの名詞		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-006	There were	〜があった・〜がいた（2つ・2人以上）	There were four apples in the bag.	かばんの中にりんごが4個ありました。	あとは複数の名詞		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-007	How was your weekend?	週末はどうでしたか。	How was your weekend? — It was fun.	週末はどうだった？—楽しかったよ。	感想・様子をたずねる		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-008	What were you doing?	何をしていましたか。	What were you doing at six yesterday? — I was taking a bath.	昨日の6時に何をしていたの？—おふろに入っていたよ。	過去進行形の疑問文		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-009	then	そのとき	I was reading a book then.	私はそのとき、本を読んでいました。	過去進行形の目印		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-010	at that time	そのとき	Ken was sleeping at that time.	ケンはそのとき寝ていました。	過去進行形の目印		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-011	at eight last night	昨夜8時に	We were eating dinner at eight last night.	私たちは昨夜8時に夕食を食べていました。	時刻 ＋ last night		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-012	winter vacation	冬休み	My winter vacation was great.	私の冬休みはとてもよかったです。	My ＿＿＿ was great.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-013	museum	博物館・美術館	We visited a science museum last week.	私たちは先週、科学博物館をおとずれました。	We visited a science m＿＿＿＿＿ last week.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-014	cloudy	くもりの	It was cloudy yesterday afternoon.	昨日の午後はくもりでした。	天気		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-015	snowy	雪の・雪が降っている	It was snowy in the mountains last month.	先月、山では雪が降っていました。	天気		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-016	warm	暖かい・温かい	It was warm and sunny yesterday.	昨日は暖かくて、晴れていました。	It was w＿＿＿ and sunny yesterday.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-017	exciting	わくわくさせる	The tennis match was very exciting.	そのテニスの試合は、とてもわくわくしました。	The tennis match was very e＿＿＿＿＿＿＿.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-018	boring	たいくつな	The movie wasn&#x27;t boring. It was fun.	その映画はたいくつではありませんでした。楽しかったです。	The movie wasn&#x27;t b＿＿＿＿＿. It was fun.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-019	absent	欠席の・休んでいる	Tom was absent last Monday.	トムはこの前の月曜日、欠席でした。	be absent で「欠席している」		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-020	free	ひまな	Were you free yesterday afternoon?	昨日の午後はひまでしたか。	busy の反対		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-021	call	電話をかける	I called Yuki this morning.	私は今朝、ユキに電話をかけました。	過去形は called		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::word
+u17b-022	all day	一日中	It was rainy all day last Tuesday.	この前の火曜日は、一日中雨でした。	It was rainy ＿＿＿ last Tuesday.		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::phrase
+u17b-023	Where were you?	どこにいましたか。	Where were you after school? — I was in the gym.	放課後、どこにいたの？—体育館にいたよ。	場所をたずねる		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-024	Who was absent?	だれが欠席でしたか。	Who was absent today? — Lisa was.	今日はだれが欠席だった？—リサだよ。	答えは「人 ＋ was.」		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-025	There weren&#x27;t any people.	人は1人もいませんでした。	There weren&#x27;t any people in the park this morning.	今朝、公園には人が1人もいませんでした。	複数の否定文は any		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-026	Were you sleeping?	寝ていましたか。	Were you sleeping at ten? — No, I wasn&#x27;t. I was reading.	10時に寝ていたの？—ううん。本を読んでいたよ。	過去進行形の Yes / No 疑問文		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-027	Did you go to the museum?	博物館へ行きましたか。	Did you go to the museum yesterday? — Yes, I did.	昨日、博物館へ行ったの？—うん、行ったよ。	一般動詞なので Did		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-028	Were you busy last night?	昨夜はいそがしかったですか。	Were you busy last night? — Yes, I was. I had a lot of homework.	昨夜はいそがしかった？—うん。宿題がたくさんあったんだ。	busy は動詞ではないので Were		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence
+u17b-029	How many people were there?	何人いましたか。	How many people were there at the party? — There were ten.	パーティーには何人いたの？—10人いたよ。	How many ＋ 複数 ＋ were there?		U17B be動詞の過去形・過去進行形　was / were・There was・〜していた	english-g7::u17b english-g7::sentence

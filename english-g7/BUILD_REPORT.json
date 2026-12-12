@@ -338,24 +338,39 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "u17b",
+   "title": "be動詞の過去形・過去進行形　was / were・There was・〜していた",
+   "group": "第4部 3学期の文法（先取り）",
+   "minutes": {
+    "explain": 12,
+    "practice": 14,
+    "listening": 8,
+    "reading": 7,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 55
   }
  ],
  "counts": {
-  "units": 23,
-  "cards": 536,
-  "ankiCards": 1072,
-  "apkgMedia": 1072,
-  "siteAudio": 111,
-  "siteAudioSeconds": 3166.1,
-  "diagrams": 60,
+  "units": 24,
+  "cards": 565,
+  "ankiCards": 1130,
+  "apkgMedia": 1130,
+  "siteAudio": 117,
+  "siteAudioSeconds": 3485.6,
+  "diagrams": 62,
   "drill_items": 76,
-  "listening_tracks": 48,
-  "practice_basic": 248,
-  "practice_exam": 232,
-  "practice_items": 1031,
-  "practice_standard": 211,
-  "reading_passages": 21,
-  "speaking_tracks": 42
+  "listening_tracks": 51,
+  "practice_basic": 264,
+  "practice_exam": 247,
+  "practice_items": 1087,
+  "practice_standard": 221,
+  "reading_passages": 22,
+  "speaking_tracks": 44
  },
  "audio": [
   {
@@ -1245,6 +1260,54 @@
    "duration": 67.08,
    "key": "ff9c9b15df91ec3198a808a85d659fd0e36d23aedaee40daf838efae066edac7",
    "transcript": "Hi, Emma! Did you enjoy the sports day yesterday? Yes, I did! I ran in the relay. How about you, Ken? I ran in the relay, too. I drank a lot of water after it. Who sang the school song at the end? All the students sang it together. I heard your voice! Really? How did you feel after the sports day? I felt tired, but I felt very happy, too. Me, too!"
+  },
+  {
+   "id": "u17b-l1",
+   "file": "audio/u17b-l1.mp3",
+   "kind": "listening",
+   "duration": 42.05,
+   "key": "84ec50d1a0570186c58345e7019608c0a09499a1e2f2bd99ef79f1b4ef7ddace",
+   "transcript": "Happy New Year, Ken! How was your winter vacation? It was great, Emma. I went to Hokkaido with my family. Really? How was the weather there? It was snowy every day. There were many big snowmen in the park. Sounds good. What did you do there? I ate ramen every day and took a lot of pictures. How about you, Emma? Where were you? I was at home most of the time. I met my friends, and we went to a museum. Nice. I called you at eight last night. What were you doing then? Oh, sorry. I was writing a letter to my grandmother in Canada. I see. Let's talk more after school."
+  },
+  {
+   "id": "u17b-l2",
+   "file": "audio/u17b-l2.mp3",
+   "kind": "listening",
+   "duration": 75.14,
+   "key": "54b5af196e8fa464ca7b53c4c50eff056f9b27235cd48782346d83be94f08308",
+   "transcript": "Number one. How was the weather in Kyoto yesterday, Mika? It wasn't sunny. It was cloudy and snowy all day. Question. How was the weather in Kyoto yesterday? Number two. Did you see any cats in the park this morning, Daniel? Yes, I did. There were three cats near the big tree. Question. How many cats were there near the big tree? Number three. Yuki, I called you at seven last night. Were you cleaning your room? No, I wasn't. I was cooking curry with Dad then. Question. What was Yuki doing at seven last night? Number one. How was the weather in Kyoto yesterday, Mika? It wasn't sunny. It was cloudy and snowy all day. Question. How was the weather in Kyoto yesterday? Number two. Did you see any cats in the park this morning, Daniel? Yes, I did. There were three cats near the big tree. Question. How many cats were there near the big tree? Number three. Yuki, I called you at seven last night. Were you cleaning your room? No, I wasn't. I was cooking curry with Dad then. Question. What was Yuki doing at seven last night?"
+  },
+  {
+   "id": "u17b-l3",
+   "file": "audio/u17b-l3.mp3",
+   "kind": "listening",
+   "duration": 53.93,
+   "key": "3a24782784dbc0a07125170599185ec8fd4c2e22b3ede53e29c7cb74e7be05c0",
+   "transcript": "Good morning, everyone. It was snowy last Sunday morning. At eight, I was walking to the station. There were many children near the park. They were playing in the snow. I saw two small birds on a bench and took a picture of them. It was cold, but I felt very happy. Question one. What was Ms. Green doing at eight last Sunday morning? Question two. How did Ms. Green feel? Good morning, everyone. It was snowy last Sunday morning. At eight, I was walking to the station. There were many children near the park. They were playing in the snow. I saw two small birds on a bench and took a picture of them. It was cold, but I felt very happy. Question one. What was Ms. Green doing at eight last Sunday morning? Question two. How did Ms. Green feel?"
+  },
+  {
+   "id": "u17b-r1",
+   "file": "audio/u17b-r1.mp3",
+   "kind": "reading",
+   "duration": 53.62,
+   "key": "c4010fccc0746f4e5ac7aa062efd33e8a1f33f197fb00559c5f64a94b31b4bd8",
+   "transcript": "It was a snowy Saturday morning in January. At nine, Daniel was walking to the station. It was very cold, and there weren't many people on the street. Suddenly, Daniel saw a small white cat under a car. It looked cold and hungry. Daniel took the cat to a shop near the station. The clerk was cleaning the floor then. She smiled and gave the cat some warm milk. There was a small tag on the cat's collar, and there was a phone number on the tag. Daniel called the number. A girl answered the phone. At that time, she was looking for her cat near the park. At ten, she came to the shop. Her name was Amy, and the cat's name was Snow. Amy saw Snow and felt very happy. She said thank you to Daniel and the clerk. The next day, she met Daniel at the station and gave him a nice card."
+  },
+  {
+   "id": "u17b-s1",
+   "file": "audio/u17b-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.59,
+   "key": "29e8ba489f98362602a9260ced993b379812a4f01599484789ecd27ffbdae59b",
+   "transcript": "Hi, Tom. I called you at eight last night. What were you doing then? Oh, sorry, Mika. I was watching a soccer game on TV with my dad. Really? How was the game? It was exciting! There were a lot of fans at the stadium. Sounds good. What was your sister doing at that time? She was studying in her room. She wasn't free last night. I see. Let's talk about our homework now."
+  },
+  {
+   "id": "u17b-s1-r",
+   "file": "audio/u17b-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 68.16,
+   "key": "0ff81a73a995adbca5838f78ff89b7ee2665d1e4dea0e816ba85eb5a64288721",
+   "transcript": "Hi, Tom. I called you at eight last night. What were you doing then? Oh, sorry, Mika. I was watching a soccer game on TV with my dad. Really? How was the game? It was exciting! There were a lot of fans at the stadium. Sounds good. What was your sister doing at that time? She was studying in her room. She wasn't free last night. I see. Let's talk about our homework now."
   }
  ],
  "spellingUnknown": [],
