@@ -17,8 +17,9 @@ Put `{{unit_minutes}}` right after the goals list. Follow `units/u06.md` for sec
 Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or starting with a quote):
 - `pattern`: `rows` of `[role, word, kind]`, where kind is s (subject), v (verb), n (not), c (rest), q (question word). Optional `caption`, `note`.
 - `practice`: `level` (基本|標準|入試, omit only for the end-of-unit check), `type`, `instruction`, `items`. Every item needs `a` and `note` (Japanese explanation); `trap` is optional.
-  - `fill`: `q` uses `___` per blank (Japanese prompt line, then `\n`, then the English line). `a` is a string or list (one per blank). `full` is the complete English sentence; the build checks that the answers produce it.
-  - `choice`: `options` list (2–4); `a` must be one of them.
+  - `fill`: `q` uses `___` per blank (Japanese prompt line, then `\n`, then the English line). `a` is a string or list (one per blank). `full` is the complete English sentence; the build checks that the answers produce it and shows it in the answer as 完成文.
+  - `choice`: `options` list (2–4); `a` must be one of them. Quote options YAML would read as true/false/null (`"no"`, `"yes"`, `"on"`, `"off"`). Japanese options are rendered without `lang="en"`.
+    The build fails when a page's keys lean on one letter: with 8 or more choice items, the most common letter may exceed its share under an even key (from each item's option count; a trailing わからない does not count) by 10 points at most, and no letter may be the answer 4 times in a row. Move the key by swapping options; keep options in their natural order where one exists (numbers, times, syllable stress, frequency scales, わからない last).
   - `order`: `words`; `a` must use exactly those words (case-insensitive); set `extra: 1` if one word is unused.
   - `correct`: `q` has exactly one error; `a` is the corrected sentence. If the error is a misspelling, list it in `misspelled: [word]` so the spelling check skips only that word.
   - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Contraction variants (I'm/I am, don't/do not…) are added automatically. Set `strict: "理由"` if only one form may be accepted.

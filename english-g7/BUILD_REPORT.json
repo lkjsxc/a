@@ -1,5 +1,5 @@
 {
- "course": "中1英語（ゼロから2学期末まで）",
+ "course": "中1英語（ゼロから3学期の先取りまで）",
  "units": [
   {
    "id": "s00",
@@ -1381,6 +1381,307 @@
   }
  ],
  "spellingUnknown": [],
+ "choiceKeyBalance": {
+  "source/units/r01.md": {
+   "items": 24,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 8
+   },
+   "maxShare": 0.33,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "ウイアウウイアウウイウアウアイアウイアイアイアイ"
+  },
+  "source/units/r02.md": {
+   "items": 13,
+   "keys": {
+    "ア": 3,
+    "イ": 4,
+    "ウ": 3,
+    "エ": 3
+   },
+   "maxShare": 0.31,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "エウエアエウウイイアアイイ"
+  },
+  "source/units/r03.md": {
+   "items": 18,
+   "keys": {
+    "ア": 5,
+    "イ": 4,
+    "ウ": 4,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "エイアウイエアウアエイウイウエアエア"
+  },
+  "source/units/s00.md": {
+   "items": 15,
+   "keys": {
+    "ア": 5,
+    "イ": 5,
+    "ウ": 5
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウウイウウイアアイウアイアイア"
+  },
+  "source/units/u01.md": {
+   "items": 23,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 7
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアウウアウウイアイアイアアイアウイイアイウイ"
+  },
+  "source/units/u02.md": {
+   "items": 34,
+   "keys": {
+    "ア": 11,
+    "イ": 11,
+    "ウ": 11,
+    "エ": 1
+   },
+   "maxShare": 0.32,
+   "limit": 0.44,
+   "longestRun": 2,
+   "sequence": "イイアウウアウウイアウウアウイウイウウアイイアイアアエイアアウイイア"
+  },
+  "source/units/u03.md": {
+   "items": 23,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 4,
+    "エ": 1
+   },
+   "maxShare": 0.39,
+   "limit": 0.48,
+   "longestRun": 2,
+   "sequence": "イアイアアイアイアウエウイウアイアイアアイイウ"
+  },
+  "source/units/u04.md": {
+   "items": 32,
+   "keys": {
+    "ア": 12,
+    "イ": 12,
+    "ウ": 6,
+    "エ": 2
+   },
+   "maxShare": 0.38,
+   "limit": 0.47,
+   "longestRun": 3,
+   "sequence": "イアアイイアイウアアウウアウアウアエエアイアアイイイアイイウイイ"
+  },
+  "source/units/u05.md": {
+   "items": 17,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 5
+   },
+   "maxShare": 0.35,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "アアウアアウウアイイアイイウイイウ"
+  },
+  "source/units/u07.md": {
+   "items": 12,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 4
+   },
+   "maxShare": 0.33,
+   "limit": 0.41,
+   "longestRun": 2,
+   "sequence": "ウアウアウイイアイイウア"
+  },
+  "source/units/u08.md": {
+   "items": 18,
+   "keys": {
+    "ア": 6,
+    "イ": 7,
+    "ウ": 5
+   },
+   "maxShare": 0.39,
+   "limit": 0.41,
+   "longestRun": 2,
+   "sequence": "イアアウイウイイアイアウアイウアウイ"
+  },
+  "source/units/u09.md": {
+   "items": 11,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 2,
+    "エ": 1
+   },
+   "maxShare": 0.36,
+   "limit": 0.47,
+   "longestRun": 2,
+   "sequence": "イイウアエウアアイイア"
+  },
+  "source/units/u10.md": {
+   "items": 11,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 3
+   },
+   "maxShare": 0.36,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "ウウイイアアイアイアウ"
+  },
+  "source/units/u11.md": {
+   "items": 13,
+   "keys": {
+    "ア": 4,
+    "イ": 5,
+    "ウ": 4
+   },
+   "maxShare": 0.38,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "ウイウウイアイアアイイウア"
+  },
+  "source/units/u12.md": {
+   "items": 14,
+   "keys": {
+    "ア": 5,
+    "イ": 5,
+    "ウ": 4
+   },
+   "maxShare": 0.36,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "ウアイウウアイアアウイアイイ"
+  },
+  "source/units/u13.md": {
+   "items": 15,
+   "keys": {
+    "ア": 5,
+    "イ": 5,
+    "ウ": 5
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウウアウウイアアイウイイアイア"
+  },
+  "source/units/u14.md": {
+   "items": 15,
+   "keys": {
+    "ア": 5,
+    "イ": 5,
+    "ウ": 5
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アアウウアイイウウイイウアイア"
+  },
+  "source/units/u14a.md": {
+   "items": 20,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 6
+   },
+   "maxShare": 0.35,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "ウアアイウウイウウアイイアアイイウアイア"
+  },
+  "source/units/u15.md": {
+   "items": 12,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 4
+   },
+   "maxShare": 0.33,
+   "limit": 0.45,
+   "longestRun": 2,
+   "sequence": "ウアウイイアイウウイアア"
+  },
+  "source/units/u15a.md": {
+   "items": 25,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 2
+   },
+   "maxShare": 0.32,
+   "limit": 0.4,
+   "longestRun": 2,
+   "sequence": "イアウアアウアアウウアイエイウウアイイエイウウイイ"
+  },
+  "source/units/u16.md": {
+   "items": 13,
+   "keys": {
+    "ア": 5,
+    "イ": 4,
+    "ウ": 2,
+    "エ": 2
+   },
+   "maxShare": 0.38,
+   "limit": 0.45,
+   "longestRun": 2,
+   "sequence": "エエウイアアイアアイイウア"
+  },
+  "source/units/u17.md": {
+   "items": 10,
+   "keys": {
+    "ア": 2,
+    "イ": 3,
+    "ウ": 3,
+    "エ": 2
+   },
+   "maxShare": 0.3,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "アエイアウエウイウイ"
+  },
+  "source/units/u17a.md": {
+   "items": 30,
+   "keys": {
+    "ア": 8,
+    "イ": 10,
+    "ウ": 7,
+    "エ": 5
+   },
+   "maxShare": 0.33,
+   "limit": 0.39,
+   "longestRun": 3,
+   "sequence": "アアウウアイアエアイエエイエウイウアウイイエアイイイウウアイ"
+  },
+  "source/units/u17b.md": {
+   "items": 28,
+   "keys": {
+    "ア": 5,
+    "イ": 8,
+    "ウ": 10,
+    "エ": 5
+   },
+   "maxShare": 0.36,
+   "limit": 0.39,
+   "longestRun": 2,
+   "sequence": "イウイウアウエアウエイエイウウイウアイエアエウウイアウイ"
+  }
+ },
  "tts": {
   "engine": "kokoro-onnx 0.6.1",
   "model": "Kokoro-82M v1.0 (Apache-2.0)",

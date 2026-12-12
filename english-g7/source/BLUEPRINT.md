@@ -1,4 +1,4 @@
-# Course blueprint — 中1英語（ゼロから2学期末まで）
+# Course blueprint — 中1英語（ゼロから3学期の先取りまで）
 
 Owner Posts 228387 and 233400 (2026-12-12). This file is the curriculum map for authoring; it is not published. Post 233400 removed the 20-hour target and the published Hensachi target: minutes are per-unit estimates only, quality decides length, and no page promises a score or a total duration. The gap map for the rest of junior high is `CURRICULUM_MAP.md`.
 

@@ -88,6 +88,14 @@ def en(text) -> str:
     return f'<span lang="en">{inline(text)}</span>'
 
 
+JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
+
+
+def opt(text) -> str:
+    """A choice option: English options are tagged lang="en"; Japanese options (内容一致など) are not."""
+    return inline(text) if JA.search(str(text)) else en(text)
+
+
 def norm_words(text: str) -> list[str]:
     text = text.lower().replace("’", "'")
     text = re.sub(r"[^a-z0-9' ]+", " ", text)
@@ -186,6 +194,7 @@ class Compiler:
         self.stats = Counter()
         self.ids: set[str] = set()
         self.english: list[tuple[str, str]] = []  # (where, text) for spelling and vocabulary checks
+        self.keys: dict[str, list[tuple[int, list[str]]]] = {}  # page -> (key index, options) for every choice item
 
     def uid(self, value: str, where: str):
         if value in self.ids:
@@ -214,6 +223,9 @@ class Compiler:
                 if f" {' '.join(norm_words(item['full']))} " not in f" {' '.join(norm_words(filled))} ":
                     raise ContentError(f"{where}: answer does not produce full sentence: {filled!r} vs {item['full']!r}")
         elif kind == "choice":
+            bad = [o for o in item["options"] if isinstance(o, bool) or not isinstance(o, (str, int))]
+            if bad:  # YAML reads bare no / yes / on / off / null as booleans or null ("False" would be shown)
+                raise ContentError(f"{where}: option {bad[0]!r} is not text; quote it")
             if a not in item["options"]:
                 raise ContentError(f"{where}: answer {a!r} not in options")
             if len(set(item["options"])) != len(item["options"]):
@@ -265,7 +277,7 @@ class Compiler:
                     if re.search(r"[A-Za-z]", p) and not re.search(r"[ぁ-んァ-ヶ一-龠]", p):
                         self.english.append((loc, p.replace("___", " ")))
             elif kind == "choice":
-                opts = "　".join(f"{KANA[i]}&nbsp;{en(o)}" for i, o in enumerate(item["options"]))
+                opts = "　".join(f"{KANA[i]}&nbsp;{opt(o)}" for i, o in enumerate(item["options"]))
                 body = f'{inline(q)}<br><span class="options">{opts}</span>'
             elif kind == "order":
                 body = (f'{inline(q)}<br><span class="words" lang="en">［ {" / ".join(esc(w) for w in item["words"])} ］</span>'
@@ -284,8 +296,11 @@ class Compiler:
             a = item["a"]
             if kind == "fill":
                 shown = " ／ ".join(en(x) for x in (a if isinstance(a, list) else [a]))
+                if item.get("full"):
+                    shown += f'<br><span class="full">完成文：{en(item["full"])}</span>'
             elif kind == "choice":
-                shown = f"{KANA[item['options'].index(a)]}（{en(a)}）"
+                shown = f"{KANA[item['options'].index(a)]}（{opt(a)}）"
+                self.keys.setdefault(where.split(":")[0], []).append((item["options"].index(a), [str(o) for o in item["options"]]))
             elif kind == "tf":
                 shown = "〇（正しい）" if a == "T" else "×（正しくない）"
             elif kind in ("translate", "write", "order", "correct"):
@@ -453,6 +468,40 @@ class Compiler:
         parts = re.split(r"(^```[a-z]+\n.*?^```\s*$)", body, flags=re.S | re.M)
         body = "".join(x if i % 2 else re.sub(r"\*\*(?=\S)([^\n]+?)(?<=\S)\*\*", r"<strong>\1</strong>", x) for i, x in enumerate(parts))
         return re.sub(r"^```(practice|listen|speak|reading|pattern|cards)\n(.*?)^```\s*$", block, body, flags=re.S | re.M)
+
+
+KEY_MIN_ITEMS, KEY_MARGIN, KEY_MAX_RUN = 8, 0.10, 3
+
+
+def check_key_balance(keys: dict) -> dict:
+    """Choice answers must not lean on one letter. For a page with KEY_MIN_ITEMS or more choice items, the most common
+    letter may exceed its share under a perfectly even key (from each item's option count; a trailing わからない is
+    not a real answer) by at most KEY_MARGIN, and no letter may be the answer more than KEY_MAX_RUN times in a row."""
+    out = {}
+    for page, items in sorted(keys.items()):
+        if len(items) < KEY_MIN_ITEMS:
+            continue
+        n = len(items)
+        counts = Counter(k for k, _ in items)
+        even = Counter()
+        for _, opts in items:
+            real = [o for o in opts if o != "わからない"]
+            for i in range(len(real)):
+                even[i] += 1 / len(real)
+        top, top_n = counts.most_common(1)[0]
+        limit = max(even.values()) / n + KEY_MARGIN
+        run = best = 0
+        prev = None
+        for k, _ in items:
+            run = run + 1 if k == prev else 1
+            prev, best = k, max(best, run)
+        seq = "".join(KANA[k] for k, _ in items)
+        out[page] = {"items": n, "keys": {KANA[k]: counts[k] for k in sorted(counts)}, "maxShare": round(top_n / n, 2),
+                     "limit": round(limit, 2), "longestRun": best, "sequence": seq}
+        if top_n / n > limit + 1e-9 or best > KEY_MAX_RUN:
+            raise ContentError(f"{page}: choice answers lean on one letter ({seq}; {KANA[top]} {top_n}/{n}, limit "
+                               f"{limit:.0%}, longest run {best}, limit {KEY_MAX_RUN}). Reorder options so the key moves.")
+    return out
 
 
 def split_front(text: str, path: Path) -> tuple[dict, str]:
@@ -830,6 +879,7 @@ def main():
         rendered[src] = (out_rel, meta, body)
     for src, (out_rel, meta, body) in rendered.items():
         outputs[out_rel] = comp.page(src, out_rel, meta if src.parent.name == "units" else {"id": "x", "title": ""}, body)
+    key_balance = check_key_balance(comp.keys)
 
     # Card audio jobs.
     def spoken(text: str) -> str:  # symbols are for reading, not for speech ("~" would be read as "tilde")
@@ -912,6 +962,7 @@ def main():
                    **{k: v for k, v in sorted(comp.stats.items())}},
         "audio": [{"id": k, "file": j["file"], "kind": j["kind"], "duration": j["duration"], "key": j["key"], "transcript": j["transcript"]} for k, j in sorted(site_jobs.items())],
         "spellingUnknown": misspelled,
+        "choiceKeyBalance": key_balance,
         "tts": {"engine": "kokoro-onnx 0.6.1", "model": "Kokoro-82M v1.0 (Apache-2.0)", "files": MODEL_FILES, "voices": sorted(set(CAST.values()))},
     }
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
