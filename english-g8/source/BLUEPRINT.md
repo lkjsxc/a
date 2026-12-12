@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U06 staged; the rest planned in this order)
+## Route (S00–U07 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | R01 | 中2 1学期のまとめテスト (85 min, staged) | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
 | U05 | 助動詞 must / have to / should / may・会話の表現 (63 min, staged) | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
 | U06 | 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B (63 min, staged) | 中2 第2部 | look / sound / feel / become / get + adj, look like + noun, give / show / tell / teach / send / buy / make + 人 + 物 (to / for, it / them), call / name + O + C, make + O + adj | U14, U16, U17A, 中2 U03 | SS P5 Oct; NH-type U4/U8 |
-| U07 | It is ~ (for ~) to ~・how to ~ | 中2 第2部 | It is easy / important / difficult (for me) to ~; how to / what to / where to; tell / teach + 人 + how to ~ | U06, U04 | NH-type U5; SS P5/P7 |
+| U07 | It is ～ (for ～) to ～・how to ～ (63 min, staged) | 中2 第2部 | It is easy / difficult / hard / important / necessary (for + object pronoun) to ~, Is it ~ for you to ~?, the same meaning as a gerund subject; how / what / where to ~ after know / learn / decide; tell / teach / show + 人 + how to ~; asking and giving the way (get to, Go straight, turn left / right, on your left) | U14, U17A, 中2 U02–U04, U06 | NH-type U5; SS P5/P7 |
 | U08 | 比較① -er / -est・as ~ as | 中2 第2部 | spelling (bigger, easier), than, the -est in / of, as ~ as, not as ~ as, Which is ~er, A or B? | U10, U13, U16 | SS P6 Nov; NH-type U7 |
 | U09 | 比較② more / most・better / best | 中2 第2部 | more / most, good / well → better / best, like A better than B, like ~ the best, survey-graph reading | U08, U15A | SS P6–P7; NH-type U7 |
 | R02 | 中2 2学期のまとめテスト | 中2 第2部 | cumulative U01–U09, data task, story, opinion writing with reasons | all above | end of Term 2 |
@@ -219,3 +219,35 @@ changed (Mika looks, a big box of apples, Danny). Builder: the ASR canonicaliser
 is "two thousand yen"). The first survey-plus-speech reading where one answer (Tom's) is only in the text and its count only in the
 table, and the first writing about a present (two models). 28 cards append the U06 subdeck (deck_offsets [u01, u02, u03, u04, r01,
 u05, u06]). Next: U07 It is ~ (for ~) to ~ and how / what / where to ~, opening with S00 第3問A-1 (for her) and U04 to-infinitives.
+
+## U07 It is ~ (for ~) to ~ and how to ~ (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-1hrp2sma, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第3問A-1 (object pronoun after for, written fresh), U03
+gerund subject (Playing the piano is fun.), U04 noun + to (homework to do) and U06 show + 人 + 物, so `It is fun to ~`, `for her` and
+`show me how to ~` build on known forms. Four explanation sections: It is + adjective + to ~ (It stands for the to-part and is not
+translated; the same meaning as a gerund subject; negative, question, past), It is ~ for + 人 + to ~ (for right before to; object
+pronoun), how / what / where to ~ (what to + a verb without its object; how / where to + a complete verb phrase), tell / teach / show
++ 人 + how to ~ (teach for skills, tell for information in words, show by doing) with asking and giving the way. Teaching decisions:
+It is the only subject offered before is ~ to ~, and This / That / There appear only as wrong options when the to-verb has an object
+(never `(___) is easy to use.`); of is offered only with easy / difficult / fun / interesting / dangerous / boring (It is kind of you is
+correct English), to only with easy / difficult / fun (important to me can be correct); hard and difficult never share an item and
+every 難しい translation accepts both; no item offers how and where with go / get to / buy / meet; no choice item offers two of tell /
+teach / show, and the one 教える translation names teach; tell / teach / show + 人 + how to ~ is never rewritten with to / for; every
+〜することは…です translation accepts It ~ to ~, the gerund subject and the to subject, and for-me items also For me, it is ~. New
+words: hard (adjective), necessary, get to, turn, left / right (directions; left is also U17A's past of leave), straight, corner, building,
+chopsticks, miso soup, mistake, conversation, advice, at first. Kept out: It is ~ that ~, It is kind of you to ~, It takes ~ to ~, too ~
+to / enough to, when / which / whether to, tell / ask / want + 人 + to ~ (Grade 9), the way to ~, How to ~ as a subject.
+Editor changes: Emma's repeated "I want to make miso soup" line cut, Daniel's `she showed me slowly` (show without an object) made
+`she showed me how to hold them`, `history` (unknown) made `Japanese food`, the reading questions use `said` (chose is not a known past
+form), card words that learners have not met replaced (bake, bakery, term), the writing models given what to / where to or a
+destination and the rubric the course's 観点 form, and the speaking tip has no sound-change claim. Audio: the slot-pattern cards
+`It is ~ to ~.` / `It is ~ for me to ~.` / `Is it ~ for you to ~?` voiced as "it is to" (meaningless), so they became `It is fun to ~.`,
+`It is hard for me to ~.` and `Is it easy for you to ~?`; `on this street` was heard as "on the street", so Yuki says `Go straight from
+here.`. Builder: `miso` is voiced /mˈiːsoʊ/ in U07 audio only (eSpeak stressed the second syllable, heard as "Misso"). Blind solve (fresh
+Sonnet, rendered page + transcripts): all 32 choice and T/F keys matched (mechanical diff); from its flags, the 危険 fill gives a first
+letter, older / big brother are accepted for 兄, the E2 distractors are as long as the key, writing model (1) is 48 words, and the L3
+instruction asks for a sentence with a subject and a verb. The first letter-plus-answer reading (a survey table, Tom's letter and Ms.
+Green's reply; Tom's problem is only in the letter and its count only in the table, worded differently) and the first how-to e-mail
+(steps with First / Then / After that; two models). 28 cards append the U07 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06,
+u07]). Next: U08 comparison ① -er / -est and as ~ as, opening with S00 第2問-1 and 第3問A-2.

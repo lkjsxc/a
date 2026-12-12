@@ -19,7 +19,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 |[social-studies](social-studies/README.md)|中学校3年間の社会。76単元、確認問題228問、総合問題3回・72問、Ankiカード1,293枚|
 |[000005](000005/README.md)|小学校・中学校の理科。本文・資料、全857枚のカードと基礎150枚の選択版|
 |[english-g7](english-g7/README.md)|中1英語（ゼロから3学期の先取りまで）。文字と音から2学期末までの文法、3学期の先取り（U17B・総まとめテストR03）、練習問題、音声付きのAnkiデータ|
-|[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）、接続詞 when / if / that / because（中2 U02）、to不定詞①と動名詞（中2 U03）、to不定詞②（中2 U04）、1学期のまとめテスト（中2 R01）、助動詞 must / have to / should / may と会話の表現（中2 U05）、文の形 look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B（中2 U06）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
+|[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）、接続詞 when / if / that / because（中2 U02）、to不定詞①と動名詞（中2 U03）、to不定詞②（中2 U04）、1学期のまとめテスト（中2 R01）、助動詞 must / have to / should / may と会話の表現（中2 U05）、文の形 look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B（中2 U06）、It is ～ (for ～) to ～・how to ～（中2 U07）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
 |[000001.csv](000001.csv)|英単語・対訳2,286枚|
 |[000002.csv](000002.csv)|初級英会話・語彙206枚|
 |[000003.csv](000003.csv)|色彩理論・絵画62枚|

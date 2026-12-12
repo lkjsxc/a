@@ -118,23 +118,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u07",
+   "title": "It is ～ (for ～) to ～・how to ～",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 8,
-  "cards": 178,
-  "ankiCards": 356,
-  "apkgMedia": 356,
-  "siteAudio": 45,
-  "siteAudioSeconds": 2627.8,
-  "diagrams": 16,
-  "listening_tracks": 22,
-  "practice_basic": 94,
-  "practice_exam": 110,
-  "practice_items": 411,
-  "practice_standard": 72,
-  "reading_passages": 9,
-  "speaking_tracks": 14
+  "units": 9,
+  "cards": 206,
+  "ankiCards": 412,
+  "apkgMedia": 412,
+  "siteAudio": 51,
+  "siteAudioSeconds": 2951.3,
+  "diagrams": 20,
+  "listening_tracks": 25,
+  "practice_basic": 109,
+  "practice_exam": 125,
+  "practice_items": 469,
+  "practice_standard": 84,
+  "reading_passages": 10,
+  "speaking_tracks": 16
  },
  "audio": [
   {
@@ -496,6 +511,54 @@
    "duration": 53.78,
    "key": "b63f8f72cd8cbebe12d1ba1b23867daa16440e5a84b4cd337c2d1634784b698f",
    "transcript": "Look, Daniel! This is our new kitten. Oh, she looks very soft. What's her name? We named her Hana. That sounds nice. Who gave her that name? My little brother named her. We call her Hana-chan. She's very cute. Thank you. She makes our family happy every day. I want to meet her someday!"
+  },
+  {
+   "id": "u07-l1",
+   "file": "audio/u07-l1.mp3",
+   "kind": "listening",
+   "duration": 34.1,
+   "key": "c3ce2f9d872349149413fa1847061b48d4a84f46c8ed9d41a9a7c489bcdc12b9",
+   "transcript": "Ken, I want to make miso soup for my family this weekend. That sounds nice. But I don't know how to make it. It's easy to make. My mother taught me how to make it last year. Really? Could you tell me what to buy? Sure. You need tofu, miso and green onions. OK. Do you know where to buy them? You can buy them at the supermarket near the station. Thanks. I'll go there on Friday. I can show you how to make it on Saturday. That sounds great. Thank you, Ken!"
+  },
+  {
+   "id": "u07-l2",
+   "file": "audio/u07-l2.mp3",
+   "kind": "listening",
+   "duration": 85.73,
+   "key": "0b3e3bbdc8b4d31d00f2125162238f7811cea3d1e9fc3625ee7a07d4d2e54398",
+   "transcript": "Number one. Ms. Green, I don't know what to bring to the science museum tomorrow. Bring your lunch, something to drink and a notebook. You don't need money. OK. Thank you. Question. What doesn't Ken need to bring? Number two. Is it easy for you to swim, Mika? No, it's hard for me. But it's easy for me to run fast. I'm on the track team. Question. What is easy for Mika? Number three. Excuse me. Could you tell me where to buy a ticket to Kita Park Station? You can buy one at the machines over there. They're on your right. Thank you. Question. Where can Emma buy a ticket? Number one. Ms. Green, I don't know what to bring to the science museum tomorrow. Bring your lunch, something to drink and a notebook. You don't need money. OK. Thank you. Question. What doesn't Ken need to bring? Number two. Is it easy for you to swim, Mika? No, it's hard for me. But it's easy for me to run fast. I'm on the track team. Question. What is easy for Mika? Number three. Excuse me. Could you tell me where to buy a ticket to Kita Park Station? You can buy one at the machines over there. They're on your right. Thank you. Question. Where can Emma buy a ticket?"
+  },
+  {
+   "id": "u07-l3",
+   "file": "audio/u07-l3.mp3",
+   "kind": "listening",
+   "duration": 69.29,
+   "key": "8163966c8aecf3fbd13882aafd043fc3817279065b4d77e435f7d721c0d8bddb",
+   "transcript": "When I came to Japan two years ago, it was difficult for me to use chopsticks. At first, I didn't know how to hold them. One day, Mika's mother taught me how to use them. She was very kind, and she showed me how to hold them. After that, I practiced every day at home with ramen. Now it is easy for me to eat ramen with chopsticks. Next, I want to learn how to cook Japanese food. Question one. What was difficult for Daniel when he came to Japan? Question two. Who taught Daniel how to use chopsticks? When I came to Japan two years ago, it was difficult for me to use chopsticks. At first, I didn't know how to hold them. One day, Mika's mother taught me how to use them. She was very kind, and she showed me how to hold them. After that, I practiced every day at home with ramen. Now it is easy for me to eat ramen with chopsticks. Next, I want to learn how to cook Japanese food. Question one. What was difficult for Daniel when he came to Japan? Question two. Who taught Daniel how to use chopsticks?"
+  },
+  {
+   "id": "u07-r1",
+   "file": "audio/u07-r1.mp3",
+   "kind": "reading",
+   "duration": 47.45,
+   "key": "dc9a6cf0da097917642a26e800bf4d979bf5b037ef4703cfd1bf1b05449ec323",
+   "transcript": "Dear Ms. Green, I like English, and it is easy for me to read English books. But it is hard for me to speak English in class. I know what to say in Japanese, but I don't know how to say it in English. What should I do? Tom Dear Tom, Thank you for your letter. Look at the survey. Many students have the same problem, so you are not alone. Here is my advice. First, it is important to use easy words. You don't have to speak fast. Second, it is OK to make mistakes. Everyone makes mistakes when they learn something new. Third, come to the English Club on Fridays. I'll show you how to start a conversation. It is fun to talk with friends in English. Don't worry, and let's practice together. Ms. Green"
+  },
+  {
+   "id": "u07-s1",
+   "file": "audio/u07-s1.mp3",
+   "kind": "speaking",
+   "duration": 24.43,
+   "key": "011123215e92b57df4b3d0de71c72a78a448312c2d7bbce0093358944e9c80b9",
+   "transcript": "Excuse me, Yuki. Could you tell me how to get to the new bookstore? Sure. Go straight from here. Turn right at the second corner. It's on your left. Is it easy to find? Yes. It's a big white building. Thank you. I want to buy a book about Japanese food. That sounds interesting. Have a nice day, Mr. Brown! You too, Yuki. See you tomorrow."
+  },
+  {
+   "id": "u07-s1-r",
+   "file": "audio/u07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 62.54,
+   "key": "c5f84bf79be569bf13745416f522d2b00ea112fc84a1eeb8608a0e00f2ad85b3",
+   "transcript": "Excuse me, Yuki. Could you tell me how to get to the new bookstore? Sure. Go straight from here. Turn right at the second corner. It's on your left. Is it easy to find? Yes. It's a big white building. Thank you. I want to buy a book about Japanese food. That sounds interesting. Have a nice day, Mr. Brown! You too, Yuki. See you tomorrow."
   }
  ],
  "spellingUnknown": [],
@@ -603,6 +666,19 @@
    "limit": 0.37,
    "longestRun": 1,
    "sequence": "ウアエイウアエイアウエイウアエイウアイエアウイアエイウアイウ"
+  },
+  "source/units/u07.md": {
+   "items": 30,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.27,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエイエアウイウエアウイエアウイアウエイアアエイイウアイウ"
   }
  },
  "tts": {

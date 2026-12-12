@@ -181,3 +181,31 @@ g8-u06-025	strong	強い	My father is tall and strong.	父は背が高くて力�
 g8-u06-026	scarf	マフラー	I always wear a scarf in winter.	私は冬はいつもマフラーをしています。	sc で始まる5文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
 g8-u06-027	postcard	はがき・絵はがき	Lisa sent her grandmother a postcard from Kyoto.	リサは京都から祖母に絵はがきを送りました。	card で終わる8文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
 g8-u06-028	neighbor	近所の人	Our neighbor is a kind English teacher.	うちの近所の人は、やさしい英語の先生です。	n で始まる8文字		U06 文の形　look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B	english-g8::u06 english-g8::word
+g8-u07-001	It is fun to ~.	〜することは楽しい	It is fun to cook with my family.	家族といっしょに料理をするのは楽しいです。	It で始め、「楽しい」は f で始まる3文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-002	It is hard for me to ~.	私にとって〜することは難しい・大変だ	It is hard for me to carry this heavy bag.	私にとって、この重いかばんを運ぶのは大変です。	to の前に for me		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-003	Is it easy for you to ~?	あなたにとって〜することは簡単ですか	Is it easy for you to draw a dog?	あなたにとって犬の絵をかくのは簡単ですか。	Is it で始める疑問文		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-004	how to ~	〜の仕方・どうやって〜すればよいか	Do you know how to play this game?	このゲームの遊び方を知っていますか。	h で始まる疑問詞 ＋ to		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-005	what to ~	何を〜すればよいか	We didn&#x27;t know what to wear to the party.	私たちはパーティーに何を着ていけばよいかわかりませんでした。	w で始まる疑問詞 ＋ to		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-006	where to ~	どこで（どこへ）〜すればよいか	Let&#x27;s decide where to meet tomorrow.	明日どこで会うか決めましょう。	場所をたずねる疑問詞 ＋ to		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-007	know how to ~	〜の仕方を知っている	My sister knows how to make bread.	姉はパンの作り方を知っています。	k で始まる動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-008	learn how to ~	〜の仕方を学ぶ	Ken wants to learn how to cook fish.	ケンは魚の料理の仕方を学びたいと思っています。	l で始まる動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-009	decide what to ~	何を〜するか決める	Let&#x27;s decide what to buy for Lisa.	リサに何を買うか決めましょう。	d で始まる動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-010	teach me how to ~	私に〜の仕方を教える	Please teach me how to play basketball.	私にバスケットボールのやり方を教えてください。	技術を教える t の動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-011	show me how to ~	私に〜の仕方を（やって見せて）教える	Can you show me how to open this box?	この箱の開け方を、やって見せてくれますか。	やって見せる s の動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-012	tell me what to ~	私に何を〜すればよいか教える	Please tell me what to write on this card.	このカードに何を書けばよいか教えてください。	言葉で伝える t の動詞		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-013	Could you tell me how to get to ~?	〜への行き方を教えていただけますか	Could you tell me how to get to the library?	図書館への行き方を教えていただけますか。	ていねいに道をたずねる文		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-014	get to ~	〜に着く・〜へ行く	How can I get to the park from here?	ここから公園へはどうやって行けますか。	g で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-015	Go straight.	まっすぐ行ってください。	Go straight for five minutes.	5分間まっすぐ行ってください。	G と s で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-016	turn left	左に曲がる	Turn left at the big tree.	その大きな木のところで左に曲がってください。	t と l で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-017	turn right	右に曲がる	Turn right at the first corner.	1つ目の角を右に曲がってください。	t と r で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-018	It&#x27;s on your left.	左側にあります。	Look! The station is on your left.	見て！駅は左側にあります。	on your のうしろに「左」		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::sentence
+g8-u07-019	corner	角	There is a small shop at the corner.	その角に小さな店があります。	c で始まる6文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-020	building	建物	That tall building is a hospital.	あの高い建物は病院です。	b で始まる8文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-021	hard	難しい・大変な	Math is hard for me, but I like it.	数学は私には難しいですが、好きです。	h で始まる4文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-022	necessary	必要な	Water is necessary for every animal.	水はすべての動物に必要です。	n で始まる9文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-023	chopsticks	はし	I use chopsticks every day at dinner.	私は毎日、夕食ではしを使います。	c で始まる10文字（複数形）		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-024	miso soup	みそ汁	My grandfather has miso soup every morning.	祖父は毎朝みそ汁を飲みます。	m と s で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase
+g8-u07-025	mistake	まちがい	I found one mistake in my notebook.	ノートにまちがいを1つ見つけました。	m で始まる7文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-026	conversation	会話	We had a long conversation after class.	私たちは授業のあと、長い時間話をしました。	c で始まる12文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-027	advice	アドバイス・助言	Thank you for your kind advice.	親切なアドバイスをありがとうございます。	a で始まる6文字		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::word
+g8-u07-028	at first	最初は	I was nervous at first, but I enjoyed the match.	最初は緊張しましたが、試合を楽しみました。	a と f で始まる2語		U07 It is ～ (for ～) to ～・how to ～	english-g8::u07 english-g8::phrase

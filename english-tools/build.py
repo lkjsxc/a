@@ -173,6 +173,7 @@ PRONUNCIATION = [
     # so earlier audio stays byte-identical.
     (r"\b[Hh]ave to\b", "hˈæftə", r"u05-.*|eg8-u05-\d+-s"),
     (r"\b[Hh]as to\b", "hˈæstə", r"u05-.*|eg8-u05-\d+-s"),
+    (r"\bmiso\b", "mˈiːsoʊ", r"u07-.*|eg8-u07-.*"),  # eSpeak stresses the second syllable /mɪsˈoʊ/ (heard as "Misso"). U07 only, so earlier audio stays byte-identical
 ]
 
 

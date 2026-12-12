@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 401,
- "exact": 375,
+ "files": 463,
+ "exact": 432,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -129,6 +129,34 @@
    "words": 2,
    "review": "Card phrase alone with no context (\"~\" is silent). Synthesized as /bˈaɪ mˌiː/ (phonemes reviewed); buy and by are homophones. The card example (\"My grandmother sometimes buys me warm bread.\") and \"Let's buy her the blue one.\" in u06-l1 are heard exactly."
   },
+  "eg8-u07-001-w": {
+   "expected": "it is fun to",
+   "heard": "It is fun too.",
+   "errors": 1,
+   "words": 4,
+   "review": "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /ɪɾ ɪz fˈʌn tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\", as with \"be glad to\" (U04). The card example (\"It is fun to cook with my family.\") is heard exactly."
+  },
+  "eg8-u07-002-w": {
+   "expected": "it is hard for me to",
+   "heard": "It is hard for me too.",
+   "errors": 1,
+   "words": 6,
+   "review": "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /ɪɾ ɪz hˈɑːɹd fɔːɹ mˌiː tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\". The card example (\"It is hard for me to carry this heavy bag.\") is heard exactly."
+  },
+  "eg8-u07-019-w": {
+   "expected": "corner",
+   "heard": "Corn earth",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /kˈɔːɹnɚ/ (phonemes reviewed); Whisper split it into two words. The card example (\"There is a small shop at the corner.\") and \"the second corner\" in u07-s1 are heard exactly."
+  },
+  "eg8-u07-024-w": {
+   "expected": "miso soup",
+   "heard": "Me so soup",
+   "errors": 2,
+   "words": 2,
+   "review": "Japanese loanword alone with no context. Synthesized as /mˈiːsoʊ sˈuːp/ with the English first-syllable stress (build.py override; eSpeak gave /mɪsˈoʊ/, heard as \"Misso\"; phonemes reviewed); Whisper split the word into \"Me so\". The card example (\"My grandfather has miso soup every morning.\") and both uses in u07-l1 are heard exactly."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -185,6 +213,13 @@
    "errors": 1,
    "words": 57,
    "review": "Whisper small.en appends \"You\" in the trailing repeat-after-me silence (a known hallucination, also reviewed in Grade 7); every scripted word matches."
+  },
+  "u07-l1": {
+   "expected": "ken i want to make miso soup for my family this weekend that sounds nice but i do not know how to make it it is easy to make my mother taught me how to make it last year really could you tell me what to buy sure you need tofu miso and green onions okay do you know where to buy them you can buy them at the supermarket near the station thanks i will go there on friday i can show you how to make it on saturday that sounds great thank you ken",
+   "heard": "Ken I want to make miso soup for my family this weekend That sounds nice, but I don't know how to make it It's easy to make my mother taught me how to make it last year Really? Could you tell me what to buy? Sure, you need tofu miso and green onions Okay, do you know where to buy them? You can buy them at the supermarket near the station Thanks, I'll go there on Friday. I I can show you how to make it on Saturday. That sounds great. Thank you Ken.",
+   "errors": 1,
+   "words": 96,
+   "review": "Whisper writes \"I\" twice at the speaker change before Ken's line \"I can show you how to make it on Saturday.\" The audio has that \"I\" once: the miso override changed the phonemes of lines 1 and 6 only, Ken's line is synthesized from the same text and voice as before, and the previous build heard it exactly. Every other scripted word matches."
   }
  },
  "unresolved": {},
