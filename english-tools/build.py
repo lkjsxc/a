@@ -925,6 +925,7 @@ def main():
     # Card audio jobs.
     def spoken(text: str) -> str:  # symbols are for reading, not for speech ("~" would be read as "tilde")
         text = re.sub(r"\s*[—–]\s*", ". ", text)
+        text = re.sub(r"~ing\b", " ", text)  # "enjoy ~ing" is read "enjoy", like "be good at ~"; a bare "ing" was voiced as "enjoying"
         return re.sub(r"\s+", " ", text.replace("~", " ")).replace(" ?", "?").replace(" .", ".").strip()
     for c in comp.cards:
         voice = c.get("voice", CARD_VOICE)

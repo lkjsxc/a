@@ -1,7 +1,7 @@
 {
  "apkg": {
-  "notes": 54,
-  "cards": 108,
+  "notes": 82,
+  "cards": 164,
   "guidsMatch": true,
   "fields": [
    "NoteID",
@@ -15,14 +15,14 @@
    "ExampleAudio",
    "Unit"
   ],
-  "mediaFiles": 108,
+  "mediaFiles": 164,
   "missingMedia": [],
-  "decks": 3,
+  "decks": 4,
   "templateErrors": [],
-  "notesAfterReimport": 54
+  "notesAfterReimport": 82
  },
  "tsv": {
-  "notes": 54,
+  "notes": 82,
   "guidsMatchIds": true,
   "delimiter": 0,
   "isHtml": true,
@@ -33,10 +33,10 @@
    "english-g8::sentence",
    "english-g8::u01",
    "english-g8::u02",
-   "english-g8::word"
+   "english-g8::u03"
   ],
-  "tagCount": 5,
-  "notesAfterReimport": 54
+  "tagCount": 6,
+  "notesAfterReimport": 82
  },
  "passed": true,
  "anki": "26.11"

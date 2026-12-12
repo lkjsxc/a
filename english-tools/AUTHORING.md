@@ -41,7 +41,7 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
   Speakers: Narrator, Mika, Ken, Emma, Mr. Brown, Ms. Green, Mom, Dad, Tom, Lisa, Clerk, Daniel, Yuki.
 - `reading`: `id` `<unit>-r1`, `title`, `voice`, `text` (paragraph list), `glossary`, `questions`, `chunks` [[en, ja]], `translation`.
 - `speak`: `id` `<unit>-s1`, `title`, `lines` [{s, en, ja}], `tip`. Produces a full track and a repeat-after-me track.
-- `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit.
+- `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit. In `en`, `~` marks a slot and `~ing` an -ing slot; both are silent in the card audio (`be good at ~` is read "be good at", `enjoy ~ing` "enjoy"). Use `say` to voice something else.
 
 ## Content rules
 - Japanese: warm, precise, plain style (です・ます), for a student who has just entered junior high. No childish address, no hype.

@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 122,
- "exact": 118,
+ "files": 184,
+ "exact": 175,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -24,6 +24,34 @@
    "words": 1,
    "review": "Isolated one-syllable function word with no context. Synthesized as stressed /ˈɪf/ (build.py rule; phonemes reviewed). Whisper hears \"Yes\", \"Ugh.\" or \"TIFF\" for every tested variant (/ɪf/, /ˈɪf/, /ʔˈɪf/, \"If.\", speed 0.7), so the mismatch is in recognition, not in the phonemes."
   },
+  "eg8-u03-008-w": {
+   "expected": "hope to",
+   "heard": "Hope 2",
+   "errors": 1,
+   "words": 2,
+   "review": "Isolated phrase with no context. Synthesized as /hˈoʊp tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper wrote the digit, as with \"be going to\" in U01."
+  },
+  "eg8-u03-009-w": {
+   "expected": "decide to",
+   "heard": "Decide, too.",
+   "errors": 1,
+   "words": 2,
+   "review": "Isolated phrase with no context. Synthesized as /dᵻsˈaɪd tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\"."
+  },
+  "eg8-u03-011-w": {
+   "expected": "my dream is to",
+   "heard": "My dream is too.",
+   "errors": 1,
+   "words": 4,
+   "review": "Card phrase ending in \"to\" with no context. Synthesized as /maɪ dɹˈiːm ɪz tuː/ (phonemes reviewed); Whisper chose the homophone \"too\"."
+  },
+  "eg8-u03-025-w": {
+   "expected": "member",
+   "heard": "Remember!",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /mˈɛmbɚ/ (phonemes reviewed); Whisper chose the longer word it contains. The same word is heard exactly in u03-l3 (\"a new member of this cooking club\", both plays)."
+  },
   "u02-l2": {
    "expected": "one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school",
    "heard": "Number one. Did Emma finish her homework? Yes, she finished it before dinner. When I came home at six, she was playing the piano. I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? number three good morning Lisa you are 10 minutes late what's wrong I'm sorry mr. Brown I forgot my notebook so I went back home I see please sit down question why was Lisa late for school number one did Emma finish her homework yes she finished it before dinner when I came home at six she was playing the piano I I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? Number three. Good morning, Lisa. You are ten minutes late. What's wrong? I'm sorry, Mr. Brown. I forgot my notebook, so I went back home. I see. Please sit down. Question. Why was Lisa late for school?",
@@ -31,6 +59,13 @@
    "words": 240,
    "note": "second decode (VAD segmentation)",
    "review": "Whisper doubled one word (\"I I see\") in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word."
+  },
+  "u03-l3": {
+   "expected": "hello everyone my name is daniel and i am from america i am a new member of this cooking club on weekends i enjoy riding my bike near the river my hobby is taking pictures of birds in japan i want to learn japanese cooking i hope to make japanese food for my family someday thank you question one what does daniel enjoy doing on weekends question two what does daniel want to learn in japan hello everyone my name is daniel and i am from america i am a new member of this cooking club on weekends i enjoy riding my bike near the river my hobby is taking pictures of birds in japan i want to learn japanese cooking i hope to make japanese food for my family someday thank you question one what does daniel enjoy doing on weekends question two what does daniel want to learn in japan",
+   "heard": "Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club on Weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds in Japan I want to learn Japanese cooking. I hope to make Japanese food for my family someday Thank you Question one. What does Daniel enjoy doing on weekends? Question two, what does Daniel want to learn in Japan? Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club. On weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds. In Japan, I want to learn Japanese cooking. I hope to make Japanese food for my family someday. Thank you. Question 1. What does Daniel enjoy doing on weekends? And two, what does Daniel want to learn in Japan?",
+   "errors": 1,
+   "words": 152,
+   "review": "In the second play only, Whisper heard \"Question two\" as \"And two\"; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word."
   }
  },
  "unresolved": {},

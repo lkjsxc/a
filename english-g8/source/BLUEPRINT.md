@@ -29,14 +29,14 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00 staged; the rest planned in this order)
+## Route (S00–U03 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
 | S00 | はじめに・中2の入口チェック (45 min) | 中2 第1部 | Grade 8 map, how the part works, 25-minute check of the Grade 7 foundations, routing table to Grade 7 units, review plan; no cards | U06–U17B | before Term 1 |
 | U01 | 未来の文 be going to / will (57 min, staged) | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
 | U02 | 接続詞 when / if / that / because (60 min, staged) | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
-| U03 | to不定詞①（〜すること）と動名詞 | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
+| U03 | to不定詞①（〜すること）と動名詞 (60 min, staged) | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
 | R01 | 中2 1学期のまとめテスト | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
 | U05 | 助動詞 must / have to / should / may・会話の助動詞 | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
@@ -109,3 +109,23 @@ plus Mika's talk, one item from the table only, one needing table and text (11 �
 28 cards append the U02 subdeck (deck_offsets [u01, u02]); a learner who imported the U01-only deck keeps its notes,
 schedules and review log when importing this one. Next: U03 to-infinitive (noun) and gerund, opening with S00 第1問 問3,
 第2問-7, 第4問-1 / -3.
+
+## U03 to-infinitive (noun) and gerund (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-zc5qo_xz, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第1問 問3 / 第2問-7 / 第4問-1 (want to + base,
+wants with a third-person subject), 第2問-6 / 第4問-3 (be + -ing, written fresh) and U02 because, so `I want to ~ because ~.`
+is the bridge to opinion writing. Teaching decisions: three verb groups (want / hope / decide / need → to only; enjoy /
+finish / stop → -ing only; like / love / start / begin → both, same meaning); a choice item never offers both to and -ing
+after a verb that takes both, never offers `stop to` (grammatical with another meaning) and never offers `My hobby is to`
+or `My dream is being`; a gerund subject takes is / was; the gerund is told from the progressive by the verb before -ing
+and a time word (now, Look!); after at / about always -ing (be good at ~ing, How about ~ing?, both known with nouns from
+Grade 7); hope to ~ (the subject's own action) versus U02's hope (that) ~. Purpose / emotion to-infinitives (U04), It is
+~ to (U07), try / remember / forget -ing and go -ing stay out. Editor changes: `happy to be a member` (U04) removed from
+the written-answer listening, unknown words replaced (instrument, baking, chef, pilot, nurse, hallway, coins, jokes),
+an ambiguous fill (`My dream is to ___` accepts be and become) moved to the `is to` blanks, Japanese prompts added to the
+order items, the story's `fingers felt bad` made `were sore` (glossed), the disagreeing writing model rewritten so its
+reason supports the opinion, the rubric given the course's 観点 form. Blind solve (fresh Sonnet, rendered page + transcripts): all 31 choice and T/F keys matched; from its flags, `Stop playing ~, please.` and `It is important to get up early.` became accepted answers, the writing conditions now ask for a because-reason plus a For example, and the disagreeing model gives its reason with because, and a note says `stop to ~` has another meaning (U04 purpose). Builder: a card's `~ing` is silent like `~` (`enjoy ~ing` is read "enjoy"; the bare "ing" was voiced as "enjoying"). The first Grade 8 story reading for feelings and
+actions (Ken and the guitar: happy → sad → glad → enjoys) and the first opinion writing with reasons (agree and disagree
+models, 30–50 words). 28 cards append the U03 subdeck (deck_offsets [u01, u02, u03]). Next: U04 to-infinitive (purpose,
+adjective use, emotion), opening with S00 第3問B-2 (There were ~) and U03 want to / decide to.

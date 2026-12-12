@@ -57,3 +57,31 @@ g8-u02-025	result	結果	Everyone was surprised at the result.	みんなその�
 g8-u02-026	If it rains tomorrow, I&#x27;ll stay home.	もし明日雨が降ったら、私は家にいます。	If it rains tomorrow, I&#x27;ll stay home and read comics.	もし明日雨が降ったら、家にいてマンガを読みます。	if の中は現在形 rains		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
 g8-u02-027	I was taking a bath when you called.	あなたが電話をくれたとき、私はお風呂に入っていました。	Sorry I didn&#x27;t answer. I was taking a bath when you called.	出られなくてごめんね。電話をくれたとき、お風呂に入っていたんだ。	過去進行形 ＋ when ＋ 過去形		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
 g8-u02-028	I was sick, so I stayed home.	具合が悪かったので、私は家にいました。	I was sick last Friday, so I stayed home all day.	先週の金曜日は具合が悪かったので、一日中家にいました。	理由, so 結果		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u03-001	enjoy ~ing	〜することを楽しむ	My father enjoys cooking curry on Sundays.	父は日曜日にカレーを作ることを楽しみます。	うしろは -ing 形だけ（to は使えない）		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-002	finish ~ing	〜し終える	I finished reading that long book yesterday.	私は昨日、あの長い本を読み終えました。	うしろは -ing 形だけ		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-003	stop ~ing	〜するのをやめる	Please stop running in the classroom.	教室で走るのをやめてください。	うしろは -ing 形。過去形は p を重ねる		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-004	like ~ing	〜することが好きだ	My sister likes watching baseball games.	姉は野球の試合を見ることが好きです。	like to ~ も同じ意味		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-005	start	〜を始める・〜し始める	It started snowing in the morning.	朝、雪が降り始めました。	うしろは to ~ でも -ing でもよい		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-006	try to ~	〜しようとする	Tom tried to carry the heavy box.	トムはその重い箱を運ぼうとしました。	過去形は tried to		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-007	need to ~	〜する必要がある	I need to clean my desk before dinner.	私は夕食の前に机をそうじする必要があります。	n で始まる4文字 ＋ to		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-008	hope to ~	〜したいと思う・〜することを望む	Ken hopes to visit his uncle in Hokkaido this summer.	ケンはこの夏、北海道のおじを訪ねたいと思っています。	自分がすることを願う		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-009	decide to ~	〜することに決める	Lisa decided to walk to school today.	リサは今日、学校まで歩いていくことに決めました。	過去形は decided to		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-010	want to be ~	〜になりたい	My little brother wants to be a baseball player.	弟は野球選手になりたいと思っています。	to のうしろは be		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-011	My dream is to ~.	私の夢は〜することです。	My dream is to open a cake shop in my town.	私の夢は、自分の町でケーキ屋を開くことです。	is のうしろに to ＋ 動詞の原形		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::phrase
+g8-u03-012	learn	〜を学ぶ・習う	I want to learn French next year.	私は来年、フランス語を学びたいです。	ear が入る5文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-013	become	〜になる	He wants to become a soccer player.	彼はサッカー選手になりたいと思っています。	be ＋ come		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-014	hobby	趣味	What is your brother&#x27;s hobby?	あなたのお兄さんの趣味は何ですか。	b が2つ		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-015	dream	夢	Please tell me about your dream.	あなたの夢について教えてください。	d で始まる5文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-016	collect	〜を集める	Tom collects old comics.	トムは古いマンガを集めています。	l が2つ		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-017	stamp	切手	This stamp from Canada has a picture of a bird.	このカナダの切手には鳥の絵がついています。	st で始まる5文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-018	photographer	写真家	My uncle is a photographer in Tokyo.	おじは東京で写真家をしています。	photo ＋ grapher		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-019	famous	有名な	Kyoto has many famous temples.	京都には有名なお寺がたくさんあります。	f で始まる6文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-020	special	特別な	Today is a special day for our family.	今日は私たちの家族にとって特別な日です。	sp で始まり、cial で終わる		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-021	wonderful	すばらしい	We had a wonderful time at the beach.	私たちは海辺ですばらしい時間を過ごしました。	wonder ＋ ful（l は1つ）		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-022	funny	おかしい・おもしろい	Mr. Brown often tells us funny stories.	ブラウン先生はよく私たちにおもしろい話をしてくれます。	n が2つ		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-023	story	物語・話	My grandmother told me an old story.	祖母は私に昔の話をしてくれました。	複数形は stories		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-024	team	チーム	Our basketball team practiced hard today.	私たちのバスケットボールチームは、今日一生懸命練習しました。	t で始まる4文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-025	member	部員・メンバー	There are ten members in the science club.	科学部には10人の部員がいます。	m で始まる6文字		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::word
+g8-u03-026	I enjoy playing the guitar.	私はギターを弾くことを楽しみます。	I enjoy playing the guitar in my room after dinner.	私は夕食のあと、自分の部屋でギターを弾くことを楽しみます。	enjoy のうしろは -ing 形		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence
+g8-u03-027	Reading books is fun.	本を読むことは楽しいです。	Reading books is fun on rainy weekends.	雨の週末に本を読むことは楽しいです。	動名詞の主語なので動詞は is		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence
+g8-u03-028	I want to be a doctor in the future.	私は将来、医者になりたいです。	I want to be a doctor in the future because I want to help sick people.	病気の人を助けたいので、私は将来、医者になりたいです。	want to be ＋ 職業 ＋ in the future		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence

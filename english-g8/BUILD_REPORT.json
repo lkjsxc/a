@@ -44,23 +44,38 @@
     "check": 5
    },
    "total": 60
+  },
+  {
+   "id": "u03",
+   "title": "to不定詞①（〜すること）と動名詞",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "explain": 13,
+    "practice": 15,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 3,
-  "cards": 54,
-  "ankiCards": 108,
-  "apkgMedia": 108,
-  "siteAudio": 14,
-  "siteAudioSeconds": 700.6,
-  "diagrams": 5,
-  "listening_tracks": 7,
-  "practice_basic": 31,
-  "practice_exam": 30,
-  "practice_items": 141,
-  "practice_standard": 24,
-  "reading_passages": 3,
-  "speaking_tracks": 4
+  "units": 4,
+  "cards": 82,
+  "ankiCards": 164,
+  "apkgMedia": 164,
+  "siteAudio": 20,
+  "siteAudioSeconds": 1088.7,
+  "diagrams": 7,
+  "listening_tracks": 10,
+  "practice_basic": 47,
+  "practice_exam": 45,
+  "practice_items": 200,
+  "practice_standard": 36,
+  "reading_passages": 4,
+  "speaking_tracks": 6
  },
  "audio": [
   {
@@ -174,6 +189,54 @@
    "duration": 45.5,
    "key": "c30067b3443fb0cc5b28c9c4e7ba1deade747ea8ddef9fd195a8a5b3603b1369",
    "transcript": "Hi, Mika. You don't look well. What's wrong? I have a headache. That's too bad. Do you think you have a fever? No, I don't think so. I'm just tired. If you're tired, go home and rest. I will. I hope I'll feel better tomorrow. Take care, Mika."
+  },
+  {
+   "id": "u03-l1",
+   "file": "audio/u03-l1.mp3",
+   "kind": "listening",
+   "duration": 43.25,
+   "key": "2dddf0792bd2f115bab433c2161b1e6139a603b6b4168d57d83e2d691d371425",
+   "transcript": "Ken, what do you enjoy doing on weekends? I enjoy taking pictures of trains. I often go to big stations with my camera. Really? That's nice. Do you have many pictures? Yes, I do. I want to be a photographer in the future. How about you, Emma? What's your hobby? My hobby is collecting stamps from many countries. Collecting stamps? Why do you like it? Because each stamp has a special picture. I also tried to read a Japanese comic last week. Oh! How was it? It was difficult, but very funny! I want to read it again. Sounds good! I can give you some funny comics tomorrow."
+  },
+  {
+   "id": "u03-l2",
+   "file": "audio/u03-l2.mp3",
+   "kind": "listening",
+   "duration": 109.37,
+   "key": "45dc5a1b35c789e524aa8353208590e532a715d44e9913d759941686e878e1ba",
+   "transcript": "Number one. Lisa, are you still reading your book? Dinner is ready. No, Dad. I finished reading my book ten minutes ago. Now I'm doing my homework. I see. Please stop studying and come to the table. Question. What is Lisa doing now? Number two. Tom, tomorrow is your mother's birthday, right? Yes. I tried to make a cake this morning, but it was very difficult. Oh, that's too bad. What will you do? I decided to buy a nice cake at a store after school. Question. What did Tom decide to do? Number three. Yuki, you are very good at singing! Do you play music, too? Thank you, Mr. Brown. Yes, I enjoy playing the piano at home. That's wonderful. Do you want to learn something new this year? Yes! I want to learn the guitar. Question. What does Yuki want to learn? Number one. Lisa, are you still reading your book? Dinner is ready. No, Dad. I finished reading my book ten minutes ago. Now I'm doing my homework. I see. Please stop studying and come to the table. Question. What is Lisa doing now? Number two. Tom, tomorrow is your mother's birthday, right? Yes. I tried to make a cake this morning, but it was very difficult. Oh, that's too bad. What will you do? I decided to buy a nice cake at a store after school. Question. What did Tom decide to do? Number three. Yuki, you are very good at singing! Do you play music, too? Thank you, Mr. Brown. Yes, I enjoy playing the piano at home. That's wonderful. Do you want to learn something new this year? Yes! I want to learn the guitar. Question. What does Yuki want to learn?"
+  },
+  {
+   "id": "u03-l3",
+   "file": "audio/u03-l3.mp3",
+   "kind": "listening",
+   "duration": 60.82,
+   "key": "ba035a7d7b59b39bf8f31248c03529c36571cbe24138a65027dab11db750a6ae",
+   "transcript": "Hello, everyone! My name is Daniel, and I'm from America. I'm a new member of this cooking club. On weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds. In Japan, I want to learn Japanese cooking. I hope to make Japanese food for my family someday. Thank you. Question one. What does Daniel enjoy doing on weekends? Question two. What does Daniel want to learn in Japan? Hello, everyone! My name is Daniel, and I'm from America. I'm a new member of this cooking club. On weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds. In Japan, I want to learn Japanese cooking. I hope to make Japanese food for my family someday. Thank you. Question one. What does Daniel enjoy doing on weekends? Question two. What does Daniel want to learn in Japan?"
+  },
+  {
+   "id": "u03-r1",
+   "file": "audio/u03-r1.mp3",
+   "kind": "reading",
+   "duration": 61.61,
+   "key": "1a68cb3e416bdcd0d022b9a1c7ec27c283a80256581e3adcc8b6a560031306a0",
+   "transcript": "In April, Ken heard Daniel's guitar at school. The music was wonderful, and Ken wanted to play the guitar like Daniel. Daniel said, \"You can use my old guitar.\" Ken was very happy and started practicing every evening in his room. At first, playing the guitar was very difficult. His fingers were sore after practice, and he made many mistakes. One night, he stopped practicing and felt sad. He put the guitar down and thought, \"I can't do it.\" The next day, Ken talked to Daniel at school. Daniel smiled and said, \"Playing the guitar is not easy for everyone. Try to play for ten minutes every day.\" Ken felt glad and decided to practice a little every day. In June, it was his grandmother's birthday. Ken played a special song for her. His grandmother was surprised and very happy. Now Ken enjoys playing the guitar very much. His dream is to play in a band with Daniel someday."
+  },
+  {
+   "id": "u03-s1",
+   "file": "audio/u03-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.96,
+   "key": "d6cf88f7068b716129fba423c83e95f15dd42607725835994b319a895a9dde42",
+   "transcript": "Yuki, what do you enjoy doing after school? I enjoy drawing pictures. My hobby is making short comic stories. Wow, that's wonderful! I'm not good at drawing, so I want to see your comics. Sure! How about you, Daniel? What do you want to be in the future? I want to be an English teacher because I love talking with students. That's great! I'm good at making posters. How about making a poster for the English club together? Sounds good! Let's do it tomorrow."
+  },
+  {
+   "id": "u03-s1-r",
+   "file": "audio/u03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 82.08,
+   "key": "eba5fba54d556a73095d02c0ec23a2872504ab2c6ac81f0e84b9669e6e13ea83",
+   "transcript": "Yuki, what do you enjoy doing after school? I enjoy drawing pictures. My hobby is making short comic stories. Wow, that's wonderful! I'm not good at drawing, so I want to see your comics. Sure! How about you, Daniel? What do you want to be in the future? I want to be an English teacher because I love talking with students. That's great! I'm good at making posters. How about making a poster for the English club together? Sounds good! Let's do it tomorrow."
   }
  ],
  "spellingUnknown": [],
@@ -216,6 +279,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウエアエイアウアエイイエアウウアイウエイアイイエイアウアイ"
+  },
+  "source/units/u03.md": {
+   "items": 29,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.37,
+   "longestRun": 1,
+   "sequence": "イアウエアイウエイアウエイアウイウアエイウアエイウアイウア"
   }
  },
  "tts": {
