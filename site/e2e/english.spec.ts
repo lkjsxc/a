@@ -167,13 +167,12 @@ test('English answers print without opening them', async ({ page }) => {
   await expect(page.locator('.prose details').first()).not.toHaveAttribute('open');
 });
 
-test('English pages fit narrow screens', async ({ page }) => {
+// One test per page: a single test over every page and width outgrew the 45 s budget on CI WebKit.
+for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) test(`English page fits narrow screens: ${route}`, async ({ page }) => {
   for (const width of [320, 390, 768]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) {
-      await page.goto(route);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
-    }
+    await page.goto(route);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
   }
 });
 
