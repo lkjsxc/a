@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–R02 staged; the rest planned in this order)
+## Route (S00–U10 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U08 | 比較①　-er / -est・as ～ as (63 min, staged) | 中2 第2部 | spelling (bigger, easier, larger), than, the -est in / of, as ~ as, not as ~ as, Which / Who is ~er, A or B? — A is. / A does. | U10, U13, U14, U15, U16 | SS P6 Nov; NH-type U7 |
 | U09 | 比較②　more / most・better / best (63 min, staged) | 中2 第2部 | more / most with long adjectives, good / well → better / best, many / much → more / most, like A better than B, like ~ the best, Which do you like better, A or B?, survey-graph reading | U08, U13, U15, U15A | SS P6–P7; NH-type U7 |
 | R02 | 中2 2学期のまとめテスト (85 min, staged) | 中2 第2部 | cumulative U05–U09 + U01–U04 and Grade 7 recycling, written-answer listening, class table + e-mail, story, opinion writing with reasons | S00–U09 | end of Term 2 |
-| U10 | 受け身（先取り） | 中2 第3部 | be + past participle, by ~, made in / of, irregular past participles from the 36 Grade 7 past forms, Is ~ spoken ~? | U17, U17A, U17B | SS P8 Feb; others Grade 8–9 |
+| U10 | 受け身（先取り）　be ＋ 過去分詞・by ～ (63 min, staged) | 中2 第3部 | be + past participle (is / are / was / were by subject and time), regular -ed and irregular past participles from the 36 Grade 7 past forms (made, bought … / written, spoken, eaten, seen, taken, given, sung) plus build → built, by + object pronoun, by left out for people in general, made in / of / by, was given to me by ~, negatives, Is / Was ~ + pp?, When / Where was ~ + pp?, What language is spoken in ~?, active → passive in three steps, museum table + report | U06, U14, U17, U17A, U17B, 中2 U06 | SS P8 Feb; others Grade 8–9 |
 | R03 | 中2総まとめテスト | 中2 第3部 | cumulative Grade 8 final in the Tokyo format, error analysis by unit, Grade 9 plan | all | end of Term 3 |
 
 Minutes are set per unit when it is written. R01–R03 here are Grade 8 pages (english-g8/units/r01.md …); their labels
@@ -344,3 +344,33 @@ stranger in the way-finding dialogue became Emma (no unnamed voice), with "don't
 is heard; "What about" and "so many" became known forms; the gift dialogue's cup is "usually expensive"; four cards whose
 sentence or example repeated U05 / U07 / U09 were rewritten (at first is already a U07 card and became in the morning).
 12 cards append the R02 subdeck (deck_offsets [..., u08, u09, r02]). Next: U10 受け身（先取り）.
+
+## U10 passive (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-e5e2lw7m, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. The only Term 3 grammar unit (group 中2 第3部 3学期の文法), called 先取り because
+SUNSHINE teaches the passive in February of Grade 8 and the other series in Grade 9. Retrieval opener from S00 第2問-4 (were with a
+plural subject, written fresh), 第3問A-1 (her after for), Grade 7 U17A wrote and U06 are with two subjects, so `These cups were made`,
+`by her`, `was written` and `are spoken` build on known forms. Four explanation sections: be + past participle (the object becomes
+the subject; be by subject and time; regular past participle = -ed form), irregular past participles (same as the past: made, bought,
+found, taught, read, built; different: written, spoken, eaten, seen, taken, given, sung; new verb build), by + object pronoun with by
+left out for people in general, made in / of / by and `was given to me by ~` (中2 U06 give + 物 + to + 人), negatives, questions and
+the three rewriting steps. Teaching decisions: is / are / was / were are decided by the subject and a time word, never offered without a
+time clue; wrong participle options are the past form where it differs, the base form and -ing; active-versus-passive choices use only
+verbs that need an object there (never open, close, start, finish, sell, change, cook, wash or read); with and from are never wrong
+options after a past participle (made with my grandmother, a present from my aunt are correct); made in versus made of is decided by
+place or material, made from never offered; answers to Is ~ spoken? use it is / it was; rewrites keep the tense and name the first word;
+translations that an active sentence could also answer say （受け身の文で）. Kept out: participles before or after a noun (a picture taken
+by ~), the present perfect, modal passives (can be seen), be born, idiomatic passives (be interested in, be known to, be made from),
+passives of call / name / make + A + B, the person-subject give passive (I was given ~), By whom / Who ~ by. Real-world facts are limited
+to languages (English and French in Canada; English in America, Canada, Australia, New Zealand; Japanese in Japan) and rice eaten in
+many countries; everything else is Midori City. New words: build, built, wood, paper (紙), glass (ガラス), language and the seven
+irregular past participles. Editor changes: katakana place names made みどり, a glass cup "made by my grandmother" in writing model (1)
+made a wooden cup by the grandfather, sentence-card examples that repeated the card replaced, unnatural card examples replaced (`is seen
+from our classroom` needs can be, `want to build a park` had a mismatched translation), card hints rewritten in the course style
+(is + use の過去分詞 + by), a reading distractor that could be defended (Ken's grandfather used a desk like it) replaced by Ken's friends,
+the diary's card made something Mika bought (so `is made of` is true now), practice items that repeated an explanation sentence
+rewritten (order 2 at Midori Temple, translate 3 Australia), and the mechanical sweep's three repeats rewritten. Blind solve (fresh Sonnet, test page cut at 3. 採点と復習): 33/33 keys; applied from its flags: the table column Made in (a year) renamed Year made so made in stays place-only, a by many people exception added to the drop-by-people rule, the desk answer names Midori Junior High School, Emma's town is said to be in Canada (L1, the dialogue item) and the diary says she went back to Canada for the winter vacation, the Was / Is scene item names both openings, was not accepted beside wasn't, the visited-by card gloss shortened to 〜が訪れる, the speaking translation no longer adds オーストラリア, the preface says 3学期. Declined: the is written option for Mr. Brown wrote this book stays wrong (the item teaches keeping the tense), and the label Made in: Midori City, 1935 stays (place, then year, as on a real label). The first museum table
+plus report reading (Ken's favorite is only in the report, its material only in the table) and the first show-and-tell writing (two
+passives, by / made in / made of, a because-reason; two models). 28 cards append the U10 subdeck (deck_offsets [..., r02, u10]).
+Next: R03, the Grade 8 final test (U01–U10, R01 / R02 shape, error analysis by unit, Grade 9 plan).

@@ -177,23 +177,38 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "u10",
+   "title": "受け身（先取り）　be ＋ 過去分詞・by ～",
+   "group": "中2 第3部 3学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 12,
-  "cards": 274,
-  "ankiCards": 548,
-  "apkgMedia": 548,
-  "siteAudio": 70,
-  "siteAudioSeconds": 4222.7,
-  "diagrams": 28,
-  "listening_tracks": 34,
-  "practice_basic": 139,
-  "practice_exam": 175,
-  "practice_items": 620,
-  "practice_standard": 108,
-  "reading_passages": 14,
-  "speaking_tracks": 22
+  "units": 13,
+  "cards": 302,
+  "ankiCards": 604,
+  "apkgMedia": 604,
+  "siteAudio": 76,
+  "siteAudioSeconds": 4537.2,
+  "diagrams": 32,
+  "listening_tracks": 37,
+  "practice_basic": 154,
+  "practice_exam": 190,
+  "practice_items": 678,
+  "practice_standard": 120,
+  "reading_passages": 15,
+  "speaking_tracks": 24
  },
  "audio": [
   {
@@ -755,6 +770,54 @@
    "duration": 73.25,
    "key": "f3f3e7faecda91cbc9c9086a2c6f35251923bfb62ffb6e4597a6595f09942748",
    "transcript": "What subject do you like the best, Emma? I like science the best. I love animals and plants. Which do you like better, science or math? I like science better. It's more interesting than math for me. How about you, Ken? I like English the best of all subjects. I think it's the most useful subject. Why do you think so? I want to talk with many people in English someday. That's a good idea!"
+  },
+  {
+   "id": "u10-l1",
+   "file": "audio/u10-l1.mp3",
+   "kind": "listening",
+   "duration": 31.56,
+   "key": "1bd5f76beae3edfcdce0ffa43eca50b34e69af205f36b0f6d11005f12c02aa47",
+   "transcript": "What a beautiful picture book! Is it written in English? No, it isn't. It's written in French. Really? Where did you get it? It was given to me by my grandmother when I was six. That's nice. Is French spoken in your town in Canada? Yes, it is. English and French are spoken there. My grandmother speaks French to me. Can you read this book? Yes, a little. This book is read by many children in Canada. It looks wonderful. Please show it to me again!"
+  },
+  {
+   "id": "u10-l2",
+   "file": "audio/u10-l2.mp3",
+   "kind": "listening",
+   "duration": 84.02,
+   "key": "d4ea1e83b558d434bc2f3589f4e2d73e39ca0007a92fa71cab6c6df153f27450",
+   "transcript": "Number one. This cake is delicious! Did you make it, Tom? No, I didn't. It was made by my sister. My mother taught her. She's a great cook! Question. Who made the cake? Number two. Excuse me. Are these cups made of glass? Yes, they are. And those cups are made of paper. They're cheaper. I'll take a glass one for my mother. Question. What is Ken's cup made of? Number three. When was this temple built, Mika? It was built about one hundred years ago. That gate was built about fifty years ago. It's beautiful. Question. When was the temple built? Number one. This cake is delicious! Did you make it, Tom? No, I didn't. It was made by my sister. My mother taught her. She's a great cook! Question. Who made the cake? Number two. Excuse me. Are these cups made of glass? Yes, they are. And those cups are made of paper. They're cheaper. I'll take a glass one for my mother. Question. What is Ken's cup made of? Number three. When was this temple built, Mika? It was built about one hundred years ago. That gate was built about fifty years ago. It's beautiful. Question. When was the temple built?"
+  },
+  {
+   "id": "u10-l3",
+   "file": "audio/u10-l3.mp3",
+   "kind": "listening",
+   "duration": 55.54,
+   "key": "d8a9ae2e8deb95b865c564119a900f0804f1fa7a172c22fc7efe173df2139516",
+   "transcript": "Please look at this picture. This is an old clock in my living room. It was bought by my grandfather fifty years ago. It is made of wood, and it is very big. It was made in Midori City. Now it is used by my family every day. I like it because I can hear its beautiful sound every morning. Question one. What is the clock made of? Question two. When was the clock bought? Please look at this picture. This is an old clock in my living room. It was bought by my grandfather fifty years ago. It is made of wood, and it is very big. It was made in Midori City. Now it is used by my family every day. I like it because I can hear its beautiful sound every morning. Question one. What is the clock made of? Question two. When was the clock bought?"
+  },
+  {
+   "id": "u10-r1",
+   "file": "audio/u10-r1.mp3",
+   "kind": "reading",
+   "duration": 54.7,
+   "key": "18bb88f36566f66010fa96789ce6d1e12ebff1f77b775359c63c5e7e7350f64f",
+   "transcript": "Last Saturday, I visited Midori City Museum with my grandfather. There was a special exhibition about old things of our city. Many people came to see them, and we enjoyed it very much. First, we saw an old desk. The desk was used by students of our school a long time ago. My grandfather looked at it and said, \"I used a desk like this one.\" Next, we saw a fan. It was used at the summer festival, and its pictures were very beautiful. My favorite thing was the lamp. It was used at Midori Station, and it is still beautiful. Midori City Museum is visited by many students every year. I think old things tell us about the people of our city. We can learn a lot from them. I want to visit the museum again with my friends next month."
+  },
+  {
+   "id": "u10-s1",
+   "file": "audio/u10-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.51,
+   "key": "947c114d8fe94ac2bc5bf0ba2e1b6b3fe9d8cf2a94a7d5f19e54ef3318e2ae85",
+   "transcript": "Ms. Green, what a beautiful picture! Was it taken in Japan? No, it wasn't. It was taken in Australia. Really? Who took it? It was taken by my friend. She lives there. That's great. English is spoken in Australia, right? Yes, it is. The sea in this picture is very blue. I want to go there someday. I hope you can go there someday, Tom."
+  },
+  {
+   "id": "u10-s1-r",
+   "file": "audio/u10-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.19,
+   "key": "4add9a771b7ec61ae542cd12e0c3f2c81835d49b43e69029eb53af3efa9fc21e",
+   "transcript": "Ms. Green, what a beautiful picture! Was it taken in Japan? No, it wasn't. It was taken in Australia. Really? Who took it? It was taken by my friend. She lives there. That's great. English is spoken in Australia, right? Yes, it is. The sea in this picture is very blue. I want to go there someday. I hope you can go there someday, Tom."
   }
  ],
  "spellingUnknown": [],
@@ -914,6 +977,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "イエアウエアウイアエイウウアエイアイアウウエイウイエウイアウイ"
+  },
+  "source/units/u10.md": {
+   "items": 31,
+   "keys": {
+    "ア": 6,
+    "イ": 9,
+    "ウ": 9,
+    "エ": 7
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イエウアウイエアエイエアウイエアウウイアウイエイウエイウアウイ"
   }
  },
  "tts": {

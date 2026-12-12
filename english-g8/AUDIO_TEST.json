@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 618,
- "exact": 571,
+ "files": 680,
+ "exact": 629,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -220,6 +220,27 @@
    "words": 3,
    "review": "Card phrase ending before a silent slot. Synthesized as /sˈɪŋ bˈɛɾɚ ðɐn/ (phonemes reviewed); Whisper dropped the final weak \"than\" (/ðɐn/), as it heard it as \"then\" in eg8-u09-001-w. The card example (\"Emma can sing better than Tom.\") and \"played better than me\" in u09-l1 are heard exactly."
   },
+  "eg8-u10-019-w": {
+   "expected": "wood",
+   "heard": "What?",
+   "errors": 1,
+   "words": 1,
+   "review": "Single-word card. Synthesized as /wˈʊd/ (phonemes reviewed); with no context Whisper chose \"What?\" (small.en and medium.en alike), as isolated card words were heard as near pairs in eg8-u08 (tall → \"stall\", lake → \"Like\"). The card example (\"That old door is made of wood.\") and \"It is made of wood\" in u10-l3 are heard exactly."
+  },
+  "eg8-u10-026-w": {
+   "expected": "eaten",
+   "heard": "Eaton",
+   "errors": 1,
+   "words": 1,
+   "review": "Single-word card. Synthesized as /ˈiːʔn/ (phonemes reviewed), the American form with a glottal t; \"Eaton\" is a spelling of the same sounds (medium.en writes \"Eton\"). The card example (\"My lunch was eaten by our dog!\") is heard exactly."
+  },
+  "eg8-u10-027-w": {
+   "expected": "seen",
+   "heard": "A scene.",
+   "errors": 2,
+   "words": 1,
+   "review": "Single-word card. Synthesized as /sˈiːn/ (phonemes reviewed); Whisper chose the homophone \"scene\" and prepended an article (medium.en hears \"Scene.\"). The card example (\"This movie was seen by many people last year.\") is heard exactly."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -333,6 +354,13 @@
    "words": 230,
    "note": "second decode (VAD segmentation)",
    "review": "In the second play of the repeated track only, Whisper wrote \"Mika's\" as \"Mica's\" and dropped \"Emma\" from \"What subject do you like the best, Emma?\"; the first play of the same synthesized segments is heard exactly (/mˈiːkəz/ and /ˈɛmə/, phonemes reviewed), the previous build heard both plays of these unchanged segments exactly, and the second play is otherwise word-for-word."
+  },
+  "u10-l3": {
+   "expected": "please look at this picture this is an old clock in my living room it was bought by my grandfather fifty years ago it is made of wood and it is very big it was made in midori city now it is used by my family every day i like it because i can hear its beautiful sound every morning question one what is the clock made of question two when was the clock bought please look at this picture this is an old clock in my living room it was bought by my grandfather fifty years ago it is made of wood and it is very big it was made in midori city now it is used by my family every day i like it because i can hear its beautiful sound every morning question one what is the clock made of question two when was the clock bought",
+   "heard": "Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago It is made of wood and it is very big. It was made in Midori City Now it is used by my family every day. I like it because I can hear its beautiful sound every morning Question one. What is the clock made of question two? When was the clock bought? Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago. It is made of wood and it is very big. It was made in Midori City. Now it is used by my family every day. I like it because I can hear its beautiful sound every Question 1. What is the clock made of? Question 2. When was the clock bought?",
+   "errors": 1,
+   "words": 150,
+   "review": "In the second play of the repeated track only, Whisper dropped \"morning\" from \"every morning\" before the pause; the first play of the same synthesized segment is heard exactly (/ˈɛvɹi mˈɔːɹnɪŋ./, phonemes reviewed), medium.en hears both plays word-for-word, and the rest of the second play is word-for-word (the numbers are written as digits, which the canonicaliser accepts)."
   }
  },
  "unresolved": {},

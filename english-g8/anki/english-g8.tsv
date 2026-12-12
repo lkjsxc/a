@@ -277,3 +277,31 @@ g8-u09-025	more books than ~	〜より多くの本	Lisa reads more books than he
 g8-u09-026	sing better than ~	〜より上手に歌う	Emma can sing better than Tom.	エマはトムより上手に歌えます。	well の比較級		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
 g8-u09-027	more exciting	よりわくわくする	Soccer is more exciting than baseball for me.	私にとって、サッカーは野球よりわくわくします。	exciting の前に more		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
 g8-u09-028	the best of all	すべての中で一番よい	This story is the best of all.	この物語はすべての中で一番いいです。	the ＋ good の最上級 ＋ of all		U09 比較②　more / most・better / best	english-g8::u09 english-g8::phrase
+g8-u10-001	is used by ~	〜に使われている	That dictionary is used by Mika every day.	あの辞書は毎日ミカが使っています。	is ＋ use の過去分詞 ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-002	was made in ~	〜で作られた	This watch was made in Midori City.	この腕時計はみどり市で作られました。	was ＋ make の過去分詞 ＋ 場所の前の in		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-003	is made of ~	〜でできている	This small box is made of wood.	この小さな箱は木でできています。	is made ＋ 材料の前の of		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-004	was made by ~	〜によって作られた	This curry was made by my father.	このカレーは父が作りました。	was made ＋ 人の前の by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-005	was written by ~	〜によって書かれた	That story was written by Ms. Green.	あの物語はグリーン先生が書きました。	was ＋ write の過去分詞 ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-006	was taken by ~	〜によってとられた	This photo was taken by Daniel yesterday.	この写真は昨日ダニエルがとりました。	was ＋ take の過去分詞 ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-007	is spoken in ~	〜で話されている	English is spoken in New Zealand.	ニュージーランドでは英語が話されています。	is ＋ speak の過去分詞 ＋ in		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-008	was built	建てられた	That library was built thirty years ago.	あの図書館は30年前に建てられました。	was ＋ build の過去分詞		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-009	was given to me by ~	〜から私にあたえられた（〜からもらった）	This cap was given to me by my aunt.	このぼうしはおばからもらいました。	was ＋ give の過去分詞 ＋ to me ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-010	is visited by ~	〜が訪れる	This park is visited by many families on weekends.	この公園には週末、多くの家族が訪れます。	is ＋ visit の過去分詞 ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-011	is loved by ~	〜に愛されている	That dog is loved by everyone on our street.	あの犬は通りのみんなに愛されています。	is ＋ love の過去分詞 ＋ by		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-012	made in Japan	日本で作られた・日本製の	My eraser was made in Japan.	私の消しゴムは日本で作られました。	make の過去分詞 ＋ in ＋ 国の名前		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::phrase
+g8-u10-013	Is English spoken in your country?	あなたの国では英語が話されていますか。	Is English spoken in America? — Yes, it is.	アメリカでは英語が話されていますか。—はい、話されています。	Is English で始め、speak の過去分詞		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::sentence
+g8-u10-014	When was this temple built?	この寺はいつ建てられましたか。	When was your school built? — It was built forty years ago.	あなたの学校はいつ建てられましたか。—40年前に建てられました。	When was で始め、build の過去分詞		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::sentence
+g8-u10-015	This room wasn&#x27;t cleaned yesterday.	この部屋は昨日そうじされませんでした。	These windows weren&#x27;t washed last week.	これらの窓は先週洗われませんでした。	This room wasn&#x27;t で始め、clean の過去分詞		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::sentence
+g8-u10-016	What language is spoken in Canada?	カナダでは何語が話されていますか。	What language is spoken in your town? — Japanese is.	あなたの町では何語が話されていますか。—日本語です。	What language で始め、is ＋ speak の過去分詞		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::sentence
+g8-u10-017	build	建てる	My father wants to build a small house for our dog.	父は犬のために小さな家を建てたいと思っています。	b で始まる5文字		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-018	built	build の過去形・過去分詞（建てた・建てられた）	This house was built twenty years ago.	この家は20年前に建てられました。	build の過去分詞（b で始まる5文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-019	wood	木・木材	That old door is made of wood.	あの古いドアは木でできています。	w で始まる4文字		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-020	paper	紙	This bag is made of strong paper.	この袋はじょうぶな紙でできています。	p で始まる5文字		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-021	glass	ガラス	That bottle is made of green glass.	あのびんは緑色のガラスでできています。	g で始まる5文字		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-022	language	ことば・言語	French is a beautiful language.	フランス語は美しいことばです。	l で始まる8文字		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-023	written	write の過去分詞（書かれた）	This postcard was written by Yuki.	このはがきはユキが書きました。	write の過去分詞（w で始まる7文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-024	spoken	speak の過去分詞（話された）	Many languages are spoken in this city.	この市では多くのことばが話されています。	speak の過去分詞（s で始まる6文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-025	taken	take の過去分詞（とられた）	These pictures were taken at the park.	これらの写真は公園でとられました。	take の過去分詞（t で始まる5文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-026	eaten	eat の過去分詞（食べられた）	My lunch was eaten by our dog!	私のお昼ごはんが犬に食べられてしまいました！	eat の過去分詞（e で始まる5文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-027	seen	see の過去分詞（見られた）	This movie was seen by many people last year.	この映画は去年、多くの人に見られました。	see の過去分詞（s で始まる4文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word
+g8-u10-028	given	give の過去分詞（あたえられた）	This umbrella was given to me by my mother.	このかさは母からもらいました。	give の過去分詞（g で始まる5文字）		U10 受け身（先取り）　be ＋ 過去分詞・by ～	english-g8::u10 english-g8::word

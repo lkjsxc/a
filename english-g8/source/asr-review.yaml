@@ -141,3 +141,16 @@ r02-s1:
 r02-s1-r:
   heard: "When she tried to use it, it was difficult for her to read the small letters on the screen. Then Ken visited her every Sunday to teach her how to send messages and how to take pictures. At first, she had to ask him the same question again and again. One evening in October, she sent Ken a message with a photo of her cat. Now she sends messages to her friends every day, and she calls Ken my teacher. Ken thinks her messages are longer than his, and he thinks she is the busiest person in the family now. You"
   reason: "The repeat-after-me track: Whisper added \"you\" in the silent slot after the last line (\"... in the family now\"); there is no synthesized speech there, and every line is heard word-for-word."
+
+eg8-u10-019-w:
+  heard: What?
+  reason: Single-word card. Synthesized as /wˈʊd/ (phonemes reviewed); with no context Whisper chose "What?" (small.en and medium.en alike), as isolated card words were heard as near pairs in eg8-u08 (tall → "stall", lake → "Like"). The card example ("That old door is made of wood.") and "It is made of wood" in u10-l3 are heard exactly.
+eg8-u10-026-w:
+  heard: Eaton
+  reason: Single-word card. Synthesized as /ˈiːʔn/ (phonemes reviewed), the American form with a glottal t; "Eaton" is a spelling of the same sounds (medium.en writes "Eton"). The card example ("My lunch was eaten by our dog!") is heard exactly.
+eg8-u10-027-w:
+  heard: A scene.
+  reason: Single-word card. Synthesized as /sˈiːn/ (phonemes reviewed); Whisper chose the homophone "scene" and prepended an article (medium.en hears "Scene."). The card example ("This movie was seen by many people last year.") is heard exactly.
+u10-l3:
+  heard: Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago It is made of wood and it is very big. It was made in Midori City Now it is used by my family every day. I like it because I can hear its beautiful sound every morning Question one. What is the clock made of question two? When was the clock bought? Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago. It is made of wood and it is very big. It was made in Midori City. Now it is used by my family every day. I like it because I can hear its beautiful sound every Question 1. What is the clock made of? Question 2. When was the clock bought?
+  reason: In the second play of the repeated track only, Whisper dropped "morning" from "every morning" before the pause; the first play of the same synthesized segment is heard exactly (/ˈɛvɹi mˈɔːɹnɪŋ./, phonemes reviewed), medium.en hears both plays word-for-word, and the rest of the second play is word-for-word (the numbers are written as digits, which the canonicaliser accepts).
