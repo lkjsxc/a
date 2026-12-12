@@ -1,5 +1,4 @@
 title: 中1英語（ゼロから2学期末まで）
-total_minutes: 1200
 units:
   - {id: s00, group: 第1部 文字と音}
   - {id: u01, group: 第1部 文字と音}
@@ -17,6 +16,7 @@ units:
   - {id: u12, group: 第3部 2学期の文法}
   - {id: u13, group: 第3部 2学期の文法}
   - {id: u14, group: 第3部 2学期の文法}
+  - {id: u14a, group: 第3部 2学期の文法}
   - {id: u15, group: 第3部 2学期の文法}
   - {id: u16, group: 第3部 2学期の文法}
   - {id: u17, group: 第3部 2学期の文法}

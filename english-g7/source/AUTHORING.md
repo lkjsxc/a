@@ -6,6 +6,10 @@ no `content error`; every word in `spelling` must be a real proper noun (add it 
 
 ## Unit file `units/<id>.md`
 
+A supplementary lesson takes the id of the unit it follows plus a letter (`u14a`), is listed after that unit in `course.yaml`,
+and gets the next free offset in `DECK_OFFSETS` in `tools/build.py`, so existing URLs, note IDs and subdeck IDs never move.
+Minutes are per-unit estimates; the course has no fixed total and no score target (owner Post 233400).
+
 Front matter: `id`, `title`, `minutes` with keys from explain, practice, listening, reading, writing, speaking, check.
 The sum must equal the unit's total in BLUEPRINT.md exactly. Do not write the H1; the build adds `# U06　title`.
 Put `{{unit_minutes}}` right after the goals list. Follow `units/u06.md` for section order and tone.

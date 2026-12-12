@@ -1,6 +1,5 @@
 {
  "course": "中1英語（ゼロから2学期末まで）",
- "totalMinutes": 1200,
  "units": [
   {
    "id": "s00",
@@ -237,6 +236,21 @@
    "total": 50
   },
   {
+   "id": "u14a",
+   "title": "these・those　2つ以上を指す",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 6,
+    "reading": 5,
+    "writing": 4,
+    "speaking": 3,
+    "check": 5
+   },
+   "total": 45
+  },
+  {
    "id": "u15",
    "title": "三人称単数現在",
    "group": "第3部 2学期の文法",
@@ -297,21 +311,21 @@
   }
  ],
  "counts": {
-  "units": 20,
-  "cards": 453,
-  "ankiCards": 906,
-  "apkgMedia": 906,
-  "siteAudio": 95,
-  "siteAudioSeconds": 2408.1,
-  "diagrams": 53,
+  "units": 21,
+  "cards": 480,
+  "ankiCards": 960,
+  "apkgMedia": 960,
+  "siteAudio": 100,
+  "siteAudioSeconds": 2625.4,
+  "diagrams": 55,
   "drill_items": 76,
-  "listening_tracks": 41,
-  "practice_basic": 199,
-  "practice_exam": 197,
-  "practice_items": 872,
-  "practice_standard": 181,
-  "reading_passages": 18,
-  "speaking_tracks": 36
+  "listening_tracks": 43,
+  "practice_basic": 216,
+  "practice_exam": 206,
+  "practice_items": 923,
+  "practice_standard": 191,
+  "reading_passages": 19,
+  "speaking_tracks": 38
  },
  "audio": [
   {
@@ -342,8 +356,8 @@
    "id": "r02-l1",
    "file": "audio/r02-l1.mp3",
    "kind": "listening",
-   "duration": 86.98,
-   "key": "b777b88751be9c721b1794672221fb6a93b93dc35aebd1c7463de1873daf78e1",
+   "duration": 87.17,
+   "key": "29388bfac2a57e970fc3868ba448cd38c1e63a2bb71327b5e2bc871992f5a920",
    "transcript": "Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket? Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket?"
   },
   {
@@ -550,8 +564,8 @@
    "id": "u05-l1",
    "file": "audio/u05-l1.mp3",
    "kind": "listening",
-   "duration": 23.83,
-   "key": "1e96d7d5b087e0fe59646fbd18226d74294b4a7104a1d699049c4e23f1de0185",
+   "duration": 23.78,
+   "key": "ac0d11f31589e42cdc271111a0a375e030e3ae48b35de3918b4e463a09b6d94b",
    "transcript": "Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good, thank you. And you? I'm great, thanks. Okay, open your textbook to page twelve. Pardon? Page twelve. Excuse me. What's this in English? It's an eraser. How do you spell it? E, R, A, S, E, R."
   },
   {
@@ -574,16 +588,16 @@
    "id": "u05-s1",
    "file": "audio/u05-s1.mp3",
    "kind": "speaking",
-   "duration": 18.43,
-   "key": "5bc854f8f799a5bccb33bc1b86ac46a3321ec5fc1bd86548b7b7013b4f1fd74a",
+   "duration": 18.67,
+   "key": "83c87e173eb675eea2c97c9ca085f6ab6efbde3090fc023aee71fc29eda16670",
    "transcript": "Hello. I'm Mr. Brown. Nice to meet you. Hello, Mr. Brown. My name is Mika. Nice to meet you, too. How are you today? I'm fine, thank you. And you? I'm great. Okay, open your textbook to page eleven. Pardon? Page eleven."
   },
   {
    "id": "u05-s1-r",
    "file": "audio/u05-s1-r.mp3",
    "kind": "repeat",
-   "duration": 43.3,
-   "key": "34f5d55f6cf616f9f9a0f3407adac0e0db2aeb6732b44ca13ed9e4ae1d8a3caa",
+   "duration": 43.54,
+   "key": "38d91acb20a7241e776f7ead4aea4553e6474bd390bb4f33f74806cdfa31960d",
    "transcript": "Hello. I'm Mr. Brown. Nice to meet you. Hello, Mr. Brown. My name is Mika. Nice to meet you, too. How are you today? I'm fine, thank you. And you? I'm great. Okay, open your textbook to page eleven. Pardon? Page eleven."
   },
   {
@@ -718,8 +732,8 @@
    "id": "u09-l1",
    "file": "audio/u09-l1.mp3",
    "kind": "listening",
-   "duration": 18.74,
-   "key": "e5976f0acfb4fe709c478cb86cf1534c913d725386bd1725706e1b5bd4a67dee",
+   "duration": 18.7,
+   "key": "7bc2468a450d99d70a94ca80e55667a529c2793776e9c685e8daa4d57bce0746",
    "transcript": "Mika, can you swim? Yes, I can. I can swim very fast. Great. Can you play the piano? No, I can't. But I can play the guitar a little. What can you cook? I can cook curry. Can you cook, Mr. Brown? No, I can't. Can you teach me? Sure!"
   },
   {
@@ -886,8 +900,8 @@
    "id": "u13-l2",
    "file": "audio/u13-l2.mp3",
    "kind": "listening",
-   "duration": 56.14,
-   "key": "e01cea477940594d7093766abb9a28991505ba5dc237c1b90d3341a62cf3dc3e",
+   "duration": 56.21,
+   "key": "1cb4c62579f00f2c18012ace5209eb5838d1509d733859329eb868c6b9c5e6ed",
    "transcript": "Number one. Excuse me. How much is this jacket? It's fifty dollars. And how much is this cap? It's fifteen dollars. Number two. Mika, how do you come to school? I walk to school. But on rainy days, I come by bus. Number three. Emma, is there a library near your house? No, there isn't. But there are two parks and a big bookstore. Number one. Excuse me. How much is this jacket? It's fifty dollars. And how much is this cap? It's fifteen dollars. Number two. Mika, how do you come to school? I walk to school. But on rainy days, I come by bus. Number three. Emma, is there a library near your house? No, there isn't. But there are two parks and a big bookstore."
   },
   {
@@ -953,6 +967,46 @@
    "duration": 27.38,
    "key": "67cafd5103a090ea553689a94d92558f84e35641b178ea4dbfdc18bc2f85eea0",
    "transcript": "Whose pen is this? It's not mine. Mine is black. Is it Mika's? Yes, I think so. Her pens are all pink. OK. Let's give it to her."
+  },
+  {
+   "id": "u14a-l1",
+   "file": "audio/u14a-l1.mp3",
+   "kind": "listening",
+   "duration": 30.86,
+   "key": "599675d9f94942a947c78db426af4c37ce5f3e37fdd629080eabedd267b8864a",
+   "transcript": "Hello! Can I help you? Yes, please. Look at these T-shirts, Mika. They're very cute. Really? I like that green shirt. This shirt? Here you are. It's twenty dollars. That's nice. And how much are these white socks? They're five dollars. Oh, they're cheap! How about those blue jeans? Those jeans are fifty dollars. Fifty dollars? They're expensive for me. Me, too. Let's buy the white socks. Sounds good."
+  },
+  {
+   "id": "u14a-l2",
+   "file": "audio/u14a-l2.mp3",
+   "kind": "listening",
+   "duration": 87.22,
+   "key": "25729afcd7bbb55ebfc169c08fed0bde7d2379e71b3d3a519c563080fca3066d",
+   "transcript": "Number one. Excuse me. How much is this pink skirt? It's fifty dollars. Oh, that's expensive. How about these socks? They're fifteen dollars. Question. How much are the socks? Number two. Daniel, are those your glasses on the desk? No, they aren't. My glasses are black. Those are brown. Oh, maybe they're Mr. Brown's. Question. What color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question. Which clothes are red? Number one. Excuse me. How much is this pink skirt? It's fifty dollars. Oh, that's expensive. How about these socks? They're fifteen dollars. Question. How much are the socks? Number two. Daniel, are those your glasses on the desk? No, they aren't. My glasses are black. Those are brown. Oh, maybe they're Mr. Brown's. Question. What color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question. Which clothes are red?"
+  },
+  {
+   "id": "u14a-r1",
+   "file": "audio/u14a-r1.mp3",
+   "kind": "reading",
+   "duration": 38.5,
+   "key": "7c76aad2e33d0986a11e0703301fe917edb97068449bec936f3874695afb7363",
+   "transcript": "Hello, everyone. Today I have some things from Canada. Look at this box. What are these? They're maple cookies. Maple is very famous in Canada. These cookies are sweet and very good. You can eat one after class. Next, look at those pictures on the board. Those are postcards from my hometown, Toronto. The buildings are tall, and the parks are very pretty. These postcards are pictures of four different seasons. And this is my hockey jersey. Hockey is a popular sport in my country. This jersey is old, but it's very cool. Do you have any questions?"
+  },
+  {
+   "id": "u14a-s1",
+   "file": "audio/u14a-s1.mp3",
+   "kind": "speaking",
+   "duration": 17.95,
+   "key": "c3422ab83195c4a2cfb3d05c7cd51dcd28ebf2906e7f9ee0997b2207118f8be1",
+   "transcript": "Can I help you? Yes, please. How much are these shoes? They're thirty dollars. Really? They're very nice. How about those blue socks? They're six dollars. Sounds good. Can I see the blue socks? Sure. Here you are."
+  },
+  {
+   "id": "u14a-s1-r",
+   "file": "audio/u14a-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 42.12,
+   "key": "25f61d473ea92485bba83153f52957c868c8a3362d4f9c0f230bfe4b9e070c06",
+   "transcript": "Can I help you? Yes, please. How much are these shoes? They're thirty dollars. Really? They're very nice. How about those blue socks? They're six dollars. Sounds good. Can I see the blue socks? Sure. Here you are."
   },
   {
    "id": "u15-l1",

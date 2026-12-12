@@ -1,14 +1,14 @@
 # Course blueprint — 中1英語（ゼロから2学期末まで）
 
-Owner Post 228387 (2026-12-12). Owner: `a-english-opus-1212`. This file is the locked curriculum map for authoring; it is not published.
+Owner Posts 228387 and 233400 (2026-12-12). This file is the curriculum map for authoring; it is not published. Post 233400 removed the 20-hour target and the published Hensachi target: minutes are per-unit estimates only, quality decides length, and no page promises a score or a total duration. The gap map for the rest of junior high is `CURRICULUM_MAP.md`.
 
-## Route and minutes (1,200 minutes, each activity counted once)
+## Route and per-unit estimates (each activity counted once)
 
-Anki spaced-repetition review is **not** counted in the 1,200 minutes. The site states it separately: about 10–15 minutes per day.
+Anki spaced-repetition review is **not** counted in the unit estimates. The site states it separately: about 10–15 minutes per day.
 
 |Unit|Title|Group|Minutes|Main content|Textbook placement (2025 editions)|
 |---|---|---|---:|---|---|
-|S00|はじめに・入口診断|第1部|25|how to use, 偏差値65 framing, diagnostic, which unit to start|—|
+|S00|はじめに・入口診断|第1部|25|how to use, honest goal framing (no score promise), diagnostic, which unit to start|—|
 |U01|アルファベットと書き方|第1部|55|letter names, upper/lower case, four-line positions, confusable letters, spaces, capitals, punctuation|all: Apr starter|
 |U02|音とつづり①　子音と短い母音|第1部|55|consonant sounds, short a e i o u, CVC words, katakana trap, minimal pairs|all: Apr starter|
 |U03|音とつづり②　2文字の子音・サイレントe|第1部|55|sh ch th ph wh ck ng, blends, magic e, soft c/g|all: Apr starter|
@@ -24,12 +24,13 @@ Anki spaced-repetition review is **not** counted in the 1,200 minutes. The site 
 |U12|疑問詞①　what・時刻・曜日・日付・when|第3部|70|What + noun, What time, days, months, ordinals, When, in/on/at for time|NH U3–4, SS P2–3, HWG U5–6|
 |U13|疑問詞②　where・which・how・There is|第3部|70|where + prepositions, which A or B, how/how much/how old, why/because, There is/are|NH U3/U6, SS P1/P6/P7, HWG U5|
 |U14|代名詞と所有|第3部|50|I-my-me-mine table, object pronouns, mine/yours, Whose ~?, 's|NH U6, NC L3/L5, SS P6, HWG U4|
+|U14A|these・those　2つ以上を指す|第3部|45|these/those vs this/that, plural agreement (are, they, plural nouns), What are these?, Are those ~? — Yes, they are., How much are these?, clothes and shopping words, reactions (Sounds good. / Really? / Me, too.)|NC/NH/SS Grade 7 指示代名詞 (pilot gap lesson, Post 233400)|
 |U15|三人称単数現在|第3部|85|when -s, spelling/pronunciation of -s, doesn't, Does ~?, What does ~?|NH U5 Sep, NC L5 Sep, SS P5 Sep, HWG U6 Nov|
 |U16|現在進行形・感嘆文|第3部|60|be + -ing, spelling, now, What are you doing?, stative verbs, How/What exclamations, look + adj|NC L6 Oct, NH U7 Nov, SS P8 Dec, HWG U8 Feb|
 |U17|過去形の入口|第3部|45|-ed spelling/pronunciation, common irregular verbs, Did you ~?, didn't|NC L7 Nov; NH U9, SS P9, HWG U7 Jan|
 |R02|総まとめテスト（50分・100点）|第3部|85|entrance-exam style final, self-grading, error analysis, next plan|end of Term 2|
 
-Groups: 第1部 文字と音 300 min; 第2部 1学期の文法 435 min; 第3部 2学期の文法 465 min.
+Supplementary lessons take the id of the unit they follow plus a letter (u14a), so existing note IDs, page URLs and unit labels never shift.
 
 ## Unit page structure
 

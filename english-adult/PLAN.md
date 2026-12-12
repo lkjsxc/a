@@ -1,0 +1,75 @@
+# Adult English course: prerequisite map for the next increment
+
+Owner Post 233400 (2026-12-12): a separate, efficient long-horizon path from zero English toward TOEIC Listening &
+Reading 800, with everyday conversation and independent development of listening, reading, speaking and writing.
+Eiken Grade Pre-1 is a rough reference for the broader skills. Quality decides length. Not published: `site/build.ts`
+walks only the three subject folders, so this folder stays out of `_site/` until a lesson is ready.
+
+## Ground rules
+
+- Separate from the school course: its own placement, practice, assessments, deck (`english-adult`, tags
+  `english-adult::…`) and note IDs. It may reuse verified school material where the content is the same (sound and
+  spelling, core grammar explanations, the TTS/ASR/Anki pipeline), rewritten for adults: no school characters,
+  no textbook mapping, adult situations (work, travel, services, health, housing).
+- Receptive and productive evidence stay separate. A reading or listening score never stands in for speaking or
+  writing. No conversion between exams, no score or duration promise.
+- Two exams, two kinds of evidence. TOEIC L&R measures only listening and reading (multiple choice). Eiken Pre-1
+  also tests writing and an interview, so speaking and writing need performance tasks with rubrics, model answers
+  at several levels, and an independent assessor (a second reviewer or the learner's tutor). A static site cannot
+  grade free production, so every productive task ships with a rubric, annotated sample answers and a self-check.
+- Learners can skip what they already show: each stage opens with a short check, and passing it skips the stage.
+
+## Prerequisite chains
+
+Listening: phoneme contrasts (l/r, b/v, s/th, vowel length) → word stress and weak forms → linking and reductions
+(gonna, wanna, did you → didja) → chunk listening at natural speed → answering a question within a few seconds
+(TOEIC Part 2 style) → following a talk and predicting from the question first (Parts 3–4).
+
+Reading: decoding and spelling patterns → sentence core (subject, verb, object, complement) → modifiers and clauses
+(prepositional phrases, relative clauses, participles) → chunk reading left to right without translating back →
+scanning forms, notices and e-mails → several linked documents under time (Part 7).
+
+Grammar used for meaning, then for accuracy: be/do/have → tense and aspect → modals → comparison → infinitive and
+gerund → passive → relative clauses → conditionals. Parts of speech and word families (decide, decision, decisive)
+come early because they carry TOEIC Part 5 and help all writing.
+
+Speaking: survival phrases → short answers with one detail → asking back and repairing a breakdown (Sorry, could you
+say that again?) → telling a short past story → giving and defending an opinion with a reason and an example
+(Eiken Pre-1 interview).
+
+Writing: copying correct models → short messages (thanks, requests, scheduling) → e-mails with a clear purpose →
+opinion paragraphs with reasons → summaries and essays (Eiken Pre-1 writing).
+
+Vocabulary: measure coverage with level lists (CEFR-J A1–B2; see `english-g7/source/CURRICULUM_MAP.md` for the
+method) and with the business and daily-service topics TOEIC uses (offices, meetings, travel, shopping, dining,
+housing, health). Phrases and collocations are taught as units and recycled by spaced review.
+
+## Stages
+
+| Stage | Can do at the end | Prerequisites | Reuse from the school course |
+|---|---|---|---|
+| A0 Sounds and letters | Read and spell common words; hear the contrasts Japanese speakers merge | none | U01–U04 explanations and audio patterns, rewritten for adults |
+| A1 Survival | Introduce yourself, numbers, times, prices, ask for things and directions, fill in a form | A0 | Core of U05–U13 grammar (be, do, can, wh-questions, There is) in adult contexts |
+| A1+ Daily life | Describe routines and the past, make plans, short messages | A1 | U15–U17 grammar |
+| A2 Practical | Handle services, appointments, travel problems, simple workplace talk and e-mails | A1+ | none planned; new material |
+| B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |
+| TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B1 | none |
+| Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B1, running alongside TOEIC preparation | none |
+
+## Next increment (pilot)
+
+1. Placement (about 10 minutes): sound contrasts, a few everyday listening items, a short reading, and one written
+   reply. The result routes to A0, A1 or a later stage check; productive items are self-checked with a rubric and
+   never mixed into the receptive score.
+2. One everyday exchange (A1, ordering at a café or checking in at a hotel): model dialogue with audio and
+   transcript, the key phrases on cards, then a prompt that needs an **unscripted** spoken reply (record and
+   compare with the rubric), a listening check on a new version of the exchange, a short reading (menu or notice),
+   and a written reply assessed with a 4-criterion rubric (task, accuracy, range, clarity) by someone other than the
+   learner.
+3. An easier retry (same situation, slower audio, sentence frames) and a new transfer scenario (a different
+   service counter) using the same phrases without the frames.
+4. Acceptance: checked answers and accepted alternatives, verified audio (ASR + phoneme review), tested deck
+   import, a walkthrough by Opus, and no change to the school course's URLs, note IDs or other subjects.
+
+Gemini drafts learner prose from public or original inputs. Opus owns the interface, integration and the
+educational check before anything is published. Lead decides sequencing and publication scope.

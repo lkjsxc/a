@@ -374,6 +374,33 @@ u14-022	help	手伝う、助ける	Please help us.	私たちを手伝ってく�
 u14-023	with	〜といっしょに	We play with it every day.	私たちは毎日それと遊びます。	We play w＿＿＿ it every day.		U14 代名詞と所有	english-g7::u14 english-g7::word
 u14-024	picture	写真、絵	This is a picture of my family.	これは私の家族の写真です。	This is a p＿＿＿＿＿＿ of my family.		U14 代名詞と所有	english-g7::u14 english-g7::word
 u14-025	cook	料理人	My father is a cook.	私の父は料理人です。	My father is a c＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14a-001	these	これら（の）	These are my books.	これらは私の本です。	this の複数	発音は /ðiːz/。「イー」と長く、最後は /z/。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-002	those	あれら（の）	Those jackets are cool.	あのジャケットはかっこいいです。	that の複数	発音は /ðoʊz/。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-003	What are these? — They&#x27;re ~.	これらは何ですか。—それらは〜です。	What are these? — They&#x27;re maple cookies.	これは何ですか。—メープルクッキーです。	答えは they で		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::sentence
+u14a-004	How much are these?	これらはいくらですか。	How much are these shoes? — They&#x27;re forty dollars.	このくつはいくらですか。—40ドルです。			U14A these・those　2つ以上を指す	english-g7::u14a english-g7::sentence
+u14a-005	shirt	シャツ	This white shirt is nice.	この白いシャツはすてきです。	This white s＿＿＿＿ is nice.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-006	T-shirt	Tシャツ	These T-shirts are very cute.	このTシャツはとてもかわいいです。			U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-007	jeans	ジーンズ	How much are these jeans?	このジーンズはいくらですか。	How much are these j＿＿＿＿?	いつも複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-008	pants	ズボン	Those black pants are cheap.	あの黒いズボンは安いです。	Those black p＿＿＿＿ are cheap.	いつも複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-009	skirt	スカート	I like that pink skirt.	私はあのピンクのスカートが好きです。	I like that pink s＿＿＿＿.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-010	dress	ワンピース、ドレス	These dresses are very pretty.	このワンピースはとてもきれいです。		複数形は dresses。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-011	socks	くつした	Are these your socks?	これはあなたのくつしたですか。	Are these your s＿＿＿＿?	左右1組なので、ふつう複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-012	shoes	くつ	My new shoes are white.	私の新しいくつは白です。	My new s＿＿＿＿ are white.	左右1組なので、ふつう複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-013	jacket	ジャケット、上着	That blue jacket is mine.	あの青いジャケットは私のものです。	That blue j＿＿＿＿＿ is mine.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-014	glasses	めがね	Those are Mr. Brown&#x27;s glasses.	あれはブラウン先生のめがねです。	Those are Mr. Brown&#x27;s g＿＿＿＿＿＿.	いつも複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-015	clothes	服、衣類	These clothes are very nice.	これらの服はとてもすてきです。	These c＿＿＿＿＿＿ are very nice.	いつも複数形で使います。	U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-016	expensive	値段が高い	Those shoes are expensive.	あのくつは値段が高いです。	反対は cheap		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-017	cheap	安い	These socks are cheap.	このくつしたは安いです。	反対は expensive		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-018	different	ちがう、さまざまな	We have different bags.	私たちはちがうかばんを持っています。	We have d＿＿＿＿＿＿＿＿ bags.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-019	pretty	きれいな、かわいい	Those flowers are very pretty.	あの花はとてもきれいです。	Those flowers are very p＿＿＿＿＿.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-020	cute	かわいい	That little dog is cute.	あの小さな犬はかわいいです。	That little dog is c＿＿＿.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-021	cool	かっこいい、すずしい	Your new jacket is very cool.	あなたの新しいジャケットはとてもかっこいいです。	Your new jacket is very c＿＿＿.		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::word
+u14a-022	a pair of	1足の、1組の	I have a pair of red socks.	私は赤いくつしたを1足持っています。	a ＿＿ of shoes		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::phrase
+u14a-023	Can I help you?	いらっしゃいませ。／何かお手伝いしましょうか。	Hello! Can I help you?	いらっしゃいませ！	Hello! ＿＿＿		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::sentence
+u14a-024	Here you are.	はい、どうぞ。	Here you are. It&#x27;s ten dollars.	はい、どうぞ。10ドルです。	ものを手わたすとき		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::sentence
+u14a-025	Sounds good.	いいですね。	Let&#x27;s buy these socks. — Sounds good.	このくつしたを買おう。—いいね。	賛成するとき		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::sentence
+u14a-026	How about ~?	〜はどうですか。	How about these white shoes?	この白いくつはどうですか。	ほかのものをすすめるとき		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::phrase
+u14a-027	Me, too.	私もです。	I like blue jeans. — Me, too.	私は青いジーンズが好きです。—私もです。	I like blue jeans. — ＿＿＿		U14A these・those　2つ以上を指す	english-g7::u14a english-g7::phrase
 u15-001	plays	（スポーツを）する、（楽器を）演奏する（三単現）	My brother plays soccer.	私の兄はサッカーをします。	My brother p＿＿＿＿ soccer.		U15 三人称単数現在	english-g7::u15 english-g7::word
 u15-002	has	持っている、飼っている（have の三単現）	Mika has a cat.	ミカはねこを飼っています。	haves ではない		U15 三人称単数現在	english-g7::u15 english-g7::word
 u15-003	goes	行く（go の三単現）	My father goes to work by car.	父は車で仕事に行きます。	My father g＿＿＿ to work by car.		U15 三人称単数現在	english-g7::u15 english-g7::word

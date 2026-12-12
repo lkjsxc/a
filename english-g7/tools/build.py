@@ -114,6 +114,9 @@ def variants(sentence: str) -> list[str]:
 # (pattern, IPA, audio ids the rule is limited to or None)
 PRONUNCIATION = [
     (r"\bMs\.", "mˈɪz", None),                    # eSpeak spells out "em-es"
+    (r"\bMr\.", "mˈɪstɚ", None),                 # the period otherwise ends the sentence: 260 ms stop before the name (measured)
+    (r"\b[Ee]xcuse(?= me\b)", "ɪkskjˈuːz", None), # the verb, not the noun /ɛkskjˈuːs/
+    (r"\bjersey\b", "dʒˈɜːzi", None),             # eSpeak gives /s/; the word has /z/
     (r"\bKobe\b", "kˈoʊbeɪ", None),               # not "robe"
     (r"\bKuro\b", "kˈʊɹoʊ", None),                # not "kyur-oh"
     (r"\bKyoto\b", "kiˈoʊɾoʊ", None),             # not "kai-oh-toe"
@@ -453,11 +456,6 @@ def split_front(text: str, path: Path) -> tuple[dict, str]:
     return yaml.safe_load(m.group(1)), text[m.end():]
 
 
-def fmt_minutes(m: int) -> str:
-    h, r = divmod(m, 60)
-    return f"{h}時間{r:02d}分" if h else f"{r}分"
-
-
 # --------------------------------------------------------------------------- TTS worker
 _tts = None
 
@@ -519,6 +517,12 @@ def probe_duration(path: Path) -> float:
 
 # --------------------------------------------------------------------------- Anki
 MODEL_ID, DECK_BASE_ID = 1733900000701, 1733900000800
+# Subdeck IDs are frozen per unit id: Anki keys decks by ID, so a position-based ID would move learners' existing
+# subdecks whenever a lesson is inserted. Append new unit ids here with the next free offset; never reorder.
+DECK_OFFSETS = {uid: i for i, uid in enumerate(
+    ["s00", "u01", "u02", "u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "r01", "u12", "u13", "u14",
+     "u15", "u16", "u17", "r02",  # published 2026-12-12 in this order (offsets 0-19)
+     "u14a"])}
 CARD_CSS = """.card{font-family:system-ui,"Noto Sans JP","Hiragino Sans",sans-serif;font-size:22px;line-height:1.6;text-align:center;color:#20252c;background:#fff}
 .en{font-size:30px;font-weight:600}.ja{font-size:22px}.ex{font-size:19px;margin-top:.8em}.exja{font-size:16px;color:#555e68}.note{font-size:15px;color:#424b56;margin-top:.8em;text-align:left;display:inline-block}.hint{font-size:18px;color:#424b56;margin-top:.6em}.unit{font-size:12px;color:#6b7480;margin-top:1.2em}
 .nightMode .card,.night_mode .card{color:#e8eaed;background:#1e1f22}.nightMode .exja,.nightMode .note,.nightMode .hint,.nightMode .unit{color:#b4bac2}
@@ -553,12 +557,13 @@ def build_apkg(cards: list[dict], units: list[dict], media_dir: Path, target: Pa
                                      {"name": "意味→英語（入力）", "qfmt": FRONT_JA, "afmt": BACK_JA}],
                           css=CARD_CSS, sort_field_index=0)
     decks, media = [], []
-    order = {u["id"]: i for i, u in enumerate(units)}
     for u in units:
         uc = [c for c in cards if c["unit"] == u["id"]]
         if not uc:
             continue
-        deck = genanki.Deck(DECK_BASE_ID + order[u["id"]], f"英語 中1（2学期末まで）::{u['id'].upper()} {u['title']}")
+        if u["id"] not in DECK_OFFSETS:
+            raise ContentError(f"{u['id']}: add the unit to DECK_OFFSETS")
+        deck = genanki.Deck(DECK_BASE_ID + DECK_OFFSETS[u["id"]], f"英語 中1（2学期末まで）::{u['id'].upper()} {u['title']}")
         for c in uc:
             deck.add_note(genanki.Note(model=model, fields=card_fields(c, True), tags=c["tags"].split(), guid=genanki.guid_for("english-g7", c["id"])))
             media += [media_dir / f"eg7-{c['id']}-w.mp3", media_dir / f"eg7-{c['id']}-s.mp3"]
@@ -778,21 +783,17 @@ def main():
     extra_units = {m[0]["id"] for s, m in metas.items() if s.parent.name == "units"} - set(order)
     if extra_units:
         raise ContentError(f"units not listed in course.yaml: {extra_units}")
+    # Minutes are per-unit estimates; the course has no fixed total (owner Post 233400, 2026-12-12).
     total = sum(u["total"] for u in units)
-    if total != course["total_minutes"] and not args.draft:
-        raise ContentError(f"minutes sum {total} != {course['total_minutes']}")
 
     # Course-wide tables used by placeholders.
     def minutes_table() -> str:
-        head = "|単元|内容|" + "|".join(lbl for _, lbl in CATEGORIES) + "|合計|\n|---|---|" + "---:|" * (len(CATEGORIES) + 1) + "\n"
+        head = "|単元|内容|" + "|".join(lbl for _, lbl in CATEGORIES) + "|目安|\n|---|---|" + "---:|" * (len(CATEGORIES) + 1) + "\n"
         rows, group = [], None
-        sums = Counter()
         for u in units:
             mins = u.get("minutes") or {}
-            sums.update(mins)
             link = f"[{u['id'].upper()}](units/{u['id']}.md)"
             rows.append(f"|{link}|{u['title']}|" + "|".join(str(mins.get(k, "")) if mins.get(k) else "" for k, _ in CATEGORIES) + f"|{u['total']}|")
-        rows.append("|**合計**||" + "|".join(f"**{sums[k]}**" for k, _ in CATEGORIES) + f"|**{total}**|")
         return head + "\n".join(rows)
 
     def unit_list(prefix: str) -> str:
@@ -800,8 +801,7 @@ def main():
         for u in units:
             if u["group"] != group:
                 group = u["group"]
-                gm = sum(x["total"] for x in units if x["group"] == group)
-                out.append(f"\n### {group}（{fmt_minutes(gm)}）\n")
+                out.append(f"\n### {group}\n")
             out.append(f"- [{u['id'].upper()}　{u['title']}]({prefix}units/{u['id']}.md)（{u['total']}分）")
         return "\n".join(out).strip()
 
@@ -815,11 +815,11 @@ def main():
             idx = order.index(meta["id"])
             prev_u = units[idx - 1] if idx else None
             next_u = units[idx + 1] if idx + 1 < len(units) else None
-            table = ("|" + "|".join(lbl for k, lbl in CATEGORIES if mins.get(k)) + "|合計|\n|" + "---:|" * (len([k for k, _ in CATEGORIES if mins.get(k)]) + 1)
+            table = ("|" + "|".join(lbl for k, lbl in CATEGORIES if mins.get(k)) + "|合計の目安|\n|" + "---:|" * (len([k for k, _ in CATEGORIES if mins.get(k)]) + 1)
                      + "\n|" + "|".join(f"{mins[k]}分" for k, _ in CATEGORIES if mins.get(k)) + f"|**{u['total']}分**|")
             body = body.replace("{{unit_minutes}}", table)
             body = f"# {meta['id'].upper()}　{meta['title']}\n\n" + body
-        body = body.replace("{{minutes_table}}", minutes_table()).replace("{{total_minutes}}", str(total))
+        body = body.replace("{{minutes_table}}", minutes_table())
         body = body.replace("{{unit_list}}", unit_list("" if src.parent.name != "units" else "../"))
         rendered[src] = (out_rel, meta, body)
     for src, (out_rel, meta, body) in rendered.items():
@@ -841,7 +841,7 @@ def main():
     counts = {"cards": len(comp.cards), "audio": len([k for k in comp.audio.jobs if k not in card_jobs]),
               "practice": comp.stats["practice_items"]}
     for k in list(outputs):
-        outputs[k] = outputs[k].replace("{{card_count}}", str(counts["cards"])).replace("{{audio_count}}", str(counts["audio"])).replace("{{practice_count}}", str(counts["practice"]))
+        outputs[k] = outputs[k].replace("{{card_count}}", str(counts["cards"])).replace("{{audio_count}}", str(counts["audio"])).replace("{{practice_count}}", str(counts["practice"])).replace("{{unit_count}}", str(len(units)))
         if "{{" in outputs[k]:
             raise ContentError(f"unresolved placeholder in {k}: {re.findall(r'{{[^}]*}}', outputs[k])[:3]}")
 
@@ -899,7 +899,7 @@ def main():
 
     site_jobs = {k: j for k, j in comp.audio.jobs.items() if k not in card_jobs}
     report = {
-        "course": course["title"], "totalMinutes": total,
+        "course": course["title"],
         "units": [{"id": u["id"], "title": u["title"], "group": u["group"], "minutes": u.get("minutes") or {}, "total": u["total"]} for u in units],
         "counts": {"units": len(units), "cards": len(comp.cards), "ankiCards": 2 * len(comp.cards), "apkgMedia": media_count,
                    "siteAudio": len(site_jobs), "siteAudioSeconds": round(sum(j["duration"] for j in site_jobs.values()), 1),

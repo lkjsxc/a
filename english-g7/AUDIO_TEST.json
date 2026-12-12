@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1001,
- "exact": 918,
+ "files": 1060,
+ "exact": 975,
  "reviewed": {
   "eg7-u01-002-w": {
    "expected": "pen",
@@ -339,6 +339,27 @@
    "words": 1,
    "review": "Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
   },
+  "eg7-u14a-007-s": {
+   "expected": "how much are these jeans",
+   "heard": "How much are these genes?",
+   "errors": 1,
+   "words": 5,
+   "review": "Homophone: jeans and genes are both /dʒˈiːnz/ (phonemes reviewed); faster-whisper medium.en hears \"How much are these jeans?\"."
+  },
+  "eg7-u14a-011-w": {
+   "expected": "socks",
+   "heard": "Zox",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈɑːks/ (phonemes reviewed); faster-whisper medium.en hears \"Socks\"."
+  },
+  "eg7-u14a-020-w": {
+   "expected": "cute",
+   "heard": "Acute.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with a leading breath that Whisper writes as a syllable. Synthesized as /kjˈuːt/ (phonemes reviewed); faster-whisper medium.en hears \"Cute.\"."
+  },
   "eg7-u15-009-w": {
    "expected": "says",
    "heard": "It says.",
@@ -492,24 +513,10 @@
   },
   "u05-l1": {
    "expected": "good morning everyone good morning mr brown how are you ken i am good thank you and you i am great thanks okay open your textbook to page twelve pardon page twelve excuse me what is this in english it is an eraser how do you spell it e r a s e r",
-   "heard": "Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good. Thank you. And you? I'm great. Thanks. Okay. Open your textbook to page 12. Pardon. Page 12. Excuse me. What's this in English? It's an eraser. How do you spell it? E-r-e-s-e-r.",
+   "heard": "Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good, thank you. And you? I'm great, thanks. Okay, open your textbook to page 12. Pardon. Page 12. Excuse me. What's this in English? It's an eraser. How do you spell it? E-R-E-S-E-R.",
    "errors": 1,
    "words": 54,
-   "review": "Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'."
-  },
-  "u05-s1": {
-   "expected": "hello i am mr brown nice to meet you hello mr brown my name is mika nice to meet you too how are you today i am fine thank you and you i am great okay open your textbook to page eleven pardon page eleven",
-   "heard": "Hello, I'm mr. Brown nice to meet you. Hello, mr. Brown. My name is Mika. Nice to meet you, too How are you today? I'm fine. Thank you and you I'm great. Okay open your textbook to page 11 pardons page 11",
-   "errors": 1,
-   "words": 45,
-   "review": "'Pardon? Page eleven': the rising 'Pardon?' runs into 'page'; Whisper writes 'pardons'. Phonemes /pˈɑːɹdən/ verified."
-  },
-  "u05-s1-r": {
-   "expected": "hello i am mr brown nice to meet you hello mr brown my name is mika nice to meet you too how are you today i am fine thank you and you i am great okay open your textbook to page eleven pardon page eleven",
-   "heard": "Hello, I'm mr. Brown nice to meet you Hello, mr. Brown, my name is Mika nice to meet you, too How are you today? I'm fine. Thank you and you I'm great, okay, open your textbook to page 11. Pardons Page 11",
-   "errors": 1,
-   "words": 45,
-   "review": "'Pardon? Page eleven': the rising 'Pardon?' runs into 'page'; Whisper writes 'pardons'. Phonemes /pˈɑːɹdən/ verified."
+   "review": "Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'. Regenerated for the Mr./Excuse me pronunciation fix."
   },
   "u07-l1": {
    "expected": "emma do you like sports yes i do i like tennis very much do you play tennis after school yes i do do you play tennis ken no i do not i play soccer but i want to play tennis great i have two rackets",
@@ -581,6 +588,13 @@
    "errors": 2,
    "words": 86,
    "review": "Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u14a-l2": {
+   "expected": "one excuse me how much is this pink skirt it is fifty dollars oh that is expensive how about these socks they are fifteen dollars question how much are the socks two daniel are those your glasses on the desk no they are not my glasses are black those are brown oh maybe they are mr brown's question what color are daniel's glasses three look at those red jackets lisa they are very cool yes they are and this blue dress is very pretty really i like the red jackets question which clothes are red one excuse me how much is this pink skirt it is fifty dollars oh that is expensive how about these socks they are fifteen dollars question how much are the socks two daniel are those your glasses on the desk no they are not my glasses are black those are brown oh maybe they are mr brown's question what color are daniel's glasses three look at those red jackets lisa they are very cool yes they are and this blue dress is very pretty really i like the red jackets question which clothes are red",
+   "heard": "Number one, excuse me. How much is this pink skirt? It's $50.00. Oh, that's expensive. How about these socks? They are $15.00 Question how much are the socks? number two Daniel are those your glasses on the desk? No, they aren't my glasses are black. Those are brown. Oh Maybe they're mr. Browns Question what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question, which clothes are red? Number one. Excuse me. How much is this pink skirt? It's $50. Oh, that's expensive. How about these socks? They are fifteen dollars. Question, how much are the socks? Number two. Daniel, are those your glasses on the desk? No, they aren't. My glasses are black. Those are brown. Oh, maybe they are Mr. Brown's. Question, what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question, which clothes are red?",
+   "errors": 1,
+   "words": 190,
+   "review": "Only difference is the apostrophe: Whisper wrote \"mr. Browns\" for the first play; the second play is heard as \"Mr. Brown's\". Synthesized /mˈɪstɚ bɹˈaʊnz/."
   },
   "u15-r1": {
    "expected": "my grandfather lives in nagano he is seventy years old but he is very active he gets up at five every morning and walks his dog in the park he has a big garden he grows tomatoes and potatoes there he does not use a smartphone so he writes letters to me i always enjoy his letters every summer my family visits him he cooks fresh vegetables for us my brother does not like tomatoes but he eats my grandfather's tomatoes",

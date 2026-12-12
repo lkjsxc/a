@@ -16,7 +16,8 @@ const siteBase = JSON.parse(await readFile(path.join(out, 'build.json'), 'utf8')
 const errors: string[] = [];
 const fail = (m: string) => errors.push(m);
 
-// 1. Minutes: each activity counted once, the course totals exactly 1,200.
+// 1. Units and time estimates. Each unit's activities are counted once and its page states its estimate.
+// The course has no fixed total duration and no score target (owner Post 233400, 2026-12-12).
 type Unit = { id: string; minutes: Record<string, number>; total: number };
 const units = report.units as Unit[];
 for (const u of units) {
@@ -26,8 +27,12 @@ for (const u of units) {
   if (!page.includes(`**${u.total}分**`)) fail(`${u.id}: unit page does not state its ${u.total} minutes`);
 }
 const total = units.reduce((a, u) => a + u.total, 0);
-if (total !== 1200 || report.totalMinutes !== 1200) fail(`course minutes ${total}, expected 1200`);
-if (units.length !== 20) fail(`expected 20 units, found ${units.length}`);
+const unitPages = (await readdir(path.join(course, 'units'))).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3)).sort();
+if (JSON.stringify(unitPages) !== JSON.stringify(units.map(u => u.id).sort())) fail(`unit pages ${unitPages} do not match the report's units`);
+for (const f of (await readdir(course, { recursive: true })).filter(f => f.endsWith('.md'))) {
+  const text = await readFile(path.join(course, f), 'utf8');
+  for (const promise of ['偏差値65', '20時間', '1,200分']) if (text.includes(promise)) fail(`english-g7/${f}: obsolete promise "${promise}"`);
+}
 
 // 2. MP3 decoding: walk every MPEG frame header; the stream must be continuous and long enough.
 const rates = [[11025, 12000, 8000], [0, 0, 0], [22050, 24000, 16000], [44100, 48000, 32000]];
@@ -100,9 +105,9 @@ const rows = parse(tsvText, { delimiter: '\t', quote: false, comment: '#', comme
 const ids = new Set<string>();
 for (const r of rows) {
   if (r.length !== 9) fail(`TSV ${r[0]}: ${r.length} fields`);
-  if (!/^[a-z]\d\d-\d{3}$/.test(r[0]) || ids.has(r[0])) fail(`TSV: bad or duplicate id ${r[0]}`);
+  if (!/^[a-z]\d\d[a-z]?-\d{3}$/.test(r[0]) || ids.has(r[0])) fail(`TSV: bad or duplicate id ${r[0]}`);
   ids.add(r[0]);
-  if (!r[8].split(' ').includes(`english-g7::${r[0].slice(0, 3)}`) || !/english-g7::(word|phrase|sentence)/.test(r[8])) fail(`TSV ${r[0]}: tags ${r[8]}`);
+  if (!r[8].split(' ').includes(`english-g7::${r[0].split('-')[0]}`) || !/english-g7::(word|phrase|sentence)/.test(r[8])) fail(`TSV ${r[0]}: tags ${r[8]}`);
   if (r.slice(1, 5).some(v => !v.trim())) fail(`TSV ${r[0]}: empty required field`);
   if (/\{\{|TODO|TBD|XXX/.test(r.join(' '))) fail(`TSV ${r[0]}: placeholder text`);
 }

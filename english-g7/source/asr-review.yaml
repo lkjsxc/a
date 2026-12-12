@@ -144,6 +144,15 @@ eg7-u14-020-w:
 eg7-u14-021-w:
   heard: 'No'
   reason: Isolated word or phrase with no context. Synthesized as /nˈoʊ/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
+eg7-u14a-007-s:
+  heard: How much are these genes?
+  reason: 'Homophone: jeans and genes are both /dʒˈiːnz/ (phonemes reviewed); faster-whisper medium.en hears "How much are these jeans?".'
+eg7-u14a-011-w:
+  heard: Zox
+  reason: Isolated word or phrase with no context. Synthesized as /sˈɑːks/ (phonemes reviewed); faster-whisper medium.en hears "Socks".
+eg7-u14a-020-w:
+  heard: Acute.
+  reason: Isolated word with a leading breath that Whisper writes as a syllable. Synthesized as /kjˈuːt/ (phonemes reviewed); faster-whisper medium.en hears "Cute.".
 eg7-u15-009-w:
   heard: It says.
   reason: Isolated word or phrase with no context. Synthesized as /sˈɛz/ (phonemes reviewed); Whisper chose a homophone or near minimal pair.
@@ -209,9 +218,9 @@ u04-s1-r:
   heard: See tree grain tea eat see rain train day play boat snow cow house moon food book luck car fork bird girl nurse banana guitar camera Japan Japanese
   reason: 'List of single words without sentence context (minimal-pair practice). Phonemes reviewed: every word is synthesized with the scripted vowel; Whisper substitutes near words.'
 u05-l1:
-  heard: Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good. Thank you. And you? I'm great. Thanks. Okay. Open your textbook to page 12. Pardon. Page 12. Excuse me. What's this
-    in English? It's an eraser. How do you spell it? E-r-e-s-e-r.
-  reason: Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'.
+  heard: Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good, thank you. And you? I'm great, thanks. Okay, open your textbook to page 12. Pardon. Page 12. Excuse me. What's this
+    in English? It's an eraser. How do you spell it? E-R-E-S-E-R.
+  reason: Spelled letters E, R, A, S, E, R are synthesized /ˈiː ˈɑːɹ ˈeɪ ˈɛs ˈiː ˈɑːɹ/; Whisper wrote the spelling it expected for 'eraser'. Regenerated for the Mr./Excuse me pronunciation fix.
 u05-s1:
   heard: Hello, I'm mr. Brown nice to meet you. Hello, mr. Brown. My name is Mika. Nice to meet you, too How are you today? I'm fine. Thank you and you I'm great. Okay open your textbook to page 11 pardons
     page 11
@@ -258,6 +267,14 @@ u14-r1:
     too. Its name is Coco. It's very small. Soda and I love it. We play with it every day. My friends often come to our house. They like my mother's cake very much. My mother is happy, and Coco is happy,
     too.
   reason: 'Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+u14a-l2:
+  heard: Number one, excuse me. How much is this pink skirt? It's $50.00. Oh, that's expensive. How about these socks? They are $15.00 Question how much are the socks? number two Daniel are those your glasses
+    on the desk? No, they aren't my glasses are black. Those are brown. Oh Maybe they're mr. Browns Question what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very
+    cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question, which clothes are red? Number one. Excuse me. How much is this pink skirt? It's $50. Oh, that's expensive.
+    How about these socks? They are fifteen dollars. Question, how much are the socks? Number two. Daniel, are those your glasses on the desk? No, they aren't. My glasses are black. Those are brown. Oh,
+    maybe they are Mr. Brown's. Question, what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I
+    like the red jackets. Question, which clothes are red?
+  reason: 'Only difference is the apostrophe: Whisper wrote "mr. Browns" for the first play; the second play is heard as "Mr. Brown''s". Synthesized /mˈɪstɚ bɹˈaʊnz/.'
 u15-r1:
   heard: My grandfather lives in Nagano. He is 70 years old, but he is very active. He gets up at five every morning and walks his dog in the park. He has a big garden. He grows tomatoes and potatoes there.
     He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats

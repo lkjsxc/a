@@ -95,7 +95,7 @@ export function render(source: string, markdown: string, sources: Set<string>, f
   }
   const social = source.startsWith('social-studies/');
   if (source.startsWith('english-g7/')) {
-    const lesson = /^english-g7\/units\/[a-z]\d\d\.md$/.test(source);
+    const lesson = /^english-g7\/units\/[a-z]\d\d[a-z]?\.md$/.test(source); // u14a: a supplementary lesson after u14
     return { source, path: route(source), title, section: '英語', group: lesson ? '' : '英語の資料', body: document.body.innerHTML, headings, lesson };
   }
   const code = posix.basename(source, '.md');
