@@ -419,6 +419,17 @@ class Compiler:
                 + (f'<p>{inline(block["tip"])}</p>' if block.get("tip") else "") + "</div>")
 
     def reading(self, block: dict, page: str, where: str) -> str:
+        # AUTHORING.md requires these fields; an explicitly empty glossary is
+        # sufficient when the passage introduces no new vocabulary.
+        if not isinstance(block, dict):
+            raise ContentError(f"{where}: reading must be a mapping")
+        required = ("id", "title", "voice", "text", "glossary", "questions", "chunks", "translation")
+        missing = [key for key in required if key not in block or block[key] is None
+                   or (key != "glossary" and not block[key])]
+        if missing:
+            raise ContentError(f"{where}: reading missing or empty required fields: {', '.join(missing)}")
+        if not isinstance(block["glossary"], dict):
+            raise ContentError(f"{where}: reading glossary must be a mapping")
         rid = block["id"]
         self.uid(rid, where)
         paras = block["text"]
