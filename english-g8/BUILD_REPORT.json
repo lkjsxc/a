@@ -59,23 +59,38 @@
     "check": 5
    },
    "total": 60
+  },
+  {
+   "id": "u04",
+   "title": "to不定詞②（〜するために・〜するための・感情の原因）",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "explain": 13,
+    "practice": 15,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 4,
-  "cards": 82,
-  "ankiCards": 164,
-  "apkgMedia": 164,
-  "siteAudio": 20,
-  "siteAudioSeconds": 1088.7,
-  "diagrams": 7,
-  "listening_tracks": 10,
-  "practice_basic": 47,
-  "practice_exam": 45,
-  "practice_items": 200,
-  "practice_standard": 36,
-  "reading_passages": 4,
-  "speaking_tracks": 6
+  "units": 5,
+  "cards": 110,
+  "ankiCards": 220,
+  "apkgMedia": 220,
+  "siteAudio": 26,
+  "siteAudioSeconds": 1457.0,
+  "diagrams": 10,
+  "listening_tracks": 13,
+  "practice_basic": 63,
+  "practice_exam": 60,
+  "practice_items": 259,
+  "practice_standard": 48,
+  "reading_passages": 5,
+  "speaking_tracks": 8
  },
  "audio": [
   {
@@ -237,6 +252,54 @@
    "duration": 82.08,
    "key": "eba5fba54d556a73095d02c0ec23a2872504ab2c6ac81f0e84b9669e6e13ea83",
    "transcript": "Yuki, what do you enjoy doing after school? I enjoy drawing pictures. My hobby is making short comic stories. Wow, that's wonderful! I'm not good at drawing, so I want to see your comics. Sure! How about you, Daniel? What do you want to be in the future? I want to be an English teacher because I love talking with students. That's great! I'm good at making posters. How about making a poster for the English club together? Sounds good! Let's do it tomorrow."
+  },
+  {
+   "id": "u04-l1",
+   "file": "audio/u04-l1.mp3",
+   "kind": "listening",
+   "duration": 39.31,
+   "key": "51f36105c48f2b40016cda20ba818451acf2e2653a6aa0cc39d42e35303daa50",
+   "transcript": "Good morning, Mika! How was your weekend? It was great! On Sunday, I went to a restaurant in the next town with my family. Really? Why did you go there? To eat lunch for my grandmother's birthday. The food was delicious. That's nice! I'm glad to hear that. How about you, Emma? What did you do on Sunday? I went to the station to meet my aunt from Canada. Oh, your aunt came to Japan! Yes. I was surprised to see my uncle with her! She also gave me a special present. How nice! I have a lot of homework to do tonight, so I'm going to study hard after school."
+  },
+  {
+   "id": "u04-l2",
+   "file": "audio/u04-l2.mp3",
+   "kind": "listening",
+   "duration": 110.28,
+   "key": "38bde3108019ae2735a8e46ef471dd6dab7742b3cc4b7227325be33cacfa5b13",
+   "transcript": "Number one. Where are you going, Ken? I'm going to the station. I'll come home before dinner. Why are you going to the station? Are you going to meet Mr. Brown? No. I'm going there to buy a train ticket for our summer trip. Question. Why is Ken going to the station? Number two. Hello! Can I help you? Yes, please. I'm hungry, so I want something to eat. How about an egg sandwich or some bread? An egg sandwich, please. I don't need anything to drink. Question. What does Lisa want? Number three. Hi, Daniel. Do you want to go to the movies tonight? I'm sorry, Yuki. I can't go tonight. Oh, really? Are you sick? No, I'm fine. But I have a lot of homework to do for tomorrow's English class. Question. Why can't Daniel go to the movies tonight? Number one. Where are you going, Ken? I'm going to the station. I'll come home before dinner. Why are you going to the station? Are you going to meet Mr. Brown? No. I'm going there to buy a train ticket for our summer trip. Question. Why is Ken going to the station? Number two. Hello! Can I help you? Yes, please. I'm hungry, so I want something to eat. How about an egg sandwich or some bread? An egg sandwich, please. I don't need anything to drink. Question. What does Lisa want? Number three. Hi, Daniel. Do you want to go to the movies tonight? I'm sorry, Yuki. I can't go tonight. Oh, really? Are you sick? No, I'm fine. But I have a lot of homework to do for tomorrow's English class. Question. Why can't Daniel go to the movies tonight?"
+  },
+  {
+   "id": "u04-l3",
+   "file": "audio/u04-l3.mp3",
+   "kind": "listening",
+   "duration": 80.71,
+   "key": "c95bd9781c70c6269066f43adb6f894b160e781784da794cf29adf3d3ed61398",
+   "transcript": "Good morning, everyone. I want to tell you about last Sunday. I went to a big bookstore in the next town to buy a book about stars. I like stars very much, and I wanted a good book to read on summer vacation. At the bookstore, I was surprised to see Mr. Brown! He came there to buy a Japanese comic to read on the train. I found a wonderful book about stars, and I talked with Mr. Brown in English. I was very happy to talk with him there. Thank you. Question one. Why did Yuki go to the bookstore? Question two. How did Yuki feel when she saw Mr. Brown at the bookstore? Good morning, everyone. I want to tell you about last Sunday. I went to a big bookstore in the next town to buy a book about stars. I like stars very much, and I wanted a good book to read on summer vacation. At the bookstore, I was surprised to see Mr. Brown! He came there to buy a Japanese comic to read on the train. I found a wonderful book about stars, and I talked with Mr. Brown in English. I was very happy to talk with him there. Thank you. Question one. Why did Yuki go to the bookstore? Question two. How did Yuki feel when she saw Mr. Brown at the bookstore?"
+  },
+  {
+   "id": "u04-r1",
+   "file": "audio/u04-r1.mp3",
+   "kind": "reading",
+   "duration": 44.66,
+   "key": "e9d24f21b1a9bbcec7e5a6307b451eaa2e18d25f99ede13880ff3c0704c27c7b",
+   "transcript": "Hi Emma, I found this notice at Midori City Library yesterday. I was very happy to find it because there are four fun events for junior high school students. Do you want to go to the library with me this summer? I want to join the event on August 1st to talk with people from other countries. I want to be a tour guide someday, so I need to practice English. We do not need to bring anything to this event. Also, the library has many interesting books to read, and there is a small cafe near the library. After the event, we can go there to get something to drink. Are you free on August 1st? If you are free, let's meet at the station at 9:30 to walk to the library together. Your friend, Mika"
+  },
+  {
+   "id": "u04-s1",
+   "file": "audio/u04-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.5,
+   "key": "22336f632f04a105075563c9381d951d50a1fca2cd88114c537908aa3b6ec0bb",
+   "transcript": "Daniel, why did you come to Japan? I came to Japan to learn Japanese and to make new friends. I'm glad to hear that! Where is a good place to visit this weekend? How about Midori Park? There are many things to see there, and there is delicious food to eat near the park. Sounds good! Oh, look at the clock. It's time to go home. That's right. See you tomorrow!"
+  },
+  {
+   "id": "u04-s1-r",
+   "file": "audio/u04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 66.84,
+   "key": "6b85992a4d83890bd804e44fbf6b3e36c589dc92a08a3dc084eb4787ecb6c142",
+   "transcript": "Daniel, why did you come to Japan? I came to Japan to learn Japanese and to make new friends. I'm glad to hear that! Where is a good place to visit this weekend? How about Midori Park? There are many things to see there, and there is delicious food to eat near the park. Sounds good! Oh, look at the clock. It's time to go home. That's right. See you tomorrow!"
   }
  ],
  "spellingUnknown": [],
@@ -292,6 +355,19 @@
    "limit": 0.37,
    "longestRun": 1,
    "sequence": "イアウエアイウエイアウエイアウイウアエイウアエイウアイウア"
+  },
+  "source/units/u04.md": {
+   "items": 30,
+   "keys": {
+    "ア": 8,
+    "イ": 7,
+    "ウ": 9,
+    "エ": 6
+   },
+   "maxShare": 0.3,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエイエアウウイエアエウイアウイウアエイアウエイウアイウア"
   }
  },
  "tts": {

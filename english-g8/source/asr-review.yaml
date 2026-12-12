@@ -27,3 +27,18 @@ eg8-u03-025-w:
 u03-l3:
   heard: "Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club on Weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds in Japan I want to learn Japanese cooking. I hope to make Japanese food for my family someday Thank you Question one. What does Daniel enjoy doing on weekends? Question two, what does Daniel want to learn in Japan? Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club. On weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds. In Japan, I want to learn Japanese cooking. I hope to make Japanese food for my family someday. Thank you. Question 1. What does Daniel enjoy doing on weekends? And two, what does Daniel want to learn in Japan?"
   reason: In the second play only, Whisper heard "Question two" as "And two"; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word.
+eg8-u04-006-w:
+  heard: "Be glad, too."
+  reason: "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /biː ɡlˈæd tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\", as with \"be going to\" (U01) and \"decide to\" (U03)."
+eg8-u04-007-w:
+  heard: "Be sad, too."
+  reason: "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /biː sˈæd tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\"."
+eg8-u04-008-w:
+  heard: "Be Surprised Too"
+  reason: "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /biː sɚpɹˈaɪzd tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\"."
+eg8-u04-025-w:
+  heard: "Sal"
+  reason: "Isolated word with no context. Synthesized as /sˈɛl/ (phonemes reviewed); Whisper chose the name \"Sal\", a near minimal pair, as with \"carry\" heard as \"Terry\" in U01. The example sentence (\"The shop near the station sells delicious cakes.\") is heard exactly."
+u04-r1:
+  heard: "Hi, Emma. I found this notice at Midori City Library yesterday. I was very happy to find it because there are four fun events for junior high school students. Do you want to go to the library with me this summer? I want to join the event on August 1 to talk with people from other countries. I want to be a tour guide someday, so I need to practice English. We do not need to bring anything to this event. Also, the library has many interesting books to read, and there is a small cafe near the library. After the event, we can go there to get something to drink. Are you free on August 1st? If you are free, let's meet at the station at 9.30 to walk to the library together. Your friend Mika."
+  reason: "Whisper wrote the first \"August 1st\" as \"August 1\" (synthesized /ˈɔːɡəst fˈɜːst/, phonemes reviewed); the second \"August 1st\" in the same voice is heard as \"1st\", and the passage is otherwise word-for-word."

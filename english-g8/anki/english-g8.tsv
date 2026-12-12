@@ -85,3 +85,31 @@ g8-u03-025	member	部員・メンバー	There are ten members in the science clu
 g8-u03-026	I enjoy playing the guitar.	私はギターを弾くことを楽しみます。	I enjoy playing the guitar in my room after dinner.	私は夕食のあと、自分の部屋でギターを弾くことを楽しみます。	enjoy のうしろは -ing 形		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence
 g8-u03-027	Reading books is fun.	本を読むことは楽しいです。	Reading books is fun on rainy weekends.	雨の週末に本を読むことは楽しいです。	動名詞の主語なので動詞は is		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence
 g8-u03-028	I want to be a doctor in the future.	私は将来、医者になりたいです。	I want to be a doctor in the future because I want to help sick people.	病気の人を助けたいので、私は将来、医者になりたいです。	want to be ＋ 職業 ＋ in the future		U03 to不定詞①（〜すること）と動名詞	english-g8::u03 english-g8::sentence
+g8-u04-001	something to drink	何か飲み物	Do you want something to drink after practice?	練習のあと、何か飲み物がほしいですか。	something のうしろに to ＋ 動詞の原形		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-002	something to eat	何か食べるもの	Let&#x27;s stop at that shop to buy something to eat.	何か食べるものを買うために、あの店に寄りましょう。	something のうしろに to ＋ 動詞の原形		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-003	It&#x27;s time to ~.	〜する時間です。	It&#x27;s time to finish your homework.	宿題を終わらせる時間ですよ。	time のうしろに to		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-004	a lot of homework to do	やるべきたくさんの宿題	Tom has a lot of homework to do this weekend.	トムは今週末、やるべき宿題がたくさんあります。	homework のうしろに to do		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-005	many places to visit	訪れるべきたくさんの場所	There are many places to visit in Hokkaido.	北海道には訪れるべき場所がたくさんあります。	places のうしろに to visit		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-006	be glad to ~	〜してうれしい	I&#x27;m glad to meet your sister.	あなたのお姉さんに会えてうれしいです。	happy to ~ とほぼ同じ意味		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-007	be sad to ~	〜して悲しい	Lisa was sad to say goodbye to her friend.	リサは友だちにさようならを言って悲しくなりました。	s で始まる3文字 ＋ to		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-008	be surprised to ~	〜して驚く	I was surprised to hear Ken&#x27;s voice on the phone.	私は電話でケンの声を聞いて驚きました。	surprised の -d を忘れない		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::phrase
+g8-u04-009	I&#x27;m sorry to hear that.	それはお気の毒に。（それを聞いて残念です。）	Your dog is sick? I&#x27;m sorry to hear that.	あなたの犬が病気なの？それはお気の毒に。	よくない知らせへの返事		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::sentence
+g8-u04-010	something	何か	I want something to read on the bus.	バスの中で読むものが何かほしいです。	some ＋ thing		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-011	anything	（疑問文・否定文で）何か	Do you have anything to read in your bag?	かばんの中に何か読むものを持っていますか。	any ＋ thing		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-012	nothing	何も〜ない	We had nothing to do on that rainy afternoon.	その雨の午後、私たちはすることが何もありませんでした。	no ＋ thing		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-013	news	ニュース・知らせ	Mika was happy to tell her mother the good news.	ミカはお母さんにそのよい知らせを伝えられてうれしかったです。	new ＋ s		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-014	delicious	とてもおいしい	We went to that small shop to eat delicious cake.	私たちはおいしいケーキを食べるために、あの小さな店へ行きました。	ci と ous が入る9文字		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-015	restaurant	レストラン	My family went to a new restaurant to eat dinner.	私の家族は夕食を食べるために、新しいレストランへ行きました。	rest ＋ aurant		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-016	supermarket	スーパーマーケット	Dad went to the supermarket to buy some eggs.	父は卵を買うためにスーパーマーケットへ行きました。	super ＋ market		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-017	hospital	病院	Yuki went to the hospital to visit her sick aunt.	ユキは病気のおばのお見舞いに病院へ行きました。	h で始まり、tal で終わる8文字		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-018	ticket	切符・チケット	Ken went to the museum to buy two tickets.	ケンはチケットを2枚買うために博物館へ行きました。	ck のつづりに注意		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-019	information	情報	I used my computer to find some information about Kyoto.	私は京都についての情報を調べるためにコンピューターを使いました。	最後は -tion		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-020	message	メッセージ・伝言	I was happy to get a message from Emma.	私はエマからメッセージをもらってうれしかったです。	s が2つ		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-021	event	行事・イベント	Our town has many events to enjoy in summer.	私たちの町には、夏に楽しめる行事がたくさんあります。	e で始まる5文字		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-022	poster	ポスター	We made a big poster to tell students about the music show.	私たちは音楽発表会のことを生徒に知らせるために、大きなポスターを作りました。	post ＋ er		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-023	choose	〜を選ぶ	You can choose a movie to watch tonight.	今夜見る映画を選んでいいですよ。	o が2つ		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-024	save	〜をためる	I saved money to buy a new bike.	私は新しい自転車を買うためにお金をためました。	過去形は saved		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-025	sell	〜を売る	The shop near the station sells delicious cakes.	駅の近くの店は、おいしいケーキを売っています。	l が2つ		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-026	arrive	着く・到着する	We were happy to arrive at the park before lunch.	私たちは昼食の前に公園に着いてうれしかったです。	r が2つ（arrive at ~）		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
+g8-u04-027	I went to the library to study.	私は勉強するために図書館へ行きました。	I went to the library to study with Ken.	私はケンといっしょに勉強するために図書館へ行きました。	それだけで終われる文 ＋ to ＋ 動詞の原形		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::sentence
+g8-u04-028	Why did you go there? — To buy a present.	なぜそこへ行ったのですか。—プレゼントを買うためです。	Why did you go to the store? — To buy a present for my dad.	なぜその店へ行ったのですか。—父にプレゼントを買うためです。	Why ~? に To ~. で答える		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::sentence

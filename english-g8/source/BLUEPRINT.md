@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U03 staged; the rest planned in this order)
+## Route (S00–U04 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U01 | 未来の文 be going to / will (57 min, staged) | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
 | U02 | 接続詞 when / if / that / because (60 min, staged) | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
 | U03 | to不定詞①（〜すること）と動名詞 (60 min, staged) | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
-| U04 | to不定詞②（〜するために・〜するための・感情の原因） | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
+| U04 | to不定詞②（〜するために・〜するための・感情の原因） (60 min, staged) | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
 | R01 | 中2 1学期のまとめテスト | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
 | U05 | 助動詞 must / have to / should / may・会話の助動詞 | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
 | U06 | 文の形 SVC・SVOO・SVOC | 中2 第2部 | look / sound / feel / become / get + adj, give / show / tell / teach / send / buy / make + 人 + 物 (to / for), call / name / make + O + C | U14, U16, U17A | SS P5 Oct; NH-type U4/U8 |
@@ -129,3 +129,23 @@ reason supports the opinion, the rubric given the course's 観点 form. Blind so
 actions (Ken and the guitar: happy → sad → glad → enjoys) and the first opinion writing with reasons (agree and disagree
 models, 30–50 words). 28 cards append the U03 subdeck (deck_offsets [u01, u02, u03]). Next: U04 to-infinitive (purpose,
 adjective use, emotion), opening with S00 第3問B-2 (There were ~) and U03 want to / decide to.
+
+## U04 to-infinitive (purpose, after a noun, cause of a feeling) (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-itzlcfbd, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第3問B-2 (There were + a past time word,
+written fresh), U03 want to / decide to / My dream is to and U13 / U02 Why — Because, so `Why ~? — To ~.` is the bridge.
+Teaching decisions: the four uses are told apart by the word just before to (a verb → 〜すること; a noun or something /
+anything / nothing → 〜するための; a sentence that could end there → 〜するために; glad / happy / sad / surprised / sorry →
+〜して); `Why ~?` accepts both `To ~.` and `Because ~.`, so a choice item never offers a correct Because-answer as a
+distractor and every written Why item lists both forms; glad and happy never share a choice item and every うれしい item
+accepts both; `I want something to drink.` and `I want to drink something.` are both accepted; no order item can also form
+`have to`; `stop to ~` is explained (U03 promised it) but never offered as a distractor. Kept out: It is ~ to (U07),
+how / what to (U07), an adjective between something and to, too ~ to / enough to, would like. Editor changes: a reading
+question that the e-mail alone answered replaced by one that needs the notice row and the e-mail (start time 10:00 versus
+the 9:30 meeting time); the exam text's old friend renamed (Lisa is a classmate elsewhere); card hints that spelled the
+whole word replaced in the course style; `very delicious` made plain; chunk splits rebuilt so the chunks cover the e-mail;
+a front-placed purpose (`To borrow two books, I went ~.`), `In my town, there are ~` and the reading's tour-guide reason
+accepted. The first Grade 8 notice-plus-e-mail data reading (a four-row library table with a Bring column) and the first
+e-mail reply with a recommendation (two models). 28 cards append the U04 subdeck (deck_offsets [u01, u02, u03, u04]).
+Next: R01, the Term 1 cumulative test (U01–U04 with Grade 7 recycling, written-answer listening, an e-mail reply).
