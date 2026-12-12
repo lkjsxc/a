@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–R01 staged; the rest planned in this order)
+## Route (S00–U05 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U03 | to不定詞①（〜すること）と動名詞 (60 min, staged) | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） (60 min, staged) | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
 | R01 | 中2 1学期のまとめテスト (85 min, staged) | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
-| U05 | 助動詞 must / have to / should / may・会話の助動詞 | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
+| U05 | 助動詞 must / have to / should / may・会話の表現 (63 min, staged) | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
 | U06 | 文の形 SVC・SVOO・SVOC | 中2 第2部 | look / sound / feel / become / get + adj, give / show / tell / teach / send / buy / make + 人 + 物 (to / for), call / name / make + O + C | U14, U16, U17A | SS P5 Oct; NH-type U4/U8 |
 | U07 | It is ~ (for ~) to ~・how to ~ | 中2 第2部 | It is easy / important / difficult (for me) to ~; how to / what to / where to; tell / teach + 人 + how to ~ | U06, U04 | NH-type U5; SS P5/P7 |
 | U08 | 比較① -er / -est・as ~ as | 中2 第2部 | spelling (bigger, easier), than, the -est in / of, as ~ as, not as ~ as, Which is ~er, A or B? | U10, U13, U16 | SS P6 Nov; NH-type U7 |
@@ -166,3 +166,29 @@ classmate elsewhere) and the party moved to the same evening; Ken answers Mom's 
 replaces a bag brought "because it will be hot"; the card examples were written fresh (the draft repeated each card
 sentence). The error-analysis table links each item to its Grade 8 unit and the Grade 7 unit page. 12 cards append the
 R01 subdeck (deck_offsets [u01, u02, u03, u04, r01]). Next: U05 modals (must / have to / should / may, Shall I ~?).
+
+## U05 modals (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-kylsp3s9, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第2問-1 / 第2問-8 (third-person -s, doesn't with a
+frequency word, written fresh), Grade 7 U09 can + base and Can I ~?, and U01 Will you ~?, so modal + base, May I ~? and Could you ~?
+build on known forms. Teaching decisions: must / have to are taught as the same meaning at this level (must has one form and no
+past; have to changes like a general verb: has to, had to, don't / doesn't have to, Do / Does ~ have to ~?); the central contrast
+must not (ban) versus don't have to (no need) is offered in one choice item only with a sentence that decides it; no choice item
+offers two fully correct modals (must with have to, should with must, may with will, May I with Can I, two of Could / Can / Will
+you); every しなければならない item accepts must and have to, every 必要はない item don't have to and don't need to, every
+してもいいですか item May I and Can I; Shall I / Shall we and Would you like / Do you like are decided by the answer (Yes, please. /
+Yes, let's. / Yes, I do.); have to versus have + noun + to (U04) is explained, and order items with have / has to use verbs
+without a noun object. Kept out: might, must for certainty, will have to, had better, Would you ~? as a request, Must I ~?,
+Yes, you may. Editor changes: a Basic and an end-check option `is` removed (`Lisa is to wash ~` / `Emma is to leave ~` is formal
+but grammatical), an exam option `may` replaced (`I think you may visit ~` is a sensible possibility), the blog's first blank
+moved to a school rule, the speech-contest answer to `Does it have to be long?` made `No, it doesn't.`, ALTs that did not say
+the prompted content removed (Shall I help you? for かばんを持ちましょうか), positional references removed from notes, the
+camp reading titled みどり自然教室. Builder: U05 audio voices have to / has to as [hæftə] / [hæstə] in sentences, as the page
+teaches (eSpeak gave /hæv tə/); card words alone keep the citation form (/hˈæftə/ alone was heard as "After"). Blind solve
+(fresh Sonnet, rendered page + transcripts): all 33 choice and T/F keys matched (mechanical diff); from its flags,
+`You should take a rest.`, `stay home` forms and `help you with your bag` forms became accepted answers, the written-answer lead
+now says we → they, and the speaking tip no longer mentions have to (the dialogue has none). The first rules table plus report
+reading (a five-row camp rules table, one question needing the table and the report) and the first advice e-mail (should +
+because, two models). 28 cards append the U05 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05]). Next: U06 sentence
+patterns (SVC look / become + adj, SVOO give / show / tell + 人 + 物, SVOC call / name / make), opening with S00 第3問A-1 / A-2, B-1.

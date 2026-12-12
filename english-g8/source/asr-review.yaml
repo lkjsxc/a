@@ -48,3 +48,21 @@ r01-l3:
 r01-r1:
   heard: "Hello, everyone. I asked 30 students in our class about summer vacation. Each student chose one answer. Please look at the table. Five students in the swimming group are going to go to the sea, and the others are going to go to the pool. Many students want to visit their grandparents because their grandparents live far away. For example, Tom is going to to go to Hokkaido to see his grandparents. Lisa is in the reading group. She has a lot of books to read for her summer homework. I'm in the reading group too. I'm going to read 10 books this summer. I think that reading is fun. What are you going to do during summer vacation?"
   reason: "Whisper inserted a second \"to\" in \"Tom is going to go to Hokkaido\"; the phonemes of that sentence are unchanged from the previous synthesis, where it was heard exactly (\"going to go to\"), and the passage is otherwise word-for-word. Two pronunciation rules apply here (build.py PRONUNCIATION): \"live far away\" as the verb /lˈɪv/ (eSpeak gave /lˈaɪv/, heard as \"lie\") and Hokkaido as /hoʊkˈaɪdoʊ/ (eSpeak gave /həkˈeɪdoʊ/, heard as \"hakado\")."
+eg8-u05-014-w:
+  heard: What'd you like?
+  reason: Card phrase alone with no context ("~" is silent). Synthesized as /wʊd juː lˈaɪk/ (phonemes reviewed); Whisper wrote the contraction "What'd". The same words are heard exactly in u05-l2 ("Lisa, would you like some tea or orange juice?") and in the card example.
+eg8-u05-020-w:
+  heard: May I speak too?
+  reason: Card phrase ending in "to" with no context ("~" is silent). Synthesized as /mˈeɪ aɪ spˈiːk tuː/ (phonemes reviewed); phrase-final citation "to" is /tuː/, so Whisper chose the homophone "too", as with "be going to" (U01) and "be glad to" (U04).
+eg8-u05-022-w:
+  heard: Where?
+  reason: Isolated word with no context. Synthesized as /wˈɛɹ/ (phonemes reviewed); wear and where are homophones in American English. The card example ("I always wear a cap in summer.") is heard exactly.
+eg8-u05-025-s:
+  heard: My sister wants to become a doctor some day.
+  reason: 'Spelling only: Whisper wrote "someday" as two words ("some day"); synthesized as one word /sˈʌmdeɪ/ (phonemes reviewed), and the sentence is otherwise word-for-word.'
+u05-l1:
+  heard: Excuse me, Mr. Brown. May I ask you a question about the speech contest? Sure, Ken, what is it? Do I have to write my speech in English? Yes, you do. You have to finish it by next Friday. I see. Does it have to be long? No, it doesn't. You don't have to write a long speech. Three minutes is fine. Okay. Can I look at my paper during the speech? You can look at it sometimes, but you must not look at it all the time. You should practice with your family every day. That's a good idea. May I come to the teacher's room tomorrow? Of course. Good luck, Ken.
+  reason: 'Spelling only: Whisper wrote "teachers'' room" (the staff room) as "teacher''s room"; the two are pronounced the same, and the conversation is otherwise word-for-word.'
+u05-l3:
+  heard: Hello, everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? Question 2. What must Yuki's family not do at dinner? Hello everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? 2. What must Yuki's family not do at dinner?
+  reason: In the second play only, Whisper dropped "Question" before "two"; the first play of the same synthesized segments is heard exactly, as with "Question two" in u03-l3, and the second play is otherwise word-for-word.

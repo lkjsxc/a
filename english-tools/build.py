@@ -168,6 +168,11 @@ PRONUNCIATION = [
     (r"\bclose(?= the\b)", "klˈoʊz", r"eg8-.*"),  # the verb (close the window); eSpeak gives the adjective /klˈoʊs/. Grade 8 cards only: Grade 7 audio stays byte-identical
     (r"\bHokkaido\b", "hoʊkˈaɪdoʊ", r"r01-.*"),   # eSpeak gives /həkˈeɪdoʊ/ (heard as "hakado" in r01-r1). Limited to R01 so earlier audio stays byte-identical
     (r"\blive(?= far away\b)", "lˈɪv", r"r01-.*"),  # the verb; eSpeak gives the adjective /lˈaɪv/ before "far away" (heard as "lie"). Grade 8 R01 only
+    # Grade 8 U05 teaches have to / has to as [hæftə] / [hæstə]; eSpeak voices /hæv tə/ and /hɐz tə/. Sentences only (site audio and
+    # card examples): a card word alone keeps the citation form, since /hˈæftə/ alone was heard as "After". Grade 7 U05 has no have / has to,
+    # so earlier audio stays byte-identical.
+    (r"\b[Hh]ave to\b", "hˈæftə", r"u05-.*|eg8-u05-\d+-s"),
+    (r"\b[Hh]as to\b", "hˈæstə", r"u05-.*|eg8-u05-\d+-s"),
 ]
 
 

@@ -88,23 +88,38 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "u05",
+   "title": "助動詞　must / have to / should / may・会話の表現",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 6,
-  "cards": 122,
-  "ankiCards": 244,
-  "apkgMedia": 244,
-  "siteAudio": 33,
-  "siteAudioSeconds": 1982.4,
-  "diagrams": 10,
-  "listening_tracks": 16,
-  "practice_basic": 63,
-  "practice_exam": 80,
-  "practice_items": 294,
-  "practice_standard": 48,
-  "reading_passages": 7,
-  "speaking_tracks": 10
+  "units": 7,
+  "cards": 150,
+  "ankiCards": 300,
+  "apkgMedia": 300,
+  "siteAudio": 39,
+  "siteAudioSeconds": 2305.8,
+  "diagrams": 13,
+  "listening_tracks": 19,
+  "practice_basic": 79,
+  "practice_exam": 95,
+  "practice_items": 353,
+  "practice_standard": 60,
+  "reading_passages": 8,
+  "speaking_tracks": 12
  },
  "audio": [
   {
@@ -370,6 +385,54 @@
    "duration": 66.84,
    "key": "6b85992a4d83890bd804e44fbf6b3e36c589dc92a08a3dc084eb4787ecb6c142",
    "transcript": "Daniel, why did you come to Japan? I came to Japan to learn Japanese and to make new friends. I'm glad to hear that! Where is a good place to visit this weekend? How about Midori Park? There are many things to see there, and there is delicious food to eat near the park. Sounds good! Oh, look at the clock. It's time to go home. That's right. See you tomorrow!"
+  },
+  {
+   "id": "u05-l1",
+   "file": "audio/u05-l1.mp3",
+   "kind": "listening",
+   "duration": 39.98,
+   "key": "d80e396333c397752901050b9fb5acd8f3c03e7d1cc809cd12b9c4f371b03e37",
+   "transcript": "Excuse me, Mr. Brown. May I ask you a question about the speech contest? Sure, Ken. What is it? Do I have to write my speech in English? Yes, you do. You have to finish it by next Friday. I see. Does it have to be long? No, it doesn't. You don't have to write a long speech. Three minutes is fine. OK. Can I look at my paper during the speech? You can look at it sometimes, but you must not look at it all the time. You should practice with your family every day. That's a good idea. May I come to the teachers' room tomorrow? Of course. Good luck, Ken!"
+  },
+  {
+   "id": "u05-l2",
+   "file": "audio/u05-l2.mp3",
+   "kind": "listening",
+   "duration": 81.98,
+   "key": "a8781f4d98ec14e8af75437a87b006abe9422f2218f7cbb7c90c39f5b876dc81",
+   "transcript": "Number one. Mom, shall I wash the dishes? No, thank you, Ken. Could you clean the table? Sure. Question. What will Ken do? Number two. Lisa, would you like some tea or orange juice? I'd like some orange juice, please. Would you like some cake, too? No, thank you. I'm full. Question. What will Lisa have? Number three. Daniel, would you like to go to the movies on Saturday? I'd love to, but I have to help my father in the morning. How about in the afternoon? OK. Let's meet at one o'clock. Question. When will they go to the movies? Number one. Mom, shall I wash the dishes? No, thank you, Ken. Could you clean the table? Sure. Question. What will Ken do? Number two. Lisa, would you like some tea or orange juice? I'd like some orange juice, please. Would you like some cake, too? No, thank you. I'm full. Question. What will Lisa have? Number three. Daniel, would you like to go to the movies on Saturday? I'd love to, but I have to help my father in the morning. How about in the afternoon? OK. Let's meet at one o'clock. Question. When will they go to the movies?"
+  },
+  {
+   "id": "u05-l3",
+   "file": "audio/u05-l3.mp3",
+   "kind": "listening",
+   "duration": 78.74,
+   "key": "893f373b6e5985476d758c2c61813bac557d37c4683ffe44a6ab899ec8126895",
+   "transcript": "Hello, everyone. Today I'm going to talk about the rules in my house. Every day, I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays, I don't have to get up early, so I'm very happy. We also have one big rule. We must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner. Thank you. Question one. What does Yuki have to do every day before school? Question two. What must Yuki's family not do at dinner? Hello, everyone. Today I'm going to talk about the rules in my house. Every day, I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays, I don't have to get up early, so I'm very happy. We also have one big rule. We must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner. Thank you. Question one. What does Yuki have to do every day before school? Question two. What must Yuki's family not do at dinner?"
+  },
+  {
+   "id": "u05-r1",
+   "file": "audio/u05-r1.mp3",
+   "kind": "reading",
+   "duration": 50.09,
+   "key": "7058ce83ea7aa4f74d7aeb68a74163077a7d8b47851d738f37a18032cf19c110",
+   "transcript": "Last month, the second-year students went to Midori Nature Camp for two days. We had to come to the school gate by 7:30 a.m., so I had to get up at six o'clock. I was sleepy, but I was very excited. On the first day, it rained in the afternoon, so we had to stay in the cabin. I was glad to have my rain clothes. My friend Tom forgot his hat, so he had to borrow one from Ms. Green. We didn't have to cook lunch because the camp gave us lunch. On the second day, it was sunny. We wanted to swim in the river, but Ms. Green said, \"You must not swim here. It's dangerous.\" I learned many things at the camp. I think we should always check the weather and help each other. I was happy to stay with my friends."
+  },
+  {
+   "id": "u05-s1",
+   "file": "audio/u05-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.88,
+   "key": "5fc46403285bc9e6bc45cf1fd1d80b68b501e714e987cc112f0087535398eb3c",
+   "transcript": "Hello, Daniel. Please come in. Would you like something to drink? Yes, please. I'd like some tea. Shall we do our homework together first? Yes, let's. Could you teach me this math question? Sure. Look at this. May I use your pencil? Of course. Here you are. Thank you, Ken."
+  },
+  {
+   "id": "u05-s1-r",
+   "file": "audio/u05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 51.74,
+   "key": "3cb3d1a50258b19b2fc8fbee49d36df3da77a21e42296e19120b25cd629a6035",
+   "transcript": "Hello, Daniel. Please come in. Would you like something to drink? Yes, please. I'd like some tea. Shall we do our homework together first? Yes, let's. Could you teach me this math question? Sure. Look at this. May I use your pencil? Of course. Here you are. Thank you, Ken."
   }
  ],
  "spellingUnknown": [],
@@ -451,6 +514,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアエイエアウウイエアエウイアウイウアエイアウエイウアイウア"
+  },
+  "source/units/u05.md": {
+   "items": 31,
+   "keys": {
+    "ア": 8,
+    "イ": 9,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イエアウアウエイウアイエイエアウウイアウエアイイエアウアイウイ"
   }
  },
  "tts": {

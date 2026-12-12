@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 277,
- "exact": 261,
+ "files": 339,
+ "exact": 317,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -80,6 +80,34 @@
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /sˈɛl/ (phonemes reviewed); Whisper chose the name \"Sal\", a near minimal pair, as with \"carry\" heard as \"Terry\" in U01. The example sentence (\"The shop near the station sells delicious cakes.\") is heard exactly."
   },
+  "eg8-u05-014-w": {
+   "expected": "would you like",
+   "heard": "What'd you like?",
+   "errors": 1,
+   "words": 3,
+   "review": "Card phrase alone with no context (\"~\" is silent). Synthesized as /wʊd juː lˈaɪk/ (phonemes reviewed); Whisper wrote the contraction \"What'd\". The same words are heard exactly in u05-l2 (\"Lisa, would you like some tea or orange juice?\") and in the card example."
+  },
+  "eg8-u05-020-w": {
+   "expected": "may i speak to",
+   "heard": "May I speak too?",
+   "errors": 1,
+   "words": 4,
+   "review": "Card phrase ending in \"to\" with no context (\"~\" is silent). Synthesized as /mˈeɪ aɪ spˈiːk tuː/ (phonemes reviewed); phrase-final citation \"to\" is /tuː/, so Whisper chose the homophone \"too\", as with \"be going to\" (U01) and \"be glad to\" (U04)."
+  },
+  "eg8-u05-022-w": {
+   "expected": "wear",
+   "heard": "Where?",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /wˈɛɹ/ (phonemes reviewed); wear and where are homophones in American English. The card example (\"I always wear a cap in summer.\") is heard exactly."
+  },
+  "eg8-u05-025-s": {
+   "expected": "my sister wants to become a doctor someday",
+   "heard": "My sister wants to become a doctor some day.",
+   "errors": 2,
+   "words": 8,
+   "review": "Spelling only: Whisper wrote \"someday\" as two words (\"some day\"); synthesized as one word /sˈʌmdeɪ/ (phonemes reviewed), and the sentence is otherwise word-for-word."
+  },
   "r01-l3": {
    "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
@@ -115,6 +143,20 @@
    "errors": 1,
    "words": 138,
    "review": "Whisper wrote the first \"August 1st\" as \"August 1\" (synthesized /ˈɔːɡəst fˈɜːst/, phonemes reviewed); the second \"August 1st\" in the same voice is heard as \"1st\", and the passage is otherwise word-for-word."
+  },
+  "u05-l1": {
+   "expected": "excuse me mr brown may i ask you a question about the speech contest sure ken what is it do i have to write my speech in english yes you do you have to finish it by next friday i see does it have to be long no it does not you do not have to write a long speech three minutes is fine okay can i look at my paper during the speech you can look at it sometimes but you must not look at it all the time you should practice with your family every day that is a good idea may i come to the teachers room tomorrow of course good luck ken",
+   "heard": "Excuse me, Mr. Brown. May I ask you a question about the speech contest? Sure, Ken, what is it? Do I have to write my speech in English? Yes, you do. You have to finish it by next Friday. I see. Does it have to be long? No, it doesn't. You don't have to write a long speech. Three minutes is fine. Okay. Can I look at my paper during the speech? You can look at it sometimes, but you must not look at it all the time. You should practice with your family every day. That's a good idea. May I come to the teacher's room tomorrow? Of course. Good luck, Ken.",
+   "errors": 1,
+   "words": 116,
+   "review": "Spelling only: Whisper wrote \"teachers' room\" (the staff room) as \"teacher's room\"; the two are pronounced the same, and the conversation is otherwise word-for-word."
+  },
+  "u05-l3": {
+   "expected": "hello everyone today i am going to talk about the rules in my house every day i have to walk my dog before school my brother has to wash the dishes after dinner i do not have to cook dinner because my father always cooks for us on sundays i do not have to get up early so i am very happy we also have one big rule we must not use our phones at dinner i think these rules are good because we can talk a lot at dinner thank you question one what does yuki have to do every day before school question two what must yuki's family not do at dinner hello everyone today i am going to talk about the rules in my house every day i have to walk my dog before school my brother has to wash the dishes after dinner i do not have to cook dinner because my father always cooks for us on sundays i do not have to get up early so i am very happy we also have one big rule we must not use our phones at dinner i think these rules are good because we can talk a lot at dinner thank you question one what does yuki have to do every day before school question two what must yuki's family not do at dinner",
+   "heard": "Hello, everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? Question 2. What must Yuki's family not do at dinner? Hello everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? 2. What must Yuki's family not do at dinner?",
+   "errors": 1,
+   "words": 228,
+   "review": "In the second play only, Whisper dropped \"Question\" before \"two\"; the first play of the same synthesized segments is heard exactly, as with \"Question two\" in u03-l3, and the second play is otherwise word-for-word."
   }
  },
  "unresolved": {},

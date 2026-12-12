@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
 
-const pages = ['english-g7/index.html', 'english-g7/units/s00.html', 'english-g7/units/u01.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g7/anki/index.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/anki/index.html', 'english-g8/SOURCES.html'];
+const pages = ['english-g7/index.html', 'english-g7/units/s00.html', 'english-g7/units/u01.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g7/anki/index.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/anki/index.html', 'english-g8/SOURCES.html'];
 
 for (const route of pages) test(`English static document: ${route}`, async ({ page }) => {
   const active: string[] = [], errors: string[] = [];
@@ -17,7 +17,7 @@ for (const route of pages) test(`English static document: ${route}`, async ({ pa
 test('the English room links every unit in order and pages turn forward', async ({ page, request }) => {
   const catalog = await (await request.get('catalog.json')).json() as { path: string; section: string; lesson: boolean }[];
   const units = catalog.filter(p => p.section === '英語' && p.lesson);
-  expect(units).toHaveLength(31);
+  expect(units).toHaveLength(32);
   expect(units[0].path).toBe('english-g7/units/s00.html');
   expect(units.findIndex(p => p.path.endsWith('r01.html'))).toBe(units.findIndex(p => p.path.endsWith('u11.html')) + 1);
   // The supplementary lesson sits between the units it builds on and the next one.
@@ -38,7 +38,8 @@ test('the English room links every unit in order and pages turn forward', async 
   expect(units.findIndex(p => p.path === 'english-g8/units/u03.html')).toBe(units.findIndex(p => p.path === 'english-g8/units/u02.html') + 1);
   expect(units.findIndex(p => p.path === 'english-g8/units/u04.html')).toBe(units.findIndex(p => p.path === 'english-g8/units/u03.html') + 1);
   expect(units.findIndex(p => p.path === 'english-g8/units/r01.html')).toBe(units.findIndex(p => p.path === 'english-g8/units/u04.html') + 1);
-  expect(units.at(-1)!.path).toBe('english-g8/units/r01.html');
+  expect(units.findIndex(p => p.path === 'english-g8/units/u05.html')).toBe(units.findIndex(p => p.path === 'english-g8/units/r01.html') + 1);
+  expect(units.at(-1)!.path).toBe('english-g8/units/u05.html');
   // Every previously published unit URL still resolves.
   for (const id of ['s00', 'u01', 'u02', 'u03', 'u04', 'u05', 'u06', 'u07', 'u08', 'u09', 'u10', 'u11', 'r01', 'u12', 'u13', 'u14', 'u15', 'u16', 'u17', 'r02'])
     expect((await request.get(`english-g7/units/${id}.html`)).status(), id).toBe(200);
@@ -66,11 +67,14 @@ test('the English room links every unit in order and pages turn forward', async 
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g8\/units\/r01\.html$/);
   await expect(page.locator('main h1')).toHaveText('中2 R01　1学期のまとめテスト（50分・100点）');
+  await page.locator('.page-turn a').last().click();
+  await expect(page).toHaveURL(/english-g8\/units\/u05\.html$/);
+  await expect(page.locator('main h1')).toHaveText('中2 U05　助動詞　must / have to / should / may・会話の表現');
   await page.goto('');
   await expect(page.getByRole('navigation', { name: 'メイン' }).getByRole('link', { name: '英語' })).toBeVisible();
 });
 
-for (const [route, min] of [['english-g7/units/u06.html', 5], ['english-g8/units/s00.html', 2], ['english-g8/units/u01.html', 6], ['english-g8/units/u02.html', 6], ['english-g8/units/u03.html', 6], ['english-g8/units/u04.html', 6], ['english-g8/units/r01.html', 7]] as const) test(`every audio player loads real audio metadata: ${route}`, async ({ page, request }) => {
+for (const [route, min] of [['english-g7/units/u06.html', 5], ['english-g8/units/s00.html', 2], ['english-g8/units/u01.html', 6], ['english-g8/units/u02.html', 6], ['english-g8/units/u03.html', 6], ['english-g8/units/u04.html', 6], ['english-g8/units/r01.html', 7], ['english-g8/units/u05.html', 6]] as const) test(`every audio player loads real audio metadata: ${route}`, async ({ page, request }) => {
   await page.goto(route);
   const players = page.locator('main audio');
   expect(await players.count()).toBeGreaterThanOrEqual(min);
@@ -119,7 +123,7 @@ test('English answers print without opening them', async ({ page }) => {
 test('English pages fit narrow screens', async ({ page }) => {
   for (const width of [320, 390, 768]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html']) {
+    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html']) {
       await page.goto(route);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
     }
@@ -136,7 +140,7 @@ test('English downloads resolve to the Anki package and TSV', async ({ page, req
   }
 });
 
-for (const route of ['english-g7/index.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/scope.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/anki/index.html']) test(`accessibility: ${route}`, async ({ page }) => {
+for (const route of ['english-g7/index.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/scope.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/anki/index.html']) test(`accessibility: ${route}`, async ({ page }) => {
   await page.goto(route);
   const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
   expect(result.violations).toEqual([]);
@@ -195,4 +199,11 @@ test('the Grade 8 deck is a separate download that names its own deck', async ({
   await expect(page.locator('.prose')).toContainText('サブデッキ「R01」');
   await expect(page.locator('.prose')).toContainText('誤答分析表');
   await expect(page.locator('.prose table th', { hasText: 'What do you want to do during summer vacation?' })).toHaveCount(1);
+  // R01 sends the learner on to U05, the first Term 2 unit, which appends its own subdeck and holds a rules table above the report.
+  await expect(page.locator('.prose a[href$="english-g8/units/u05.html"]')).toHaveCount(2);
+  await page.goto('english-g8/units/u05.html');
+  expect(await page.locator('.prose details[open]').count()).toBe(0);
+  await expect(page.locator('.prose')).toContainText('サブデッキ「U05」');
+  await expect(page.locator('.prose table th', { hasText: 'Rule' })).toHaveCount(1);
+  await expect(page.locator('.prose')).toContainText('モデル解答（2）');
 });

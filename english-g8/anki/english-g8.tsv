@@ -125,3 +125,31 @@ g8-u04-025	sell	〜を売る	The shop near the station sells delicious cakes.	�
 g8-u04-026	arrive	着く・到着する	We were happy to arrive at the park before lunch.	私たちは昼食の前に公園に着いてうれしかったです。	r が2つ（arrive at ~）		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::word
 g8-u04-027	I went to the library to study.	私は勉強するために図書館へ行きました。	I went to the library to study with Ken.	私はケンといっしょに勉強するために図書館へ行きました。	それだけで終われる文 ＋ to ＋ 動詞の原形		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::sentence
 g8-u04-028	Why did you go there? — To buy a present.	なぜそこへ行ったのですか。—プレゼントを買うためです。	Why did you go to the store? — To buy a present for my dad.	なぜその店へ行ったのですか。—父にプレゼントを買うためです。	Why ~? に To ~. で答える		U04 to不定詞②（〜するために・〜するための・感情の原因）	english-g8::u04 english-g8::sentence
+g8-u05-001	must ~	〜しなければならない	We must finish this work by Friday.	私たちは金曜日までにこの作業を終えなければなりません。	m で始まる助動詞		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-002	must not ~	〜してはいけない	You must not take pictures in this museum.	この博物館で写真をとってはいけません。	禁止を表す2語		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-003	have to ~	〜しなければならない	I have to study math for the test.	私はテストのために数学を勉強しなければなりません。	h で始まる2語		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-004	has to ~	〜しなければならない（主語が he / she / 1人の人）	My father has to go to Tokyo next week.	父は来週、東京へ行かなければなりません。	三人称単数の形		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-005	had to ~	〜しなければならなかった	She had to stay home last Sunday.	彼女はこの前の日曜日、家にいなければなりませんでした。	過去の形		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-006	don&#x27;t have to ~	〜する必要はない・〜しなくてもよい	You don&#x27;t have to buy a ticket today.	今日は切符を買う必要はありません。	3語。禁止ではない		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-007	Do I have to ~? — No, you don&#x27;t.	〜しなければなりませんか。—いいえ、その必要はありません。	Do I have to wash the car? — No, you don&#x27;t.	車を洗わなければなりませんか。—いいえ、その必要はありません。	答えは do を使う		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::sentence
+g8-u05-008	should ~	〜したほうがいい・〜すべきだ	You should drink some warm tea.	温かいお茶を飲んだほうがいいですよ。	sh で始まる助動詞		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-009	What should I ~?	私は何を〜したらいいですか。	What should I buy for Yuki&#x27;s birthday?	ユキの誕生日に何を買ったらいいですか。	助言を求める		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-010	May I ~?	〜してもよいですか。	May I sit here?	ここに座ってもいいですか。	Can I ~? よりていねい		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-011	may ~	〜かもしれない	Ken may come to the park later.	ケンはあとで公園に来るかもしれません。	m で始まる3文字		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-012	Shall I ~? — Yes, please.	〜しましょうか。—はい、お願いします。	Shall I close the door? — Yes, please.	ドアを閉めましょうか。—はい、お願いします。	私がする申し出		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::sentence
+g8-u05-013	Shall we ~? — Yes, let&#x27;s.	〜しませんか。—ええ、そうしましょう。	Shall we take a walk after lunch? — Yes, let&#x27;s.	昼食のあとに散歩しませんか。—ええ、そうしましょう。	いっしょにするさそい		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::sentence
+g8-u05-014	Would you like ~?	〜はいかがですか。	Would you like some apple juice?	リンゴジュースはいかがですか。	物をすすめる		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-015	Would you like to ~? — I&#x27;d love to.	〜しませんか。—ぜひそうしたいです。	Would you like to play soccer with us? — I&#x27;d love to.	私たちといっしょにサッカーをしませんか。—ぜひそうしたいです。	相手をさそう		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::sentence
+g8-u05-016	I&#x27;d like ~.	〜がほしいのですが。	I&#x27;d like a cup of coffee, please.	コーヒーを1杯お願いします。	I want のていねいな言い方		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-017	Could you ~?	〜していただけませんか。	Could you say that again, please?	もう一度言っていただけませんか。	ていねいな依頼		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-018	Of course.	もちろんです。	May I borrow this book? — Of course.	この本を借りてもいいですか。—もちろんです。	O で始まる2語		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-019	No, thank you.	いいえ、けっこうです。	Would you like some bread? — No, thank you.	パンはいかがですか。—いいえ、けっこうです。	ていねいに断る		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-020	May I speak to ~?	（電話で）〜さんをお願いします。	Hello. This is Tom. May I speak to Ken, please?	もしもし、トムです。ケンさんをお願いします。	電話で相手を呼んでもらう		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-021	rule	規則・ルール	There are five rules in this library.	この図書館には5つの規則があります。	r で始まる4文字		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::word
+g8-u05-022	wear	〜を着る・身につける	I always wear a cap in summer.	私は夏はいつも帽子をかぶります。	w で始まる4文字		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::word
+g8-u05-023	dangerous	危険な	Don&#x27;t go near that big dog. It&#x27;s dangerous.	あの大きな犬に近づかないで。危険です。	danger ＋ ous		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::word
+g8-u05-024	medicine	薬	Take this medicine after dinner.	夕食のあとにこの薬を飲みなさい。	c が1つ入る8文字		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::word
+g8-u05-025	doctor	医者	My sister wants to become a doctor someday.	姉はいつか医者になりたいと思っています。	最後は -or		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::word
+g8-u05-026	have a cold	かぜをひいている	I have a cold, so I&#x27;ll rest at home today.	かぜをひいているので、今日は家で休みます。	cold は「かぜ」		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-027	come in	中に入る	Please come in and sit down.	どうぞ入って座ってください。	come ＋ 前置詞		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
+g8-u05-028	be late for ~	〜に遅れる・遅刻する	Don&#x27;t be late for the first class.	1時間目の授業に遅れないでね。	late のうしろに for		U05 助動詞　must / have to / should / may・会話の表現	english-g8::u05 english-g8::phrase
