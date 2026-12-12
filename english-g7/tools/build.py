@@ -237,9 +237,12 @@ class Compiler:
         items = block.get("items") or []
         if not items:
             raise ContentError(f"{where}: practice without items")
-        self.stats["practice_items"] += len(items)
-        if level:
-            self.stats[f"practice_{LEVELS[level]}"] += len(items)
+        if "pages/" in where:  # supplementary drills: outside the 1,200-minute route and its counts
+            self.stats["drill_items"] += len(items)
+        else:
+            self.stats["practice_items"] += len(items)
+            if level:
+                self.stats[f"practice_{LEVELS[level]}"] += len(items)
         head = ""
         if level:
             head += f'<span class="level level-{LEVELS[level]}">{LEVEL_LABEL[level]}</span> '
@@ -265,7 +268,8 @@ class Compiler:
                            f'<span class="extra">（{item["extra"]}語不要）</span>' if item.get("extra") else ""))
             elif kind == "correct":
                 body = f'{en(q)}'
-                self.english.append((loc, q))
+                # A deliberate misspelling (the error to fix) is exempt only where it is listed.
+                self.english.append((loc, re.sub(r"\b(" + "|".join(map(re.escape, item.get("misspelled", []))) + r")\b", " ", q) if item.get("misspelled") else q))
             elif kind == "tf":
                 body = en(q) if not re.search(r"[ぁ-んァ-ヶ一-龠]", q) else inline(q)
             else:  # translate, write, short

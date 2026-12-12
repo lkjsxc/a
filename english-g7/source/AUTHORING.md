@@ -16,7 +16,7 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
   - `fill`: `q` uses `___` per blank (Japanese prompt line, then `\n`, then the English line). `a` is a string or list (one per blank). `full` is the complete English sentence; the build checks that the answers produce it.
   - `choice`: `options` list (2–4); `a` must be one of them.
   - `order`: `words`; `a` must use exactly those words (case-insensitive); set `extra: 1` if one word is unused.
-  - `correct`: `q` has exactly one error; `a` is the corrected sentence.
+  - `correct`: `q` has exactly one error; `a` is the corrected sentence. If the error is a misspelling, list it in `misspelled: [word]` so the spelling check skips only that word.
   - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Contraction variants (I'm/I am, don't/do not…) are added automatically. Set `strict: "理由"` if only one form may be accepted.
   - `tf`: `a` is T or F. `short`: free short answer (Japanese or English).
 - `listen`: `id` `<unit>-l1`…, `title`, `task`, `lines` [{s: speaker, en, ja}], optional `repeat: 2`, `questions` (a practice block), `after`.

@@ -22,7 +22,7 @@ title: 英語
 - 音声はページ内のプレーヤーで再生します。自動再生はしません。
 - Ankiは学習時間とは別に、毎日10〜15分の復習に使います。[取り込み手順](anki/README.md)
 
-[学び方と時間割](guide.md) / [学習範囲と教科書の対応表](scope.md) / [答え合わせのルール](answers-checklist.md) / [出典・音声・検証](SOURCES.md)
+[学び方と時間割](guide.md) / [学習範囲と教科書の対応表](scope.md) / [答え合わせのルール](answers-checklist.md) / [追加ドリル（和文英訳・誤文訂正）](drills.md) / [出典・音声・検証](SOURCES.md)
 
 ## 目標について
 
