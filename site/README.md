@@ -2,7 +2,7 @@
 
 ## 公開構成
 
-公開先は https://lkjsxc.github.io/a/ です。`site/build.ts`が原稿からHTMLを生成し、`site/style.css`を配信します。ブラウザー用のJavaScriptバンドルは生成しません。`catalog.json`と`build.json`は検証用のメタデータで、閲覧時には取得しません。
+公開先は https://lkjsxc.github.io/a/ です。`site/build.ts`が原稿からHTMLを生成し、`site/style.css`を配信します。ブラウザー用のJavaScriptバンドルは生成しません。英語の音声はMP3を`audio`要素で配信します。`catalog.json`と`build.json`は検証用のメタデータで、閲覧時には取得しません。
 
 サイト名は「学習サイト」です。説明は具体的で通常の文体にし、宣伝的な見出し・比喩的な機能名・子ども向けの呼びかけを追加しません。機能を増やすより、原稿と目次の整理を優先します。
 
@@ -47,9 +47,11 @@ npm run test:browser
 
 理科の元データは`000005/data/science_cards_master.json`とCSVです。正規化処理はカード数・本文の基底文字列を検査し、関連するCSV・TSV・Markdownを更新します。旧`science_cards.xlsx`は2026年7月版の保存用ファイルとして保持し、公開配布から除外しています。現在の編集用配布形式は全項目CSVです。
 
+中1英語は`english-g7/source/`を編集し、`english-g7/source/AUTHORING.md`に従って`python english-g7/tools/build.py --verify-asr --verify-anki`で生成します。音声はKokoro（Apache-2.0）による合成で、生成後に音声認識で本文と照合します。音声ID・ノートIDを変更しないでください。
+
 ## 公開時の不変条件
 
-HTMLページは本文を直接含み、JavaScript・フォーム・独自設定UIを持ちません。ソースディレクトリ、実行コード、秘密情報、旧Excelファイルは配布対象にしません。既存の教材URL、全76社会単元、全171理科読み物ページ、旧版の全5,204枚のカードを保ち、社会の追加812枚を含む計6,016枚を収録します。
+HTMLページは本文を直接含み、JavaScript・フォーム・独自設定UIを持ちません。ソースディレクトリ、実行コード、秘密情報、旧Excelファイルは配布対象にしません。既存の教材URL、全76社会単元、全171理科読み物ページ、全20英語単元、旧版の全5,204枚のカードを保ち、社会の追加812枚を含む計6,016枚を収録します。
 
 確認問題の解答表示はネイティブHTML、印刷はCSSだけで実現します。CSSの対応差がありうるため、対応ブラウザーを変更したときは閉じた解答の印刷表示も再検査してください。
 

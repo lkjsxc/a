@@ -1,0 +1,458 @@
+#separator:tab
+#html:true
+#guid column:1
+#tags column:9
+#columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+r01-001	I play tennis.	私はテニスをします。（be動詞を入れない）	I play tennis every day.	私は毎日テニスをします。	I am play は誤り		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-002	Are you hungry?	あなたはおなかがすいていますか。（Do ではなく Are）	Are you hungry? — Yes, I am.	あなたはおなかがすいていますか。—はい、すいています。	＿＿＿ — Yes, I am.		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-003	Do you ~? — Yes, I do.	あなたは〜しますか。—はい、します。	Do you have any pets? — Yes, I do.	あなたはペットを飼っていますか。—はい、飼っています。	Yes, I have. とは答えない		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-004	can sing	歌うことができる（can のあとは動詞の元の形）	My sister can sing well.	私の姉（妹）は上手に歌えます。	can sings は誤り		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::phrase
+r01-005	Can I ~? — Sure.	〜してもいいですか。—いいですよ。	Can I use your pen? — Sure.	あなたのペンを使ってもいいですか。—いいですよ。			R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-006	How many ~?	いくつの〜（数をたずねる）	How many books do you have?	あなたは本を何冊持っていますか。	あとの名詞は複数形		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::phrase
+r01-007	children	子どもたち（child の複数形）	I see some children in the park.	公園で何人かの子どもたちが見えます。	I see some c＿＿＿＿＿＿＿ in the park.		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::word
+r01-008	forty-five	45	I have forty-five cards.	私はカードを45枚持っています。	fourty としない		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::word
+r01-009	thirteen	13	I&#x27;m thirteen.	私は13歳です。	thirty（30）と区別		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::word
+r01-010	Is this ~? — Yes, it is.	これは〜ですか。—はい、そうです。	Is this your notebook? — Yes, it is.	これはあなたのノートですか。—はい、そうです。			R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-011	Don&#x27;t be late.	遅れないで。	Don&#x27;t be late for school.	学校に遅れてはいけません。	Don&#x27;t late. は誤り		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r01-012	Pardon?	もう一度言ってください。	Pardon? Can you say that again, please?	すみません、もう一度言ってもらえますか。	P＿＿＿＿＿＿ Can you say that again, please?		R01 総復習①（U01〜U11）	english-g7::r01 english-g7::sentence
+r02-001	My sister studies English every day.	私の姉は毎日英語を勉強します。	My sister studies English every day. She wants to be a teacher.	私の姉は毎日英語を勉強します。先生になりたいのです。	三人称単数＋習慣	study → studies	R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-002	Look! The children are swimming.	見て！子どもたちが泳いでいるよ。	Look! The children are swimming in the river.	見て！子どもたちが川で泳いでいるよ。		Look! のあとは進行形	R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-003	I saw a movie last night.	私は昨夜映画を見ました。	I saw a movie with my family last night.	私は昨夜家族と映画を見ました。		see → saw	R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-004	Whose bike is this?	これはだれの自転車ですか。	Whose bike is this? — It&#x27;s my brother&#x27;s.	これはだれの自転車ですか。—兄のものです。	＿＿＿ — It&#x27;s my brother&#x27;s.		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-005	There are three parks in my town.	私の町には公園が3つあります。	There are three parks in my town. There is a library, too.	私の町には公園が3つあります。図書館も1つあります。	＿＿＿ There is a library, too.	複数なら There are	R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-006	What sport does he like?	彼は何のスポーツが好きですか。	What sport does he like? — He likes soccer.	彼は何のスポーツが好きですか。—サッカーが好きです。	＿＿＿ — He likes soccer.		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-007	I didn&#x27;t do my homework.	私は宿題をしませんでした。	I didn&#x27;t do my homework yesterday.	私は昨日宿題をしませんでした。	didn&#x27;t のあとは原形		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-008	Does Ken play the guitar?	ケンはギターをひきますか。	Does Ken play the guitar? — Yes, he does.	ケンはギターをひきますか。—はい、ひきます。	＿＿＿ — Yes, he does.		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-009	What time did you go to bed?	あなたは何時に寝ましたか。	What time did you go to bed last night?	あなたは昨夜何時に寝ましたか。			R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::sentence
+r02-010	listen to music	音楽を聞く	My brother is listening to music in his room.	兄は自分の部屋で音楽を聞いています。	to を忘れない		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::phrase
+r02-011	go to bed	寝る	I went to bed early.	私は早く寝ました。			R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::phrase
+r02-012	together	いっしょに	Now we study together every Saturday.	今では私たちは毎週土曜日にいっしょに勉強します。	Now we study t＿＿＿＿＿＿＿ every Saturday.		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::word
+u01-001	name	名前	my name	私の名前	my n＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-002	pen	ペン	a red pen	赤いペン	a red p＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-003	pencil	えんぴつ	a new pencil	新しいえんぴつ	a new p＿＿＿＿＿	c は「ス」の音です。	U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-004	book	本	an English book	英語の本	an English b＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-005	notebook	ノート	my notebook	私のノート	my n＿＿＿＿＿＿＿	note と book をつなげた1語です。	U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-006	desk	机	my desk	私の机	b ではなく d で始まる		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-007	chair	いす	a big chair	大きないす	a big c＿＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-008	bag	かばん	a school bag	通学かばん	a school b＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-009	eraser	消しゴム	a small eraser	小さい消しゴム	a small e＿＿＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-010	ruler	定規	a long ruler	長い定規	a long r＿＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-011	door	ドア、とびら	Open the door.	ドアを開けてください。	Open the d＿＿＿.		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-012	window	窓	Close the window.	窓を閉めてください。	Close the w＿＿＿＿＿.		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-013	class	授業、クラス	English class	英語の授業	English c＿＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-014	classroom	教室	my classroom	私の教室	my c＿＿＿＿＿＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-015	English	英語（の）	an English teacher	英語の先生	最初の E は大文字		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u01-016	Japan	日本	Tokyo, Japan	日本の東京	最初の J は大文字		U01 アルファベットと書き方	english-g7::u01 english-g7::word
+u02-001	cat	ネコ	a big cat	大きなネコ	a big c＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-002	dog	イヌ	my dog	私のイヌ	my d＿＿	最後の g のあとに母音を付けない。	U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-003	pig	ブタ	a pink pig	ピンクのブタ	a pink p＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-004	hat	（ふちのある）ぼうし	a red hat	赤いぼうし	a red h＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-005	cap	（野球帽のような）ぼうし	a baseball cap	野球帽	cup ではない		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-006	cup	カップ、茶わん	a cup of tea	1杯のお茶	cap ではない		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-007	bed	ベッド	my bed	私のベッド	my b＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-008	box	箱	a big box	大きな箱	a big b＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-009	sun	太陽	the sun in the sky	空の太陽	the s＿＿ in the sky		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-010	bus	バス	a school bus	スクールバス	a school b＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-011	map	地図	a map of Japan	日本の地図	a m＿＿ of Japan		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-012	pan	フライパン、なべ	a hot pan	熱いフライパン	a hot p＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-013	bug	虫	a small bug	小さな虫	a small b＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-014	leg	脚	my leg	私の脚	my l＿＿		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-015	red	赤い、赤	a red pen	赤いペン	a r＿＿ pen		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-016	ten	10（の）	ten pens	10本のペン	t＿＿ pens		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-017	six	6（の）	six cats	6匹のネコ	s＿＿ cats		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-018	hot	熱い、暑い	a hot day	暑い日	a h＿＿ day		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-019	big	大きい	a big dog	大きなイヌ	a b＿＿ dog		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u02-020	wet	ぬれた	a wet dog	ぬれたイヌ	a w＿＿ dog		U02 音とつづり①　子音と短い母音	english-g7::u02 english-g7::word
+u03-001	ship	船	a big ship	大きな船	a big s＿＿＿	sh は唇を丸めて「シュ」	U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-002	fish	魚	fish and chips	フィッシュ・アンド・チップス	f＿＿＿ and chips		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-003	shop	店	a cake shop	ケーキ店	a cake s＿＿＿		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-004	chair	いす	a red chair	赤いいす	a red c＿＿＿＿		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-005	lunch	昼食	a lunch box	弁当箱	a l＿＿＿＿ box		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-006	three	3、3つの	three cats	3匹のネコ	th は息だけ		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-007	think	考える、思う	think and write	考えて書く	sink と区別		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-008	math	数学	a math test	数学のテスト	a m＿＿＿ test		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-009	mother	母	my mother	私の母	th は声あり		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-010	phone	電話	a black phone	黒い電話	f の音を ph で		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-011	photo	写真	a photo of Kyoto	京都の写真	a p＿＿＿＿ of Kyoto		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-012	white	白い、白	a white cat	白いネコ	w の音を wh で		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-013	duck	アヒル	a little duck	小さなアヒル	a little d＿＿＿		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-014	clock	時計（置き時計・かけ時計）	a big clock	大きな時計	a big c＿＿＿＿		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-015	king	王	the king of Spain	スペインの王	the k＿＿＿ of Spain		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-016	black	黒い、黒	a black bag	黒いかばん	a b＿＿＿＿ bag		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-017	swim	泳ぐ	swim and run	泳いで走る	s＿＿＿ and run		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-018	cape	マント	a red cape	赤いマント	cap に e を付けると		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-019	kite	凧	a white kite	白い凧	kit に e を付けると		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-020	hope	希望、望む	hope and dreams	希望と夢	hop に e を付けると		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-021	cute	かわいい	a cute chick	かわいいひよこ	cut に e を付けると		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-022	city	市、都市	a big city	大きな都市	c のあとが i なので「ス」		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-023	rice	米、ごはん	chicken and rice	チキンライス	chicken and r＿＿＿		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-024	page	ページ	page ten	10ページ	g のあとが e なので「ジ」		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u03-025	school	学校	a new school	新しい学校	ch を「ク」と読む例外		U03 音とつづり②　2文字の子音・サイレントe	english-g7::u03 english-g7::word
+u04-001	tree	木	a tall tree	背の高い木	a tall t＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-002	green	緑の、緑	green tea	緑茶	g＿＿＿＿ tea		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-003	sea	海	the blue sea	青い海	see（見る）と同じ発音		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-004	tea	お茶、紅茶	a cup of tea	1杯のお茶	a cup of t＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-005	rain	雨	cold rain	冷たい雨	語の途中の「エイ」		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-006	train	電車	a fast train	速い電車	a fast t＿＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-007	day	日、1日	a sunny day	晴れた日	語の終わりの「エイ」		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-008	play	遊ぶ、（スポーツを）する	play soccer	サッカーをする	p＿＿＿ soccer		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-009	boat	ボート	a red boat	赤いボート	a red b＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-010	snow	雪	white snow	白い雪	ow を「オウ」と読む		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-011	brown	茶色の、茶色	a brown bird	茶色の鳥	ow を「アウ」と読む		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-012	moon	月（天体）	a full moon	満月	a full m＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-013	book	本	a good book	よい本	oo を短く読む		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-014	house	家	a big house	大きな家	a big h＿＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-015	park	公園	a day at the park	公園での1日	a day at the p＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-016	morning	朝、午前	Good morning.	おはようございます。	Good m＿＿＿＿＿＿.		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-017	bird	鳥	a little bird	小さな鳥	a little b＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-018	girl	女の子	a tall girl	背の高い女の子	a tall g＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-019	nurse	看護師	a kind nurse	親切な看護師	a kind n＿＿＿＿		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-020	work	働く、仕事	hard work	大変な仕事	walk（歩く）と区別		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-021	banana	バナナ	a yellow banana	黄色いバナナ	真ん中を強く		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-022	guitar	ギター	a new guitar	新しいギター	後ろを強く		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-023	camera	カメラ	a small camera	小さなカメラ	最初を強く		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-024	said	言った（say の過去形）	said hello	こんにちはと言った	ai を短い「エ」と読む		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u04-025	of	〜の	a cup of tea	1杯のお茶	f を v の音で		U04 音とつづり③　母音の組み合わせ・強勢	english-g7::u04 english-g7::word
+u05-001	Good morning.	おはようございます。	Good morning, Mr. Brown.	おはようございます、ブラウン先生。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-002	Good afternoon.	こんにちは。（昼〜夕方）	Good afternoon, everyone.	こんにちは、みなさん。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-003	Good evening.	こんばんは。	Good evening, Ms. Green.	こんばんは、グリーン先生。	夜に会ったとき		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-004	Good night.	おやすみなさい。	Good night, Mom.	おやすみなさい、お母さん。	夜に別れるとき・寝るとき		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-005	See you.	またね。	See you tomorrow.	また明日。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-006	How are you?	お元気ですか。	How are you? — I&#x27;m good, thank you.	お元気ですか。—元気です、ありがとう。	＿＿＿ — I&#x27;m good, thank you.		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-007	I&#x27;m fine, thank you.	元気です、ありがとう。	I&#x27;m fine, thank you. And you?	元気です、ありがとう。あなたは？	＿＿＿ And you?		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-008	So-so.	まあまあです。	How are you? — So-so.	元気ですか。—まあまあです。	How are you? — S＿＿＿＿＿		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-009	Nice to meet you.	はじめまして。	Nice to meet you. — Nice to meet you, too.	はじめまして。—こちらこそ、はじめまして。	返すときは最後に too		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-010	You&#x27;re welcome.	どういたしまして。	Thank you. — You&#x27;re welcome.	ありがとう。—どういたしまして。	Thank you. — ＿＿＿		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-011	Excuse me.	すみません。（声をかけるとき）	Excuse me, Mr. Brown.	すみません、ブラウン先生。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-012	Pardon?	もう一度言ってください。	Pardon? — Page twelve.	もう一度言ってください。—12ページです。	語尾を上げる		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-013	How do you spell it?	それはどうつづりますか。	How do you spell it? — F-I-S-H.	それはどうつづりますか。—F・I・S・H です。	＿＿＿ — F-I-S-H.		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-014	What&#x27;s this in English?	これは英語で何と言いますか。	What&#x27;s this in English? — It&#x27;s an eraser.	これは英語で何と言いますか。—消しゴムです。	＿＿＿ — It&#x27;s an eraser.		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-015	I don&#x27;t know.	わかりません。知りません。	Sorry, I don&#x27;t know.	ごめんなさい、わかりません。	Sorry, ＿＿＿		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-016	May I go to the bathroom?	トイレに行ってもいいですか。	Excuse me. May I go to the bathroom?	すみません。トイレに行ってもいいですか。	Excuse me. ＿＿＿		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-017	Stand up.	立ちなさい。	Stand up, please.	立ってください。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-018	Sit down.	座りなさい。	Sit down, please.	座ってください。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::phrase
+u05-019	Open your textbook.	教科書を開きなさい。	Open your textbook to page ten.	教科書の10ページを開きなさい。			U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-020	Repeat after me.	私のあとについて言いなさい。	Repeat after me. Good morning.	私のあとについて言いなさい。おはようございます。	＿＿＿ Good morning.		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::sentence
+u05-021	eleven	11	eleven players	11人の選手	e＿＿＿＿＿ players		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-022	twelve	12	twelve months	12か月	最後は ve		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-023	thirteen	13	page thirteen	13ページ	後ろを強く。thirty（30）と区別		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-024	fourteen	14	fourteen students	14人の生徒	u を忘れない（40は forty）		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-025	fifteen	15	fifteen minutes	15分	fiveteen ではない		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-026	eighteen	18	eighteen years	18年	t は1つ		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u05-027	twenty	20	twenty pencils	20本の鉛筆	t＿＿＿＿＿ pencils		U05 あいさつ・教室の英語・数1〜20	english-g7::u05 english-g7::word
+u06-001	I&#x27;m	私は〜です（I am の短縮形）	I&#x27;m Mika.	私はミカです。	I＿＿ Mika.		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-002	you&#x27;re	あなたは〜です（you are の短縮形）	You&#x27;re my friend.	あなたは私の友だちです。	Y＿＿＿＿＿ my friend.		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-003	I&#x27;m not	私は〜ではない	I&#x27;m not hungry.	私はおなかがすいていません。	＿＿＿ hungry.		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-004	student	生徒、学生	I&#x27;m a student.	私は生徒です。	I&#x27;m a s＿＿＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-005	teacher	先生	Are you a teacher?	あなたは先生ですか。	Are you a t＿＿＿＿＿＿?		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-006	junior high school	中学校	I&#x27;m a junior high school student.	私は中学生です。	I&#x27;m a ＿＿＿ student.		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-007	from	〜出身の、〜から	I&#x27;m from Canada.	私はカナダ出身です。	I&#x27;m f＿＿＿ Canada.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-008	friend	友だち	You&#x27;re my friend.	あなたは私の友だちです。	You&#x27;re my f＿＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-009	new	新しい	I&#x27;m a new student.	私は新しい生徒です。	I&#x27;m a n＿＿ student.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-010	happy	うれしい、幸せな	I&#x27;m happy.	私はうれしいです。	I&#x27;m h＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-011	hungry	おなかがすいた	Are you hungry?	あなたはおなかがすいていますか。	Are you h＿＿＿＿＿?		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-012	tired	疲れた	I&#x27;m not tired.	私は疲れていません。	I&#x27;m not t＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-013	sleepy	眠い	Are you sleepy?	あなたは眠いですか。	Are you s＿＿＿＿＿?		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-014	late	遅れた、遅い	You aren&#x27;t late.	あなたは遅れていません。	You aren&#x27;t l＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-015	English	英語（の）	You&#x27;re an English teacher.	あなたは英語の先生です。	You&#x27;re an E＿＿＿＿＿＿ teacher.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-016	Japanese	日本語（の）、日本人（の）	I&#x27;m not good at Japanese.	私は日本語が得意ではありません。	I&#x27;m not good at J＿＿＿＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-017	be good at ~	〜が得意だ	I&#x27;m good at English.	私は英語が得意です。	I&#x27;m ＿＿＿ English.		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-018	be interested in ~	〜に興味がある	Are you interested in Canada?	あなたはカナダに興味がありますか。	Are you ＿＿＿ Canada?		U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-019	Call me ~.	〜と呼んでください。	Call me Mika.	ミカと呼んでください。			U06 be動詞　I am / You are	english-g7::u06 english-g7::phrase
+u06-020	artist	芸術家、画家	You&#x27;re an artist.	あなたは芸術家です。	You&#x27;re an a＿＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-021	player	選手	I&#x27;m a baseball player.	私は野球選手です。	I&#x27;m a baseball p＿＿＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u06-022	Are you ~? — Yes, I am.	あなたは〜ですか。—はい、そうです。	Are you Emma? — Yes, I am.	あなたはエマですか。—はい、そうです。	Yes, I&#x27;m. とは言わない		U06 be動詞　I am / You are	english-g7::u06 english-g7::sentence
+u06-023	No, I&#x27;m not.	いいえ、ちがいます。	Are you from Tokyo? — No, I&#x27;m not.	あなたは東京出身ですか。—いいえ、ちがいます。	Are you from Tokyo? — ＿＿＿		U06 be動詞　I am / You are	english-g7::u06 english-g7::sentence
+u06-024	here	ここで、ここに	I&#x27;m happy here.	私はここで幸せです。	I&#x27;m happy h＿＿＿.		U06 be動詞　I am / You are	english-g7::u06 english-g7::word
+u07-001	play	（スポーツを）する、（楽器を）演奏する	I play soccer.	私はサッカーをします。	I p＿＿＿ soccer.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-002	like	好きだ	I like music.	私は音楽が好きです。	I l＿＿＿ music.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-003	have	持っている、飼っている	I have a dog.	私は犬を飼っています。	I h＿＿＿ a dog.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-004	want	ほしい	I want a new bike.	私は新しい自転車がほしいです。	I w＿＿＿ a new bike.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-005	study	勉強する	I study English every day.	私は毎日英語を勉強します。	I s＿＿＿＿ English every day.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-006	live in ~	〜に住んでいる	I live in Osaka.	私は大阪に住んでいます。	I ＿＿＿ Osaka.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-007	speak	話す	Do you speak English?	あなたは英語を話しますか。	Do you s＿＿＿＿ English?		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-008	eat	食べる	I don&#x27;t eat natto.	私は納豆を食べません。	I don&#x27;t e＿＿ natto.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-009	watch	（じっと）見る	I watch TV.	私はテレビを見ます。	I w＿＿＿＿ TV.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-010	drink	飲む	I drink milk.	私は牛乳を飲みます。	I d＿＿＿＿ milk.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-011	visit	訪れる	I want to visit Canada.	私はカナダを訪れたいです。	I want to v＿＿＿＿ Canada.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-012	play the piano	ピアノをひく	I play the piano.	私はピアノをひきます。	楽器には the		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-013	play the guitar	ギターをひく	Do you play the guitar?	あなたはギターをひきますか。	楽器には the		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-014	play tennis	テニスをする	I play tennis after school.	私は放課後にテニスをします。	スポーツには何も付けない		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-015	I don&#x27;t ~.	私は〜しません。	I don&#x27;t like cats.	私はねこが好きではありません。			U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-016	Do you ~? — Yes, I do.	あなたは〜しますか。—はい、します。	Do you like music? — Yes, I do.	あなたは音楽が好きですか。—はい、好きです。	Yes, I like. とは言わない		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::sentence
+u07-017	No, I don&#x27;t.	いいえ、しません。	Do you have a pet? — No, I don&#x27;t.	あなたはペットを飼っていますか。—いいえ、飼っていません。	Do you have a pet? — ＿＿＿		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::sentence
+u07-018	What do you ~?	あなたは何を〜しますか。	What do you have in your bag?	あなたはかばんの中に何を持っていますか。			U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-019	What sport do you play?	あなたは何のスポーツをしますか。	What sport do you play? — I play basketball.	あなたは何のスポーツをしますか。—バスケットボールをします。	＿＿＿ — I play basketball.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::sentence
+u07-020	want to ~	〜したい	I want to play tennis.	私はテニスがしたいです。	I ＿＿＿ play tennis.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-021	every day	毎日	I study English every day.	私は毎日英語を勉強します。	I study English ＿＿＿.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-022	after school	放課後に	I play soccer after school.	私は放課後にサッカーをします。	I play soccer ＿＿＿.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-023	very much	とても	I like sports very much.	私はスポーツがとても好きです。	I like sports ＿＿＿.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-024	on TV	テレビで	I watch baseball games on TV.	私はテレビで野球の試合を見ます。	I watch baseball games ＿＿＿.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u07-025	music	音楽	Do you like music?	あなたは音楽が好きですか。	Do you like m＿＿＿＿?		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-026	sport	スポーツ	I like sports.	私はスポーツが好きです。			U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-027	breakfast	朝食	I eat rice for breakfast.	私は朝食にごはんを食べます。	I eat rice for b＿＿＿＿＿＿＿＿.		U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::word
+u07-028	with ~	〜といっしょに	I want to play soccer with you.	私はあなたといっしょにサッカーがしたいです。			U07 一般動詞　I like / Do you ~?	english-g7::u07 english-g7::phrase
+u08-001	an apple	りんご1個	I eat an apple every day.	私は毎日りんごを1個食べます。	母音の音の前は an		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-002	an hour	1時間	I study English for an hour.	私は1時間英語を勉強します。	h を読まない		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-003	a uniform	制服1着	I have a uniform.	私は制服を持っています。	「ユ」の音なので a		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-004	box	箱	I have two boxes.	私は箱を2つ持っています。	複数形は -es		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-005	city	都市	I want to visit big cities.	私は大きな都市を訪れたいです。	複数形は cities		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-006	dictionary	辞書	I have two dictionaries.	私は辞書を2冊持っています。	複数形は dictionaries		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-007	knife	ナイフ	I have three knives.	私はナイフを3本持っています。	複数形は knives		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-008	child	子ども	How many children do you see?	子どもが何人見えますか。	複数形は children		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-009	woman	女性	I see two women.	女性が2人見えます。	複数形は women		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-010	foot	足	I have big feet.	私は足が大きいです。	複数形は feet		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-011	tooth	歯	I brush my teeth every morning.	私は毎朝歯をみがきます。	複数形は teeth		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-012	fish	魚	I have three fish.	私は魚を3匹飼っています。	複数形も fish		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-013	How many ~ do you have?	〜をいくつ持っていますか。	How many pens do you have?	あなたはペンを何本持っていますか。	How many のあとは複数形		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-014	forty	40	I have forty comic books.	私はマンガ本を40冊持っています。	u は入らない		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-015	ninety	90	I have ninety cards.	私はカードを90枚持っています。	nine の e を残す		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-016	eighty	80	I have eighty stamps.	私は切手を80枚持っています。	t は1つ		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-017	one hundred	100	I have one hundred photos.	私は写真を100枚持っています。	I have ＿＿＿ photos.		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-018	thirteen	13	I have thirteen pencils.	私はえんぴつを13本持っています。	後ろを強く読む		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-019	thirty	30	I have thirty pencils.	私はえんぴつを30本持っています。	前を強く読む		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-020	some	いくつかの、いくらかの	I have some pens.	私はペンを何本か持っています。	I have s＿＿＿ pens.		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-021	not ~ any	1つも〜ない	I don&#x27;t have any pets.	私はペットを1匹も飼っていません。			U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-022	water	水	I drink water after practice.	私は練習のあとに水を飲みます。	a を付けない		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-023	a glass of water	コップ1杯の水	I want a glass of water.	私はコップ1杯の水がほしいです。	I want ＿＿＿.		U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-024	homework	宿題	I don&#x27;t have any homework.	私は宿題が全くありません。	数えられない名詞		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u08-025	a lot of ~	たくさんの〜	I have a lot of pets.	私はたくさんのペットを飼っています。			U08 名詞の数と冠詞	english-g7::u08 english-g7::phrase
+u08-026	photo	写真	I have some photos of my dog.	私は犬の写真を何枚か持っています。	複数形は photos		U08 名詞の数と冠詞	english-g7::u08 english-g7::word
+u09-001	can	〜できる	I can swim.	私は泳げます。	I c＿＿ swim.		U09 can	english-g7::u09 english-g7::word
+u09-002	can&#x27;t	〜できない（cannot の短縮形）	I can&#x27;t ski.	私はスキーができません。	I c＿＿＿＿ ski.		U09 can	english-g7::u09 english-g7::word
+u09-003	cannot	〜できない	I cannot read kanji.	私は漢字が読めません。	1語でつなげて書く		U09 can	english-g7::u09 english-g7::word
+u09-004	Can you ~? — Yes, I can.	あなたは〜できますか。—はい、できます。	Can you swim? — Yes, I can.	あなたは泳げますか。—はい、泳げます。	Yes, I do. とは言わない		U09 can	english-g7::u09 english-g7::sentence
+u09-005	No, I can&#x27;t.	いいえ、できません。	Can you cook? — No, I can&#x27;t.	あなたは料理ができますか。—いいえ、できません。	Can you cook? — ＿＿＿		U09 can	english-g7::u09 english-g7::sentence
+u09-006	What can you ~?	あなたは何を〜できますか。	What can you cook?	あなたは何を作れますか。			U09 can	english-g7::u09 english-g7::phrase
+u09-007	Can I ~?	〜してもいいですか。	Can I use your pen?	あなたのペンを使ってもいいですか。	許可を求める		U09 can	english-g7::u09 english-g7::phrase
+u09-008	Can you ~?	〜してくれますか。	Can you help me?	手伝ってくれますか。	相手に頼む		U09 can	english-g7::u09 english-g7::phrase
+u09-009	Sure.	いいですよ。	Can I sit here? — Sure.	ここに座ってもいいですか。—いいですよ。	Can I sit here? — S＿＿＿＿		U09 can	english-g7::u09 english-g7::phrase
+u09-010	Sorry, I can&#x27;t.	ごめんなさい、できません。	Can you help me? — Sorry, I can&#x27;t.	手伝ってくれますか。—ごめんなさい、できません。	Can you help me? — ＿＿＿		U09 can	english-g7::u09 english-g7::sentence
+u09-011	Here you are.	はい、どうぞ。	Can I use your eraser? — Sure. Here you are.	消しゴムを使ってもいいですか。—いいですよ。はい、どうぞ。	物を手渡すとき		U09 can	english-g7::u09 english-g7::sentence
+u09-012	swim	泳ぐ	I can swim very well.	私はとても上手に泳げます。	I can s＿＿＿ very well.		U09 can	english-g7::u09 english-g7::word
+u09-013	ski	スキーをする	I can&#x27;t ski.	私はスキーができません。	I can&#x27;t s＿＿.		U09 can	english-g7::u09 english-g7::word
+u09-014	cook	料理する	I can cook curry.	私はカレーを作れます。	I can c＿＿＿ curry.		U09 can	english-g7::u09 english-g7::word
+u09-015	ride a unicycle	一輪車に乗る	Can you ride a unicycle?	あなたは一輪車に乗れますか。	Can you ＿＿＿?		U09 can	english-g7::u09 english-g7::phrase
+u09-016	run	走る	I can run fast.	私は速く走れます。	I can r＿＿ fast.		U09 can	english-g7::u09 english-g7::word
+u09-017	read	読む	I can read hiragana.	私はひらがなが読めます。	I can r＿＿＿ hiragana.		U09 can	english-g7::u09 english-g7::word
+u09-018	use	使う	Can I use your dictionary?	あなたの辞書を使ってもいいですか。	Can I u＿＿ your dictionary?		U09 can	english-g7::u09 english-g7::word
+u09-019	help	手伝う、助ける	Can you help me with my homework?	宿題を手伝ってくれますか。	Can you h＿＿＿ me with my homework?		U09 can	english-g7::u09 english-g7::word
+u09-020	teach	教える	Can you teach me kanji?	私に漢字を教えてくれますか。	Can you t＿＿＿＿ me kanji?		U09 can	english-g7::u09 english-g7::word
+u09-021	well	上手に	I can play tennis well.	私は上手にテニスができます。	I can play tennis w＿＿＿.		U09 can	english-g7::u09 english-g7::word
+u09-022	fast	速く	I can swim fast.	私は速く泳げます。	I can swim f＿＿＿.		U09 can	english-g7::u09 english-g7::word
+u09-023	a little	少し	I can speak English a little.	私は英語を少し話せます。	I can speak English ＿＿＿.		U09 can	english-g7::u09 english-g7::phrase
+u09-024	busy	いそがしい	Sorry, I&#x27;m busy now.	ごめんなさい、今いそがしいです。	Sorry, I&#x27;m b＿＿＿ now.		U09 can	english-g7::u09 english-g7::word
+u09-025	school festival	学園祭、文化祭	Can you play music with me at the school festival?	学園祭で私といっしょに演奏してくれますか。	Can you play music with me at the ＿＿＿?		U09 can	english-g7::u09 english-g7::phrase
+u10-001	this	これ、この	This is my bag.	これは私のかばんです。	T＿＿＿ is my bag.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-002	that	あれ、それ、あの	That is a library.	あれは図書館です。	T＿＿＿ is a library.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-003	it	それは	Is this your bike? — Yes, it is.	これはあなたの自転車ですか。—はい、そうです。	Is this your bike? — Yes, i＿＿ is.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-004	he	彼は	He is my brother.	彼は私の兄です。	H＿＿ is my brother.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-005	she	彼女は	She is from Canada.	彼女はカナダ出身です。	S＿＿ is from Canada.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-006	is	〜です（he / she / it / this / that などのbe動詞）	Ken is my friend.	ケンは私の友だちです。	Ken i＿＿ my friend.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-007	isn&#x27;t	〜ではない（is not の短縮形）	It isn&#x27;t a dog.	それは犬ではありません。	It i＿＿＿＿ a dog.		U10 This / That・He / She・Who	english-g7::u10 english-g7::phrase
+u10-008	What&#x27;s this?	これは何ですか。	What&#x27;s this? — It&#x27;s a fan.	これは何ですか。—扇子です。	答えは It&#x27;s ~.		U10 This / That・He / She・Who	english-g7::u10 english-g7::sentence
+u10-009	Who is ~?	〜はだれですか。	Who is that girl? — She&#x27;s Emma.	あの女の子はだれですか。—エマです。	Who&#x27;s と短くできる		U10 This / That・He / She・Who	english-g7::u10 english-g7::sentence
+u10-010	Is this ~? — Yes, it is.	これは〜ですか。—はい、そうです。	Is this your pen? — Yes, it is.	これはあなたのペンですか。—はい、そうです。	Yes, this is. とは言わない		U10 This / That・He / She・Who	english-g7::u10 english-g7::sentence
+u10-011	No, it isn&#x27;t.	いいえ、ちがいます。	Is that a hotel? — No, it isn&#x27;t.	あれはホテルですか。—いいえ、ちがいます。	Is that a hotel? — ＿＿＿		U10 This / That・He / She・Who	english-g7::u10 english-g7::sentence
+u10-012	This is my friend, ~.	こちらは私の友だちの〜です。	This is my friend, Ken.	こちらは私の友だちのケンです。			U10 This / That・He / She・Who	english-g7::u10 english-g7::sentence
+u10-013	his	彼の	His name is Daniel.	彼の名前はダニエルです。	H＿＿ name is Daniel.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-014	her	彼女の	Her name is Yuki.	彼女の名前はユキです。	H＿＿ name is Yuki.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-015	brother	兄、弟	He&#x27;s my brother.	彼は私の兄（弟）です。	He&#x27;s my b＿＿＿＿＿＿.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-016	sister	姉、妹	She&#x27;s my sister.	彼女は私の姉（妹）です。	She&#x27;s my s＿＿＿＿＿.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-017	mother	母	Who is that woman? — She&#x27;s my mother.	あの女の人はだれですか。—私の母です。	Who is that woman? — She&#x27;s my m＿＿＿＿＿.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-018	father	父	My father is a doctor.	私の父は医者です。	My f＿＿＿＿＿ is a doctor.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-019	boy	男の子	Who is that boy?	あの男の子はだれですか。	Who is that b＿＿?		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-020	girl	女の子	That girl is Lisa.	あの女の子はリサです。	That g＿＿＿ is Lisa.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-021	man	男の人	Who&#x27;s that man? — He&#x27;s Mr. Brown.	あの男の人はだれですか。—ブラウン先生です。	Who&#x27;s that m＿＿? — He&#x27;s Mr. Brown.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-022	woman	女の人	That woman is my teacher.	あの女の人は私の先生です。	That w＿＿＿＿ is my teacher.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-023	picture	写真、絵	This is a picture of my family.	これは私の家族の写真です。	This is a p＿＿＿＿＿＿ of my family.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-024	umbrella	かさ	Is this your umbrella?	これはあなたのかさですか。	Is this your u＿＿＿＿＿＿＿?		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-025	library	図書館	That&#x27;s a library.	あれは図書館です。	That&#x27;s a l＿＿＿＿＿＿.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u10-026	be in the ~ club	〜部に入っている	He&#x27;s in the tennis club.	彼はテニス部に入っています。	He&#x27;s ＿＿ the tennis club.		U10 This / That・He / She・Who	english-g7::u10 english-g7::phrase
+u10-027	classmate	同級生	Daniel is my classmate.	ダニエルは私の同級生です。	Daniel is my c＿＿＿＿＿＿＿＿.		U10 This / That・He / She・Who	english-g7::u10 english-g7::word
+u11-001	Please ~.	〜してください。	Please open the door.	ドアを開けてください。	文の最後なら , please		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::phrase
+u11-002	Don&#x27;t ~.	〜してはいけません。	Don&#x27;t run in the hallway.	ろうかを走ってはいけません。			U11 命令文・Let&#x27;s	english-g7::u11 english-g7::phrase
+u11-003	Be quiet.	静かにしなさい。	Be quiet in the library.	図書館では静かにしなさい。			U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-004	Be careful.	気をつけて。	Be careful with your spelling.	つづりに気をつけなさい。			U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-005	Don&#x27;t be late.	遅れないで。	Don&#x27;t be late for school.	学校に遅れてはいけません。	Don&#x27;t late. は誤り		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-006	Don&#x27;t be shy.	はずかしがらないで。	Don&#x27;t be shy. Speak in English.	はずかしがらないで。英語で話しましょう。	＿＿＿ Speak in English.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-007	Let&#x27;s ~.	〜しましょう。	Let&#x27;s play soccer.	サッカーをしましょう。	Let&#x27;s のあとは動詞の元の形		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::phrase
+u11-008	Yes, let&#x27;s.	はい、そうしましょう。	Let&#x27;s go to the park. — Yes, let&#x27;s.	公園に行きましょう。—はい、そうしましょう。	Let&#x27;s go to the park. — ＿＿＿		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-009	Sorry, I can&#x27;t.	ごめんなさい、できません。	Let&#x27;s sing a song. — Sorry, I can&#x27;t.	歌を歌いましょう。—ごめんなさい、できません。	Let&#x27;s sing a song. — ＿＿＿		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-010	Sure.	いいですよ。	Please help me. — Sure.	手伝ってください。—いいですよ。	Please help me. — S＿＿＿＿		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::sentence
+u11-011	sit down	座る	Sit down, please.	座ってください。	＿＿＿, please.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::phrase
+u11-012	look at ~	〜を見る	Look at the board.	黒板を見なさい。			U11 命令文・Let&#x27;s	english-g7::u11 english-g7::phrase
+u11-013	wash	洗う	Wash your hands.	手を洗いなさい。	W＿＿＿ your hands.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-014	kind	親切な	Be kind to your friends.	友だちに親切にしなさい。	Be k＿＿＿ to your friends.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-015	careful	注意深い	Be careful.	気をつけて。	Be c＿＿＿＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-016	quiet	静かな	Be quiet, please.	静かにしてください。	Be q＿＿＿＿, please.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-017	shy	はずかしがりの	Don&#x27;t be shy.	はずかしがらないで。	Don&#x27;t be s＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-018	afraid	こわがって	Don&#x27;t be afraid.	こわがらないで。	Don&#x27;t be a＿＿＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-019	nervous	緊張した	Don&#x27;t be nervous.	緊張しないで。	Don&#x27;t be n＿＿＿＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-020	busy	忙しい	Sorry, I can&#x27;t. I&#x27;m busy.	ごめん、できないんだ。忙しくて。	Sorry, I can&#x27;t. I&#x27;m b＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-021	hallway	ろうか	Don&#x27;t run in the hallway.	ろうかを走ってはいけません。	Don&#x27;t run in the h＿＿＿＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-022	together	いっしょに	Let&#x27;s eat lunch together.	いっしょに昼ごはんを食べましょう。	Let&#x27;s eat lunch t＿＿＿＿＿＿＿.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u11-023	bring	持ってくる	Please bring your racket.	ラケットを持ってきてください。	Please b＿＿＿＿ your racket.		U11 命令文・Let&#x27;s	english-g7::u11 english-g7::word
+u12-001	Sunday	日曜日	I play tennis on Sundays.	私は毎週日曜日にテニスをします。			U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-002	Monday	月曜日	It&#x27;s Monday today.	今日は月曜日です。	It&#x27;s M＿＿＿＿＿ today.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-003	Tuesday	火曜日	I have a piano lesson on Tuesday.	私は火曜日にピアノのレッスンがあります。	Thursday と区別		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-004	Wednesday	水曜日	What day is it today? — It&#x27;s Wednesday.	今日は何曜日ですか。—水曜日です。	d を忘れない		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-005	Thursday	木曜日	I don&#x27;t have club activities on Thursdays.	毎週木曜日は部活動がありません。			U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-006	Friday	金曜日	Let&#x27;s play soccer on Friday.	金曜日にサッカーをしましょう。	Let&#x27;s play soccer on F＿＿＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-007	Saturday	土曜日	I don&#x27;t have school on Saturdays.	土曜日は学校がありません。			U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-008	January	1月	My birthday is in January.	私の誕生日は1月です。	My birthday is in J＿＿＿＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-009	February	2月	It&#x27;s February 14th today.	今日は2月14日です。	r を忘れない		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-010	March	3月	My birthday is March 3rd.	私の誕生日は3月3日です。	My birthday is M＿＿＿＿ 3rd.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-011	April	4月	I like April.	私は4月が好きです。	I like A＿＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-012	May	5月	Children&#x27;s Day is May 5th.	こどもの日は5月5日です。	Children&#x27;s Day is M＿＿ 5th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-013	June	6月	It&#x27;s rainy in June.	6月は雨が多いです。	It&#x27;s rainy in J＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-014	July	7月	When is your birthday? — It&#x27;s July 10th.	誕生日はいつですか。—7月10日です。	When is your birthday? — It&#x27;s J＿＿＿ 10th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-015	August	8月	It&#x27;s hot in August.	8月は暑いです。	It&#x27;s hot in A＿＿＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-016	September	9月	Sports Day is in September.	体育祭は9月です。	Sports Day is in S＿＿＿＿＿＿＿＿.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-017	October	10月	The school festival is on October 20th.	文化祭は10月20日です。	The school festival is on O＿＿＿＿＿＿ 20th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-018	November	11月	My birthday is November 13th.	私の誕生日は11月13日です。	My birthday is N＿＿＿＿＿＿＿ 13th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-019	December	12月	It&#x27;s December 24th, the day before Christmas.	12月24日、クリスマスの前の日です。	It&#x27;s D＿＿＿＿＿＿＿ 24th, the day before Christmas.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-020	What time is it?	何時ですか。	What time is it? — It&#x27;s 7:30.	何時ですか。—7時30分です。	答えは It&#x27;s ~.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::sentence
+u12-021	What time do you ~?	あなたは何時に〜しますか。	What time do you get up? — I get up at 6:30.	何時に起きますか。—6時30分に起きます。			U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::sentence
+u12-022	What day is it today?	今日は何曜日ですか。	What day is it today? — It&#x27;s Friday.	今日は何曜日ですか。—金曜日です。	＿＿＿ — It&#x27;s Friday.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::sentence
+u12-023	What&#x27;s the date today?	今日は何月何日ですか。	What&#x27;s the date today? — It&#x27;s May 5th.	今日は何月何日ですか。—5月5日です。	＿＿＿ — It&#x27;s May 5th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::sentence
+u12-024	When is your birthday?	あなたの誕生日はいつですか。	When is your birthday? — It&#x27;s April 8th.	誕生日はいつですか。—4月8日です。	＿＿＿ — It&#x27;s April 8th.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::sentence
+u12-025	get up	起きる	I get up at six.	私は6時に起きます。	I ＿＿＿ at six.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::phrase
+u12-026	go to bed	寝る	I go to bed at ten thirty.	私は10時30分に寝ます。	I ＿＿＿ at ten thirty.		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::phrase
+u12-027	fifth	5番目（の）	It&#x27;s May fifth.	5月5日です。	fiveth としない		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-028	eighth	8番目（の）	My birthday is April eighth.	私の誕生日は4月8日です。	t は1つ		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-029	ninth	9番目（の）	It&#x27;s September ninth today.	今日は9月9日です。	nineth としない		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u12-030	twelfth	12番目（の）	The concert is on December twelfth.	コンサートは12月12日です。	twelveth としない		U12 疑問詞①　what・時刻・曜日・日付・when	english-g7::u12 english-g7::word
+u13-001	where	どこに、どこで	Where do you live?	あなたはどこに住んでいますか。	W＿＿＿＿ do you live?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-002	which	どちら、どの	Which do you like, dogs or cats?	犬とねこ、どちらが好きですか。	W＿＿＿＿ do you like, dogs or cats?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-003	how	どのように、どうやって	How do you come to school?	あなたはどうやって学校へ来ますか。	H＿＿ do you come to school?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-004	why	なぜ	Why do you like summer?	あなたはなぜ夏が好きなのですか。	W＿＿ do you like summer?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-005	because	なぜなら〜だから、〜なので	Because I can swim in the sea.	海で泳げるからです。	B＿＿＿＿＿＿ I can swim in the sea.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-006	in	〜の中に、〜で	It&#x27;s in your bag.	それはあなたのかばんの中にあります。	It&#x27;s i＿＿ your bag.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-007	on	〜の上に、〜に接して	It&#x27;s on the desk.	それは机の上にあります。	It&#x27;s o＿＿ the desk.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-008	under	〜の下に	The cat is under the chair.	ねこはいすの下にいます。	The cat is u＿＿＿＿ the chair.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-009	by	〜のそばに	There are two caps by the door.	ドアのそばに帽子が2つあります。	There are two caps b＿＿ the door.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-010	near	〜の近くに	I live near the station.	私は駅の近くに住んでいます。	I live n＿＿＿ the station.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-011	by bus	バスで	I come to school by bus.	私はバスで学校へ来ます。	a は付けない		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-012	walk to school	歩いて学校へ行く	I walk to school.	私は歩いて学校へ行きます。	I ＿＿＿.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-013	live	住む	I live in Kobe.	私は神戸に住んでいます。	I l＿＿＿ in Kobe.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-014	How much is this?	これはいくらですか。	How much is this cap?	この帽子はいくらですか。			U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::sentence
+u13-015	How old are you?	あなたは何歳ですか。	How old are you? I&#x27;m twelve.	あなたは何歳ですか。12歳です。	＿＿＿ I&#x27;m twelve.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::sentence
+u13-016	years old	〜歳	My sister is fifteen years old.	私の姉は15歳です。	My sister is fifteen ＿＿＿.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-017	There is	（1つの〜が）ある、いる	There is a big park near my house.	私の家の近くに大きな公園があります。	＿＿＿ a big park near my house.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-018	There are	（2つ以上の〜が）ある、いる	There are two parks near my house.	私の家の近くに公園が2つあります。	＿＿＿ two parks near my house.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-019	Is there a park near here?	この近くに公園はありますか。	Is there a park near here? Yes, there is.	この近くに公園はありますか。はい、あります。	＿＿＿ Yes, there is.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::sentence
+u13-020	hundred	100	It&#x27;s five hundred yen.	それは500円です。	It&#x27;s five h＿＿＿＿＿＿ yen.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-021	dollar	ドル	It&#x27;s ten dollars.	それは10ドルです。			U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-022	station	駅	There is a library near the station.	駅の近くに図書館があります。	There is a library near the s＿＿＿＿＿＿.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-023	library	図書館	Is there a library near your house?	あなたの家の近くに図書館はありますか。	Is there a l＿＿＿＿＿＿ near your house?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-024	convenience store	コンビニエンスストア	Is there a convenience store near here?	この近くにコンビニはありますか。	Is there a ＿＿＿ near here?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::phrase
+u13-025	season	季節	Which season do you like?	あなたはどの季節が好きですか。	Which s＿＿＿＿＿ do you like?		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u13-026	town	町	I&#x27;m from a small town.	私は小さな町の出身です。	I&#x27;m from a small t＿＿＿.		U13 疑問詞②　where・which・how・There is	english-g7::u13 english-g7::word
+u14-001	me	私を、私に	Please help me.	私を手伝ってください。	Please help m＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-002	him	彼を、彼に	Do you know him?	あなたは彼を知っていますか。	Do you know h＿＿?		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-003	her	彼女の、彼女を、彼女に	I like her very much.	私は彼女が大好きです。	I like h＿＿ very much.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-004	us	私たちを、私たちに	Please come with us.	私たちといっしょに来てください。	Please come with u＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-005	them	彼らを、彼らに、それらを	I play tennis with them.	私は彼らとテニスをします。	I play tennis with t＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-006	our	私たちの	That is our school.	あれは私たちの学校です。	That is o＿＿ school.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-007	their	彼らの、それらの	Their names are Tom and Lisa.	彼らの名前はトムとリサです。	T＿＿＿＿ names are Tom and Lisa.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-008	its	それの	Its name is Kuro.	その名前はクロです。	it&#x27;s と区別		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-009	mine	私のもの	This bag is mine.	このかばんは私のものです。	This bag is m＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-010	yours	あなたのもの	Is this umbrella yours?	このかさはあなたのものですか。	Is this umbrella y＿＿＿＿?		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-011	his	彼の、彼のもの	This racket is his.	このラケットは彼のものです。	This racket is h＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-012	hers	彼女のもの	That house is hers.	あの家は彼女のものです。	That house is h＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-013	ours	私たちのもの	This classroom is ours.	この教室は私たちのものです。	This classroom is o＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-014	theirs	彼らのもの	That car is theirs.	あの車は彼らのものです。	That car is t＿＿＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-015	whose	だれの、だれのもの	Whose bike is this?	これはだれの自転車ですか。	Who&#x27;s と同じ発音		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-016	It&#x27;s mine.	それは私のものです。	Whose pen is this? It&#x27;s mine.	これはだれのペンですか。私のものです。	Whose pen is this? ＿＿＿		U14 代名詞と所有	english-g7::u14 english-g7::sentence
+u14-017	It&#x27;s Ken&#x27;s.	それはケンのものです。	Whose umbrella is this? It&#x27;s Ken&#x27;s.	これはだれのかさですか。ケンのものです。	Whose umbrella is this? ＿＿＿		U14 代名詞と所有	english-g7::u14 english-g7::sentence
+u14-018	my mother&#x27;s car	私の母の車	That is my mother&#x27;s car.	あれは私の母の車です。	That is ＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::phrase
+u14-019	umbrella	かさ	Whose umbrella is this?	これはだれのかさですか。	Whose u＿＿＿＿＿＿＿ is this?		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-020	racket	ラケット	This is Ken&#x27;s racket.	これはケンのラケットです。	This is Ken&#x27;s r＿＿＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-021	know	知っている	I know him well.	私は彼をよく知っています。	I k＿＿＿ him well.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-022	help	手伝う、助ける	Please help us.	私たちを手伝ってください。	Please h＿＿＿ us.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-023	with	〜といっしょに	We play with it every day.	私たちは毎日それと遊びます。	We play w＿＿＿ it every day.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-024	picture	写真、絵	This is a picture of my family.	これは私の家族の写真です。	This is a p＿＿＿＿＿＿ of my family.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u14-025	cook	料理人	My father is a cook.	私の父は料理人です。	My father is a c＿＿＿.		U14 代名詞と所有	english-g7::u14 english-g7::word
+u15-001	plays	（スポーツを）する、（楽器を）演奏する（三単現）	My brother plays soccer.	私の兄はサッカーをします。	My brother p＿＿＿＿ soccer.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-002	has	持っている、飼っている（have の三単現）	Mika has a cat.	ミカはねこを飼っています。	haves ではない		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-003	goes	行く（go の三単現）	My father goes to work by car.	父は車で仕事に行きます。	My father g＿＿＿ to work by car.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-004	does	する（do の三単現）	Ken does his homework after dinner.	ケンは夕食後に宿題をします。	発音は「ダズ」		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-005	studies	勉強する（study の三単現）	Emma studies Japanese every day.	エマは毎日日本語を勉強します。	Emma s＿＿＿＿＿＿ Japanese every day.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-006	watches	見る（watch の三単現）	Ken watches TV after dinner.	ケンは夕食後にテレビを見ます。	Ken w＿＿＿＿＿＿ TV after dinner.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-007	teaches	教える（teach の三単現）	She teaches English at a high school.	彼女は高校で英語を教えています。	She t＿＿＿＿＿＿ English at a high school.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-008	washes	洗う（wash の三単現）	My mother washes the dishes.	母は皿を洗います。	My mother w＿＿＿＿＿ the dishes.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-009	says	言う（say の三単現）	My teacher says hello to us every morning.	先生は毎朝私たちにあいさつします。	発音は「セズ」		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-010	doesn&#x27;t	〜しない（does not の短縮形）	He doesn&#x27;t like milk.	彼は牛乳が好きではありません。	あとの動詞は原形		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-011	Does he play tennis?	彼はテニスをしますか。	Does he play tennis? Yes, he does.	彼はテニスをしますか。はい、します。	＿＿＿ Yes, he does.		U15 三人称単数現在	english-g7::u15 english-g7::sentence
+u15-012	No, she doesn&#x27;t.	いいえ、彼女はしません。	Does Emma like natto? No, she doesn&#x27;t.	エマは納豆が好きですか。いいえ、好きではありません。	Does Emma like natto? ＿＿＿		U15 三人称単数現在	english-g7::u15 english-g7::sentence
+u15-013	What does she like?	彼女は何が好きですか。	What does she like? She likes Japanese food.	彼女は何が好きですか。日本食が好きです。	＿＿＿ She likes Japanese food.		U15 三人称単数現在	english-g7::u15 english-g7::sentence
+u15-014	Who cooks dinner?	だれが夕食を作りますか。	Who cooks dinner in your family? My father does.	あなたの家ではだれが夕食を作りますか。父です。	答えは「主語＋does.」		U15 三人称単数現在	english-g7::u15 english-g7::sentence
+u15-015	get up	起きる	My mother gets up at six.	母は6時に起きます。			U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u15-016	every morning	毎朝	He walks his dog every morning.	彼は毎朝犬を散歩させます。	He walks his dog ＿＿＿.		U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u15-017	after school	放課後	Ken practices soccer after school.	ケンは放課後サッカーを練習します。	Ken practices soccer ＿＿＿.		U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u15-018	practice	練習する	He practices every day.	彼は毎日練習します。			U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-019	speak	話す	Does Mr. Brown speak Japanese?	ブラウン先生は日本語を話しますか。	Does Mr. Brown s＿＿＿＿ Japanese?		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-020	work	働く	Does your mother work?	あなたのお母さんは働いていますか。	Does your mother w＿＿＿?		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-021	use	使う	He doesn&#x27;t use a smartphone.	彼はスマートフォンを使いません。	He doesn&#x27;t u＿＿ a smartphone.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-022	write	書く	He writes letters to me.	彼は私に手紙を書いてくれます。			U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-023	visit	訪ねる	My family visits my grandfather every summer.	私の家族は毎年夏に祖父を訪ねます。			U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-024	grow	育てる	He grows tomatoes in his garden.	彼は畑でトマトを育てています。			U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-025	grandfather	祖父	My grandfather lives in Nagano.	私の祖父は長野に住んでいます。	My g＿＿＿＿＿＿＿＿＿＿ lives in Nagano.		U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-026	on weekends	週末に	She plays tennis on weekends.	彼女は週末にテニスをします。	She plays tennis ＿＿＿.		U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u15-027	drink	飲む	My father drinks coffee every morning.	父は毎朝コーヒーを飲みます。			U15 三人称単数現在	english-g7::u15 english-g7::word
+u15-028	wash the dishes	皿を洗う	Who washes the dishes? My brother does.	だれが皿を洗いますか。兄です。			U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u16-001	I&#x27;m cooking now.	私は今、料理をしています。	Are you busy? — Yes. I&#x27;m cooking now.	いそがしい？—うん。今、料理をしているの。	Are you busy? — Yes. ＿＿＿	be動詞とing形はセット	U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-002	now	今	Ken is playing tennis now.	ケンは今テニスをしています。	Ken is playing tennis n＿＿.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-003	right now	ちょうど今	I&#x27;m doing my homework right now.	私はちょうど今、宿題をしています。	I&#x27;m doing my homework ＿＿＿.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-004	What are you doing?	あなたは何をしていますか。	What are you doing? — I&#x27;m watching TV.	何をしているの？—テレビを見ているよ。	＿＿＿ — I&#x27;m watching TV.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-005	Are you studying? — Yes, I am.	勉強していますか。—はい、しています。	Are you studying English now? — Yes, I am.	今、英語を勉強していますか。—はい、しています。	Do you で始めない		U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-006	making	make（作る）のing形	Mom is making dinner.	母は夕食を作っています。	e をとって ing		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-007	writing	write（書く）のing形	Emma is writing a letter.	エマは手紙を書いています。	t は重ねない		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-008	running	run（走る）のing形	The dog is running.	その犬は走っています。	n を重ねる		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-009	swimming	swim（泳ぐ）のing形	We&#x27;re swimming in the sea.	私たちは海で泳いでいます。	m を重ねる		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-010	sitting	sit（すわる）のing形	Yuki is sitting on the bench.	ユキはベンチにすわっています。	t を重ねる		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-011	studying	study（勉強する）のing形	I&#x27;m studying English.	私は英語を勉強しています。	y はそのまま		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-012	having lunch	昼食を食べている	We&#x27;re having lunch now.	私たちは今、昼食を食べています。	We&#x27;re ＿＿＿ now.	食べる の have は進行形にできる	U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-013	know	知っている	I know Mr. Brown.	私はブラウン先生を知っています。	I k＿＿＿ Mr. Brown.	進行形にしない	U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-014	Look!	見て！	Look! Mika is dancing.	見て！ミカがおどっているよ。	L＿＿＿＿ Mika is dancing.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-015	Listen!	聞いて！	Listen! Emma is playing the piano.	聞いて！エマがピアノをひいているよ。	L＿＿＿＿＿＿ Emma is playing the piano.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-016	How cute!	なんてかわいいのでしょう！	Look at this cat. How cute!	このネコを見て。なんてかわいいの！	Look at this cat. ＿＿＿	How のあとは形容詞だけ	U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-017	What a nice bag!	なんてすてきなかばんでしょう！	What a nice bag! Is it new?	なんてすてきなかばん！新しいの？	＿＿＿ Is it new?	名詞があるときは What a ~!	U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-018	What a surprise!	びっくりした！	Emma? What a surprise!	エマ？びっくりした！	Emma? ＿＿＿		U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-019	How nice!	なんてすてきなのでしょう！	Cookies? How nice!	クッキー？すてき！	Cookies? ＿＿＿		U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
+u16-020	look happy	うれしそうに見える	You look happy today.	今日はうれしそうですね。	like は入れない	look + 形容詞＝〜に見える	U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-021	look at ~	〜を見る	Look at this picture.	この写真を見て。			U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-022	busy	いそがしい	Ms. Green looks busy today.	グリーン先生は今日いそがしそうです。	Ms. Green looks b＿＿＿ today.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-023	beautiful	美しい	What a beautiful flower!	なんて美しい花でしょう！	What a b＿＿＿＿＿＿＿＿ flower!		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-024	interesting	おもしろい、興味深い	What an interesting book!	なんておもしろい本でしょう！	What an i＿＿＿＿＿＿＿＿＿＿ book!		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-025	cool	かっこいい	Mika plays the guitar. How cool!	ミカはギターをひきます。かっこいい！	Mika plays the guitar. How c＿＿＿!		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
+u16-026	take a picture	写真をとる	I&#x27;m taking a picture.	私は写真をとっています。			U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-027	write back	返事を書く	Please write back soon.	すぐに返事を書いてね。	Please ＿＿＿ soon.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u16-028	school festival	文化祭	This is our school festival.	これは私たちの文化祭です。	This is our ＿＿＿.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase
+u17-001	played	play（する・遊ぶ）の過去形	I played soccer yesterday.	私は昨日サッカーをしました。	I p＿＿＿＿＿ soccer yesterday.	ed は「ド」	U17 過去形の入口	english-g7::u17 english-g7::word
+u17-002	watched	watch（見る）の過去形	We watched TV after dinner.	私たちは夕食後にテレビを見ました。	We w＿＿＿＿＿＿ TV after dinner.	ed は「ト」	U17 過去形の入口	english-g7::u17 english-g7::word
+u17-003	visited	visit（訪ねる）の過去形	I visited my grandmother.	私は祖母を訪ねました。	I v＿＿＿＿＿＿ my grandmother.	ed は「イド」	U17 過去形の入口	english-g7::u17 english-g7::word
+u17-004	studied	study（勉強する）の過去形	Ken studied English last night.	ケンは昨夜英語を勉強しました。	y を i に変える		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-005	liked	like（好きだ）の過去形	Emma liked the movie.	エマはその映画が気に入りました。	d だけ付ける	ed は「ト」	U17 過去形の入口	english-g7::u17 english-g7::word
+u17-006	stopped	stop（止まる）の過去形	The bus stopped at the station.	バスは駅で止まりました。	p を重ねる		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-007	went	go（行く）の過去形	I went to the library.	私は図書館に行きました。	I w＿＿＿ to the library.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-008	saw	see（見る・会う）の過去形	Mika saw a panda at the zoo.	ミカは動物園でパンダを見ました。	Mika s＿＿ a panda at the zoo.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-009	ate	eat（食べる）の過去形	We ate lunch in the park.	私たちは公園で昼食を食べました。	We a＿＿ lunch in the park.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-010	had	have（持っている・食べる）の過去形	I had a great time.	とても楽しい時を過ごしました。	I h＿＿ a great time.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-011	got	get（手に入れる・着く）の過去形	We got there at ten.	私たちは10時にそこに着きました。	We g＿＿ there at ten.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-012	came	come（来る）の過去形	Emma came to Japan three years ago.	エマは3年前に日本に来ました。	Emma c＿＿＿ to Japan three years ago.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-013	made	make（作る）の過去形	My father made sandwiches.	父がサンドイッチを作りました。	My father m＿＿＿ sandwiches.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-014	did	do（する）の過去形	I did my homework.	私は宿題をしました。	I d＿＿ my homework.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-015	took	take（とる・持っていく）の過去形	I took a lot of pictures.	私は写真をたくさんとりました。	I t＿＿＿ a lot of pictures.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-016	read	read（読む）の過去形	I read a book yesterday.	私は昨日本を読みました。	過去形の発音は red と同じ		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-017	wrote	write（書く）の過去形	I wrote this diary after dinner.	私は夕食後にこの日記を書きました。	I w＿＿＿＿ this diary after dinner.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-018	said	say（言う）の過去形	Ken said hello to me.	ケンは私に「こんにちは」と言いました。	Ken s＿＿＿ hello to me.	発音は「セッド」	U17 過去形の入口	english-g7::u17 english-g7::word
+u17-019	Did you ~? — Yes, I did.	〜しましたか。—はい、しました。	Did you see the movie? — Yes, I did.	その映画を見ましたか。—はい、見ました。	Did のあとは原形		U17 過去形の入口	english-g7::u17 english-g7::sentence
+u17-020	didn&#x27;t	〜しなかった（did not の短縮形）	I didn&#x27;t eat breakfast.	私は朝食を食べませんでした。	あとの動詞は原形		U17 過去形の入口	english-g7::u17 english-g7::phrase
+u17-021	What did you do yesterday?	昨日は何をしましたか。	What did you do yesterday? — I played tennis.	昨日は何をしたの？—テニスをしたよ。	＿＿＿ — I played tennis.		U17 過去形の入口	english-g7::u17 english-g7::sentence
+u17-022	yesterday	昨日	I studied math yesterday.	私は昨日数学を勉強しました。	I studied math y＿＿＿＿＿＿＿＿.		U17 過去形の入口	english-g7::u17 english-g7::word
+u17-023	last night	昨夜	I watched a movie last night.	私は昨夜映画を見ました。	I watched a movie ＿＿＿.		U17 過去形の入口	english-g7::u17 english-g7::phrase
+u17-024	last Sunday	この前の日曜日	We went to Osaka last Sunday.	私たちはこの前の日曜日に大阪へ行きました。	on は付けない		U17 過去形の入口	english-g7::u17 english-g7::phrase
+u17-025	two days ago	2日前	I went there two days ago.	私はそこへ2日前に行きました。	I went there ＿＿＿.		U17 過去形の入口	english-g7::u17 english-g7::phrase
+u17-026	have a great time	とても楽しい時を過ごす	I had a great time.	とても楽しい時を過ごしました。			U17 過去形の入口	english-g7::u17 english-g7::phrase

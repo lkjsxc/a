@@ -1,0 +1,1097 @@
+{
+ "course": "中1英語（ゼロから2学期末まで）",
+ "totalMinutes": 1200,
+ "units": [
+  {
+   "id": "s00",
+   "title": "はじめに・入口診断",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 12,
+    "practice": 10,
+    "listening": 3
+   },
+   "total": 25
+  },
+  {
+   "id": "u01",
+   "title": "アルファベットと書き方",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 17,
+    "practice": 15,
+    "listening": 8,
+    "writing": 6,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 55
+  },
+  {
+   "id": "u02",
+   "title": "音とつづり①　子音と短い母音",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 14,
+    "practice": 12,
+    "listening": 10,
+    "reading": 4,
+    "writing": 5,
+    "speaking": 5,
+    "check": 5
+   },
+   "total": 55
+  },
+  {
+   "id": "u03",
+   "title": "音とつづり②　2文字の子音・サイレントe",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 18,
+    "practice": 15,
+    "listening": 7,
+    "reading": 4,
+    "writing": 4,
+    "speaking": 4,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "u04",
+   "title": "音とつづり③　母音の組み合わせ・強勢",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 18,
+    "practice": 15,
+    "listening": 7,
+    "reading": 4,
+    "writing": 4,
+    "speaking": 4,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "u05",
+   "title": "あいさつ・教室の英語・数1〜20",
+   "group": "第1部 文字と音",
+   "minutes": {
+    "explain": 15,
+    "practice": 14,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 5,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "u06",
+   "title": "be動詞　I am / You are",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 20,
+    "practice": 20,
+    "listening": 10,
+    "reading": 8,
+    "writing": 7,
+    "speaking": 5,
+    "check": 5
+   },
+   "total": 75
+  },
+  {
+   "id": "u07",
+   "title": "一般動詞　I like / Do you ~?",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 20,
+    "practice": 20,
+    "listening": 10,
+    "reading": 8,
+    "writing": 7,
+    "speaking": 5,
+    "check": 5
+   },
+   "total": 75
+  },
+  {
+   "id": "u08",
+   "title": "名詞の数と冠詞",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 14,
+    "listening": 7,
+    "reading": 6,
+    "writing": 5,
+    "speaking": 4,
+    "check": 4
+   },
+   "total": 55
+  },
+  {
+   "id": "u09",
+   "title": "can",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 14,
+    "listening": 7,
+    "reading": 6,
+    "writing": 5,
+    "speaking": 4,
+    "check": 4
+   },
+   "total": 55
+  },
+  {
+   "id": "u10",
+   "title": "This / That・He / She・Who",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 20,
+    "practice": 20,
+    "listening": 10,
+    "reading": 8,
+    "writing": 7,
+    "speaking": 5,
+    "check": 5
+   },
+   "total": 75
+  },
+  {
+   "id": "u11",
+   "title": "命令文・Let's",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 6,
+    "reading": 4,
+    "writing": 4,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 40
+  },
+  {
+   "id": "r01",
+   "title": "総復習①（U01〜U11）",
+   "group": "第2部 1学期の文法",
+   "minutes": {
+    "explain": 3,
+    "practice": 25,
+    "listening": 10,
+    "reading": 10,
+    "writing": 7,
+    "check": 5
+   },
+   "total": 60
+  },
+  {
+   "id": "u12",
+   "title": "疑問詞①　what・時刻・曜日・日付・when",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 20,
+    "practice": 18,
+    "listening": 9,
+    "reading": 8,
+    "writing": 6,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 70
+  },
+  {
+   "id": "u13",
+   "title": "疑問詞②　where・which・how・There is",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 18,
+    "practice": 20,
+    "listening": 10,
+    "reading": 8,
+    "writing": 6,
+    "speaking": 4,
+    "check": 4
+   },
+   "total": 70
+  },
+  {
+   "id": "u14",
+   "title": "代名詞と所有",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 12,
+    "practice": 14,
+    "listening": 7,
+    "reading": 6,
+    "writing": 4,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 50
+  },
+  {
+   "id": "u15",
+   "title": "三人称単数現在",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 22,
+    "practice": 25,
+    "listening": 12,
+    "reading": 9,
+    "writing": 7,
+    "speaking": 5,
+    "check": 5
+   },
+   "total": 85
+  },
+  {
+   "id": "u16",
+   "title": "現在進行形・感嘆文",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 17,
+    "listening": 9,
+    "reading": 6,
+    "writing": 5,
+    "speaking": 4,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
+   "id": "u17",
+   "title": "過去形の入口",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 12,
+    "practice": 13,
+    "listening": 6,
+    "reading": 5,
+    "writing": 3,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 45
+  },
+  {
+   "id": "r02",
+   "title": "総まとめテスト（50分・100点）",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 26,
+    "reading": 17,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
+  }
+ ],
+ "counts": {
+  "units": 20,
+  "cards": 453,
+  "ankiCards": 906,
+  "apkgMedia": 906,
+  "siteAudio": 95,
+  "siteAudioSeconds": 2409.8,
+  "diagrams": 53,
+  "listening_tracks": 41,
+  "practice_basic": 199,
+  "practice_exam": 197,
+  "practice_items": 872,
+  "practice_standard": 181,
+  "reading_passages": 18,
+  "speaking_tracks": 36
+ },
+ "audio": [
+  {
+   "id": "r01-l1",
+   "file": "audio/r01-l1.mp3",
+   "kind": "listening",
+   "duration": 22.32,
+   "key": "d3c42848aff613cf392cbb9bf7fa78bd84b2a9454ad20ba3471efeb797d6a5ee",
+   "transcript": "Hi. I'm Daniel. I'm a new student. Hi, Daniel. I'm Mika. Are you from America? No, I'm not. I'm from Australia. Do you like sports? Yes, I do. I play basketball. But I can't play baseball. Look. That boy is Ken. He's in the baseball club. He can teach you baseball. Great. Let's say hello to Ken."
+  },
+  {
+   "id": "r01-l2",
+   "file": "audio/r01-l2.mp3",
+   "kind": "listening",
+   "duration": 23.14,
+   "key": "4ffe30852ce606c222dcca2ecdd16e6ba911530e055ce5234db0b05410d9c2ea",
+   "transcript": "Number one. Is this your notebook? Number two. Do you have any pets? Number three. How many pencils do you have? Number four. Let's play soccer after school. Number one. Is this your notebook? Number two. Do you have any pets? Number three. How many pencils do you have? Number four. Let's play soccer after school."
+  },
+  {
+   "id": "r01-r1",
+   "file": "audio/r01-r1.mp3",
+   "kind": "reading",
+   "duration": 32.28,
+   "key": "38a8878c13e0625ade2dda0a7a6fa3a7010b4adc84a652b7cb514190cee7adbc",
+   "transcript": "Hi, Mika. Thank you for the nice picture. Is this girl your sister? She is very cute! This is a picture of my family in Canada. This man is my father. He is a science teacher. This woman is my mother. She can speak French and English. And this is my brother, Jack. He is six. He can't read books, but he can swim well. I have two cats in Canada, Maple and Snow. Do you like cats? Please write to me soon. Let's be good friends! Emma"
+  },
+  {
+   "id": "r02-l1",
+   "file": "audio/r02-l1.mp3",
+   "kind": "listening",
+   "duration": 87.91,
+   "key": "71e2e670e2251bb7479e1df4ebb57610f23a3d95901a4bdb76ac27e07dfd6fc2",
+   "transcript": "Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket? Number one. Excuse me. How much is this cap? It's fifteen dollars. Question. How much is the cap? Number two. What time do you get up, Ken? I usually get up at 6:30, but on Sundays I get up at 8:00. Question. What time does Ken get up on Sundays? Number three. Is this your pencil case, Emma? No, it isn't. It's Yuki's. Mine is blue. Question. Whose pencil case is it? Number four. Mom, where is my tennis racket? It isn't in my room. It's on the chair by the door. Question. Where is Ken's racket?"
+  },
+  {
+   "id": "r02-l2",
+   "file": "audio/r02-l2.mp3",
+   "kind": "listening",
+   "duration": 46.58,
+   "key": "55e799c4ed98d69f8c3728c3f93bc353360a0b44f3112b2dbaa33c5ddbcc86fd",
+   "transcript": "What are you doing, Ken? I'm writing a birthday card for my sister. Her birthday is December 20th. How nice! How old is she? She's ten. She likes cats very much. She has two cats. Then draw a cat on the card. But I can't draw cats well. Can you help me? Sure. I can draw cats well. What are you doing, Ken? I'm writing a birthday card for my sister. Her birthday is December 20th. How nice! How old is she? She's ten. She likes cats very much. She has two cats. Then draw a cat on the card. But I can't draw cats well. Can you help me? Sure. I can draw cats well."
+  },
+  {
+   "id": "r02-l3",
+   "file": "audio/r02-l3.mp3",
+   "kind": "listening",
+   "duration": 46.37,
+   "key": "5e37626f3a433b7fef2a8eb6056d8dd5a8132845a8f15e4f799dfa193352fcae",
+   "transcript": "Hello, everyone. Next Friday is our English Day. In the morning, we have a speech contest in the gym. In the afternoon, we sing English songs in the music room. After that, we have a party in your classroom. Please bring your lunch, but don't bring any snacks. Last year, many students made great speeches. I want to hear your speech, too. Hello, everyone. Next Friday is our English Day. In the morning, we have a speech contest in the gym. In the afternoon, we sing English songs in the music room. After that, we have a party in your classroom. Please bring your lunch, but don't bring any snacks. Last year, many students made great speeches. I want to hear your speech, too."
+  },
+  {
+   "id": "r02-r1",
+   "file": "audio/r02-r1.mp3",
+   "kind": "reading",
+   "duration": 45.31,
+   "key": "71d641a502d38265d3a5683f30ee9b0f0a5b708664f9b1f5d9ed35c718a672b5",
+   "transcript": "Hi, I'm Daniel. I'm from Seattle in America. I came to Japan with my family last April. Now I live in Midori City. My favorite place in this city is Midori Library. The library is near the station. It has a lot of books in English and Japanese. There is a big window on the second floor, and you can see the mountains from there. I usually go to the library on Saturdays. I read books about animals there. Last Saturday, I saw Yuki at the library. She is in my class. She wanted an English book about animals, so I helped her. Now we study together every Saturday. I teach her English, and she teaches me Japanese. Do you have a favorite place? Please tell me about it."
+  },
+  {
+   "id": "r02-s1",
+   "file": "audio/r02-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.5,
+   "key": "d9526f87485c64bdfaa7a6f6df7713f42e09f8c7a978eaa3e0f899ef8b9599d9",
+   "transcript": "Hi, I'm Daniel. I'm from Seattle in America. I came to Japan with my family last April. My favorite place in this city is Midori Library. I usually go to the library on Saturdays. Last Saturday, I saw Yuki at the library. Now we study together every Saturday."
+  },
+  {
+   "id": "r02-s1-r",
+   "file": "audio/r02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 49.66,
+   "key": "b45a6e3219113be5a4ced02319db6bb7f84288c9881724526fc8e5b3b839699a",
+   "transcript": "Hi, I'm Daniel. I'm from Seattle in America. I came to Japan with my family last April. My favorite place in this city is Midori Library. I usually go to the library on Saturdays. Last Saturday, I saw Yuki at the library. Now we study together every Saturday."
+  },
+  {
+   "id": "s00-l1",
+   "file": "audio/s00-l1.mp3",
+   "kind": "listening",
+   "duration": 17.71,
+   "key": "4fe7dab97455246f878a5ddda159db4771e0f86ec490683c1870ad0907bd53d5",
+   "transcript": "Number one. The letter is B. Number two. The word is hot. Number three. Good morning, everyone. Number one. The letter is B. Number two. The word is hot. Number three. Good morning, everyone."
+  },
+  {
+   "id": "u01-l1",
+   "file": "audio/u01-l1.mp3",
+   "kind": "listening",
+   "duration": 8.93,
+   "key": "f17e7240d2b03a6d15b5a97a367b009afaa1780a0872abaa3614303c23e5f19a",
+   "transcript": "Number one. B. Number two. V. Number three. G. Number four. Z. Number five. R."
+  },
+  {
+   "id": "u01-l2",
+   "file": "audio/u01-l2.mp3",
+   "kind": "listening",
+   "duration": 30.14,
+   "key": "2c32e988b2749c405c7af37e2e848a16bb5681d11e3728361f40ab33cf180b29",
+   "transcript": "Number one. Pen. P, E, N. Pen. Number two. Desk. D, E, S, K. Desk. Number three. Bag. B, A, G. Bag. Number four. Name. N, A, M, E. Name. Number one. Pen. P, E, N. Pen. Number two. Desk. D, E, S, K. Desk. Number three. Bag. B, A, G. Bag. Number four. Name. N, A, M, E. Name."
+  },
+  {
+   "id": "u01-s1",
+   "file": "audio/u01-s1.mp3",
+   "kind": "speaking",
+   "duration": 12.6,
+   "key": "d188752e5b5b6ed8c561356bf54811fb1a61ce5f166867940d5b35eb823c02b6",
+   "transcript": "A, B, C, D, E, F, G. H, I, J, K, L, M, N, O, P. Q, R, S, T, U, V. W, X, Y, and Z. Mika. M, I, K, A. Mika."
+  },
+  {
+   "id": "u01-s1-r",
+   "file": "audio/u01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 24.72,
+   "key": "c28cce25ec070915887e07e6228e871a7c51eefa2abfd8865702bf0d8a676d93",
+   "transcript": "A, B, C, D, E, F, G. H, I, J, K, L, M, N, O, P. Q, R, S, T, U, V. W, X, Y, and Z. Mika. M, I, K, A. Mika."
+  },
+  {
+   "id": "u02-l1",
+   "file": "audio/u02-l1.mp3",
+   "kind": "listening",
+   "duration": 12.43,
+   "key": "97b7a8aafb244d459122cd56b0ab8e1d1a23105a2f7ba32f5fbff4d57c0f5b14",
+   "transcript": "Number one. The word is bat. Number two. The word is cup. Number three. The word is pen. Number four. The word is hot. Number five. The word is big."
+  },
+  {
+   "id": "u02-l2",
+   "file": "audio/u02-l2.mp3",
+   "kind": "listening",
+   "duration": 22.15,
+   "key": "8c00fcabf558a54476831971784d8a7919104221cd5ae93b5d008189f8783319",
+   "transcript": "Number one. A red cap. Number two. A big pan. Number three. A bug on a bag. Number four. A cat in a hat. Number one. A red cap. Number two. A big pan. Number three. A bug on a bag. Number four. A cat in a hat."
+  },
+  {
+   "id": "u02-r1",
+   "file": "audio/u02-r1.mp3",
+   "kind": "reading",
+   "duration": 9.41,
+   "key": "c13e9aaacfcae0160e937e13c0f284032cce8865bfe3214e0b2455e095563728",
+   "transcript": "A big red bag. A pen, a map, and a cup in the bag. A cat on the bag. A hat on the cat!"
+  },
+  {
+   "id": "u02-s1",
+   "file": "audio/u02-s1.mp3",
+   "kind": "speaking",
+   "duration": 13.39,
+   "key": "55b79f5af9936ffa39b4c06ba71894caac8c2ee8ae6567e0dc9eca003ddba9b1",
+   "transcript": "Cat, map, bag, hat. Bed, pen, ten, red. Pig, six, big, sit. Hot, dog, box, top. Cup, sun, bus, run. Cap, cup. Hat, hot. Bag, bug."
+  },
+  {
+   "id": "u02-s1-r",
+   "file": "audio/u02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 28.22,
+   "key": "f30f81d9bb9bb2e8bbfaf52b6e061e33fdc1bd7141070324f01a4a90c1cc0f17",
+   "transcript": "Cat, map, bag, hat. Bed, pen, ten, red. Pig, six, big, sit. Hot, dog, box, top. Cup, sun, bus, run. Cap, cup. Hat, hot. Bag, bug."
+  },
+  {
+   "id": "u03-l1",
+   "file": "audio/u03-l1.mp3",
+   "kind": "listening",
+   "duration": 12.38,
+   "key": "6ea09f09b7fce75fd51bf23736a9e7679d65d6ef73e51026815444b842fd1730",
+   "transcript": "Number one. The word is ship. Number two. The word is think. Number three. The word is cape. Number four. The word is kit. Number five. The word is cute."
+  },
+  {
+   "id": "u03-l2",
+   "file": "audio/u03-l2.mp3",
+   "kind": "listening",
+   "duration": 14.62,
+   "key": "732a6fefb1de2d4eaa4d765e2dce997055d5121a80904fe24515bf5091b7e9f5",
+   "transcript": "Number one. A white kite. Number two. A cute chick. Number three. A long ship. Number one. A white kite. Number two. A cute chick. Number three. A long ship."
+  },
+  {
+   "id": "u03-r1",
+   "file": "audio/u03-r1.mp3",
+   "kind": "reading",
+   "duration": 12.17,
+   "key": "a649bf5105b18e03ea8f23720c5c2aed26b94c283fe2e8ffd55af18a660e7a24",
+   "transcript": "Midori Cafe Lunch Menu Fish and Chips Chicken and Rice Ham Sandwich Grape Juice Vanilla Ice Cream"
+  },
+  {
+   "id": "u03-s1",
+   "file": "audio/u03-s1.mp3",
+   "kind": "speaking",
+   "duration": 13.32,
+   "key": "d72f7d54060220e90563a66ed51dd945d62758c2d919b7b2ba766836b1c5dd7d",
+   "transcript": "Ship, shop, fish. Chair, lunch, chick. Think, three, math. This, that, mother. Cap, cape. Kit, kite. Hop, hope. Cut, cute. City, rice, page, orange."
+  },
+  {
+   "id": "u03-s1-r",
+   "file": "audio/u03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 30.34,
+   "key": "bcd2a8c5173f27fbb7ba8b6356cfa766bfe994434c1b055d48b43fa193e408e2",
+   "transcript": "Ship, shop, fish. Chair, lunch, chick. Think, three, math. This, that, mother. Cap, cape. Kit, kite. Hop, hope. Cut, cute. City, rice, page, orange."
+  },
+  {
+   "id": "u04-l1",
+   "file": "audio/u04-l1.mp3",
+   "kind": "listening",
+   "duration": 10.01,
+   "key": "ddae9fe61fe4f2ae09459ccad2ed73530e187f218fa776cf2512b2cc052af16f",
+   "transcript": "Number one. The word is sheep. Number two. The word is pool. Number three. The word is work. Number four. The word is heart."
+  },
+  {
+   "id": "u04-l2",
+   "file": "audio/u04-l2.mp3",
+   "kind": "listening",
+   "duration": 14.78,
+   "key": "a5b725fdbe74cf29ef15b23ad5066f063667c6293acc6c82783d5a580e911b05",
+   "transcript": "Number one. Hotel. Number two. Piano. Number three. Chocolate. Number one. Hotel. Number two. Piano. Number three. Chocolate."
+  },
+  {
+   "id": "u04-r1",
+   "file": "audio/u04-r1.mp3",
+   "kind": "reading",
+   "duration": 12.94,
+   "key": "d47517d6a7253de4b15a77fb2e15693bae1f985f3298437afe61fc1a004f0f57",
+   "transcript": "A Day at the Park a tall green tree and a little brown bird a red boat on the lake dark clouds and cool rain a cup of hot tea and a cookie"
+  },
+  {
+   "id": "u04-s1",
+   "file": "audio/u04-s1.mp3",
+   "kind": "speaking",
+   "duration": 16.75,
+   "key": "07eb4ba4dfa07a8debeaf9cd62e976c4c3e41e2b04fc37c263b50143963a73d9",
+   "transcript": "See, tree, green. Tea, eat, sea. Rain, train, day, play. Boat, snow, cow, house. Moon, food, book, look. Car, fork, bird, girl, nurse. Banana, guitar, camera. Japan, Japanese."
+  },
+  {
+   "id": "u04-s1-r",
+   "file": "audio/u04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 36.74,
+   "key": "a357dd237b4eca7df8363f4c5ad76d062b7dc04e7e4a2c5e9caac4eb8e0336bf",
+   "transcript": "See, tree, green. Tea, eat, sea. Rain, train, day, play. Boat, snow, cow, house. Moon, food, book, look. Car, fork, bird, girl, nurse. Banana, guitar, camera. Japan, Japanese."
+  },
+  {
+   "id": "u05-l1",
+   "file": "audio/u05-l1.mp3",
+   "kind": "listening",
+   "duration": 23.83,
+   "key": "1e96d7d5b087e0fe59646fbd18226d74294b4a7104a1d699049c4e23f1de0185",
+   "transcript": "Good morning, everyone. Good morning, Mr. Brown. How are you, Ken? I'm good, thank you. And you? I'm great, thanks. Okay, open your textbook to page twelve. Pardon? Page twelve. Excuse me. What's this in English? It's an eraser. How do you spell it? E, R, A, S, E, R."
+  },
+  {
+   "id": "u05-l2",
+   "file": "audio/u05-l2.mp3",
+   "kind": "listening",
+   "duration": 20.06,
+   "key": "4c860b6350d292148a294212baab60b220c34743c8a448babe6c9cd202485242",
+   "transcript": "Number one. Open your textbook to page fourteen. Number two. Look at number thirteen. Number three. Open your textbook to page thirty. Number one. Open your textbook to page fourteen. Number two. Look at number thirteen. Number three. Open your textbook to page thirty."
+  },
+  {
+   "id": "u05-r1",
+   "file": "audio/u05-r1.mp3",
+   "kind": "reading",
+   "duration": 13.9,
+   "key": "c31f99463d3bf60621243dbc189a27799218d9577d149afc377e3d5c5cddbc9e",
+   "transcript": "Hello, everyone! Welcome to English class. Helpful Words: Pardon? One more time, please. How do you spell it? What's this in English? I don't know. Mistakes are OK. Good job, everyone!"
+  },
+  {
+   "id": "u05-s1",
+   "file": "audio/u05-s1.mp3",
+   "kind": "speaking",
+   "duration": 18.43,
+   "key": "5bc854f8f799a5bccb33bc1b86ac46a3321ec5fc1bd86548b7b7013b4f1fd74a",
+   "transcript": "Hello. I'm Mr. Brown. Nice to meet you. Hello, Mr. Brown. My name is Mika. Nice to meet you, too. How are you today? I'm fine, thank you. And you? I'm great. Okay, open your textbook to page eleven. Pardon? Page eleven."
+  },
+  {
+   "id": "u05-s1-r",
+   "file": "audio/u05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 43.3,
+   "key": "34f5d55f6cf616f9f9a0f3407adac0e0db2aeb6732b44ca13ed9e4ae1d8a3caa",
+   "transcript": "Hello. I'm Mr. Brown. Nice to meet you. Hello, Mr. Brown. My name is Mika. Nice to meet you, too. How are you today? I'm fine, thank you. And you? I'm great. Okay, open your textbook to page eleven. Pardon? Page eleven."
+  },
+  {
+   "id": "u06-l1",
+   "file": "audio/u06-l1.mp3",
+   "kind": "listening",
+   "duration": 16.2,
+   "key": "7ce86ca8ac3c9c15d736ecca16280d2547a3a07b9828aa2d8324f48cf3cf92eb",
+   "transcript": "Hi. I'm Mika. Are you a new student? Yes, I am. I'm Emma. Nice to meet you. Nice to meet you, too. Are you from America? No, I'm not. I'm from Canada. Oh, Canada! I'm happy. You're my first friend from Canada."
+  },
+  {
+   "id": "u06-l2",
+   "file": "audio/u06-l2.mp3",
+   "kind": "listening",
+   "duration": 15.91,
+   "key": "8e83ae678e3b3235a141732697cf33aadf792a47d2455242aa0a33e1de6ff399",
+   "transcript": "Question one. Are you a junior high school student? Question two. Are you a teacher? Question one. Are you a junior high school student? Question two. Are you a teacher?"
+  },
+  {
+   "id": "u06-r1",
+   "file": "audio/u06-r1.mp3",
+   "kind": "reading",
+   "duration": 16.2,
+   "key": "8d7d06027be0d7f49e50167ce8c17da9d44e168e4e26f2553b443a03d84f96c9",
+   "transcript": "Hello, everyone. I'm Emma Wilson. I'm from Canada. I'm a new student at Midori Junior High School. I'm not good at Japanese, but I'm happy here. Are you interested in Canada? I'm your friend. Please talk to me!"
+  },
+  {
+   "id": "u06-s1",
+   "file": "audio/u06-s1.mp3",
+   "kind": "speaking",
+   "duration": 10.46,
+   "key": "8e4afbc6bc57481f1e54d6762176eb429429746b8446ef4ffa937a7bef0bfddc",
+   "transcript": "Hello, everyone. I'm Emma Wilson. I'm from Canada. I'm a new student. I'm not good at Japanese, but I'm happy here."
+  },
+  {
+   "id": "u06-s1-r",
+   "file": "audio/u06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 23.69,
+   "key": "eac7d26df0171cf7df7abbbd57f89e222bf95c5bd72638713ffa10c49962d89a",
+   "transcript": "Hello, everyone. I'm Emma Wilson. I'm from Canada. I'm a new student. I'm not good at Japanese, but I'm happy here."
+  },
+  {
+   "id": "u07-l1",
+   "file": "audio/u07-l1.mp3",
+   "kind": "listening",
+   "duration": 17.47,
+   "key": "b42453f3be10245a6229608f5afdb01f20dc5367d556c1c2977812e3e66edb32",
+   "transcript": "Emma, do you like sports? Yes, I do. I like tennis very much. Do you play tennis after school? Yes, I do. Do you play tennis, Ken? No, I don't. I play soccer. But I want to play tennis. Great! I have two rackets."
+  },
+  {
+   "id": "u07-l2",
+   "file": "audio/u07-l2.mp3",
+   "kind": "listening",
+   "duration": 22.7,
+   "key": "b08388bf379a31e690304dc51394e0a86a6d3168552fea0f0eca35662f0dea55",
+   "transcript": "Question one. Do you like music? Question two. Are you hungry? Question three. What do you have in your bag? Question four. What sport do you play? Question one. Do you like music? Question two. Are you hungry? Question three. What do you have in your bag? Question four. What sport do you play?"
+  },
+  {
+   "id": "u07-r1",
+   "file": "audio/u07-r1.mp3",
+   "kind": "reading",
+   "duration": 25.46,
+   "key": "c8c567baee64beafc3af44aeb545ca33c6373d760ce5e53b24bba13d549b5ec8",
+   "transcript": "Hello. I'm Sato Ken. I live in Midori Town. I like sports very much. I play soccer after school. I don't play baseball, but I watch baseball games on TV. I have a dog. I walk my dog every morning. I study English every day. I want to visit Canada. Emma, do you like soccer? I want to play soccer with you."
+  },
+  {
+   "id": "u07-s1",
+   "file": "audio/u07-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.45,
+   "key": "77274f107a9ad9a1295d0ea22a82ae291a3b2d78a0bd89ad0c97290637efeddf",
+   "transcript": "Do you like sports? Yes, I do. I play tennis. Do you play the piano? No, I don't. But I want to play the piano. What food do you like? I like sushi very much."
+  },
+  {
+   "id": "u07-s1-r",
+   "file": "audio/u07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 32.47,
+   "key": "929cffa7cfb0c6e5923b4dbbcb5ef2ed625c3a2acf26615967e22f280bf89175",
+   "transcript": "Do you like sports? Yes, I do. I play tennis. Do you play the piano? No, I don't. But I want to play the piano. What food do you like? I like sushi very much."
+  },
+  {
+   "id": "u08-l1",
+   "file": "audio/u08-l1.mp3",
+   "kind": "listening",
+   "duration": 17.54,
+   "key": "55ac57685264e51a5a8ebc1f7a7b63e5cc08f8b08af44766f6bd5cdcd0963fe1",
+   "transcript": "Mika, do you have any pets? Yes, I do. I have two cats and some fish. How many fish do you have? I have twenty-two fish. Wow! I don't have any pets in Japan. But I have three dogs in Canada. Three dogs! I want a dog."
+  },
+  {
+   "id": "u08-l2",
+   "file": "audio/u08-l2.mp3",
+   "kind": "listening",
+   "duration": 27.58,
+   "key": "66d6cfbd8965c9a57e55052f59bfb502e2c77eb1d7cd7247ac057f71979a4b59",
+   "transcript": "Number one. I have thirteen comic books. Number two. I have fifty stamps. Number three. I have eighteen pencils. Number four. I have forty-four cards. Number one. I have thirteen comic books. Number two. I have fifty stamps. Number three. I have eighteen pencils. Number four. I have forty-four cards."
+  },
+  {
+   "id": "u08-l3",
+   "file": "audio/u08-l3.mp3",
+   "kind": "listening",
+   "duration": 12.96,
+   "key": "2a59fd843fe13bd38f65828713faddc78485f80578d333e04bb73521b16f0aea",
+   "transcript": "Number one. Cats. Number two. Dogs. Number three. Boxes. Number four. Desks. Number five. Watches. Number six. Pens."
+  },
+  {
+   "id": "u08-r1",
+   "file": "audio/u08-r1.mp3",
+   "kind": "reading",
+   "duration": 21.91,
+   "key": "84c6ffab6f90b3e880e8f6dff4b050ae7aef155e240b39307c42a13f2de6bbbd",
+   "transcript": "Hi, I'm Emma. I have two brothers and a sister. I have a lot of pets in Canada. I have a dog, two cats, and three fish. I love animals. In Japan, I don't have any pets, but I have some photos of my pets on my phone. I look at the photos every night. Do you have any pets? How many pets do you have?"
+  },
+  {
+   "id": "u08-s1",
+   "file": "audio/u08-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.02,
+   "key": "cae820f496b7b68780c92bb3e4093b0060f05058bdf298a6bfe29409ac5fb2a8",
+   "transcript": "How many pens do you have? I have five pens. Do you have any red pens? Yes, I do. I have two red pens. How many comic books do you have? I have about forty comic books."
+  },
+  {
+   "id": "u08-s1-r",
+   "file": "audio/u08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 34.15,
+   "key": "f40df9c67f76b4135b230cebe6583562503b3c19dea328b7167967231bfe42d7",
+   "transcript": "How many pens do you have? I have five pens. Do you have any red pens? Yes, I do. I have two red pens. How many comic books do you have? I have about forty comic books."
+  },
+  {
+   "id": "u09-l1",
+   "file": "audio/u09-l1.mp3",
+   "kind": "listening",
+   "duration": 18.74,
+   "key": "e5976f0acfb4fe709c478cb86cf1534c913d725386bd1725706e1b5bd4a67dee",
+   "transcript": "Mika, can you swim? Yes, I can. I can swim very fast. Great. Can you play the piano? No, I can't. But I can play the guitar a little. What can you cook? I can cook curry. Can you cook, Mr. Brown? No, I can't. Can you teach me? Sure!"
+  },
+  {
+   "id": "u09-l2",
+   "file": "audio/u09-l2.mp3",
+   "kind": "listening",
+   "duration": 22.01,
+   "key": "c49a5c440794ecdd27d800a86e3dd928dc497d2768fd84865ef873b3230c2482",
+   "transcript": "Number one. I can swim. Number two. I can't ski. Number three. I can't cook. Number four. I can play the drums. Number one. I can swim. Number two. I can't ski. Number three. I can't cook. Number four. I can play the drums."
+  },
+  {
+   "id": "u09-r1",
+   "file": "audio/u09-r1.mp3",
+   "kind": "reading",
+   "duration": 21.12,
+   "key": "2e89739bce2b6d26cef9fd078d0c714739424252aa260bdc645a23e4d25ba16b",
+   "transcript": "Hi, Mika. Thank you for your letter. I can read hiragana now, but I can't read kanji. Can you teach me kanji? I can play the violin. I can't play the piano, but I want to play the piano. You can play the piano very well! Can you play music with me at the school festival? Your friend, Emma."
+  },
+  {
+   "id": "u09-s1",
+   "file": "audio/u09-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.58,
+   "key": "7a5ea69547c218cc95afbd3ec3e23ffcd449da2e623163330ae1cc93200aa111",
+   "transcript": "Can I use your eraser? Sure. Here you are. Thank you. Can you help me with my homework? Sorry, I can't. I'm busy now. OK. Can you swim, Mika? Yes, I can. I can swim very well."
+  },
+  {
+   "id": "u09-s1-r",
+   "file": "audio/u09-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 35.47,
+   "key": "9f11a2aa2e4a5ecd429ca90e9e0f2c4101a6889f44f10756a1dcd70b95b2d915",
+   "transcript": "Can I use your eraser? Sure. Here you are. Thank you. Can you help me with my homework? Sorry, I can't. I'm busy now. OK. Can you swim, Mika? Yes, I can. I can swim very well."
+  },
+  {
+   "id": "u10-l1",
+   "file": "audio/u10-l1.mp3",
+   "kind": "listening",
+   "duration": 21.43,
+   "key": "4b91c65662443039aff0baab5509f6ab1ab7883e61c60e9968ea4338cbddd632",
+   "transcript": "Look, Mika. This is a picture of my family. Oh, nice. Who's this girl? She's my sister, Rina. She's ten. Is this man your father? No, he isn't. He's my uncle. He's a cook in Osaka. What's this? Is it a dog? No, it isn't. It's a cat. Her name is Kuro."
+  },
+  {
+   "id": "u10-l2",
+   "file": "audio/u10-l2.mp3",
+   "kind": "listening",
+   "duration": 18.79,
+   "key": "81edadfd1fa6402088b6276c58e91ad6062835d067df34be8b56b270f6121f69",
+   "transcript": "Question one. Is that your bike? Question two. Who is that woman? Question three. Is Ken good at soccer? Question one. Is that your bike? Question two. Who is that woman? Question three. Is Ken good at soccer?"
+  },
+  {
+   "id": "u10-r1",
+   "file": "audio/u10-r1.mp3",
+   "kind": "reading",
+   "duration": 26.11,
+   "key": "48f7fe49184f029c0bf60a2928c4281ac6c085f42303f0fadadcce905312ece4",
+   "transcript": "This is a picture of my grandmother. Her name is Haruko. She is seventy, but she is very active. She can swim well, and she can make great tempura. This is my brother, Sota. He is a high school student. He isn't good at cooking, but he is good at math. He is my math teacher at home! And what's this? It's my dog, Momo. She isn't big, but she is a good runner. I love my family!"
+  },
+  {
+   "id": "u10-s1",
+   "file": "audio/u10-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.31,
+   "key": "360583498a5422dce984d51152557708e6206bd9b72f0190a0dcf83a7a1865ea",
+   "transcript": "This is a picture of my family. This is my sister. Her name is Rina. She's ten. She can dance well. This is my uncle. He's a cook. And what's this? It's my cat, Kuro."
+  },
+  {
+   "id": "u10-s1-r",
+   "file": "audio/u10-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 34.13,
+   "key": "fb2372ca54cc9f92ebe0f9757e138663ae62e6c8a36f621fea323357a08123f8",
+   "transcript": "This is a picture of my family. This is my sister. Her name is Rina. She's ten. She can dance well. This is my uncle. He's a cook. And what's this? It's my cat, Kuro."
+  },
+  {
+   "id": "u11-l1",
+   "file": "audio/u11-l1.mp3",
+   "kind": "listening",
+   "duration": 14.21,
+   "key": "71b4c8da66aae1f9e4353b4436007a933434a44f45d51938d27671789ab027ec",
+   "transcript": "Emma, let's play tennis after school. Sorry, I can't. I have piano lessons today. OK. Then let's play tomorrow. Yes, let's! Please bring your racket. Sure. Don't be late, Emma."
+  },
+  {
+   "id": "u11-l2",
+   "file": "audio/u11-l2.mp3",
+   "kind": "listening",
+   "duration": 13.37,
+   "key": "a3a933d7ba079d6dfee78e145f7ab99b4ba22261fb3235a04aa58496b0bcbda1",
+   "transcript": "A. Be quiet, please. B. Don't swim here. C. Let's eat lunch together. A. Be quiet, please. B. Don't swim here. C. Let's eat lunch together."
+  },
+  {
+   "id": "u11-r1",
+   "file": "audio/u11-r1.mp3",
+   "kind": "reading",
+   "duration": 16.8,
+   "key": "7408a013ed22340993188e83a9f317ae658769f08292419910b3b259a742422c",
+   "transcript": "Welcome to the Midori Library! Please read these rules. Be quiet in the library. Don't eat or drink here. Don't use your phone. Please put the books back on the shelf. Do you want a book? Ask the librarian. Let's enjoy reading!"
+  },
+  {
+   "id": "u11-s1",
+   "file": "audio/u11-s1.mp3",
+   "kind": "speaking",
+   "duration": 12.02,
+   "key": "535fbe9df702c92333d8827abdf3b77b351d61faa94f2947d6acb1fdd73f0386",
+   "transcript": "Good morning, everyone. Please sit down. Open your textbooks to page twenty. Don't be shy. Speak in English. Be careful with your spelling. Let's start the lesson!"
+  },
+  {
+   "id": "u11-s1-r",
+   "file": "audio/u11-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 30.5,
+   "key": "0c1b20431dd53c5dd629f5968b18ec402ebe0ded53465c0a20e8a886f2f3735d",
+   "transcript": "Good morning, everyone. Please sit down. Open your textbooks to page twenty. Don't be shy. Speak in English. Be careful with your spelling. Let's start the lesson!"
+  },
+  {
+   "id": "u12-l1",
+   "file": "audio/u12-l1.mp3",
+   "kind": "listening",
+   "duration": 18.82,
+   "key": "b25878488dee392d8cab67cdb779ebc332a127fb991c79fb419172783ac12a4a",
+   "transcript": "Ken, you're always early. What time do you get up? I get up at 5:45. Wow! Why? I have soccer practice at 6:30 on Mondays, Wednesdays, and Fridays. What time do you go to bed? At nine thirty. I'm always sleepy at night."
+  },
+  {
+   "id": "u12-l2",
+   "file": "audio/u12-l2.mp3",
+   "kind": "listening",
+   "duration": 28.92,
+   "key": "52d316d8bc8dbd88631149d13d28532a6d23e461663dd208dd98eda9900bb1ba",
+   "transcript": "Number one. When is your birthday? It's November 13th. Number two. What time is it now? It's 4:45. Number three. What day is it today? It's Thursday. Number one. When is your birthday? It's November 13th. Number two. What time is it now? It's 4:45. Number three. What day is it today? It's Thursday."
+  },
+  {
+   "id": "u12-r1",
+   "file": "audio/u12-r1.mp3",
+   "kind": "reading",
+   "duration": 40.18,
+   "key": "c7717bdff897ca675a2703556b7ada8d8c89510a0da0434068ea371b8a403ba3",
+   "transcript": "Hi, I'm Daniel. I'm a student at Midori Junior High School. My week in Japan is busy, but it's fun. I get up at 6:30 every morning. I eat breakfast at 7:15 and go to school at 7:40. I'm in the basketball club. I practice basketball after school on Mondays, Wednesdays, and Fridays. On Tuesdays, I have a Japanese lesson. My favorite day is Saturday. I don't have school on Saturdays. I play video games in the morning and play basketball with my friends in the afternoon. My birthday is in December. It's December 24th, the day before Christmas. When is your birthday?"
+  },
+  {
+   "id": "u12-s1",
+   "file": "audio/u12-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.53,
+   "key": "f040fd4950a791f8dd64611ab2f0f87f35118290498b6bb686147682399dc36b",
+   "transcript": "What time do you get up, Ken? I get up at 6:15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August, too. It's August 3rd."
+  },
+  {
+   "id": "u12-s1-r",
+   "file": "audio/u12-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 35.21,
+   "key": "2d2a7b8c8e8e3d2184cd8278bce9083b727a5cd7ab4cc5dda9fc7dcfd7fbdfad",
+   "transcript": "What time do you get up, Ken? I get up at 6:15. When is your birthday? It's August 31st. It's the last day of summer vacation. My birthday is in August, too. It's August 3rd."
+  },
+  {
+   "id": "u13-l1",
+   "file": "audio/u13-l1.mp3",
+   "kind": "listening",
+   "duration": 15.79,
+   "key": "cec468dea10571ebe6dd7ac885743c8041dedcd32873eb4beb75c8a8a85f2bad",
+   "transcript": "Mom, where's my cap? I can't find it. Is it on your bed? No, it isn't. Is it in your bag? No. Oh, there are two caps by the door. Your cap is blue, not red. Here it is. Thanks, Mom."
+  },
+  {
+   "id": "u13-l2",
+   "file": "audio/u13-l2.mp3",
+   "kind": "listening",
+   "duration": 56.14,
+   "key": "e01cea477940594d7093766abb9a28991505ba5dc237c1b90d3341a62cf3dc3e",
+   "transcript": "Number one. Excuse me. How much is this jacket? It's fifty dollars. And how much is this cap? It's fifteen dollars. Number two. Mika, how do you come to school? I walk to school. But on rainy days, I come by bus. Number three. Emma, is there a library near your house? No, there isn't. But there are two parks and a big bookstore. Number one. Excuse me. How much is this jacket? It's fifty dollars. And how much is this cap? It's fifteen dollars. Number two. Mika, how do you come to school? I walk to school. But on rainy days, I come by bus. Number three. Emma, is there a library near your house? No, there isn't. But there are two parks and a big bookstore."
+  },
+  {
+   "id": "u13-r1",
+   "file": "audio/u13-r1.mp3",
+   "kind": "reading",
+   "duration": 29.66,
+   "key": "732d5218f9a01b778d4dbd56c6cfaf7259c1ed7cbb232b77b35b19f157056000",
+   "transcript": "I'm from a small town in Canada. There is a big lake near my house. In summer, I swim in the lake with my friends. In winter, we skate on it! There aren't many stores in my town, but there is a nice library by the river. I love books, so I'm often there. How do I go to school in Canada? By school bus! It's big and yellow. Which do you like, Japan or Canada? That's a hard question for me. I like both!"
+  },
+  {
+   "id": "u13-s1",
+   "file": "audio/u13-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.36,
+   "key": "71e2de15a5f52df780e70b8527a90cdd95c16a143580c1cf6565e4d3e7fe5d84",
+   "transcript": "Where do you live, Ken? I live near Midori Station. How do you come to school? I come by bike. Is there a park near your house? Yes, there is. There are many cherry trees in the park. Which do you like, spring or fall? I like spring because the cherry trees are beautiful."
+  },
+  {
+   "id": "u13-s1-r",
+   "file": "audio/u13-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 52.1,
+   "key": "4fd44fc0d058819600725913425ef89ea1a87d3813d5e779ead44d3dd30bc1d1",
+   "transcript": "Where do you live, Ken? I live near Midori Station. How do you come to school? I come by bike. Is there a park near your house? Yes, there is. There are many cherry trees in the park. Which do you like, spring or fall? I like spring because the cherry trees are beautiful."
+  },
+  {
+   "id": "u14-l1",
+   "file": "audio/u14-l1.mp3",
+   "kind": "listening",
+   "duration": 19.58,
+   "key": "3ddda093223d5ee0197ad7f02bc7ebb5df100afcc517affc2f15876f0d5ddfee",
+   "transcript": "Whose pencil case is this? It's mine. Thank you, Ms. Green. And whose notebook is this? Is it yours, Mika? No, it isn't. My notebook is green. Maybe it's Emma's. Yes, it's mine. Thank you. And this umbrella? It's Daniel's. He's in the gym now."
+  },
+  {
+   "id": "u14-l2",
+   "file": "audio/u14-l2.mp3",
+   "kind": "listening",
+   "duration": 21.96,
+   "key": "04c7ba55567d30e3c63780c7be1165eb474204d2620ef34835c6c643fe08b085",
+   "transcript": "Number one. Whose bike is that? Number two. Who's that girl? Number three. Is this your cap, Ken? Number one. Whose bike is that? Number two. Who's that girl? Number three. Is this your cap, Ken?"
+  },
+  {
+   "id": "u14-r1",
+   "file": "audio/u14-r1.mp3",
+   "kind": "reading",
+   "duration": 28.68,
+   "key": "3b01d82085a21806baaf02bf52a33212cc495da2e4d14a10015d459822d8b3a6",
+   "transcript": "This is a picture of my family. The tall man is my father. His name is Hiroshi. He's a cook. The woman by him is my mother. Her name is Akiko. The little boy is my brother, Sota. We have a dog, too. Its name is Coco. It's very small. Sota and I love it. We play with it every day. My friends often come to our house. They like my mother's cake very much. My mother is happy, and Coco is happy, too!"
+  },
+  {
+   "id": "u14-s1",
+   "file": "audio/u14-s1.mp3",
+   "kind": "speaking",
+   "duration": 12.74,
+   "key": "d17be358dca3e0ef6f11a79527cc8ab1361254612219d667c04160a0343bde18",
+   "transcript": "Whose pen is this? It's not mine. Mine is black. Is it Mika's? Yes, I think so. Her pens are all pink. OK. Let's give it to her."
+  },
+  {
+   "id": "u14-s1-r",
+   "file": "audio/u14-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 27.38,
+   "key": "67cafd5103a090ea553689a94d92558f84e35641b178ea4dbfdc18bc2f85eea0",
+   "transcript": "Whose pen is this? It's not mine. Mine is black. Is it Mika's? Yes, I think so. Her pens are all pink. OK. Let's give it to her."
+  },
+  {
+   "id": "u15-l1",
+   "file": "audio/u15-l1.mp3",
+   "kind": "listening",
+   "duration": 27.79,
+   "key": "57e1521355b9f4ec1737ae902673392c3af3416ca9a5ce0e53e7389b78225d6b",
+   "transcript": "Ken, do you have any brothers or sisters? Yes. I have a brother. His name is Riku. He's sixteen. Does he play any sports? Yes, he does. He plays basketball. He practices every day. Does he like music? No, he doesn't. But he likes movies. He watches a movie every Saturday. Does he study English? Yes. He studies English at night. He wants to go to America."
+  },
+  {
+   "id": "u15-l2",
+   "file": "audio/u15-l2.mp3",
+   "kind": "listening",
+   "duration": 43.58,
+   "key": "21c058c78419aa5108818b5ca908485f7af8b16a61da8c1e9138c7a0afb35006",
+   "transcript": "Number one. My sister and I walk to school. My brother goes to school by bike. Number two. Does Emma like natto? No, she doesn't. But she likes miso soup. Number three. What does your father do on Sundays? Number four. Who makes breakfast in your family? Number one. My sister and I walk to school. My brother goes to school by bike. Number two. Does Emma like natto? No, she doesn't. But she likes miso soup. Number three. What does your father do on Sundays? Number four. Who makes breakfast in your family?"
+  },
+  {
+   "id": "u15-r1",
+   "file": "audio/u15-r1.mp3",
+   "kind": "reading",
+   "duration": 30.48,
+   "key": "3f80257b12eb85a6631895f58ce3aeb08a3bcec81f8c877bd7c122670a735927",
+   "transcript": "My grandfather lives in Nagano. He is seventy years old, but he is very active. He gets up at five every morning and walks his dog in the park. He has a big garden. He grows tomatoes and potatoes there. He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats my grandfather's tomatoes!"
+  },
+  {
+   "id": "u15-s1",
+   "file": "audio/u15-s1.mp3",
+   "kind": "speaking",
+   "duration": 16.87,
+   "key": "21bce2304b5a2b213659d96fd408e5c35a547c3d3d5ef469846a73520d1a6830",
+   "transcript": "Does your mother work, Emma? Yes, she does. She teaches English at a high school. Does she speak Japanese? Yes, a little. She studies it every night. What does she do on weekends? She plays tennis with my father."
+  },
+  {
+   "id": "u15-s1-r",
+   "file": "audio/u15-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 40.85,
+   "key": "7f15ec113af1b11d47b5620fa3a83231e426aa1874728c1a91faf074cab02b21",
+   "transcript": "Does your mother work, Emma? Yes, she does. She teaches English at a high school. Does she speak Japanese? Yes, a little. She studies it every night. What does she do on weekends? She plays tennis with my father."
+  },
+  {
+   "id": "u16-l1",
+   "file": "audio/u16-l1.mp3",
+   "kind": "listening",
+   "duration": 20.16,
+   "key": "e2217e38e9181c07224e3526c8407885b1fce62f1fa0deaf27e416abe3b11742",
+   "transcript": "Hi, Ken. It's Mika. What are you doing now? Hi, Mika. I'm doing my homework. Oh, really? Is your brother helping you? No, he isn't. He's playing a video game in his room. I'm making cookies with my mother. Please come to my house later. Cookies? How nice! Thank you."
+  },
+  {
+   "id": "u16-l2",
+   "file": "audio/u16-l2.mp3",
+   "kind": "listening",
+   "duration": 66.72,
+   "key": "40a11bb8ceaab251ff27906b6de5dd9eb177077a1bb6564f17b627f87e1e5d39",
+   "transcript": "Number one. It is Sunday afternoon. Emma is in the park. She usually runs there, but she is not running today. She is reading a book under a tree. Question. What is Emma doing now? Number two. Ken, are you watching TV? It's nine o'clock. No, I'm not, Mom. I'm studying for the English test. Question. What is Ken doing? Number three. Look at this picture, Daniel. This is my new puppy. Question. What does Daniel say next? Number one. It is Sunday afternoon. Emma is in the park. She usually runs there, but she is not running today. She is reading a book under a tree. Question. What is Emma doing now? Number two. Ken, are you watching TV? It's nine o'clock. No, I'm not, Mom. I'm studying for the English test. Question. What is Ken doing? Number three. Look at this picture, Daniel. This is my new puppy. Question. What does Daniel say next?"
+  },
+  {
+   "id": "u16-r1",
+   "file": "audio/u16-r1.mp3",
+   "kind": "reading",
+   "duration": 31.58,
+   "key": "56f4acfde59231ce3809c77c4e86cbd22e0935eb0c545591f5543b69335cf2ee",
+   "transcript": "Hi, Lisa! How are you? It's seven in the evening here in Japan. I'm writing this e-mail in my room. In Toronto, it's five in the morning, so you're sleeping now, right? Look at this picture. This is our school festival. Mika is playing the guitar, and Ken is singing. They look very happy. Mika plays the guitar every day after school. She's really good. How cool! Where am I? I'm not in the picture. I'm taking it! Please write back soon."
+  },
+  {
+   "id": "u16-s1",
+   "file": "audio/u16-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.91,
+   "key": "65780c59fa7903c1d9242c53523ca41cea2d1deedbbc51d28d3e6abd01ace043",
+   "transcript": "Hi, Ken. What are you doing now? I'm doing my homework. Are you studying English? No, I'm not. I'm studying math. I'm making cookies. Please come to my house later. Cookies? How nice!"
+  },
+  {
+   "id": "u16-s1-r",
+   "file": "audio/u16-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 36.7,
+   "key": "42856bb68bff59c318449ebf4a6c1a2b2ea49004549ccedcc2942061834bfb0b",
+   "transcript": "Hi, Ken. What are you doing now? I'm doing my homework. Are you studying English? No, I'm not. I'm studying math. I'm making cookies. Please come to my house later. Cookies? How nice!"
+  },
+  {
+   "id": "u17-l1",
+   "file": "audio/u17-l1.mp3",
+   "kind": "listening",
+   "duration": 20.83,
+   "key": "fec3232b46297cdbdf7983c239ebc29a85fff2496591b9b192e96846b8a34c56",
+   "transcript": "Good morning, Emma. What did you do yesterday? I went to the zoo with my family. I saw two pandas. Wow! Did you take pictures? Yes, I did. Look. What about you, Mika? I stayed home. I studied for the test. Did you watch the soccer game on TV? No, I didn't. I went to bed early."
+  },
+  {
+   "id": "u17-l2",
+   "file": "audio/u17-l2.mp3",
+   "kind": "listening",
+   "duration": 73.42,
+   "key": "155b0626af0f6b4bbc908abfc1557fe09ace3e6c71a407c9b5bacbbd5191d541",
+   "transcript": "Number one. Hi, Lisa. Did you go to the library yesterday? No, I didn't. I went there two days ago. Yesterday I played tennis with my sister. Question. What did Lisa do yesterday? Number two. Daniel usually eats rice for breakfast. But this morning, he got up late. He didn't eat breakfast. He had a big lunch at school. Question. What did Daniel eat for breakfast this morning? Number three. I saw a movie last night, Ken. Did you see it, too? Question. What does Ken say? Number one. Hi, Lisa. Did you go to the library yesterday? No, I didn't. I went there two days ago. Yesterday I played tennis with my sister. Question. What did Lisa do yesterday? Number two. Daniel usually eats rice for breakfast. But this morning, he got up late. He didn't eat breakfast. He had a big lunch at school. Question. What did Daniel eat for breakfast this morning? Number three. I saw a movie last night, Ken. Did you see it, too? Question. What does Ken say?"
+  },
+  {
+   "id": "u17-r1",
+   "file": "audio/u17-r1.mp3",
+   "kind": "reading",
+   "duration": 25.7,
+   "key": "783f24845ea05c071fbc03e82d58d754fa66ac5f62eccb0d8a1321d88420b8ad",
+   "transcript": "Last Sunday, I went to Midori Zoo with my family. We got there at ten. We saw elephants, lions, and two baby pandas. I liked the pandas very much. I took a lot of pictures. At noon, we ate lunch in the park. My father made sandwiches. We came home at five. I wrote this diary after dinner. I had a great time."
+  },
+  {
+   "id": "u17-s1",
+   "file": "audio/u17-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.11,
+   "key": "e50bf7d08bf295844a4da718adfebffc0d0baaa4fd66b5106981c551113b8769",
+   "transcript": "What did you do last Sunday? I went to the zoo with my family. Did you see the baby pandas? Yes, I did. I took a lot of pictures. How nice! I didn't go out. I studied at home."
+  },
+  {
+   "id": "u17-s1-r",
+   "file": "audio/u17-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 33.91,
+   "key": "2bbd224d3571e5cf4b88f9a585af092813130cd55941f620400ccd4e80cc622f",
+   "transcript": "What did you do last Sunday? I went to the zoo with my family. Did you see the baby pandas? Yes, I did. I took a lot of pictures. How nice! I didn't go out. I studied at home."
+  }
+ ],
+ "spellingUnknown": [],
+ "tts": {
+  "engine": "kokoro-onnx 0.6.1",
+  "model": "Kokoro-82M v1.0 (Apache-2.0)",
+  "files": {
+   "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+   "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "voices": [
+   "af_bella",
+   "af_heart",
+   "af_kore",
+   "af_sarah",
+   "am_adam",
+   "am_eric",
+   "am_fenrir",
+   "am_michael",
+   "am_puck"
+  ]
+ }
+}

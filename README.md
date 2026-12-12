@@ -1,16 +1,16 @@
 # 学習サイト
 
-社会・理科の本文、確認問題、Anki用データを掲載しています。
+社会・理科・中1英語の本文、確認問題、Anki用データを掲載しています。英語には音声も収録しています。
 
 **[学習サイトを開く](https://lkjsxc.github.io/a/)**
 
-[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
+[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [中1英語の目次](https://lkjsxc.github.io/a/english-g7/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
 
 ## 構成
 
 HTMLとCSSによる静的なドキュメントサイトです。目次、本文、資料、確認問題、配布データを掲載しています。確認問題の解答と単元一覧の開閉にはHTML標準の`details`を使用しています。
 
-サイト独自のJavaScript、検索アプリ、読了記録、ブックマーク管理、カード練習、テーマ設定、アカウント、アクセス解析ツールはありません。ページ内検索・ブックマーク・文字の拡大・印刷にはブラウザーの標準機能を利用してください。
+英語の音声はHTML標準の`audio`で再生します。サイト独自のJavaScript、検索アプリ、読了記録、ブックマーク管理、カード練習、テーマ設定、アカウント、アクセス解析ツールはありません。ページ内検索・ブックマーク・文字の拡大・印刷にはブラウザーの標準機能を利用してください。
 
 ## 教材
 
@@ -18,6 +18,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 |---|---|
 |[social-studies](social-studies/README.md)|中学校3年間の社会。76単元、確認問題228問、総合問題3回・72問、Ankiカード1,293枚|
 |[000005](000005/README.md)|小学校・中学校の理科。本文・資料、全857枚のカードと基礎150枚の選択版|
+|[english-g7](english-g7/README.md)|中1英語（ゼロから2学期末まで）。20単元・約20時間、練習問題872問、音声付きのAnkiデータ|
 |[000001.csv](000001.csv)|英単語・対訳2,286枚|
 |[000002.csv](000002.csv)|初級英会話・語彙206枚|
 |[000003.csv](000003.csv)|色彩理論・絵画62枚|
@@ -47,6 +48,6 @@ npm run preview
 
 個人制作の補助教材です。学校・入試主催者の公式教材ではなく、成績や合格を保証しません。出典、統計の基準日、制度の更新に注意してください。
 
-[社会の出典](social-studies/SOURCES.md) / [理科の出典](000005/sources/SOURCES.md)
+[社会の出典](social-studies/SOURCES.md) / [理科の出典](000005/sources/SOURCES.md) / [英語の出典・音声の来歴](english-g7/SOURCES.md)
 
 オリジナルの教材とコードは[Apache License 2.0](LICENSE)で公開しています。第三者資料にはそれぞれの利用条件が適用されます。

@@ -2,6 +2,7 @@
 // It reads only committed files and _site/, never the Python generator, so a generator bug cannot hide itself.
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import { existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { inflateRawSync } from 'node:zlib';
 import { DatabaseSync } from 'node:sqlite';
@@ -71,6 +72,8 @@ const used = new Set<string>();
 let audioTags = 0;
 for (const file of (await readdir(path.join(out, 'english-g7'), { recursive: true })).filter(f => f.endsWith('.html'))) {
   const { document } = parseHTML(await readFile(path.join(out, 'english-g7', file), 'utf8'));
+  // Block boundaries are word boundaries: "<p>Park</p><p>a tall" must not read as "parka tall".
+  for (const el of document.querySelectorAll('main p, main li, main td, main th, main h1, main h2, main h3, main div')) el.append(' ');
   const text = words(document.querySelector('main')?.textContent || '');
   for (const el of document.querySelectorAll('audio')) {
     audioTags++;
@@ -87,14 +90,19 @@ for (const file of (await readdir(path.join(out, 'english-g7'), { recursive: tru
 for (const a of audio) if (!used.has(`english-g7/${a.file}`)) fail(`${a.file}: audio not used on any page`);
 
 // 4. Speech-recognition evidence must cover every file, with each mismatch reviewed.
-const asr = JSON.parse(await readFile(path.join(course, 'AUDIO_TEST.json'), 'utf8'));
-if (!asr.passed || Object.keys(asr.unresolved).length) fail('AUDIO_TEST.json: unresolved transcript mismatches');
-if (asr.files !== audio.length + 2 * report.counts.cards) fail(`AUDIO_TEST.json covers ${asr.files} files, expected ${audio.length + 2 * report.counts.cards}`);
+// Web-first snapshot: a missing report means verification is still running; the
+// landing page and SOURCES.md must then say so. A present report is checked strictly.
+const optionalJson = async (name: string) => existsSync(path.join(course, name)) ? JSON.parse(await readFile(path.join(course, name), 'utf8')) : null;
+const asr = await optionalJson('AUDIO_TEST.json');
+if (asr) {
+  if (!asr.passed || Object.keys(asr.unresolved).length) fail('AUDIO_TEST.json: unresolved transcript mismatches');
+  if (asr.files !== audio.length + 2 * report.counts.cards) fail(`AUDIO_TEST.json covers ${asr.files} files, expected ${audio.length + 2 * report.counts.cards}`);
+}
 
 // 5. TSV: Anki headers, unique stable IDs, nine fields, hierarchical tags.
 const tsvText = await readFile(path.join(course, 'anki/english-g7.tsv'), 'utf8');
 assert(tsvText.startsWith('#separator:tab\n#html:true\n#guid column:1\n#tags column:9\n'), 'TSV must start with Anki file headers');
-const rows = parse(tsvText, { delimiter: '\t', quote: false, comment: '#', relax_column_count: true }) as string[][];
+const rows = parse(tsvText, { delimiter: '\t', quote: false, comment: '#', comment_no_infix: true, relax_column_count: true }) as string[][];
 const ids = new Set<string>();
 for (const r of rows) {
   if (r.length !== 9) fail(`TSV ${r[0]}: ${r.length} fields`);
@@ -150,8 +158,14 @@ for (const n of notes) {
   for (const m of (f[7] + f[8]).matchAll(/\[sound:([^\]]+)\]/g)) if (!mediaNames.has(m[1])) fail(`APKG note ${f[0]}: missing media ${m[1]}`);
   if (!/\[sound:/.test(f[7]) || !/\[sound:/.test(f[8])) fail(`APKG note ${f[0]}: missing audio reference`);
 }
-const anki = JSON.parse(await readFile(path.join(course, 'ANKI_IMPORT_TEST.json'), 'utf8'));
-if (!anki.passed || anki.apkg.notes !== rows.length || anki.tsv.notes !== rows.length) fail('ANKI_IMPORT_TEST.json does not match the current files');
+const anki = await optionalJson('ANKI_IMPORT_TEST.json');
+if (anki && (!anki.passed || anki.apkg.notes !== rows.length || anki.tsv.notes !== rows.length)) fail('ANKI_IMPORT_TEST.json does not match the current files');
+const pending = !asr || !anki;
+for (const name of ['README.md', 'SOURCES.md']) {
+  const hasNotice = (await readFile(path.join(course, name), 'utf8')).includes('検証中');
+  if (pending && !hasNotice) fail(`${name}: verification is pending but the page has no 検証中 notice`);
+  if (!pending && hasNotice) fail(`${name}: verification is complete; remove the 検証中 notice`);
+}
 
 // 7. Pages: no unresolved placeholders, answers in native details.
 for (const file of (await readdir(path.join(out, 'english-g7'), { recursive: true })).filter(f => f.endsWith('.html'))) {
@@ -160,4 +174,4 @@ for (const file of (await readdir(path.join(out, 'english-g7'), { recursive: tru
 }
 
 assert.equal(errors.length, 0, `${errors.length} English course errors:\n${errors.slice(0, 60).join('\n')}`);
-console.log(JSON.stringify({ englishUnits: units.length, minutes: total, audioFiles: audio.length, audioTags, audioSeconds: Math.round(audio.reduce((a, x) => a + x.duration, 0)), ankiNotes: notes.length, ankiCards: cardCount, apkgMedia: mediaNames.size, asrExact: asr.exact, asrReviewed: Object.keys(asr.reviewed).length }, null, 2));
+console.log(JSON.stringify({ englishUnits: units.length, minutes: total, audioFiles: audio.length, audioTags, audioSeconds: Math.round(audio.reduce((a, x) => a + x.duration, 0)), ankiNotes: notes.length, ankiCards: cardCount, apkgMedia: mediaNames.size, asrExact: asr?.exact ?? 'pending', asrReviewed: asr ? Object.keys(asr.reviewed).length : 'pending', ankiImport: anki ? 'passed' : 'pending' }, null, 2));

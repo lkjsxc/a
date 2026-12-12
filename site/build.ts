@@ -55,7 +55,7 @@ for (const config of [
   { id: 'art', name: '色彩理論・絵画', file: '000003.csv', delimiter: ',' },
 ]) {
   const data = await readFile(path.join(root, config.file), 'utf8');
-  const rows = parse(data, { delimiter: config.delimiter, quote: config.delimiter === '\t' ? false : '"', bom: true, skip_empty_lines: true, comment: '#', relax_column_count: true }) as string[][];
+  const rows = parse(data, { delimiter: config.delimiter, quote: config.delimiter === '\t' ? false : '"', bom: true, skip_empty_lines: true, comment: '#', comment_no_infix: config.id === 'english-g7', relax_column_count: true }) as string[][];
   const [f, b] = 'columns' in config ? config.columns as number[] : [0, 1];
   const cards = rows.filter(row => row.length >= 2 && row[f] && row[b]).map(row => ({ front: clean(row[f]), back: clean(row[b]), tags: row[2] || '' }));
   if (!cards.length) throw new Error(`No cards: ${config.file}`);

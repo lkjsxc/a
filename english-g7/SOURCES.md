@@ -1,0 +1,51 @@
+
+# 出典・音声・検証
+
+## 教材の位置づけ
+
+本文、例文、問題、会話、読解文、登場人物、Ankiカードは、すべてこの教材のために作成したオリジナルです。教科書の本文・問題・登場人物は使用していません。リポジトリの[Apache License 2.0](../LICENSE)で公開しています。
+
+個人制作の補助教材です。学校・出版社・入試主催者の公式教材ではなく、外部の教員や試験団体による査読や難易度の標準化を受けていません。成績・偏差値・合格を保証するものではありません。
+
+## 範囲と順序の参照先
+
+確認日：2026年12月12日
+
+- 文部科学省「中学校学習指導要領（平成29年告示）解説 外国語編」 https://www.mext.go.jp/a_menu/shotou/new-cs/1387016.htm
+- 東京書籍 NEW HORIZON 令和7年度 年間指導計画 https://ten.tokyo-shoseki.co.jp/text/chu/list/keikaku/
+- 三省堂 NEW CROWN 令和7年度 指導・学習内容一覧 https://tb.sanseido-publ.co.jp/j-school/js-english/
+- 開隆堂 SUNSHINE 令和7年度 年間指導計画 https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_1.pdf
+- 光村図書 Here We Go! 令和7年度 年間指導計画 https://www.mitsumura-tosho.co.jp/kyokasho/c-eigo/keikaku
+
+教科書の単元名と月は、各出版社が公開している計画資料から引用した事実情報です。学校ごとの進度は異なります。
+
+## Ankiの形式
+
+- Anki Manual, Importing — Text Files https://docs.ankiweb.net/manual/importing/text-files
+- Anki Manual, Importing — Packaged Decks https://docs.ankiweb.net/manual/importing/packaged-decks
+
+APKGは生成スクリプト（`english-g7/tools/build.py`、genanki 0.13.1を使用）で作成しています。NoteIDから決まるGUIDを使うため、再生成しても同じカードとして更新されます。
+
+## 音声
+
+すべての音声は、英文から音声合成で生成しました。人の声の録音ではありません。
+
+|項目|内容|
+|---|---|
+|音声合成モデル|Kokoro-82M v1.0（hexgrad、Apache License 2.0） https://huggingface.co/hexgrad/Kokoro-82M|
+|実行ライブラリ|kokoro-onnx 0.6.1（MIT License） https://github.com/thewh1teagle/kokoro-onnx|
+|音声|アメリカ英語の合成音声（af_heart、af_sarah、af_bella、af_kore、am_michael、am_fenrir、am_puck、am_eric、am_adam）|
+|形式|MP3、モノラル、24 kHz、48 kbps|
+
+発音記号への変換には、生成時だけeSpeak NG（GPL-3.0）をphonemizer経由で使用しています。これらのプログラムは配布物に含みません。
+
+合成音声は自然に聞こえるように作られていますが、人の話し方と完全に同じではありません。学校の音声教材や先生の発音も合わせて聞いてください。
+
+## 検証
+
+- **音声と文字の一致**（検証中）：すべての音声ファイルを音声認識（faster-whisper、Whisper small.en）で文字に起こし、スクリプトと単語単位で比較する検査を行っています。結果と、音声認識の誤りを確認した記録は、検査が終わりしだい掲載します。
+- **音声ファイル**：再生時間が0秒より長いこと、モノラル24 kHzのMP3であること、ページ内のすべての音声が公開されていることを、サイトの検査で確認しています。
+- **Anki**（検証中）：APKGとTSVの形式、ノートID、フィールド数、音声ファイルの参照は、サイトの検査で確認しています。Anki 26.11の公式バックエンドで新しいコレクションに読み込む検査は現在行っており、結果は終わりしだい掲載します。
+- **問題と解答**：生成時に、空所の数と解答の数、選択肢に解答が含まれること、並べかえの語と解答の一致、すべての問題に解説があること、英単語のつづりを自動で検査しています。集計は[BUILD_REPORT.json](BUILD_REPORT.json)にあります。
+
+誤りを見つけた場合は、各ページの「誤りの報告」から知らせてください。
