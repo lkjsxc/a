@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-labelledby="t d">
+  <title id="t">英語の4本線と文字の位置</title>
+  <desc id="d">4本の横線のうち、上から3本目が文字の土台になる線（赤）。大文字Aと小文字b d tは1本目から3本目まで、小文字aとiの本体は2本目から3本目まで、小文字g p yは2本目から4本目まで使う。</desc>
+  <rect width="720" height="200" fill="#ffffff"/>
+  <g stroke="#7a8796" stroke-width="1.5">
+    <line x1="20" y1="40" x2="600" y2="40"/>
+    <line x1="20" y1="80" x2="600" y2="80" stroke-dasharray="6 5"/>
+    <line x1="20" y1="160" x2="600" y2="160"/>
+  </g>
+  <line x1="20" y1="120" x2="600" y2="120" stroke="#d03a2f" stroke-width="2.5"/>
+  <g fill="none" stroke="#1c2733" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A -->
+    <path d="M45 120 L68 40 L91 120 M53 93 L83 93"/>
+    <!-- a -->
+    <circle cx="140" cy="100" r="19"/><path d="M159 81 L159 120"/>
+    <!-- b -->
+    <path d="M200 40 L200 120"/><circle cx="219" cy="100" r="19"/>
+    <!-- d -->
+    <circle cx="272" cy="100" r="19"/><path d="M291 40 L291 120"/>
+    <!-- t -->
+    <path d="M335 52 L335 112 Q335 120 345 120 M323 81 L349 81"/>
+    <!-- i -->
+    <path d="M385 81 L385 120"/>
+    <!-- g -->
+    <circle cx="430" cy="100" r="19"/><path d="M449 81 L449 145 Q449 160 432 160 Q419 160 414 152"/>
+    <!-- p -->
+    <path d="M490 81 L490 160"/><circle cx="509" cy="100" r="19"/>
+    <!-- y -->
+    <path d="M545 81 L565 120 M585 81 L556 160"/>
+  </g>
+  <circle cx="385" cy="64" r="3.5" fill="#1c2733"/>
+  <g font-family="sans-serif" font-size="13" fill="#33404d">
+    <text x="612" y="44">1本目</text>
+    <text x="612" y="84">2本目</text>
+    <text x="612" y="124" fill="#d03a2f" font-weight="bold">3本目（土台）</text>
+    <text x="612" y="164">4本目</text>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#5a6673" text-anchor="middle">
+    <text x="68" y="190">大文字</text>
+    <text x="140" y="190">1階だけ</text>
+    <text x="245" y="190">2階まで</text>
+    <text x="333" y="190">t は低め</text>
+    <text x="388" y="190">i の点</text>
+    <text x="510" y="190">地下まで</text>
+  </g>
+</svg>

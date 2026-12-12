@@ -33,6 +33,10 @@ from pathlib import Path
 
 import yaml
 
+# Shared build host: keep each worker single-threaded (ONNX Runtime, OpenMP, BLAS); parallelism comes from --jobs.
+for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_var, "1")
+
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parent
 SRC = ROOT / "source"
@@ -418,9 +422,12 @@ def _synth(job: dict) -> dict:
     import numpy as np
     import soundfile as sf
     if _tts is None:
-        os.environ.setdefault("OMP_NUM_THREADS", "4")
+        pass
         from kokoro_onnx import Kokoro
-        _tts = Kokoro(str(MODEL_DIR / "kokoro-v1.0.onnx"), str(MODEL_DIR / "voices-v1.0.bin"))
+        import onnxruntime as ort
+        opts = ort.SessionOptions()
+        opts.intra_op_num_threads = opts.inter_op_num_threads = 1
+        _tts = Kokoro.from_session(ort.InferenceSession(str(MODEL_DIR / "kokoro-v1.0.onnx"), opts, providers=["CPUExecutionProvider"]), str(MODEL_DIR / "voices-v1.0.bin"))
     pieces, sr = [], 24000
     for voice, text, pause in job["segments"]:
         samples, sr = _tts.create(text, voice=voice, speed=job["speed"], lang="en-us")
@@ -569,7 +576,7 @@ def asr_verify(jobs: dict) -> dict:
     import numpy as np
     from faster_whisper import WhisperModel
     from num2words import num2words
-    model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=16)
+    model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
     expand = dict((full.lower(), short.lower()) for short, full in CONTRACTIONS)
 
     def canon(text: str) -> list[str]:
@@ -657,7 +664,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--verify-asr", action="store_true")
     ap.add_argument("--verify-anki", action="store_true")
-    ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--only-check", action="store_true", help="compile and check content without TTS or writing")
     ap.add_argument("--draft", action="store_true", help="allow missing units while authoring (never for a release)")
     args = ap.parse_args()
