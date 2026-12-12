@@ -9,9 +9,12 @@ anki:  # separate note type and deck: importing the adult deck never touches the
   media_prefix: ead
   note_prefix: ad-  # NoteID / TSV GUID column: keeps ad-a01-001 apart from every school note
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder. P00 and A01A have no cards.
-  deck_offsets: [a01, a01b]
+  deck_offsets: [a01, a01b, s01, s02, s03]
 units:
   - {id: p00, group: 入口チェック}
+  - {id: s01, group: A0 文字と音}
+  - {id: s02, group: A0 文字と音}
+  - {id: s03, group: A0 文字と音}
   - {id: a01, group: A1 サービスの場面}
   - {id: a01a, group: A1 サービスの場面}
   - {id: a01b, group: A1 サービスの場面}

@@ -6,6 +6,13 @@ Edit only `<course>/source/`; `python english-tools/build.py <course>` generates
 no `content error`; every word in `spelling` must be a real proper noun (add it to `source/wordlist-<unit>.txt`, one per line) or fixed.
 A release build is `python english-tools/build.py <course> --verify-asr --verify-anki`; then `npm run verify` and `npm run test:browser`.
 
+Speech check (`--verify-asr`): faster-whisper small.en transcribes every track and card clip; script and transcript are compared as
+canonical words (`asr_canon`: contractions, spelling variants in `ASR_SPELLING`, numbers spelled out). When that leaves errors, a
+second pass compares numbers as digit strings (`digit_runs`), because Whisper writes spoken digits as numerals that cannot be spelled
+back ("five five five two one eight" → 555-218, "ten forty" → 10:40); a wrong digit still counts as an error. Anything left must be
+fixed in the text or listed in `source/asr-review.yaml` with `heard` exactly equal to small.en's transcript and a `reason` that cites the
+reviewed phonemes and a medium.en recheck. Any change to the audio invalidates the entry.
+
 ## Course file `source/course.yaml`
 
 `id` (the directory name), `title`, `label` (prefix of unit labels in titles: empty for Grade 7, `中2 ` for Grade 8, so the

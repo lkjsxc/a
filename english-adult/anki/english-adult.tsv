@@ -25,3 +25,39 @@ ad-a01b-003	senior	シニア・高齢者	Is there a senior discount?	シニア�
 ad-a01b-004	Is there a ~ discount?	〜割引はありますか。	Is there a student discount?	学生割引はありますか。		student や senior を入れて使います。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::sentence
 ad-a01b-005	audio guide	音声ガイド	I&#x27;d like one audio guide, please.	音声ガイドを1つお願いします。	I&#x27;d like one ＿＿＿, please.	美術館や博物館で借りる、説明を聞く機械です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase
 ad-a01b-006	on the ~ floor	〜階に	The main exhibition is on the second floor.	メインの展示は2階にあります。		アメリカでは1階が first floor、2階が second floor です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase
+ad-s01-001	V as in van	van の V（つづりを伝えるとき）	Was that V, as in van?	van の V でしたか。		上の前歯を下唇に軽く当て、声を出しながら息をこすります。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
+ad-s01-002	R as in room	room の R（つづりを伝えるとき）	Was that R, as in room?	room の R でしたか。		舌先をどこにも触れさせず、少し後ろに引きます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
+ad-s01-003	L as in lamp	lamp の L（つづりを伝えるとき）	Was that L, as in lamp?	lamp の L でしたか。		舌先を上の前歯の裏の付け根にしっかり当てます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
+ad-s01-004	Z as in zero	zero の Z（つづりを伝えるとき）	Was that Z, as in zero?	zero の Z でしたか。		アメリカ英語では zee と呼び、のどを震わせて言います。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
+ad-s01-005	thirteen	13	Room thirteen	13号室をお願いします。	Room t＿＿＿＿＿＿＿	後ろの teen を強く長めに言います。	S01 文字の名前と数字	english-adult::s01 english-adult::word
+ad-s01-006	thirty	30	It&#x27;s thirty dollars.	30ドルです。	It&#x27;s t＿＿＿＿＿ dollars.	前の thir を強く、後ろを軽く短く言います。	S01 文字の名前と数字	english-adult::s01 english-adult::word
+ad-s01-007	fifteen	15	That&#x27;s fifteen dollars.	15ドルになります。	That&#x27;s f＿＿＿＿＿＿ dollars.	後ろの teen を強く長めに言います。	S01 文字の名前と数字	english-adult::s01 english-adult::word
+ad-s01-008	fifty	50	That&#x27;s fifty dollars.	50ドルになります。	That&#x27;s f＿＿＿＿ dollars.	前の fif を強く、後ろを軽く短く言います。	S01 文字の名前と数字	english-adult::s01 english-adult::word
+ad-s01-009	oh	0（番号の中のゼロ）	Room four oh six.	406号室です。	Room four o＿＿ six.	部屋番号や電話番号の0で使います。	S01 文字の名前と数字	english-adult::s01 english-adult::word
+ad-s01-010	Could you spell that, please?	つづりを教えていただけますか。	Sorry, could you spell that, please?	すみません、つづりを教えていただけますか。	Sorry, ＿＿＿	名前や住所を書き取るときの決まった表現です。	S01 文字の名前と数字	english-adult::s01 english-adult::sentence
+ad-s01-011	That&#x27;s right.	はい、そのとおりです。	That&#x27;s right. Thank you.	はい、そのとおりです。ありがとうございます。	＿＿＿ Thank you.	相手の読み上げに「合っています」と答えるときに使います。	S01 文字の名前と数字	english-adult::s01 english-adult::sentence
+ad-s01-012	last name	名字	My last name is Mori.	私の名字はモリです。	My ＿＿＿ is Mori.	宿泊カードや受付でよく見る語です。first name は下の名前です。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
+ad-s02-001	right	右	Turn right at the bank.	銀行のところで右に曲がってください。	Turn r＿＿＿＿ at the bank.	舌先をどこにも触れさせずに後ろに引く R の音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-002	light	明かり・軽い	Please turn on the light.	明かりをつけてください。	Please turn on the l＿＿＿＿.	舌先を上の歯ぐきにしっかり当てる L の音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-003	vest	ベスト（チョッキ）	I&#x27;ll wear a warm vest.	暖かいベストを着ます。	I&#x27;ll wear a warm v＿＿＿.	上の歯を下唇に当てる V の音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-004	think	考える・思う	I think so, too.	私もそう思います。	I t＿＿＿＿ so, too.	舌先を上の前歯に軽く当てて息を出す TH の音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-005	sheep	羊	Look at the white sheep.	白い羊を見てください。	Look at the white s＿＿＿＿.	口角を横に引いて、母音を長めに出します。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-006	ship	船	The ship leaves at ten.	船は10時に出ます。	The s＿＿＿ leaves at ten.	母音は力を抜いて短く軽く出します。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-007	seat	座席	Is this seat free?	この席は空いていますか。	Is this s＿＿＿ free?	細い息の S と、長めの母音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-008	glass	グラス・ガラス	Can I have a glass of water?	お水を1杯いただけますか。	Can I have a g＿＿＿＿ of water?	g のあとの L は、舌先を上の歯ぐきに当てます。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-009	grass	草・芝生	Please keep off the grass.	芝生に入らないでください。	Please keep off the g＿＿＿＿.	g のあとの R は、舌先をどこにも触れさせずに引きます。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-010	hat	帽子	Is this your hat?	これはあなたの帽子ですか。	Is this your h＿＿?	歯や唇を使わず、口の奥から息を出す H の音です。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-011	pool	プール	The hotel has a pool.	そのホテルにはプールがあります。	The hotel has a p＿＿＿.	唇を前に突き出して、母音を長めに出します。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s02-012	desk	机	The key is on the desk.	かぎは机の上にあります。	The key is on the d＿＿＿.	「デスク」と最後に母音を足さず、k の息だけで止めます。	S02 日本語話者がまちがえやすい英語の音	english-adult::s02 english-adult::word
+ad-s03-001	shop	店	There is a coffee shop near the station.	駅の近くにコーヒーの店があります。	There is a coffee s＿＿＿ near the station.	sh は唇を少し前に丸めて息を出します。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-002	check	会計・確認する	Could I have the check, please?	お会計をお願いできますか。	Could I have the c＿＿＿＿, please?	最初の ch は短く鋭く、最後の ck は母音を足さずに止めます。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-003	three	3	A table for three, please.	3人の席をお願いします。	A table for t＿＿＿＿, please.	th は舌先を上の前歯に軽く当てて息を出します。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-004	thank you	ありがとうございます	Thank you for your help.	助けていただいて、ありがとうございます。	＿＿＿ for your help.	thank の th は舌先を上の前歯に当て、you へなめらかにつなげます。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::phrase
+ad-s03-005	late	遅い・遅れて	Sorry, I&#x27;m late.	遅れてすみません。	Sorry, I&#x27;m l＿＿＿.	最後の e は読まず、前の a を文字の名前と同じ音にします。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-006	tea	お茶	I&#x27;d like hot tea, please.	温かいお茶をお願いします。	I&#x27;d like hot t＿＿, please.	ea は唇を横に軽く引いて長くのばします。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-007	coat	コート	Where can I put my coat?	コートはどこに置けばいいですか。	Where can I put my c＿＿＿?	oa は2文字で1つの長い音で、最後に唇を小さく丸めます。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-008	wait	待つ	Please wait a moment.	少々お待ちください。	Please w＿＿＿ a moment.	ai は単語の途中の長い母音です。最後の t に母音を足しません。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-009	card	カード	Can I pay by card?	カードで払えますか。	Can I pay by c＿＿＿?	ar は口を大きく開けてから、舌先を少し後ろに引きます。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-010	shirt	シャツ	I like this white shirt.	この白いシャツが気に入っています。	I like this white s＿＿＿＿.	ir は口とのどの力を抜き、舌を後ろに引く1つの音です。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-011	hotel	ホテル	The Harbor View Hotel is near the park.	ハーバービューホテルは公園の近くにあります。	The Harbor View H＿＿＿＿ is near the park.	ho·tel と後ろを強く言います。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::word
+ad-s03-012	a cup of coffee	コーヒー1杯	I&#x27;d like a cup of coffee.	コーヒーを1杯お願いします。	I&#x27;d like ＿＿＿.	a と of を弱く短く言い、cup と coffee を強く言います。	S03 つづりの決まりと強弱のリズム	english-adult::s03 english-adult::phrase

@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
 
-const pages = ['english-g7/index.html', 'english-g7/units/s00.html', 'english-g7/units/u01.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g7/anki/index.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-g8/anki/index.html', 'english-g8/SOURCES.html', 'english-adult/index.html', 'english-adult/units/p00.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html', 'english-adult/anki/index.html', 'english-adult/SOURCES.html'];
+const pages = ['english-g7/index.html', 'english-g7/units/s00.html', 'english-g7/units/u01.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g7/anki/index.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-g8/anki/index.html', 'english-g8/SOURCES.html', 'english-adult/index.html', 'english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html', 'english-adult/anki/index.html', 'english-adult/SOURCES.html'];
 
 for (const route of pages) test(`English static document: ${route}`, async ({ page }) => {
   const active: string[] = [], errors: string[] = [];
@@ -94,7 +94,7 @@ test('the English room links every unit in order and pages turn forward', async 
   await expect(page.getByRole('navigation', { name: 'メイン' }).getByRole('link', { name: '英語' })).toBeVisible();
 });
 
-for (const [route, min] of [['english-g7/units/u06.html', 5], ['english-g8/units/s00.html', 2], ['english-g8/units/u01.html', 6], ['english-g8/units/u02.html', 6], ['english-g8/units/u03.html', 6], ['english-g8/units/u04.html', 6], ['english-g8/units/r01.html', 7], ['english-g8/units/u05.html', 6], ['english-g8/units/u06.html', 6], ['english-g8/units/u07.html', 6], ['english-g8/units/u08.html', 6], ['english-g8/units/u09.html', 6], ['english-g8/units/r02.html', 7], ['english-adult/units/p00.html', 2], ['english-adult/units/a01.html', 5], ['english-adult/units/a01a.html', 3], ['english-adult/units/a01b.html', 3]] as const) test(`every audio player loads real audio metadata: ${route}`, async ({ page, request }) => {
+for (const [route, min] of [['english-g7/units/u06.html', 5], ['english-g8/units/s00.html', 2], ['english-g8/units/u01.html', 6], ['english-g8/units/u02.html', 6], ['english-g8/units/u03.html', 6], ['english-g8/units/u04.html', 6], ['english-g8/units/r01.html', 7], ['english-g8/units/u05.html', 6], ['english-g8/units/u06.html', 6], ['english-g8/units/u07.html', 6], ['english-g8/units/u08.html', 6], ['english-g8/units/u09.html', 6], ['english-g8/units/r02.html', 7], ['english-adult/units/p00.html', 2], ['english-adult/units/s01.html', 5], ['english-adult/units/s02.html', 5], ['english-adult/units/s03.html', 7], ['english-adult/units/a01.html', 5], ['english-adult/units/a01a.html', 3], ['english-adult/units/a01b.html', 3]] as const) test(`every audio player loads real audio metadata: ${route}`, async ({ page, request }) => {
   await page.goto(route);
   const players = page.locator('main audio');
   expect(await players.count()).toBeGreaterThanOrEqual(min);
@@ -122,7 +122,7 @@ for (const [route, min] of [['english-g7/units/u06.html', 5], ['english-g8/units
 test('the adult course is its own room with its own order and page turns', async ({ page, request }) => {
   const catalog = await (await request.get('catalog.json')).json() as { path: string; section: string; lesson: boolean }[];
   const adult = catalog.filter(p => p.section === '大人の英語' && p.lesson).map(p => p.path);
-  expect(adult).toEqual(['english-adult/units/p00.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']);
+  expect(adult).toEqual(['english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']);
   // No school lesson turns into the adult course, and no adult lesson turns into the school course.
   await page.goto('english-g8/units/u06.html');
   await expect(page.locator('.page-turn a[href*="english-adult/"]')).toHaveCount(0);
@@ -133,7 +133,10 @@ test('the adult course is its own room with its own order and page turns', async
   await page.goto('english-adult/units/p00.html');
   await expect(page.locator('main h1')).toHaveText('大人 P00　はじめに・10分の入口チェック');
   await expect(page.locator('.sidebar a[href*="english-g"]')).toHaveCount(0);
-  for (const [next, title] of [['a01', '大人 A01　カフェで注文する'], ['a01a', '大人 A01A　カフェでもう一度（ゆっくり・文の型つき）'], ['a01b', '大人 A01B　美術館のチケット売り場']]) {
+  // The placement's A0 route now stays in the adult room (S01–S03) instead of pointing at junior-high pages.
+  await expect(page.locator('main a[href*="english-g7/"]')).toHaveCount(0);
+  await expect(page.locator('main table a[href$="english-adult/units/s01.html"]')).toBeVisible();
+  for (const [next, title] of [['s01', '大人 S01　文字の名前と数字'], ['s02', '大人 S02　日本語話者がまちがえやすい英語の音'], ['s03', '大人 S03　つづりの決まりと強弱のリズム'], ['a01', '大人 A01　カフェで注文する'], ['a01a', '大人 A01A　カフェでもう一度（ゆっくり・文の型つき）'], ['a01b', '大人 A01B　美術館のチケット売り場']]) {
     await page.locator('.page-turn a').last().click();
     await expect(page).toHaveURL(new RegExp(`english-adult/units/${next}\\.html$`));
     await expect(page.locator('main h1')).toHaveText(title);
@@ -167,7 +170,7 @@ test('English answers print without opening them', async ({ page }) => {
 test('English pages fit narrow screens', async ({ page }) => {
   for (const width of [320, 390, 768]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-adult/units/p00.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) {
+    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) {
       await page.goto(route);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
     }
@@ -184,7 +187,7 @@ test('English downloads resolve to the Anki package and TSV', async ({ page, req
   }
 });
 
-for (const route of ['english-g7/index.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/scope.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-g8/anki/index.html', 'english-adult/index.html', 'english-adult/units/p00.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) test(`accessibility: ${route}`, async ({ page }) => {
+for (const route of ['english-g7/index.html', 'english-g7/units/u06.html', 'english-g7/units/u14a.html', 'english-g7/units/u15.html', 'english-g7/units/u15a.html', 'english-g7/units/u17a.html', 'english-g7/units/r02.html', 'english-g7/units/u17b.html', 'english-g7/units/r03.html', 'english-g7/scope.html', 'english-g8/index.html', 'english-g8/units/s00.html', 'english-g8/units/u01.html', 'english-g8/units/u02.html', 'english-g8/units/u03.html', 'english-g8/units/u04.html', 'english-g8/units/r01.html', 'english-g8/units/u05.html', 'english-g8/units/u06.html', 'english-g8/units/u07.html', 'english-g8/units/u08.html', 'english-g8/units/u09.html', 'english-g8/units/r02.html', 'english-g8/anki/index.html', 'english-adult/index.html', 'english-adult/units/p00.html', 'english-adult/units/s01.html', 'english-adult/units/s02.html', 'english-adult/units/s03.html', 'english-adult/units/a01.html', 'english-adult/units/a01a.html', 'english-adult/units/a01b.html']) test(`accessibility: ${route}`, async ({ page }) => {
   await page.goto(route);
   const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
   expect(result.violations).toEqual([]);

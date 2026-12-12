@@ -15,6 +15,48 @@
    "total": 15
   },
   {
+   "id": "s01",
+   "title": "文字の名前と数字",
+   "group": "A0 文字と音",
+   "minutes": {
+    "explain": 6,
+    "practice": 6,
+    "listening": 6,
+    "reading": 3,
+    "speaking": 6,
+    "check": 3
+   },
+   "total": 30
+  },
+  {
+   "id": "s02",
+   "title": "日本語話者がまちがえやすい英語の音",
+   "group": "A0 文字と音",
+   "minutes": {
+    "explain": 7,
+    "practice": 5,
+    "listening": 6,
+    "reading": 3,
+    "speaking": 6,
+    "check": 3
+   },
+   "total": 30
+  },
+  {
+   "id": "s03",
+   "title": "つづりの決まりと強弱のリズム",
+   "group": "A0 文字と音",
+   "minutes": {
+    "explain": 8,
+    "practice": 6,
+    "listening": 6,
+    "reading": 4,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 34
+  },
+  {
    "id": "a01",
    "title": "カフェで注文する",
    "group": "A1 サービスの場面",
@@ -58,18 +100,18 @@
   }
  ],
  "counts": {
-  "units": 4,
-  "cards": 22,
-  "ankiCards": 44,
-  "apkgMedia": 44,
-  "siteAudio": 13,
-  "siteAudioSeconds": 606.3,
-  "listening_tracks": 11,
-  "practice_basic": 12,
-  "practice_items": 56,
-  "practice_standard": 6,
-  "reading_passages": 3,
-  "speaking_tracks": 2
+  "units": 7,
+  "cards": 58,
+  "ankiCards": 116,
+  "apkgMedia": 116,
+  "siteAudio": 31,
+  "siteAudioSeconds": 1029.0,
+  "listening_tracks": 21,
+  "practice_basic": 30,
+  "practice_items": 144,
+  "practice_standard": 24,
+  "reading_passages": 6,
+  "speaking_tracks": 8
  },
  "audio": [
   {
@@ -175,6 +217,150 @@
    "duration": 34.18,
    "key": "6cf979152f1a9e15a92e69c63a24566ec92acb80ef854876f1816a2d0d04925e",
    "transcript": "Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom? Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom?"
+  },
+  {
+   "id": "s01-l1",
+   "file": "audio/s01-l1.mp3",
+   "kind": "listening",
+   "duration": 34.54,
+   "key": "4b838d330e23140f2b557c395ec869ad3081414dc59ddad80295372c2ec74daf",
+   "transcript": "Good evening. Welcome to the Harbor View Hotel. Do you have a reservation? Yes, I do. Can I have your last name? Mori. Could you spell that, please? M, O, R, I. Was that M as in map? And could I have your phone number? Yes, M as in map. My number is five five five, two one eight, oh four seven. Five five five, two one eight, oh four seven. Is that right? That's right. Thank you. You're in Room four oh six. Checkout is at eleven. Thank you very much."
+  },
+  {
+   "id": "s01-l2",
+   "file": "audio/s01-l2.mp3",
+   "kind": "listening",
+   "duration": 13.99,
+   "key": "9e150945a42975d061cbc88b7b7ba32d82899f8cdf8d3243065b75c091fc1405",
+   "transcript": "Number one. V, E, S, T. Number two. L, A, M, P. Number three. M, E, N, U. Number four. G, A, T, E."
+  },
+  {
+   "id": "s01-l3",
+   "file": "audio/s01-l3.mp3",
+   "kind": "listening",
+   "duration": 28.42,
+   "key": "2e7c091d64ff45e522299f1c6a0de7332a615aa10ee91724c52c0d2579d4fb18",
+   "transcript": "Your room number is three thirteen. That's fifteen dollars. That's eight seventy-five. The bus leaves at ten forty. My phone number is five five five, oh one nine two. Your room number is three thirteen. That's fifteen dollars. That's eight seventy-five. The bus leaves at ten forty. My phone number is five five five, oh one nine two."
+  },
+  {
+   "id": "s01-rp",
+   "file": "audio/s01-rp.mp3",
+   "kind": "listening",
+   "duration": 45.31,
+   "key": "525df80f80f62f73d7151333d4c9dcbdf4a6656ba5eb5c94e3ea5b8b6c46d5e7",
+   "transcript": "Good evening. Welcome to the Harbor View Hotel. Can I have your last name, please? Could you spell that, please? Thank you. Can I have your phone number? Five five five, two one eight, oh four seven. Is that right?"
+  },
+  {
+   "id": "s01-s1",
+   "file": "audio/s01-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.43,
+   "key": "3e54914bca89befb1d3850acfd9c1d938dbec222d5ef6b2f47bd6b08c5d5386c",
+   "transcript": "B as in bus. V as in van. M as in map. N as in name. L as in lamp. R as in room. Thirteen. Thirty. Fifteen. Fifty. That's seven fifty. Room four oh six."
+  },
+  {
+   "id": "s01-s1-r",
+   "file": "audio/s01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 38.88,
+   "key": "c14c6f6f460a6e38e00b0eb3f67c9d0cf213d68e3f3310551df7fc808c6f0b35",
+   "transcript": "B as in bus. V as in van. M as in map. N as in name. L as in lamp. R as in room. Thirteen. Thirty. Fifteen. Fifty. That's seven fifty. Room four oh six."
+  },
+  {
+   "id": "s02-l1",
+   "file": "audio/s02-l1.mp3",
+   "kind": "listening",
+   "duration": 15.07,
+   "key": "d1eb136b991482aa2d2571aea039e0169fa24118807db2111c964c07e17209c9",
+   "transcript": "Number one. The word is right. Number two. The word is glass. Number three. The word is vest. Number four. The word is think. Number five. The word is sheet. Number six. The word is sheep."
+  },
+  {
+   "id": "s02-l2",
+   "file": "audio/s02-l2.mp3",
+   "kind": "listening",
+   "duration": 19.03,
+   "key": "f0dbc1efd60ee968ff4fde2454c7937ea92777c8018bbfa424960cb1bba5904e",
+   "transcript": "The elevator is on your right. Is this seat free? Please put the cup in the sink. The hall is on the second floor. The elevator is on your right. Is this seat free? Please put the cup in the sink. The hall is on the second floor."
+  },
+  {
+   "id": "s02-r1",
+   "file": "audio/s02-r1.mp3",
+   "kind": "reading",
+   "duration": 17.57,
+   "key": "bd512e8e195dea7aca113dd9074a7c98680d7e7f08a9c51322f3e045bbeeb30a",
+   "transcript": "Shopping List Two bags of rice One box of fresh fish Three red peppers and a salad One cup of hot coffee A glass bottle of cold milk"
+  },
+  {
+   "id": "s02-s1",
+   "file": "audio/s02-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.21,
+   "key": "22c9345db9ae57934c59e389383dd8e39a7d703843251a5c45ecae65e5d38d20",
+   "transcript": "light, right best, vest sink, think fat, hat seat, sheet ship, sheep pull, pool glass, grass"
+  },
+  {
+   "id": "s02-s1-r",
+   "file": "audio/s02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 25.15,
+   "key": "7caa198a5a9eba9ecedef6a6eab3ed2b90d9c95706d773029aac3a405a43f3e8",
+   "transcript": "light, right best, vest sink, think fat, hat seat, sheet ship, sheep pull, pool glass, grass"
+  },
+  {
+   "id": "s03-l1",
+   "file": "audio/s03-l1.mp3",
+   "kind": "listening",
+   "duration": 10.8,
+   "key": "9549ffeaa2cadf34dd856499fb50f20da157c8d854a819b400db9f7a8d2eb6b3",
+   "transcript": "Number one. Hotel. Number two. Breakfast. Number three. Banana. Number four. Receipt. Number five. Sandwich."
+  },
+  {
+   "id": "s03-l2",
+   "file": "audio/s03-l2.mp3",
+   "kind": "listening",
+   "duration": 20.76,
+   "key": "56d8a2fdb5d4ed9960c83f402292838a7bd8de23b9c551b5182b8c19d8658934",
+   "transcript": "Can I have a cup of tea? Two coffees and a muffin, please. Is it for here or to go? I'd like a table for two. Can I have a cup of tea? Two coffees and a muffin, please. Is it for here or to go? I'd like a table for two."
+  },
+  {
+   "id": "s03-l3",
+   "file": "audio/s03-l3.mp3",
+   "kind": "listening",
+   "duration": 11.74,
+   "key": "1d2824c5ae6a6d25980d62de77a5337e9fbf2569e0af9e99fe7a7907b0009a47",
+   "transcript": "Hi. What can I get for you? Can I have a small coffee, please? For here or to go? To go, please. That's three dollars. Thank you."
+  },
+  {
+   "id": "s03-r1",
+   "file": "audio/s03-r1.mp3",
+   "kind": "reading",
+   "duration": 36.82,
+   "key": "859d28e819aa66d0ab5bfb5c9099660115af9d706239db6782e954b6755732c4",
+   "transcript": "Harbor View Hotel: Breakfast Breakfast is from 7:00 to 10:00 a.m. on the first floor. Free coffee, hot tea, and juice for all guests. Fresh fruit, toast, cheese, and eggs each morning. Please show your room card at the door. Lunch boxes to go: order by 9:00 p.m. Please check with the front desk staff."
+  },
+  {
+   "id": "s03-rp",
+   "file": "audio/s03-rp.mp3",
+   "kind": "listening",
+   "duration": 17.23,
+   "key": "efefe959a289a40fc25e7ca143711eb48ac26c4870c7a20ace67ffab19f55d2a",
+   "transcript": "Hi. What can I get for you? For here or to go? That's three dollars."
+  },
+  {
+   "id": "s03-s1",
+   "file": "audio/s03-s1.mp3",
+   "kind": "speaking",
+   "duration": 17.02,
+   "key": "7e85236f92fd4a32144b46db1ae8ad3e17341215423528a5f873d9e4f300d036",
+   "transcript": "hotel, coffee, menu, banana tomato, camera, computer, elevator a cup of coffee bread and butter Can I have a latte? For here or to go? Two tickets, please."
+  },
+  {
+   "id": "s03-s1-r",
+   "file": "audio/s03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 34.8,
+   "key": "cde0af24e09ab4f0cc5ad974b7d7d5fb2873fa32c4dda795550cd0350ae905c4",
+   "transcript": "hotel, coffee, menu, banana tomato, camera, computer, elevator a cup of coffee bread and butter Can I have a latte? For here or to go? Two tickets, please."
   }
  ],
  "spellingUnknown": [],
@@ -215,6 +401,42 @@
    "limit": 0.49,
    "longestRun": 1,
    "sequence": "イアイアウアイウイアウ"
+  },
+  "source/units/s01.md": {
+   "items": 19,
+   "keys": {
+    "ア": 5,
+    "イ": 7,
+    "ウ": 7
+   },
+   "maxShare": 0.37,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイウイアウアイイウウアアイウウイ"
+  },
+  "source/units/s02.md": {
+   "items": 24,
+   "keys": {
+    "ア": 8,
+    "イ": 10,
+    "ウ": 6
+   },
+   "maxShare": 0.42,
+   "limit": 0.47,
+   "longestRun": 2,
+   "sequence": "イウアウイアウイイアイアイアイウアイイウアイウア"
+  },
+  "source/units/s03.md": {
+   "items": 22,
+   "keys": {
+    "ア": 7,
+    "イ": 9,
+    "ウ": 6
+   },
+   "maxShare": 0.41,
+   "limit": 0.47,
+   "longestRun": 3,
+   "sequence": "アウアイウイウイアイイアイウアアアイウウイイ"
   }
  },
  "tts": {

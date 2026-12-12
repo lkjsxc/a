@@ -180,6 +180,8 @@ PRONUNCIATION = [
     (r"\bmiso\b", "mˈiːsoʊ", r"u07-.*|eg8-u07-.*"),  # eSpeak stresses the second syllable /mɪsˈoʊ/ (heard as "Misso"). U07 only, so earlier audio stays byte-identical
     # eSpeak stresses the first syllable (/kˈæfeɪ/); American English is /kæfˈeɪ/. english-adult audio only (p00, a01…, ead- cards).
     (r"\b[Cc]afe\b", "kæfˈeɪ", r"(p\d\d|a\d\d[a-z]?)-.*|ead-.*"),
+    # eSpeak gives non-rhotic /ʃˈɜːt/ for "shirt" (small.en heard "shart"). english-adult audio only, so school audio stays byte-identical.
+    (r"\b[Ss]hirt\b", "ʃˈɜɹt", r"(s\d\d|a\d\d[a-z]?)-.*|ead-.*"),
 ]
 
 
@@ -752,20 +754,56 @@ def spelling(compiler: Compiler) -> list[str]:
 # Spelling variants Whisper may choose for the same spoken words. Both the script and the
 # transcript go through asr_canon, so these never hide a wrong word, only a different spelling.
 ASR_SPELLING = {"ok": "okay", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
-                "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math"}
+                "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math",
+                "harborview": "harbor view"}
 
 
-def asr_canon(text: str) -> list[str]:
+NUM_UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine".split())} | {"oh": 0}
+NUM_TEENS = {w: 10 + i for i, w in enumerate("ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split())}
+NUM_TENS = {w: 20 + 10 * i for i, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split())}
+
+
+def digit_runs(words: list[str]) -> list[str]:
+    """Write each run of spoken digits and numbers as one digit string: "five five five two one eight" -> "555218",
+    "ten forty" -> "1040", "eight seventy five" -> "875". Whisper writes such runs as numerals (555-218, 10:40, $8.75)
+    that num2words cannot turn back into the spoken digits."""
+    out, run, i = [], "", 0
+    while i < len(words):
+        w = words[i]
+        if w.isdigit():
+            run += w
+        elif w in NUM_TENS and i + 1 < len(words) and words[i + 1] in NUM_UNITS and NUM_UNITS[words[i + 1]] and words[i + 1] != "oh":
+            run += str(NUM_TENS[w] + NUM_UNITS[words[i + 1]])
+            i += 1
+        elif w in NUM_TENS or w in NUM_TEENS or w in NUM_UNITS:
+            run += str(NUM_TENS.get(w, NUM_TEENS.get(w, NUM_UNITS.get(w))))
+        else:
+            if run:
+                out.append(run)
+                run = ""
+            out.append(w)
+        i += 1
+    return out + ([run] if run else [])
+
+
+def asr_canon(text: str, digits: bool = False) -> list[str]:
+    """Canonical words for comparing a script with Whisper's transcript. With digits=True, numbers are compared as digit
+    strings (digit_runs) instead of being spelled out with num2words."""
     from num2words import num2words
+    if digits:
+        text = re.sub(r"(?<=\d)-(?=\d)", "", text)  # phone numbers: 555-218-047
     text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
     # A spoken price "seven fifty" is written $7.50 by Whisper; cents other than .00 are read as a second number.
     text = re.sub(r"\$(\d+)\.(?!00\b)(\d\d)\b", r"\1 \2", text)
     text = re.sub(r"\$(\d+)(\.00)?", r"\1 dollars", text)
     text = re.sub(r"\bNo\. (?=\d)", "number ", text).replace("o'clock", "")
     text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen"
+    if digits:
+        text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: m.group(1) + ("" if m.group(2) == "00" else m.group(2)), text)
     text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)
     text = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), text)
-    text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
+    if not digits:
+        text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
     text = text.replace("-", " ")
     s = " " + " ".join(norm_words(text)) + " "
     for full, short in CONTRACTIONS:
@@ -775,6 +813,9 @@ def asr_canon(text: str) -> list[str]:
         s = s.replace(f" {a} ", f" {b} ")
     # Track labels: the voice reads "Number one", Whisper often writes "1."
     s = re.sub(r" number (?=(one|two|three|four|five|six) )", " ", s)
+    if digits:  # the track-label rule above, for labels Whisper wrote as numerals
+        ws = digit_runs(s.split())
+        return [w for i, w in enumerate(ws) if not (w == "number" and i + 1 < len(ws) and ws[i + 1].isdigit())]
     return s.split()
 
 
@@ -805,9 +846,14 @@ def asr_verify(jobs: dict) -> dict:
             cached.write_text(text, encoding="utf-8")
             return text
 
-        def score(text: str) -> int:
-            sm = difflib.SequenceMatcher(a=expected, b=asr_canon(text), autojunk=False)
+        expected_digits = asr_canon(job["transcript"], digits=True)
+
+        def diff(a: list[str], b: list[str]) -> int:
+            sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
             return sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal")
+
+        def score(text: str) -> int:
+            return diff(expected, asr_canon(text))
 
         heard_text = transcribe(False)
         errors = score(heard_text)
@@ -820,6 +866,10 @@ def asr_verify(jobs: dict) -> dict:
             if score(alt) < errors:
                 heard_text, errors, note = alt, score(alt), "second decode (VAD segmentation)"
                 heard = asr_canon(heard_text)
+        # Spoken digits (phone and room numbers, "ten forty", "eight seventy-five") come back as numerals; compare
+        # both sides as digit strings. This only removes number-format differences: a wrong digit still counts.
+        if errors and (digit_errors := diff(expected_digits, asr_canon(heard_text, digits=True))) < errors:
+            errors, note = digit_errors, "numbers compared as digit strings (Whisper writes spoken digits as numerals)"
         if errors and job["kind"] == "card" and heard[:1] in (["a"], ["the"]) and heard[1:] == expected:
             errors, note = 0, "single-word clip: Whisper prepends an article (observed for every voice and both small.en/medium.en)"
         results[aid] = {"expected": " ".join(expected), "heard": heard_text, "errors": errors, "words": len(expected), **({"note": note} if note else {})}

@@ -9,3 +9,30 @@ a01a-rp:
 a01a-l1:
   heard: "Good morning. Welcome to Maple Street Cafe. What can I get for you? Hi, can I have a small latte, please? Sure for here or to go Sorry, could you say that again? Of course. Are you having it here or taking it with you? Oh to go, please Got it anything else? Yes, I'd like a blueberry muffin, please Would you like that warmed up? Yes, please Okay, that comes to 750 Can I pay by card? Sure. Go ahead. Here's your receipt. Have a nice day Thank you. You too"
   reason: Slowed (0.72) copy of a01-l1. The price is synthesized as /sˈɛvən fˈɪfti/ (no "hundred"; phonemes reviewed) and Whisper writes it as the numeral 750, which canonicalizes to "seven hundred and fifty"; medium.en writes the same numeral. Every other word is exact.
+ead-s01-002-w:
+  heard: Far as in room
+  reason: Card clip "R, as in room." is synthesized /ˈɑːɹ, æz ɪn ɹˈuːm/ (phonemes reviewed); small.en adds an F before the letter name. medium.en hears "R as in room" with and without VAD (2026-12-13).
+ead-s01-003-w:
+  heard: Belle, as in lamp.
+  reason: Card clip "L, as in lamp." is synthesized /ˈɛl, æz ɪn lˈæmp/ (phonemes reviewed); small.en writes the letter name as "Belle". medium.en hears "L as in lamp" with and without VAD (2026-12-13).
+ead-s01-009-w:
+  heard: No.
+  reason: One-syllable card clip "oh" is synthesized /ˈoʊ/ (phonemes reviewed). Whisper adds an n to an isolated "oh" (small.en and medium.en both write "No." (2026-12-13)); the sentence clip "Room four oh six." and the s01 tracks pass.
+ead-s01-012-s:
+  heard: My last name is Morrie.
+  reason: Name Mori synthesized /mˈɔːɹi/ (phonemes reviewed); small.en spells it "Morrie". medium.en hears "My last name is Mori." with and without VAD (2026-12-13).
+ead-s02-003-w:
+  heard: Vastir.
+  reason: One-syllable card clip "vest" is synthesized /vˈɛst/ (phonemes reviewed); the V onset that the card teaches is heard by both models (small.en "Vastir", medium.en "Vesta" (2026-12-13)); both add a syllable after the final t release. The sentence clip and s02 tracks with vest pass.
+ead-s03-006-w:
+  heard: See
+  reason: 'Card clip "tea" is synthesized /tˈiː/ (phonemes reviewed), a homophone of the letter T: medium.en writes "T" (2026-12-13), small.en "See". The sentence clip "I''d like hot tea, please." passes.'
+s01-l1:
+  heard: Good evening. Welcome to the Harborview Hotel. Do you have a reservation? Yes, I do. Can I have your last name? Maury. Could you spell that, please? M-O-R-I. Was that M as in map, and could I have your phone number? Yes, M as in map. My number is 555-218-047. 555-218-047. Is that right? That's right. Thank you. You're in room 406. Checkout is at 11. Thank you very much.
+  reason: The only error is the name Mori, synthesized /mˈɔːɹi/ (phonemes reviewed) and spelled "Maury" by small.en and medium.en (2026-12-13); the track spells it M-O-R-I right after. All digits match when compared as digit strings.
+s03-r1:
+  heard: Harbor View Hotel. Breakfast. Breakfast is from 7 o'clock to 10 o'clock a.m. On the first floor. Free coffee, hot tea, and juice for all guests. Fresh fruit, toast, cheese, and eggs each morning. Please show your room card at the door. boxes to go. Order by 9 o'clock p.m. Please check with the front desk staff.
+  reason: small.en drops the first word of the heading "Lunch boxes to go", synthesized /lˈʌntʃ bˈɑːksᵻz tə ɡˈoʊ/ (phonemes reviewed). medium.en hears "Lunchbox is to go" (lunch + boxes) with and without VAD (2026-12-13).
+s01-l2:
+  heard: 1. V-E-S-T. 2. L-A-M-P. 3. M-E-N-U. 4. G-I-T-E.
+  reason: 'Item 4 "G, A, T, E." is synthesized /dʒˈiː, ˈeɪ, tˈiː, ˈiː./ (phonemes reviewed: A is /ˈeɪ/); small.en writes the A as I. medium.en hears "G-A-T-E" with and without VAD (2026-12-13). The item''s options (GATE, JATE, GATI) do not turn on A versus I.'
