@@ -292,3 +292,27 @@ u15a-r1:
     and eight students read once a week. Only four students never read books. My friend Tom often reads comic books after school. He usually goes to the library on Fridays. He sometimes reads English books,
     too. I read every night. I always read a book in bed. My brother Soda never reads comic books, but he often reads books about animals. How about you? Let's enjoy books together.
   reason: 'Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'
+eg7-u17a-005-w:
+  heard: was that
+  reason: Isolated word or phrase with no context. Synthesized as /sˈæt/ (phonemes reviewed); Whisper adds a leading word in every voice tested (af_bella, af_sarah, af_heart, am_michael, am_adam; small.en and medium.en).
+eg7-u17a-006-w:
+  heard: Bot
+  reason: Isolated word or phrase with no context. Synthesized as /bˈɔːt/ (phonemes reviewed); Whisper writes the merged American vowel as "Bot"/"But" in every voice tested; medium.en hears "bought" with am_adam.
+eg7-u17a-011-w:
+  heard: I slept.
+  reason: Isolated word or phrase with no context. Synthesized as /slˈɛpt/ (phonemes reviewed); Whisper prepends "I" (the word itself is heard exactly).
+eg7-u17a-012-w:
+  heard: Matt
+  reason: Isolated word or phrase with no context. Synthesized as /mˈɛt/ (phonemes reviewed); Whisper chose a near minimal pair in every voice tested.
+eg7-u17a-014-w:
+  heard: Velt
+  reason: Isolated word or phrase with no context. Synthesized as /fˈɛlt/ (phonemes reviewed); a word-initial /f/ in isolation is heard as v in every voice tested (as for fish).
+u17a-l3:
+  heard: "Last Sunday I got up at seven and drank some coffee First I rode my bike to the morning market near the river. I bought some fish and two apples there Then I met miss green at the market. We sat on a bench and talked about Japanese food After that I went home and cooked the fish for dinner. I felt very happy because the fish tasted great Question one. What did mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy? Last Sunday, I got up at seven and drank some coffee. First, I rode my bike to the morning market near the river. I bought some fish and two apples there. Then I met Ms. Green at the market. We sat on a bench and talked about Japanese food. After that, I went home and cooked the fish for dinner. I felt very happy because the fish tasted great. Question 1. What did Mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy?"
+  reason: Ms. is synthesized as /mˈɪz/ (PRONUNCIATION override); Whisper spells the spoken word as Miss.
+eg7-u17a-017-w:
+  heard: Road
+  reason: Isolated word with no context. Synthesized as /ɹˈoʊd/ (phonemes reviewed); rode and road are homophones.
+eg7-u17a-022-w:
+  heard: New
+  reason: Isolated word with no context. Synthesized as /nˈuː/ (phonemes reviewed); knew and new are homophones (the card teaches this).

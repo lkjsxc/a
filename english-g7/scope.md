@@ -29,7 +29,7 @@
 |頻度を表す語（always など）、How often|U15A|—|—|—|—|
 |現在進行形|U16|Unit 7（11月）|Lesson 6（10〜11月）|Program 8（12月）|Unit 8（2月）|
 |感嘆文、look＋形容詞|U16|Unit 7〜8（11〜12月）|Lesson 8（look＋形容詞、1月）|—|—|
-|過去形|U17（入口）|Unit 9（1月）|Lesson 7（11月）|Program 9（1月）|Unit 7（1月）|
+|過去形|U17（入口）、U17A|Unit 9（1月）|Lesson 7（11月）|Program 9（1月）|Unit 7（1月）|
 
 「—」は、計画資料で中学1年の該当箇所を確認できなかった項目です。「いずれか」は、計画資料で単元を特定できなかった項目です。
 
@@ -39,7 +39,7 @@
 - <strong>he / she</strong>：NEW HORIZONとNEW CROWNは1学期、SUNSHINEは7月、Here We Go!は9月です。
 - <strong>三人称単数現在</strong>：3社は9月、Here We Go!は11月です。
 - <strong>現在進行形</strong>：NEW CROWNは10月、NEW HORIZONは11月、SUNSHINEは12月、Here We Go!は2月（3学期）です。Here We Go!を使っている人にとって、U16は予習です。
-- <strong>過去形</strong>：NEW CROWNだけが11月に学び、ほかの3社は1月です。そのためU17は「入口」として、規則動詞と代表的な不規則動詞、`Did you ~?` に絞っています。
+- <strong>過去形</strong>：NEW CROWNだけが11月に学び、ほかの3社は1月です。そのためU17は「入口」として、規則動詞と代表的な不規則動詞、`Did you ~?` に絞っています。続くU17Aで、不規則動詞を36語に広げ、疑問詞で始まる過去の疑問文、`Who made ~?` の文、できごとを順に語る文を学びます。3学期に学ぶ学校では、U17・U17Aは予習になります。
 - <strong>There is / There are</strong>：SUNSHINEは11月、NEW HORIZONは2月です。U13で扱います。
 - <strong>these / those</strong>：学習指導要領の「指示代名詞」にあたり、教科書の本文にも出てきますが、計画資料ではどの単元で文法として扱うかを確認できませんでした。U14Aは、U08（複数形）・U10（this / that）・U14（they）をまとめて使う補充単元です。
 - <strong>頻度を表す語・How often</strong>：計画資料では、どの単元で文法として扱うかを確認できませんでした。U15Aは、U15（三人称単数現在）の文に `always / usually / often / sometimes / never` と `How often ~?` を加える補充単元です。

@@ -509,3 +509,33 @@ u17-023	last night	昨夜	I watched a movie last night.	私は昨夜映画を見
 u17-024	last Sunday	この前の日曜日	We went to Osaka last Sunday.	私たちはこの前の日曜日に大阪へ行きました。	on は付けない		U17 過去形の入口	english-g7::u17 english-g7::phrase
 u17-025	two days ago	2日前	I went there two days ago.	私はそこへ2日前に行きました。	I went there ＿＿＿.		U17 過去形の入口	english-g7::u17 english-g7::phrase
 u17-026	have a great time	とても楽しい時を過ごす	I had a great time.	とても楽しい時を過ごしました。			U17 過去形の入口	english-g7::u17 english-g7::phrase
+u17a-001	swam	swim（泳ぐ）の過去形	Ken swam in the sea last summer.	ケンは去年の夏、海で泳ぎました。	A：i が a に		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-002	sang	sing（歌う）の過去形	Lisa sang a song at the party.	リサはパーティーで歌を歌いました。	A：i が a に		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-003	drank	drink（飲む）の過去形	I drank orange juice after the game.	私は試合のあと、オレンジジュースを飲みました。	A：i が a に		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-004	ran	run（走る）の過去形	My dog ran in the park.	私の犬は公園で走りました。	A：u が a に		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-005	sat	sit（すわる）の過去形	We sat under a big tree.	私たちは大きな木の下にすわりました。	A：i が a に		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-006	bought	buy（買う）の過去形	Mom bought three apples at the supermarket.	母はスーパーでりんごを3個買いました。	B：-ought	gh は読みません。	U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-007	thought	think（思う・考える）の過去形	I thought about the question.	私はその質問について考えました。	B：-ought		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-008	brought	bring（持ってくる）の過去形	Daniel brought his soccer ball to school.	ダニエルはサッカーボールを学校に持ってきました。	B：-ought（r が入る）	bought（買った）と区別しましょう。	U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-009	taught	teach（教える）の過去形	My sister taught me a card game.	姉が私にトランプのゲームを教えてくれました。	B：-aught		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-010	caught	catch（つかまえる）の過去形	Tom caught a big fish in the river.	トムは川で大きな魚をつかまえました。	B：-aught		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-011	slept	sleep（ねむる）の過去形	Our cat slept on the sofa all day.	うちのねこは一日中ソファでねむりました。	C：最後が t		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-012	met	meet（会う）の過去形	I met my old teacher at the library.	私は図書館で前の先生に会いました。	C：最後が t		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-013	left	leave（出発する・置き忘れる）の過去形	I left my umbrella on the bus.	私はバスにかさを置き忘れました。	C：最後が t		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-014	felt	feel（感じる）の過去形	Mika felt glad after the music class.	ミカは音楽の授業のあと、うれしくなりました。	C：最後が t		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-015	lost	lose（なくす・負ける）の過去形	He lost his key near the gym.	彼は体育館の近くでかぎをなくしました。	C：最後が t		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-016	spoke	speak（話す）の過去形	Emma spoke Japanese with my grandmother.	エマは私の祖母と日本語で話しました。	D：オウの音		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-017	rode	ride（乗る）の過去形	We rode our bikes to the river.	私たちは自転車で川まで行きました。	D：オウの音		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-018	forgot	forget（忘れる）の過去形	Oh no, I forgot my lunch!	しまった、お弁当を忘れた！	D：オの音		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-019	told	tell（話す・伝える）の過去形	Dad told us a funny story.	父は私たちにおもしろい話をしてくれました。	D：オウの音		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-020	put	put（置く）の過去形	She put the flowers on the desk.	彼女は机の上に花を置きました。	E：形が変わらない	主語が he / she で -s がなければ過去形です。	U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-021	gave	give（あげる・与える）の過去形	Yuki gave me a nice eraser.	ユキは私にすてきな消しゴムをくれました。	F		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-022	knew	know（知っている）の過去形	I knew the answer.	私は答えを知っていました。	F：new と同じ音		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-023	found	find（見つける）の過去形	Ken found his key under the desk.	ケンは机の下でかぎを見つけました。	F		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-024	heard	hear（聞く・聞こえる）の過去形	We heard a bird in the garden.	私たちは庭で鳥の声を聞きました。	F：「ハ〜ド」		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::word
+u17a-025	Who made this? — Mika did.	だれがこれを作りましたか。—ミカです。	Who made this salad? — Mika did.	だれがこのサラダを作ったの？—ミカだよ。	Who が主語なら did を入れない		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::sentence
+u17a-026	Where did you go?	どこへ行きましたか。	Where did you go after school?	放課後、どこへ行きましたか。	疑問詞 ＋ did ＋ 主語 ＋ 原形		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::sentence
+u17a-027	this morning	今朝	I walked to school this morning.	私は今朝、歩いて学校へ行きました。	I walked to school ＿＿＿.		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
+u17a-028	last month	先月	Emma visited Kyoto last month.	エマは先月、京都を訪れました。	in は付けない		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
+u17a-029	after that	そのあと	First, I washed my hands. After that, I ate dinner.	まず手を洗いました。そのあと、夕食を食べました。	文の最初ではうしろにコンマ		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase
+u17a-030	felt happy	うれしくなった・幸せだった	Tom felt happy after the game.	トムは試合のあと、うれしくなりました。	過去の気持ちは felt ＋ 気持ちの語		U17A 過去形を使いこなす　不規則動詞・疑問詞・できごとを語る	english-g7::u17a english-g7::phrase

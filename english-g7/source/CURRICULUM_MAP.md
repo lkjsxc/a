@@ -34,7 +34,7 @@ Status after this checkpoint. "Grade" is where most 2025 textbooks place the ite
 | 助動詞: will, may, must, have to, should, could, would, shall | 8 | Missing |
 | 前置詞 | 7–9 | Place prepositions in U13; in/on/at for time in U12; next to, in front of, between, near, during, until, through missing |
 | 時制・相: present, present progressive | 7 | Delivered U07, U15, U16 |
-| 時制・相: past simple | 7 | Entrance only (U17). Irregular verbs beyond the core set, What did you do?, past time adverbials missing |
+| 時制・相: past simple | 7 | U17 (entrance) + U17A (staged): 36 irregular verbs, question-word and Who-subject questions, tense signals, story order |
 | 時制・相: was/were, past progressive | 7 Term 3–8 | Missing |
 | 時制・相: present perfect, present perfect progressive | 9 | Missing |
 | 比較 (-er/-est, more/most, as ~ as) | 8 | Missing |
@@ -52,8 +52,8 @@ Supplementary lessons take the id of the unit they follow plus a letter, so exis
 |---|---|---|---|---|
 | U14A | these / those, plural agreement, How much are these?, clothes and shopping, reactions | U08, U10, U13, U14 | Official 指示代名詞; absent from the delivered course (0 uses of *those*, 3 of *these*) | **Staged (pilot)** |
 | U15A | How often + frequency adverbs (always, usually, often, sometimes, never), every/once/twice, conversation moves (Me, too. / Me neither. / That's right. / That's too bad. / Let me see. / How about you?) | U15 | *sometimes* 0, *never* 0, *How often* 0 uses; reaction phrases carry Tokyo 大問1–3 dialogue items | **Staged** (second checkpoint: also survey-data reading and an e-mail reply) |
-| U17A | Past tense in full: irregular verb set to ~40 verbs, What did you do?, past time adverbials (last ~, ~ ago, yesterday), a short past narrative | U17 | U17 is explicitly an entrance; Tokyo 大問4 (story) is the weakest reading area | **Next gap** |
-| U17B | was / were, There was/were, past progressive | U16, U17A | Taught in Grade 7 Term 3 in some series, Grade 8 in others; required before Grade 8 stories | Next |
+| U17A | Past tense in full: irregular verb set to ~40 verbs, What did you do?, past time adverbials (last ~, ~ ago, yesterday), a short past narrative | U17 | U17 is explicitly an entrance; Tokyo 大問4 (story) is the weakest reading area | **Staged** (third checkpoint: 24 new irregular verbs, 36 in all; question-word and Who-subject past questions; tense signals; story order and feelings; a written-answer listening task) |
+| U17B | was / were, There was/were, past progressive | U16, U17A | Taught in Grade 7 Term 3 in some series, Grade 8 in others; required before Grade 8 stories | **Next gap** |
 | R03 | Grade 7 cumulative test: unseen listening with written answers, a survey/chart task, an e-mail reply with a reason, a short story | all above | Matches the Tokyo item types with the lowest correct rates | Next |
 
 ## Vocabulary measured against CEFR-J A1 (1,164 headword entries)

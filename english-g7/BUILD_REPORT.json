@@ -311,6 +311,21 @@
    "total": 45
   },
   {
+   "id": "u17a",
+   "title": "過去形を使いこなす　不規則動詞・疑問詞・できごとを語る",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 12,
+    "practice": 14,
+    "listening": 8,
+    "reading": 7,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 55
+  },
+  {
    "id": "r02",
    "title": "総まとめテスト（50分・100点）",
    "group": "第3部 2学期の文法",
@@ -326,21 +341,21 @@
   }
  ],
  "counts": {
-  "units": 22,
-  "cards": 506,
-  "ankiCards": 1012,
-  "apkgMedia": 1012,
-  "siteAudio": 105,
-  "siteAudioSeconds": 2851.1,
-  "diagrams": 58,
+  "units": 23,
+  "cards": 536,
+  "ankiCards": 1072,
+  "apkgMedia": 1072,
+  "siteAudio": 111,
+  "siteAudioSeconds": 3166.1,
+  "diagrams": 60,
   "drill_items": 76,
-  "listening_tracks": 45,
-  "practice_basic": 231,
-  "practice_exam": 217,
-  "practice_items": 974,
-  "practice_standard": 201,
-  "reading_passages": 20,
-  "speaking_tracks": 40
+  "listening_tracks": 48,
+  "practice_basic": 248,
+  "practice_exam": 232,
+  "practice_items": 1031,
+  "practice_standard": 211,
+  "reading_passages": 21,
+  "speaking_tracks": 42
  },
  "audio": [
   {
@@ -1182,6 +1197,54 @@
    "duration": 33.91,
    "key": "2bbd224d3571e5cf4b88f9a585af092813130cd55941f620400ccd4e80cc622f",
    "transcript": "What did you do last Sunday? I went to the zoo with my family. Did you see the baby pandas? Yes, I did. I took a lot of pictures. How nice! I didn't go out. I studied at home."
+  },
+  {
+   "id": "u17a-l1",
+   "file": "audio/u17a-l1.mp3",
+   "kind": "listening",
+   "duration": 32.5,
+   "key": "73602aee6e74cce32abaffa9cbf99683041770911057e1c5500afd4d6323eb27",
+   "transcript": "Good morning, Daniel! What did you do last weekend? On Saturday, I rode my bike to the park and swam in the pool. Really? Who did you go with? I went with Tom. After that, we met Ken near the station. How nice! What did you do on Sunday? I stayed home because I felt tired. How about you, Mika? I went to a bookstore with my mom and bought a birthday present for my dad. Nice! Did you find a good book? Yes, I did. I gave it to my dad last night. He looked very happy."
+  },
+  {
+   "id": "u17a-l2",
+   "file": "audio/u17a-l2.mp3",
+   "kind": "listening",
+   "duration": 76.3,
+   "key": "cefdb33ecea9129f42e1bd0de093fdc0edf7afda42cf234f8eceae85fa7d65b9",
+   "transcript": "Number one. Nice cap, Ken! Did you bring it from home? No. I brought my camera from home, and I bought this cap at the store near the park. Question. What did Ken buy at the store? Number two. When did you lose your key, Tom? Two weeks ago? No, two days ago. I lost it in the park on Saturday. Question. When did Tom lose his key? Number three. How did Lisa go to the sports park yesterday? Did she run there? No. Tom ran there, and Lisa rode her bike. Question. How did Lisa go to the sports park? Number one. Nice cap, Ken! Did you bring it from home? No. I brought my camera from home, and I bought this cap at the store near the park. Question. What did Ken buy at the store? Number two. When did you lose your key, Tom? Two weeks ago? No, two days ago. I lost it in the park on Saturday. Question. When did Tom lose his key? Number three. How did Lisa go to the sports park yesterday? Did she run there? No. Tom ran there, and Lisa rode her bike. Question. How did Lisa go to the sports park?"
+  },
+  {
+   "id": "u17a-l3",
+   "file": "audio/u17a-l3.mp3",
+   "kind": "listening",
+   "duration": 62.3,
+   "key": "a063831b0c9cc29f7f3ec5f08bbbab4283cefa127036f00ad394234d6dcd5a91",
+   "transcript": "Last Sunday, I got up at seven and drank some coffee. First, I rode my bike to the morning market near the river. I bought some fish and two apples there. Then, I met Ms. Green at the market. We sat on a bench and talked about Japanese food. After that, I went home and cooked the fish for dinner. I felt very happy because the fish tasted great. Question one. What did Mr. Brown buy at the market? Question two. Why did Mr. Brown feel happy? Last Sunday, I got up at seven and drank some coffee. First, I rode my bike to the morning market near the river. I bought some fish and two apples there. Then, I met Ms. Green at the market. We sat on a bench and talked about Japanese food. After that, I went home and cooked the fish for dinner. I felt very happy because the fish tasted great. Question one. What did Mr. Brown buy at the market? Question two. Why did Mr. Brown feel happy?"
+  },
+  {
+   "id": "u17a-r1",
+   "file": "audio/u17a-r1.mp3",
+   "kind": "reading",
+   "duration": 48.98,
+   "key": "369e4d03729364bfcc8a2e6f0ec0910a56d4ea93472f97f2a9d60b5be79366dc",
+   "transcript": "Yuki's grandmother gave her a blue umbrella as a birthday present last month. Yuki loved it very much and used it on rainy days. Last Friday, it rained after school. Yuki took the bus home with Emma. They sat together, talked a lot, and laughed. The bus stopped near Yuki's house, and she got off fast. She forgot her umbrella and left it on the bus. At home, she noticed it. She felt very sad. The next day, Yuki went to the bus office near the station with her mom. She asked a man at the desk about her blue umbrella. The man smiled and said, \"A kind driver found it and brought it here.\" Yuki felt surprised and very glad. She said thank you to the man. That evening, she wrote a thank-you card to the driver."
+  },
+  {
+   "id": "u17a-s1",
+   "file": "audio/u17a-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.86,
+   "key": "9b4cabf715b188ac838e64d69704ce597c4ddc1e68ada43708c0a3aa1e33d569",
+   "transcript": "Hi, Emma! Did you enjoy the sports day yesterday? Yes, I did! I ran in the relay. How about you, Ken? I ran in the relay, too. I drank a lot of water after it. Who sang the school song at the end? All the students sang it together. I heard your voice! Really? How did you feel after the sports day? I felt tired, but I felt very happy, too. Me, too!"
+  },
+  {
+   "id": "u17a-s1-r",
+   "file": "audio/u17a-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 67.08,
+   "key": "ff9c9b15df91ec3198a808a85d659fd0e36d23aedaee40daf838efae066edac7",
+   "transcript": "Hi, Emma! Did you enjoy the sports day yesterday? Yes, I did! I ran in the relay. How about you, Ken? I ran in the relay, too. I drank a lot of water after it. Who sang the school song at the end? All the students sang it together. I heard your voice! Really? How did you feel after the sports day? I felt tired, but I felt very happy, too. Me, too!"
   }
  ],
  "spellingUnknown": [],

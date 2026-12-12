@@ -127,6 +127,7 @@ PRONUNCIATION = [
     (r"^use$", "jˈuːz", None),                     # vocabulary card: the verb
     (r"^Close\b", "klˈoʊz", None),                 # imperative verb
     (r"\bread\b", "ɹˈɛd", r"eg7-u17-016-[ws]"),   # past tense card
+    (r"\bheard\b", "hˈɜɹd", r"(eg7-)?u17a-.*"),   # eSpeak en-us gives non-rhotic /hˈɜːd/ (heard as "hard", "third"); A/B: "Heard" in small.en and medium.en
 ]
 
 
@@ -527,7 +528,7 @@ MODEL_ID, DECK_BASE_ID = 1733900000701, 1733900000800
 DECK_OFFSETS = {uid: i for i, uid in enumerate(
     ["s00", "u01", "u02", "u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "r01", "u12", "u13", "u14",
      "u15", "u16", "u17", "r02",  # published 2026-12-12 in this order (offsets 0-19)
-     "u14a", "u15a"])}
+     "u14a", "u15a", "u17a"])}
 CARD_CSS = """.card{font-family:system-ui,"Noto Sans JP","Hiragino Sans",sans-serif;font-size:22px;line-height:1.6;text-align:center;color:#20252c;background:#fff}
 .en{font-size:30px;font-weight:600}.ja{font-size:22px}.ex{font-size:19px;margin-top:.8em}.exja{font-size:16px;color:#555e68}.note{font-size:15px;color:#424b56;margin-top:.8em;text-align:left;display:inline-block}.hint{font-size:18px;color:#424b56;margin-top:.6em}.unit{font-size:12px;color:#6b7480;margin-top:1.2em}
 .nightMode .card,.night_mode .card{color:#e8eaed;background:#1e1f22}.nightMode .exja,.nightMode .note,.nightMode .hint,.nightMode .unit{color:#b4bac2}

@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1117,
- "exact": 1030,
+ "files": 1183,
+ "exact": 1088,
  "reviewed": {
   "eg7-u01-002-w": {
    "expected": "pen",
@@ -451,6 +451,55 @@
    "words": 1,
    "review": "Isolated word or phrase with no context. Synthesized as /sˈɛd/ (phonemes reviewed); Whisper chose a homophone or near minimal pair."
   },
+  "eg7-u17a-005-w": {
+   "expected": "sat",
+   "heard": "was that",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /sˈæt/ (phonemes reviewed); Whisper adds a leading word in every voice tested (af_bella, af_sarah, af_heart, am_michael, am_adam; small.en and medium.en)."
+  },
+  "eg7-u17a-006-w": {
+   "expected": "bought",
+   "heard": "Bot",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /bˈɔːt/ (phonemes reviewed); Whisper writes the merged American vowel as \"Bot\"/\"But\" in every voice tested; medium.en hears \"bought\" with am_adam."
+  },
+  "eg7-u17a-011-w": {
+   "expected": "slept",
+   "heard": "I slept.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /slˈɛpt/ (phonemes reviewed); Whisper prepends \"I\" (the word itself is heard exactly)."
+  },
+  "eg7-u17a-012-w": {
+   "expected": "met",
+   "heard": "Matt",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /mˈɛt/ (phonemes reviewed); Whisper chose a near minimal pair in every voice tested."
+  },
+  "eg7-u17a-014-w": {
+   "expected": "felt",
+   "heard": "Velt",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word or phrase with no context. Synthesized as /fˈɛlt/ (phonemes reviewed); a word-initial /f/ in isolation is heard as v in every voice tested (as for fish)."
+  },
+  "eg7-u17a-017-w": {
+   "expected": "rode",
+   "heard": "Road",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /ɹˈoʊd/ (phonemes reviewed); rode and road are homophones."
+  },
+  "eg7-u17a-022-w": {
+   "expected": "knew",
+   "heard": "New",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /nˈuː/ (phonemes reviewed); knew and new are homophones (the card teaches this)."
+  },
   "u01-l2": {
    "expected": "one pen p e n pen two desk d e s k desk three bag b a g bag four name n a m e name one pen p e n pen two desk d e s k desk three bag b a g bag four name n a m e name",
    "heard": "Number one pen pen pen number two desque D Esque desk number three bags be AG bag number for name and an m e name Number one pens p.m.. Pen number to eager d AsquejAnn number three bags Bhag number for name Name name",
@@ -616,6 +665,13 @@
    "errors": 1,
    "words": 105,
    "review": "Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
+  },
+  "u17a-l3": {
+   "expected": "last sunday i got up at seven and drank some coffee first i rode my bike to the morning market near the river i bought some fish and two apples there then i met ms green at the market we sat on a bench and talked about japanese food after that i went home and cooked the fish for dinner i felt very happy because the fish tasted great question one what did mr brown buy at the market question two why did mr brown feel happy last sunday i got up at seven and drank some coffee first i rode my bike to the morning market near the river i bought some fish and two apples there then i met ms green at the market we sat on a bench and talked about japanese food after that i went home and cooked the fish for dinner i felt very happy because the fish tasted great question one what did mr brown buy at the market question two why did mr brown feel happy",
+   "heard": "Last Sunday I got up at seven and drank some coffee First I rode my bike to the morning market near the river. I bought some fish and two apples there Then I met miss green at the market. We sat on a bench and talked about Japanese food After that I went home and cooked the fish for dinner. I felt very happy because the fish tasted great Question one. What did mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy? Last Sunday, I got up at seven and drank some coffee. First, I rode my bike to the morning market near the river. I bought some fish and two apples there. Then I met Ms. Green at the market. We sat on a bench and talked about Japanese food. After that, I went home and cooked the fish for dinner. I felt very happy because the fish tasted great. Question 1. What did Mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy?",
+   "errors": 1,
+   "words": 174,
+   "review": "Ms. is synthesized as /mˈɪz/ (PRONUNCIATION override); Whisper spells the spoken word as Miss."
   }
  },
  "unresolved": {},
