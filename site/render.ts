@@ -94,9 +94,11 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     details.after(printed);
   }
   const social = source.startsWith('social-studies/');
-  if (/^english-g[78]\//.test(source)) {
-    const lesson = /^english-g[78]\/units\/[a-z]\d\d[a-z]?\.md$/.test(source); // u14a: a supplementary lesson after u14
-    return { source, path: route(source), title, section: '英語', group: lesson ? '' : '英語の資料', body: document.body.innerHTML, headings, lesson };
+  const english = source.match(/^english-(g[78]|adult)\//);
+  if (english) {
+    const lesson = /^english-[a-z0-9]+\/units\/[a-z]\d\d[a-z]?\.md$/.test(source); // u14a: a supplementary lesson after u14
+    const adult = english[1] === 'adult';
+    return { source, path: route(source), title, section: adult ? '大人の英語' : '英語', group: lesson ? '' : adult ? '大人の英語の資料' : '英語の資料', body: document.body.innerHTML, headings, lesson };
   }
   const code = posix.basename(source, '.md');
   const category = source.split('/')[2];

@@ -1,0 +1,27 @@
+#separator:tab
+#html:true
+#guid column:1
+#tags column:9
+#columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+ad-a01-001	What can I get for you?	何になさいますか。	Good morning. What can I get for you?	おはようございます。何になさいますか。	Good morning. ＿＿＿	カウンターで店員が注文を聞くときの決まった表現です。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-002	Can I have ~, please?	〜をいただけますか。	Can I have a small latte, please?	Sサイズのラテをいただけますか。		注文するときの最も基本となる形です。	A01 カフェで注文する	english-adult::a01 english-adult::phrase
+ad-a01-003	I&#x27;d like ~.	〜をお願いします。	I&#x27;d like a blueberry muffin, please.	ブルーベリーマフィンをお願いします。		ほしいものを丁寧に伝える表現です。	A01 カフェで注文する	english-adult::a01 english-adult::phrase
+ad-a01-004	medium	Mサイズ	Can I have a medium coffee, please?	Mサイズのコーヒーをいただけますか。	Can I have a m＿＿＿＿＿ coffee, please?	Sサイズは small、Lサイズは large と言います。	A01 カフェで注文する	english-adult::a01 english-adult::word
+ad-a01-005	For here or to go?	店内でお召し上がりですか、お持ち帰りですか。	Sure. For here or to go?	かしこまりました。店内でお召し上がりですか、お持ち帰りですか。	Sure. ＿＿＿	for と or は弱く、here と go がはっきり聞こえます。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-006	That&#x27;s all.	以上です。	No, that&#x27;s all. Thank you.	いいえ、以上です。ありがとうございます。	No, ＿＿＿ Thank you.	Anything else?（ほかにご注文は？）への返事として使います。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-007	Sorry, could you say that again?	すみません、もう一度言っていただけますか。	For here or to go? — Sorry, could you say that again?	店内ですか、お持ち帰りですか。― すみません、もう一度言っていただけますか。	For here or to go? — ＿＿＿	聞き取れなかったときに、そのまま使える聞き返しの表現です。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-008	How much is it?	いくらですか。	Excuse me. How much is it?	すみません。いくらですか。	Excuse me. ＿＿＿	値段や合計金額を尋ねるときに使います。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-009	Can I pay by card?	カードで払えますか。	Thank you. Can I pay by card?	ありがとうございます。カードで払えますか。	Thank you. ＿＿＿	現金なら Can I pay in cash? と言えます。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-010	Here&#x27;s your receipt.	レシートです。	Thank you. Here&#x27;s your receipt.	ありがとうございます。レシートです。	Thank you. ＿＿＿	店員が言う表現です。受け取るときは Thank you. と返します。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-011	for here	店内で（食べる・飲む）	For here, please.	店内でお願いします。	＿＿＿, please.	持ち帰りの to go と対にして覚えます。	A01 カフェで注文する	english-adult::a01 english-adult::phrase
+ad-a01-012	to go	持ち帰りで	To go, please.	持ち帰りでお願いします。	＿＿＿, please.	for to go とは言わず、to go だけで使います。	A01 カフェで注文する	english-adult::a01 english-adult::phrase
+ad-a01-013	cash	現金	Yes, cash is okay.	はい、現金で大丈夫です。	Yes, c＿＿＿ is okay.	現金で払えるか尋ねるときは Can I pay in cash? と言います。	A01 カフェで注文する	english-adult::a01 english-adult::word
+ad-a01-014	receipt	レシート・領収書	Can I have a receipt, please?	レシートをいただけますか。	Can I have a r＿＿＿＿＿＿, please?	つづりの p は発音せず、「リシート」のように言います。	A01 カフェで注文する	english-adult::a01 english-adult::word
+ad-a01-015	Here you go.	はい、どうぞ。（物を渡すとき）	Here you go. Ten dollars.	はい、どうぞ。10ドルです。	＿＿＿ Ten dollars.	お金や品物を相手に渡すときに使います。	A01 カフェで注文する	english-adult::a01 english-adult::sentence
+ad-a01-016	Is ~ okay?	〜で大丈夫ですか。	Is cash okay?	現金で大丈夫ですか。		支払い方法や代わりの品を確かめるときに使います。	A01 カフェで注文する	english-adult::a01 english-adult::phrase
+ad-a01b-001	ticket	チケット・入場券	Can I have two tickets, please?	チケットを2枚いただけますか。		2枚以上のときは tickets になります。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::word
+ad-a01b-002	adult	大人・一般	One adult and one senior, please.	大人1枚とシニア1枚をお願いします。	One a＿＿＿＿ and one senior, please.	チケットの種類として使います。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::word
+ad-a01b-003	senior	シニア・高齢者	Is there a senior discount?	シニア割引はありますか。	Is there a s＿＿＿＿＿ discount?	対象の年齢は施設によって違います。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::word
+ad-a01b-004	Is there a ~ discount?	〜割引はありますか。	Is there a student discount?	学生割引はありますか。		student や senior を入れて使います。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::sentence
+ad-a01b-005	audio guide	音声ガイド	I&#x27;d like one audio guide, please.	音声ガイドを1つお願いします。	I&#x27;d like one ＿＿＿, please.	美術館や博物館で借りる、説明を聞く機械です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase
+ad-a01b-006	on the ~ floor	〜階に	The main exhibition is on the second floor.	メインの展示は2階にあります。		アメリカでは1階が first floor、2階が second floor です。	A01B 美術館のチケット売り場	english-adult::a01b english-adult::phrase

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build one English course (english-g7, english-g8, ...) from <course>/source/.
+"""Build one English course (english-g7, english-g8, english-adult) from <course>/source/.
 
 Usage: python english-tools/build.py <course> [options]
 
@@ -78,6 +78,9 @@ CAST = {  # speaker label -> Kokoro voice. All characters are original to this c
     "Narrator": "af_heart", "Mika": "af_sarah", "Ken": "am_michael", "Emma": "af_bella",
     "Mr. Brown": "am_fenrir", "Ms. Green": "af_heart", "Mom": "af_kore", "Dad": "am_puck",
     "Tom": "am_puck", "Lisa": "af_kore", "Clerk": "am_eric", "Daniel": "am_adam", "Yuki": "af_kore",
+    # english-adult: role labels only (adult service situations, no school characters)
+    "Barista": "af_sarah", "Customer": "am_michael", "Staff": "am_fenrir", "Visitor": "af_bella",
+    "Woman": "af_nicole", "Man": "am_adam",
 }
 CARD_VOICE = "af_bella"
 LEVELS = {"基本": "basic", "標準": "standard", "入試": "exam"}
@@ -175,6 +178,8 @@ PRONUNCIATION = [
     (r"\b[Hh]ave to\b", "hˈæftə", r"u05-.*|eg8-u05-\d+-s"),
     (r"\b[Hh]as to\b", "hˈæstə", r"u05-.*|eg8-u05-\d+-s"),
     (r"\bmiso\b", "mˈiːsoʊ", r"u07-.*|eg8-u07-.*"),  # eSpeak stresses the second syllable /mɪsˈoʊ/ (heard as "Misso"). U07 only, so earlier audio stays byte-identical
+    # eSpeak stresses the first syllable (/kˈæfeɪ/); American English is /kæfˈeɪ/. english-adult audio only (p00, a01…, ead- cards).
+    (r"\b[Cc]afe\b", "kæfˈeɪ", r"(p\d\d|a\d\d[a-z]?)-.*|ead-.*"),
 ]
 
 
@@ -376,6 +381,8 @@ class Compiler:
         repeat = int(block.get("repeat", 1))
         speed = float(block.get("speed", 0.9))
         segs, words = [], []
+        # A line's optional `pause` (seconds) is the silence after it: a role-play leaves time for the learner's own
+        # unscripted answer. It is kept as written, also after the last line; other lines use the default gaps.
         for _ in range(repeat):
             for i, line in enumerate(lines):
                 s = line.get("s", "Narrator")
@@ -383,10 +390,12 @@ class Compiler:
                     raise ContentError(f"{where}: unknown speaker {s}")
                 if not line.get("ja"):
                     raise ContentError(f"{where}: line without Japanese translation")
-                segs.append((CAST[s], line.get("say", line["en"].replace("—", ",")), 0.55))
+                segs.append((CAST[s], line.get("say", line["en"].replace("—", ",")), float(line.get("pause", 0.55))))
                 words.append(line["en"])
-            segs[-1] = (segs[-1][0], segs[-1][1], 2.5)
-        segs[-1] = (segs[-1][0], segs[-1][1], 0.3)
+            if "pause" not in lines[-1]:
+                segs[-1] = (segs[-1][0], segs[-1][1], 2.5)
+        if "pause" not in lines[-1]:
+            segs[-1] = (segs[-1][0], segs[-1][1], 0.3)
         for line in lines:
             self.english.append((where, line["en"]))
         rel = self.rel(page, self.audio.add(aid, segs, " ".join(words), "listening", speed))
@@ -749,6 +758,8 @@ ASR_SPELLING = {"ok": "okay", "racquet": "racket", "lunchbox": "lunch box", "goo
 def asr_canon(text: str) -> list[str]:
     from num2words import num2words
     text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
+    # A spoken price "seven fifty" is written $7.50 by Whisper; cents other than .00 are read as a second number.
+    text = re.sub(r"\$(\d+)\.(?!00\b)(\d\d)\b", r"\1 \2", text)
     text = re.sub(r"\$(\d+)(\.00)?", r"\1 dollars", text)
     text = re.sub(r"\bNo\. (?=\d)", "number ", text).replace("o'clock", "")
     text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen"

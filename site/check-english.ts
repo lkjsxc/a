@@ -1,4 +1,4 @@
-// Independent checks of every published English course (english-g7, english-g8): minutes, audio, transcripts, Anki files.
+// Independent checks of every published English course (english-g7, english-g8, english-adult): minutes, audio, transcripts, Anki files.
 // It reads only committed files and _site/, never the Python generator, so a generator bug cannot hide itself.
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
@@ -53,7 +53,9 @@ function unzip(buf: Buffer): Map<string, Buffer> {
 }
 
 const summary: Record<string, unknown>[] = [];
-for (const id of ['english-g7', 'english-g8']) await checkCourse(id);
+// NoteID prefixes (course.yaml anki.note_prefix) keep TSV GUIDs unique across courses; Grade 7 has none.
+const notePrefix: Record<string, string> = { 'english-g7': '', 'english-g8': 'g8-', 'english-adult': 'ad-' };
+for (const id of Object.keys(notePrefix)) await checkCourse(id);
 
 async function checkCourse(id: string) {
   const dir = path.join(root, id);
@@ -133,8 +135,7 @@ async function checkCourse(id: string) {
     const ids = new Set<string>();
     for (const r of rows) {
       if (r.length !== 9) fail(`TSV ${r[0]}: ${r.length} fields`);
-      // NoteID = course prefix (english-g8: g8-, english-g7: none) + card id; the prefix keeps TSV GUIDs unique across courses.
-      const prefix = id === 'english-g7' ? '' : `g${id.slice('english-g'.length)}-`;
+      const prefix = notePrefix[id];
       const m = r[0].startsWith(prefix) ? r[0].slice(prefix.length).match(/^([a-z]\d\d[a-z]?)-\d{3}$/) : null;
       if (!m || ids.has(r[0])) fail(`TSV: bad or duplicate id ${r[0]}`);
       ids.add(r[0]);

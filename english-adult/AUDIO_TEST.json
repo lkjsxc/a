@@ -1,0 +1,31 @@
+{
+ "model": "faster-whisper small.en int8",
+ "files": 57,
+ "exact": 54,
+ "reviewed": {
+  "a01a-l1": {
+   "expected": "good morning welcome to maple street cafe what can i get for you hi can i have a small latte please sure for here or to go sorry could you say that again of course are you having it here or taking it with you oh to go please got it anything else yes i'd like a blueberry muffin please would you like that warmed up yes please okay that comes to seven fifty can i pay by card sure go ahead here's your receipt have a nice day thank you you too",
+   "heard": "Good morning. Welcome to Maple Street Cafe. What can I get for you? Hi, can I have a small latte, please? Sure for here or to go Sorry, could you say that again? Of course. Are you having it here or taking it with you? Oh to go, please Got it anything else? Yes, I'd like a blueberry muffin, please Would you like that warmed up? Yes, please Okay, that comes to 750 Can I pay by card? Sure. Go ahead. Here's your receipt. Have a nice day Thank you. You too",
+   "errors": 2,
+   "words": 93,
+   "review": "Slowed (0.72) copy of a01-l1. The price is synthesized as /sˈɛvən fˈɪfti/ (no \"hundred\"; phonemes reviewed) and Whisper writes it as the numeral 750, which canonicalizes to \"seven hundred and fifty\"; medium.en writes the same numeral. Every other word is exact."
+  },
+  "a01a-rp": {
+   "expected": "hi what can i get for you what size would you like for here or to go anything else sorry we do not have blueberry muffins today is a banana muffin okay that is seven fifty here's your receipt",
+   "heard": "Hi, what can I get for you? What size would you like? For here or to go Anything else Sorry, we don't have blueberry muffins today. Is a banana muffin? Okay? That's 750. Here's your receipt",
+   "errors": 2,
+   "words": 39,
+   "note": "second decode (VAD segmentation)",
+   "review": "The price \"seven fifty\" was written as the number 750 (seven hundred fifty); every word is otherwise exact. medium.en hears \"That's $7.50.\" without VAD (2026-12-13)."
+  },
+  "ead-a01-005-s": {
+   "expected": "sure for here or to go",
+   "heard": "Sure for hero to go",
+   "errors": 2,
+   "words": 6,
+   "review": "Linked \"here or\" (the connected speech A01 teaches, for HERE or to GO) merged into \"hero\" by small.en. medium.en hears \"Sure, for here or to go.\" with and without VAD (2026-12-13)."
+  }
+ },
+ "unresolved": {},
+ "passed": true
+}

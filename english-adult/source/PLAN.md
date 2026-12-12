@@ -2,8 +2,9 @@
 
 Owner Post 233400 (2026-12-12): a separate, efficient long-horizon path from zero English toward TOEIC Listening &
 Reading 800, with everyday conversation and independent development of listening, reading, speaking and writing.
-Eiken Grade Pre-1 is a rough reference for the broader skills. Quality decides length. Not published: `site/build.ts`
-walks only the three subject folders, so this folder stays out of `_site/` until a lesson is ready.
+Eiken Grade Pre-1 is a rough reference for the broader skills. Quality decides length. The course is built like the
+school course (`english-tools/build.py english-adult`) but published as its own site room (section 大人の英語), so its page
+turns never chain into the school course. This plan lives in `source/` and is not published.
 
 ## Ground rules
 
@@ -56,7 +57,7 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B1 | none |
 | Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B1, running alongside TOEIC preparation | none |
 
-## Next increment (pilot)
+## First increment (pilot, built 2026-12-13: P00, A01, A01A, A01B)
 
 1. Placement (about 10 minutes): sound contrasts, a few everyday listening items, a short reading, and one written
    reply. The result routes to A0, A1 or a later stage check; productive items are self-checked with a rubric and
@@ -73,3 +74,9 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 
 Gemini drafts learner prose from public or original inputs. Opus owns the interface, integration and the
 educational check before anything is published. Lead decides sequencing and publication scope.
+
+Status (2026-12-13, branch work/a-english-adult-20261213): P00 placement (11 receptive items + one written reply, routes to
+A0 = Grade 7 U01–U04 for now, A01, or A01's check then A01B), A01 café (model dialogue, 10 phrases, repeat track, 12 practice
+items, menu reading, unscripted role-play track with 6-second pauses and a rubric, a new listening version, a written reply with a
+rubric, a 5-item check, routing), A01A easier retry (slowed dialogue, frames, 9-second pauses) and A01B museum ticket counter
+(transfer without frames). 22 cards in deck 大人の英語 (subdecks A01, A01B). Lead decides publication scope.

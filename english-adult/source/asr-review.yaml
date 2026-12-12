@@ -1,0 +1,11 @@
+# Reviewed speech-recognition mismatches. Each entry is valid only while Whisper hears exactly `heard`;
+# any change to the audio invalidates it.
+ead-a01-005-s:
+  heard: Sure for hero to go
+  reason: Linked "here or" (the connected speech A01 teaches, for HERE or to GO) merged into "hero" by small.en. medium.en hears "Sure, for here or to go." with and without VAD (2026-12-13).
+a01a-rp:
+  heard: Hi, what can I get for you? What size would you like? For here or to go Anything else Sorry, we don't have blueberry muffins today. Is a banana muffin? Okay? That's 750. Here's your receipt
+  reason: The price "seven fifty" was written as the number 750 (seven hundred fifty); every word is otherwise exact. medium.en hears "That's $7.50." without VAD (2026-12-13).
+a01a-l1:
+  heard: "Good morning. Welcome to Maple Street Cafe. What can I get for you? Hi, can I have a small latte, please? Sure for here or to go Sorry, could you say that again? Of course. Are you having it here or taking it with you? Oh to go, please Got it anything else? Yes, I'd like a blueberry muffin, please Would you like that warmed up? Yes, please Okay, that comes to 750 Can I pay by card? Sure. Go ahead. Here's your receipt. Have a nice day Thank you. You too"
+  reason: Slowed (0.72) copy of a01-l1. The price is synthesized as /sˈɛvən fˈɪfti/ (no "hundred"; phonemes reviewed) and Whisper writes it as the numeral 750, which canonicalizes to "seven hundred and fifty"; medium.en writes the same numeral. Every other word is exact.

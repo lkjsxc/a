@@ -23,8 +23,9 @@ async function walk(dir: string) {
     if (item.isDirectory()) await walk(name); else files.push(name);
   }
 }
-// English courses in learning order: one English room, Grade 7 then Grade 8 (each has its own source, build and deck).
-const englishCourses = ['english-g7', 'english-g8'];
+// English courses in learning order, each with its own source, build and deck: the school room (Grade 7 then Grade 8)
+// and the separate adult room (english-adult, section 大人の英語).
+const englishCourses = ['english-g7', 'english-g8', 'english-adult'];
 await walk('social-studies'); await walk('000005'); for (const c of englishCourses) await walk(c);
 files.push('000001.csv', '000002.csv', '000003.csv', '000004.json', 'LICENSE', 'NOTICE');
 const markdown = files.filter(f => f.endsWith('.md'));
@@ -53,12 +54,13 @@ for (const config of [
   { id: 'science', name: '理科・小中学校', file: '000005/anki/science_tagged.tsv', delimiter: '\t' },
   { id: 'english-g7', name: '中1英語', file: 'english-g7/anki/english-g7.tsv', delimiter: '\t', columns: [1, 2] },
   { id: 'english-g8', name: '中2英語', file: 'english-g8/anki/english-g8.tsv', delimiter: '\t', columns: [1, 2] },
+  { id: 'english-adult', name: '大人の英語', file: 'english-adult/anki/english-adult.tsv', delimiter: '\t', columns: [1, 2] },
   { id: 'english', name: '英単語・対訳', file: '000001.csv', delimiter: ',' },
   { id: 'conversation', name: '初級英会話・語彙', file: '000002.csv', delimiter: ',' },
   { id: 'art', name: '色彩理論・絵画', file: '000003.csv', delimiter: ',' },
 ]) {
   const data = await readFile(path.join(root, config.file), 'utf8');
-  const rows = parse(data, { delimiter: config.delimiter, quote: config.delimiter === '\t' ? false : '"', bom: true, skip_empty_lines: true, comment: '#', comment_no_infix: config.id.startsWith('english-g'), relax_column_count: true }) as string[][];
+  const rows = parse(data, { delimiter: config.delimiter, quote: config.delimiter === '\t' ? false : '"', bom: true, skip_empty_lines: true, comment: '#', comment_no_infix: config.id.startsWith('english-'), relax_column_count: true }) as string[][];
   const [f, b] = 'columns' in config ? config.columns as number[] : [0, 1];
   const cards = rows.filter(row => row.length >= 2 && row[f] && row[b]).map(row => ({ front: clean(row[f]), back: clean(row[b]), tags: row[2] || '' }));
   if (!cards.length) throw new Error(`No cards: ${config.file}`);
@@ -75,14 +77,14 @@ for (const source of markdown) pages.push(render(source, await readFile(path.joi
 // Grade 8 units follow the last Grade 7 unit.
 const englishUnits: { source: string; group: string }[] = [];
 for (const c of englishCourses) for (const u of (JSON.parse(await readFile(path.join(root, c, 'BUILD_REPORT.json'), 'utf8')) as { units: { id: string; group: string }[] }).units) englishUnits.push({ source: `${c}/units/${u.id}.md`, group: u.group });
-for (const p of pages.filter(p => p.section === '英語' && p.lesson)) {
+for (const p of pages.filter(p => (p.section === '英語' || p.section === '大人の英語') && p.lesson)) {
   const unit = englishUnits.find(u => u.source === p.source);
   if (!unit) throw new Error(`English unit missing from BUILD_REPORT.json: ${p.source}`);
   p.group = unit.group;
 }
 const scienceOrder = ['00_start_here', '01_skills', '02_grade_maps', 'inquiry', 'physics', 'chemistry', 'biology', 'earth_science'];
 const englishRank = (p: Page) => { const i = englishUnits.findIndex(u => u.source === p.source); return 10 + (i < 0 ? 0.99 : i / 1000); };
-const rank = (p: Page) => p.section === '英語' ? englishRank(p) : p.section === '社会' ? ({ F: 0, G: 1, H: 2, C: 3 }[path.basename(p.path)[0]] ?? 4) : 5 + (scienceOrder.indexOf(p.source.split('/')[2]) + 1) / 10;
+const rank = (p: Page) => p.section === '英語' || p.section === '大人の英語' ? englishRank(p) : p.section === '社会' ? ({ F: 0, G: 1, H: 2, C: 3 }[path.basename(p.path)[0]] ?? 4) : 5 + (scienceOrder.indexOf(p.source.split('/')[2]) + 1) / 10;
 const startRank = (p: Page) => p.source.endsWith('/learning_plan.md') ? 0 : p.source.endsWith('/how_to_read_cards.md') ? 1 : 2;
 pages.sort((a, b) => rank(a) - rank(b) || startRank(a) - startRank(b) || a.source.localeCompare(b.source, 'en'));
 const css = await readFile(path.join(root, 'site/style.css'));

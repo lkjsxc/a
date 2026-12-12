@@ -1,4 +1,4 @@
-# Authoring guide (every English course: english-g7, english-g8)
+# Authoring guide (every English course: english-g7, english-g8, english-adult)
 
 Edit only `<course>/source/`; `python english-tools/build.py <course>` generates `<course>/*.md`, `units/*.md`, `audio/`,
 `anki/` (the deck files only when the course has cards). Check while writing:
@@ -15,7 +15,9 @@ starts the NoteID field, which is also the TSV GUID column: card ids restart at 
 Grade 8 TSV row replaced the Grade 7 TSV note with the same id on import (Anki 26.11). APKG GUIDs hash course id + card id. Each course has its own note type
 and deck, so importing one course never changes another course's notes or study records. Never change a published ID or
 deck name: Anki keys decks by ID and a renamed parent splits learners' subdecks on upgrade (tested with Anki 26.11, b2f1b04).
-The site lists the courses in `site/build.ts` (`englishCourses`) and checks each in `site/check-english.ts`.
+The site lists the courses in `site/build.ts` (`englishCourses`) and checks each in `site/check-english.ts` (add the course's `note_prefix` to its `notePrefix` map).
+`english-adult` (label `大人 `, deck 大人の英語, NoteID prefix `ad-`) is its own site room, section 大人の英語 (`site/render.ts`): its lessons and
+page turns never chain into the school course, and the course's design notes live in `english-adult/source/PLAN.md`.
 
 ## Unit file `units/<id>.md`
 
@@ -38,12 +40,18 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
   - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Contraction variants (I'm/I am, don't/do not…) are added automatically. Set `strict: "理由"` if only one form may be accepted.
   - `tf`: `a` is T or F. `short`: free short answer (Japanese or English).
 - `listen`: `id` `<unit>-l1`…, `title`, `task`, `lines` [{s: speaker, en, ja}], optional `repeat: 2`, `questions` (a practice block), `after`.
-  Speakers: Narrator, Mika, Ken, Emma, Mr. Brown, Ms. Green, Mom, Dad, Tom, Lisa, Clerk, Daniel, Yuki.
+  Speakers: Narrator, Mika, Ken, Emma, Mr. Brown, Ms. Green, Mom, Dad, Tom, Lisa, Clerk, Daniel, Yuki; english-adult uses role labels only:
+  Barista, Customer, Staff, Visitor, Woman, Man. A line's optional `pause` (seconds) is the silence after it, kept also after the last line:
+  an unscripted role-play track leaves about 6 seconds (9 in an easier retry) for the learner's own answer. Optional `speed` (default 0.9) slows a track.
 - `reading`: `id` `<unit>-r1`, `title`, `voice`, `text` (paragraph list), `glossary`, `questions`, `chunks` [[en, ja]], `translation`.
 - `speak`: `id` `<unit>-s1`, `title`, `lines` [{s, en, ja}], `tip`. Produces a full track and a repeat-after-me track.
 - `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit. In `en`, `~` marks a slot and `~ing` an -ing slot; both are silent in the card audio (`be good at ~` is read "be good at", `enjoy ~ing` "enjoy"). Use `say` to voice something else. Keep slots out of the middle of a pattern card: `It is ~ to ~.` is voiced "it is to", so write it concrete up to the last slot (`It is fun to ~.`). A card that is a lone function word (`if`, `than`, `I'll`) gets eSpeak's weak form (/ðɐn/, heard as "then"); add a strong-form `PRONUNCIATION` override in `build.py` scoped to that card's `-w` id.
 
 ## Content rules
+- english-adult: Japanese for adults (です・ます, no school or exam framing, no score, level or duration promise); A1 phrases taught as fixed units;
+  productive tasks are an unscripted role-play track and a written reply, each with a 4-criterion rubric (0–2 points, 8 in total), samples at
+  several levels and an assessor other than the learner where possible. A criterion of 課題 at 0 fails the task whatever the total.
+  Receptive (choice) scores and productive (rubric) scores are recorded and routed separately.
 - Japanese: warm, precise, plain style (です・ます), for a student who has just entered junior high. No childish address, no hype.
 - Teach before testing: use only grammar from earlier units (see BLUEPRINT order). New words in a passage go in `glossary`.
 - English must be natural American English. Original characters only (Mika, Ken, Emma Wilson from Canada, Mr. Brown the ALT, Ms. Green, Daniel, Yuki, Tom, Lisa).

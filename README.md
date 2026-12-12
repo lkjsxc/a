@@ -1,10 +1,10 @@
 # 学習サイト
 
-社会・理科・中1英語の本文、確認問題、Anki用データを掲載しています。英語には音声も収録しています。
+社会・理科・中学英語・大人の英語の本文、確認問題、Anki用データを掲載しています。英語には音声も収録しています。
 
 **[学習サイトを開く](https://lkjsxc.github.io/a/)**
 
-[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [中1英語の目次](https://lkjsxc.github.io/a/english-g7/) / [中2英語のページ一覧](https://lkjsxc.github.io/a/english-g8/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
+[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [中1英語の目次](https://lkjsxc.github.io/a/english-g7/) / [中2英語のページ一覧](https://lkjsxc.github.io/a/english-g8/) / [大人の英語](https://lkjsxc.github.io/a/english-adult/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
 
 ## 構成
 
@@ -20,6 +20,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 |[000005](000005/README.md)|小学校・中学校の理科。本文・資料、全857枚のカードと基礎150枚の選択版|
 |[english-g7](english-g7/README.md)|中1英語（ゼロから3学期の先取りまで）。文字と音から2学期末までの文法、3学期の先取り（U17B・総まとめテストR03）、練習問題、音声付きのAnkiデータ|
 |[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）、接続詞 when / if / that / because（中2 U02）、to不定詞①と動名詞（中2 U03）、to不定詞②（中2 U04）、1学期のまとめテスト（中2 R01）、助動詞 must / have to / should / may と会話の表現（中2 U05）、文の形 look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B（中2 U06）、It is ～ (for ～) to ～・how to ～（中2 U07）、比較① -er / -est・as ～ as（中2 U08）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
+|[english-adult](english-adult/README.md)|大人の英語（ゼロから）。中学英語とは別のコース。10分の入口チェック（大人 P00）、カフェで注文する（大人 A01）、ゆっくり・文の型つきのやり直し（大人 A01A）、美術館のチケット売り場（大人 A01B）。台本なしで話す課題と、評価基準付きの書く課題、音声付きのAnkiデータ（別のデッキ「大人の英語」）|
 |[000001.csv](000001.csv)|英単語・対訳2,286枚|
 |[000002.csv](000002.csv)|初級英会話・語彙206枚|
 |[000003.csv](000003.csv)|色彩理論・絵画62枚|

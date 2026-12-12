@@ -1,0 +1,240 @@
+{
+ "course": "大人の英語（ゼロから）",
+ "units": [
+  {
+   "id": "p00",
+   "title": "はじめに・10分の入口チェック",
+   "group": "入口チェック",
+   "minutes": {
+    "explain": 2,
+    "listening": 4,
+    "reading": 3,
+    "writing": 2,
+    "check": 4
+   },
+   "total": 15
+  },
+  {
+   "id": "a01",
+   "title": "カフェで注文する",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 8,
+    "practice": 8,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 10,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "a01a",
+   "title": "カフェでもう一度（ゆっくり・文の型つき）",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 2,
+    "practice": 5,
+    "listening": 5,
+    "speaking": 5,
+    "writing": 3
+   },
+   "total": 20
+  },
+  {
+   "id": "a01b",
+   "title": "美術館のチケット売り場",
+   "group": "A1 サービスの場面",
+   "minutes": {
+    "explain": 3,
+    "reading": 5,
+    "listening": 7,
+    "speaking": 8,
+    "writing": 5,
+    "check": 2
+   },
+   "total": 30
+  }
+ ],
+ "counts": {
+  "units": 4,
+  "cards": 22,
+  "ankiCards": 44,
+  "apkgMedia": 44,
+  "siteAudio": 13,
+  "siteAudioSeconds": 606.3,
+  "listening_tracks": 11,
+  "practice_basic": 12,
+  "practice_items": 56,
+  "practice_standard": 6,
+  "reading_passages": 3,
+  "speaking_tracks": 2
+ },
+ "audio": [
+  {
+   "id": "a01-l1",
+   "file": "audio/a01-l1.mp3",
+   "kind": "listening",
+   "duration": 37.56,
+   "key": "cf0411cc607f7b4f824140f47448afce7f2e0602677f02829598fcee2760fa4b",
+   "transcript": "Good morning. Welcome to Maple Street Cafe. What can I get for you? Hi. Can I have a small latte, please? Sure. For here or to go? Sorry, could you say that again? Of course. Are you having it here, or taking it with you? Oh, to go, please. Got it. Anything else? Yes. I'd like a blueberry muffin, please. Would you like that warmed up? Yes, please. Okay, that comes to seven fifty. Can I pay by card? Sure. Go ahead. Here's your receipt. Have a nice day. Thank you. You too."
+  },
+  {
+   "id": "a01-l2",
+   "file": "audio/a01-l2.mp3",
+   "kind": "listening",
+   "duration": 73.06,
+   "key": "06002ec0a2100f0e749737670615b64848ffb38e77117a35e3f9b031983ab24b",
+   "transcript": "Hello. What can I get for you? Hi. Can I have a large iced tea and a chocolate chip cookie, please? I'm sorry, we're out of cookies right now. Would you like a blueberry muffin instead? Yes, a blueberry muffin is fine. Great. For here or to go? For here, please. Anything else? No, that's all. How much is it? That's seven twenty-five. Here's ten dollars. Thank you. Here's your change, two seventy-five, and your receipt. Hello. What can I get for you? Hi. Can I have a large iced tea and a chocolate chip cookie, please? I'm sorry, we're out of cookies right now. Would you like a blueberry muffin instead? Yes, a blueberry muffin is fine. Great. For here or to go? For here, please. Anything else? No, that's all. How much is it? That's seven twenty-five. Here's ten dollars. Thank you. Here's your change, two seventy-five, and your receipt."
+  },
+  {
+   "id": "a01-rp",
+   "file": "audio/a01-rp.mp3",
+   "kind": "listening",
+   "duration": 58.54,
+   "key": "99b53a19303e6140df073b8735b07bb88433a7ba0ff909a82fbb707be85480ca",
+   "transcript": "Hi there. Welcome to Maple Street Cafe. What can I get for you today? Sure. What size would you like? Small, medium, or large? Okay. Is that for here or to go? Anything else today? A muffin or a sandwich? Sorry, our card machine is not working right now. Is cash okay? Thank you. Can I have your name for the order? It'll be ready in a few minutes."
+  },
+  {
+   "id": "a01-s1",
+   "file": "audio/a01-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.74,
+   "key": "9a3cb05f2d5763e5ed8ff1d70ea9af978fff0f587da10d7239cd70a886e4a3a2",
+   "transcript": "Can I have a small latte, please? Sorry, could you say that again? To go, please. I'd like a blueberry muffin, please. Can I pay by card? Thank you. You too."
+  },
+  {
+   "id": "a01-s1-r",
+   "file": "audio/a01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 32.66,
+   "key": "725c4480132faa46658a344a44908c7ee30ebc2937c5e7843d6f3001ba66ffb3",
+   "transcript": "Can I have a small latte, please? Sorry, could you say that again? To go, please. I'd like a blueberry muffin, please. Can I pay by card? Thank you. You too."
+  },
+  {
+   "id": "a01a-l1",
+   "file": "audio/a01a-l1.mp3",
+   "kind": "listening",
+   "duration": 47.4,
+   "key": "851c4898405a9a4fb737452fed2e78efe5fe3649330c5a73a8a499e3857fad74",
+   "transcript": "Good morning. Welcome to Maple Street Cafe. What can I get for you? Hi. Can I have a small latte, please? Sure. For here or to go? Sorry, could you say that again? Of course. Are you having it here, or taking it with you? Oh, to go, please. Got it. Anything else? Yes. I'd like a blueberry muffin, please. Would you like that warmed up? Yes, please. Okay, that comes to seven fifty. Can I pay by card? Sure. Go ahead. Here's your receipt. Have a nice day. Thank you. You too."
+  },
+  {
+   "id": "a01a-l2",
+   "file": "audio/a01a-l2.mp3",
+   "kind": "listening",
+   "duration": 53.5,
+   "key": "7287512ca0672d905ef6b001147a43e18980e2f8ad5ff8a1eedd837c51ec23f1",
+   "transcript": "Good morning. What can I get for you? Can I have a medium hot coffee to go, please? Sure. Anything else? Yes. I'd like a banana muffin, please. Sorry, could you say that again? A banana muffin, please. Got it. That's six seventy-five, please. Here you go. Thank you. Good morning. What can I get for you? Can I have a medium hot coffee to go, please? Sure. Anything else? Yes. I'd like a banana muffin, please. Sorry, could you say that again? A banana muffin, please. Got it. That's six seventy-five, please. Here you go. Thank you."
+  },
+  {
+   "id": "a01a-rp",
+   "file": "audio/a01a-rp.mp3",
+   "kind": "listening",
+   "duration": 65.5,
+   "key": "7fee25fdd135ed5a3757e4960afb62f52827b23461be12210e302adec0a65863",
+   "transcript": "Hi. What can I get for you? What size would you like? For here or to go? Anything else? Sorry, we don't have blueberry muffins today. Is a banana muffin okay? That's seven fifty. Here's your receipt."
+  },
+  {
+   "id": "a01b-l1",
+   "file": "audio/a01b-l1.mp3",
+   "kind": "listening",
+   "duration": 38.54,
+   "key": "b6e06766e0274143cd7c90aa151e5b25b4c427b15e1aab64ad81710b41f81629",
+   "transcript": "Hello. Welcome to the City Art Museum. How many tickets? Two, please. One for me and one for my mother. Is there a senior discount? Yes, for guests sixty-five and over. It's twelve dollars. Great. She is seventy. Would you like an audio guide? It's five dollars. Sorry, could you say that again? Sure. Would you like an audio guide? No, thank you. That's all. How much is it? That's thirty dollars, please. Can I pay by card? Yes, of course. Here are your tickets. The main exhibition is on the second floor. Thank you. Have a nice day."
+  },
+  {
+   "id": "a01b-l2",
+   "file": "audio/a01b-l2.mp3",
+   "kind": "listening",
+   "duration": 70.3,
+   "key": "f87f045de68762786fdbc072a93e1cae1e1823f85d6d01e2e9862fcccede652c",
+   "transcript": "Good afternoon. How many tickets? Two, please. For me and my daughter. Two adults? No, one adult and one student. She is a university student. Sure. Can I see her student ID, please? Oh, sorry. She doesn't have her ID today. I'm sorry, the student price needs an ID. So that's two adult tickets, thirty-six dollars. Okay, that's fine. Can I pay by card? Yes, please tap here. Here are your tickets. Thank you. Where is the cafe? It's on the first floor, near the entrance. Good afternoon. How many tickets? Two, please. For me and my daughter. Two adults? No, one adult and one student. She is a university student. Sure. Can I see her student ID, please? Oh, sorry. She doesn't have her ID today. I'm sorry, the student price needs an ID. So that's two adult tickets, thirty-six dollars. Okay, that's fine. Can I pay by card? Yes, please tap here. Here are your tickets. Thank you. Where is the cafe? It's on the first floor, near the entrance."
+  },
+  {
+   "id": "a01b-rp",
+   "file": "audio/a01b-rp.mp3",
+   "kind": "listening",
+   "duration": 56.04,
+   "key": "e51f7c67ccab578752826d5f2eacc13ad2ecaa2cf565834b48b6ef91a5f7b631",
+   "transcript": "Hello. Welcome to the City Art Museum. How many tickets? Are any of them for students or seniors? Would you like an audio guide? It's five dollars. Just so you know, the second floor is closed until two o'clock today. Is that okay? How would you like to pay? Here are your tickets. The exhibition starts on the first floor. Have a nice day."
+  },
+  {
+   "id": "p00-l1",
+   "file": "audio/p00-l1.mp3",
+   "kind": "listening",
+   "duration": 24.26,
+   "key": "3c6b7a80ac5f9a8297ff794bab4afcb315c10c1f941c704a568d09d13e0dbf3f",
+   "transcript": "Number one. Right. Number two. Very. Number three. Think. Number four. Ship. Number one. Right. Number two. Very. Number three. Think. Number four. Ship."
+  },
+  {
+   "id": "p00-l2",
+   "file": "audio/p00-l2.mp3",
+   "kind": "listening",
+   "duration": 34.18,
+   "key": "6cf979152f1a9e15a92e69c63a24566ec92acb80ef854876f1816a2d0d04925e",
+   "transcript": "Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom? Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom?"
+  }
+ ],
+ "spellingUnknown": [],
+ "choiceKeyBalance": {
+  "source/units/a01.md": {
+   "items": 13,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 5
+   },
+   "maxShare": 0.38,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウイウイウアアウイア"
+  },
+  "source/units/a01b.md": {
+   "items": 8,
+   "keys": {
+    "ア": 2,
+    "イ": 3,
+    "ウ": 2,
+    "エ": 1
+   },
+   "maxShare": 0.38,
+   "limit": 0.42,
+   "longestRun": 1,
+   "sequence": "エアイウイウアイ"
+  },
+  "source/units/p00.md": {
+   "items": 11,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 3
+   },
+   "maxShare": 0.36,
+   "limit": 0.49,
+   "longestRun": 1,
+   "sequence": "イアイアウアイウイアウ"
+  }
+ },
+ "tts": {
+  "engine": "kokoro-onnx 0.6.1",
+  "model": "Kokoro-82M v1.0 (Apache-2.0)",
+  "files": {
+   "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+   "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "voices": [
+   "af_bella",
+   "af_heart",
+   "af_kore",
+   "af_nicole",
+   "af_sarah",
+   "am_adam",
+   "am_eric",
+   "am_fenrir",
+   "am_michael",
+   "am_puck"
+  ]
+ }
+}

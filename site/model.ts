@@ -1,4 +1,5 @@
-export type Section = '社会' | '理科' | '英語';
+// 大人の英語 (english-adult) is its own room: its lessons never chain into the school course's page turns.
+export type Section = '社会' | '理科' | '英語' | '大人の英語';
 export type Page = {
   source: string; path: string; title: string; section: Section;
   group: string; body: string;
