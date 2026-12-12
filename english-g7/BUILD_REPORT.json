@@ -353,24 +353,38 @@
     "check": 5
    },
    "total": 55
+  },
+  {
+   "id": "r03",
+   "title": "中1総まとめテスト（3学期・50分・100点）",
+   "group": "第4部 3学期の文法（先取り）",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 24,
-  "cards": 565,
-  "ankiCards": 1130,
-  "apkgMedia": 1130,
-  "siteAudio": 117,
-  "siteAudioSeconds": 3485.6,
+  "units": 25,
+  "cards": 577,
+  "ankiCards": 1154,
+  "apkgMedia": 1154,
+  "siteAudio": 124,
+  "siteAudioSeconds": 3937.5,
   "diagrams": 62,
   "drill_items": 76,
-  "listening_tracks": 51,
+  "listening_tracks": 54,
   "practice_basic": 264,
-  "practice_exam": 247,
-  "practice_items": 1087,
+  "practice_exam": 267,
+  "practice_items": 1122,
   "practice_standard": 221,
-  "reading_passages": 22,
-  "speaking_tracks": 44
+  "reading_passages": 24,
+  "speaking_tracks": 46
  },
  "audio": [
   {
@@ -444,6 +458,62 @@
    "duration": 49.66,
    "key": "b45a6e3219113be5a4ced02319db6bb7f84288c9881724526fc8e5b3b839699a",
    "transcript": "Hi, I'm Daniel. I'm from Seattle in America. I came to Japan with my family last April. My favorite place in this city is Midori Library. I usually go to the library on Saturdays. Last Saturday, I saw Yuki at the library. Now we study together every Saturday."
+  },
+  {
+   "id": "r03-l1",
+   "file": "audio/r03-l1.mp3",
+   "kind": "listening",
+   "duration": 103.32,
+   "key": "dcab49f5773d03985784f600dcfe664dce971a2b85e7421a41046200578adc1f",
+   "transcript": "Number one. Were you in the gym yesterday afternoon, Mika? No, I wasn't. I was in the library. Oh, I see. Question. Where was Mika yesterday afternoon? Number two. How many students were there in the music room? There were thirty chairs, but there were only thirteen students. Question. How many students were there in the music room? Number three. Were you watching TV at eight last night, Ken? No, I wasn't. I was studying math then. Good job. Question. What was Ken doing at eight last night? Number four. What time did you get up last Sunday, Emma? I usually get up at 6:30, but I got up at 8:30 last Sunday. Question. What time did Emma get up last Sunday? Number one. Were you in the gym yesterday afternoon, Mika? No, I wasn't. I was in the library. Oh, I see. Question. Where was Mika yesterday afternoon? Number two. How many students were there in the music room? There were thirty chairs, but there were only thirteen students. Question. How many students were there in the music room? Number three. Were you watching TV at eight last night, Ken? No, I wasn't. I was studying math then. Good job. Question. What was Ken doing at eight last night? Number four. What time did you get up last Sunday, Emma? I usually get up at 6:30, but I got up at 8:30 last Sunday. Question. What time did Emma get up last Sunday?"
+  },
+  {
+   "id": "r03-l2",
+   "file": "audio/r03-l2.mp3",
+   "kind": "listening",
+   "duration": 83.76,
+   "key": "4a96934b1c3c597b46edce43dba20857381e87353017d4091c44a82b8aea1bb5",
+   "transcript": "Good morning, Daniel. How was your weekend? It was great. I went to Nagano with Ken's family on Saturday. We visited his grandmother. Really? Was it snowy there? Yes, it was. There were many people near the station, and two children were making a snowman there at ten. How nice! What did you do at his grandmother's house? I made cookies with her in the afternoon. She often makes cookies on Saturdays. I see. Did you eat them? Yes. We ate the warm cookies and drank hot tea. Then her dog came to the kitchen. What was the dog doing then? It was looking at our cookies! I felt very happy because everyone was very kind to me. Good morning, Daniel. How was your weekend? It was great. I went to Nagano with Ken's family on Saturday. We visited his grandmother. Really? Was it snowy there? Yes, it was. There were many people near the station, and two children were making a snowman there at ten. How nice! What did you do at his grandmother's house? I made cookies with her in the afternoon. She often makes cookies on Saturdays. I see. Did you eat them? Yes. We ate the warm cookies and drank hot tea. Then her dog came to the kitchen. What was the dog doing then? It was looking at our cookies! I felt very happy because everyone was very kind to me."
+  },
+  {
+   "id": "r03-l3",
+   "file": "audio/r03-l3.mp3",
+   "kind": "listening",
+   "duration": 69.58,
+   "key": "6473a5f3bc9cefaf7873d7e24ca64390ef95800e9e1f05767c4b048457677ed5",
+   "transcript": "Good morning, everyone. Last Friday, we had our school chorus contest in the gym. There were twelve classes in the contest. At nine in the morning, our class was practicing our song in the music room. Some students looked nervous at that time. At ten, we sang our song on the stage in the gym. We sang very well, and all the students felt very happy. Thank you, everyone. Question one. What was Ms. Green's class doing at nine in the morning? Question two. How many classes were there in the contest? Good morning, everyone. Last Friday, we had our school chorus contest in the gym. There were twelve classes in the contest. At nine in the morning, our class was practicing our song in the music room. Some students looked nervous at that time. At ten, we sang our song on the stage in the gym. We sang very well, and all the students felt very happy. Thank you, everyone. Question one. What was Ms. Green's class doing at nine in the morning? Question two. How many classes were there in the contest?"
+  },
+  {
+   "id": "r03-r1",
+   "file": "audio/r03-r1.mp3",
+   "kind": "reading",
+   "duration": 33.38,
+   "key": "7b231ba3d2d2a8a7615344ab9dc4d9f6a8b68eee084d15364610228e85b2cfe3",
+   "transcript": "Hello, everyone. I asked thirty students in our class, \"What did you do during winter vacation?\" Each student gave one answer. Please look at the table. Four students in the sports group skied in Nagano. Tom traveled to Canada with his family. He saw snow every day there. It was very cold, but he had a great time. I was in bed with a cold for two days. I read three books at home. One book was about Canada, and it was very interesting. How was your winter vacation?"
+  },
+  {
+   "id": "r03-r2",
+   "file": "audio/r03-r2.mp3",
+   "kind": "reading",
+   "duration": 69.46,
+   "key": "8f5d52dbfe3ea3a1669c372a11cc1df88b987928f8bbf241aef539f679dfc7d6",
+   "transcript": "It was a cold Saturday in February. It was Mika's grandmother's birthday. There was snow on the street, and there were many clouds in the sky. Mika wanted to give her grandmother a nice present. At ten in the morning, Mika was making a big cake with her father in the kitchen. Her little brother was drawing a picture of their grandmother at that time. He worked very hard on it. Then, Mika and her family took a bus to their grandmother's house. On the bus, Mika looked in her bag and felt very sad because she left the birthday card for her grandmother at home. Her brother saw her face. After that, her brother gave Mika his picture and a red pen. He said, \"Let's write a message on this picture together.\" Mika smiled and wrote \"Happy Birthday, Grandma!\" on it. At three in the afternoon, everyone was singing \"Happy Birthday\" in the warm living room. Their grandmother ate some cake and read the message. She said, \"Thank you. I love this picture.\" Everyone felt very happy because she looked very glad. The next day, Mika wrote a short letter to her grandmother. She said thank you to her brother, too."
+  },
+  {
+   "id": "r03-s1",
+   "file": "audio/r03-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.03,
+   "key": "b96d6f783ee16e232e2a2efacba0205457304137451336520ebf1fb3611b6b30",
+   "transcript": "It was a cold Saturday in February. There was snow on the street, and there were many clouds in the sky. At ten in the morning, Mika was making a big cake with her father. On the bus, Mika felt very sad because she left the card at home. At three in the afternoon, everyone was singing in the warm living room. Everyone felt very happy because their grandmother looked very glad."
+  },
+  {
+   "id": "r03-s1-r",
+   "file": "audio/r03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 67.37,
+   "key": "b26d227a62ea0fbc45589f9834646bcc9e809358d9216cbcf70b06b848984bf4",
+   "transcript": "It was a cold Saturday in February. There was snow on the street, and there were many clouds in the sky. At ten in the morning, Mika was making a big cake with her father. On the bus, Mika felt very sad because she left the card at home. At three in the afternoon, everyone was singing in the warm living room. Everyone felt very happy because their grandmother looked very glad."
   },
   {
    "id": "s00-l1",

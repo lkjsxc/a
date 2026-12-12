@@ -27,6 +27,18 @@ r02-009	What time did you go to bed?	あなたは何時に寝ましたか。	Wha
 r02-010	listen to music	音楽を聞く	My brother is listening to music in his room.	兄は自分の部屋で音楽を聞いています。	to を忘れない		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::phrase
 r02-011	go to bed	寝る	I went to bed early.	私は早く寝ました。			R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::phrase
 r02-012	together	いっしょに	Now we study together every Saturday.	今では私たちは毎週土曜日にいっしょに勉強します。	Now we study t＿＿＿＿＿＿＿ every Saturday.		R02 総まとめテスト（50分・100点）	english-g7::r02 english-g7::word
+r03-001	Were you busy yesterday?	昨日はいそがしかったですか。	Were you tired after the trip? — Yes, I was.	旅行のあと、疲れていましたか。—はい、疲れていました。	形容詞の文は Did ではなく Were / Was		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-002	I was studying English at eight last night.	私は昨日の夜8時に英語を勉強していました。	Ken was listening to music at nine last night.	ケンは昨日の夜9時に音楽を聞いていました。	過去のある時点の動作は was / were ＋ ing形		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-003	There were many students in the library.	図書館には生徒がたくさんいました。	There were five dogs in the park yesterday.	昨日、公園には犬が5匹いました。	うしろが複数なら There were		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-004	Who cleaned the classroom? — Lisa did.	だれが教室をそうじしましたか。—リサです。	Who opened that window? — Tom did.	だれがあの窓を開けましたか。—トムです。	一般動詞の過去の文には did で答える		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-005	She often plays tennis after school.	彼女は放課後によくテニスをします。	He usually walks to school with his sister.	彼はたいてい妹といっしょに歩いて学校へ行きます。	頻度を表す語があっても s を忘れない		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-006	He taught us a new game.	彼は私たちに新しいゲームを教えてくれました。	Ms. Green taught me an interesting word.	グリーン先生は私におもしろい単語を教えてくれました。	teach の過去形は taught		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-007	How was the movie? — It was interesting.	その映画はどうでしたか。—おもしろかったです。	How was the chorus contest? — It was exciting.	合唱コンクールはどうでしたか。—わくわくしました。	感想は How was ~? でたずねる		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-008	My mother gave me a new bag.	母は私に新しいかばんをくれました。	Mr. Brown gave us some English books.	ブラウン先生は私たちに英語の本を何冊かくれました。	give ＋ 人 ＋ 物		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-009	How many dogs were there in the park?	公園には犬が何匹いましたか。	How many books were there on the desk? — There were three.	机の上に本は何冊ありましたか。—3冊ありました。	How many ＋ 複数 ＋ were there?		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::sentence
+r03-010	during winter vacation	冬休みの間に	I visited my grandmother during winter vacation.	私は冬休みの間に祖母の家をたずねました。	I visited my grandmother ＿＿＿.		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::phrase
+r03-011	have a cold	かぜをひいている	Tom had a cold last week.	トムは先週かぜをひいていました。	過去形は had a cold		R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::phrase
+r03-012	be in bed	寝ている・ベッドに入っている	Lisa was in bed at ten last night.	リサは昨日の夜10時には寝ていました。			R03 中1総まとめテスト（3学期・50分・100点）	english-g7::r03 english-g7::phrase
 u01-001	name	名前	my name	私の名前	my n＿＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
 u01-002	pen	ペン	a red pen	赤いペン	a red p＿＿		U01 アルファベットと書き方	english-g7::u01 english-g7::word
 u01-003	pencil	えんぴつ	a new pencil	新しいえんぴつ	a new p＿＿＿＿＿	c は「ス」の音です。	U01 アルファベットと書き方	english-g7::u01 english-g7::word

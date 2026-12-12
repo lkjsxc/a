@@ -316,3 +316,12 @@ eg7-u17a-017-w:
 eg7-u17a-022-w:
   heard: New
   reason: Isolated word with no context. Synthesized as /nˈuː/ (phonemes reviewed); knew and new are homophones (the card teaches this).
+r03-s1:
+  heard: It was a cold Saturday in February. There was snow on the street, and there were many clouds in the sky. At ten in the morning, Mika was making a big cake with her father. On the bus, Mika felt
+    very sad because she left the card at home. At three in the afternoon, everyone was singing in the warm living room. men felt very happy because their grandmother looked very glad.
+  reason: Whisper small.en drops the onset of 'Everyone' after the preceding sentence and writes 'men'; medium.en hears 'Everyone felt very happy' on the same file (with and without VAD). The rest of the
+    track matches.
+r03-s1-r:
+  heard: It was a cold Saturday in February. There was snow on the street, and there were many clouds in the sky. At ten in the morning, Mika was making a big cake with her father. On the bus, Mika felt
+    very sad because she left the card at home. At three in the afternoon, everyone was singing in the warm living room. Everyone felt very happy because their grandmother looked very glad. You
+  reason: Whisper small.en appends 'You' in the trailing repeat-after-me silence (medium.en appends 'Thank you'); every scripted word matches.
