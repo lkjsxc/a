@@ -29,3 +29,31 @@ g8-u01-023	practice match	練習試合	We are going to have a practice match nex
 g8-u01-024	What are you going to do?	何をする予定ですか。	We have no school tomorrow. What are you going to do?	明日は学校が休みですね。何をする予定ですか。	予定をたずねる		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
 g8-u01-025	It will be sunny tomorrow.	明日は晴れるでしょう。	Let&#x27;s play tennis in the park. It will be sunny tomorrow.	公園でテニスをしよう。明日は晴れるよ。	天気の予想。be を忘れない		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
 g8-u01-026	I&#x27;ll get it.	私が出ます・私が取ります。	Someone is at the door. I&#x27;ll get it.	だれか玄関に来ています。私が出ますね。	その場で決めたこと		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
+g8-u02-001	when	〜するとき・〜したとき（接続詞）	When I opened the window, I saw a white bird.	窓を開けたとき、白い鳥が見えました。	うしろに主語 ＋ 動詞。疑問詞と同じつづり		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-002	if	もし〜ならば	If you are cold, close the window.	もし寒いなら、窓を閉めてね。	未来のことでも、うしろは現在形		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-003	because	〜なので（理由）	She was happy because she got a nice gift.	すてきなプレゼントをもらったので、彼女はうれしかったです。	理由の前に置く		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-004	so	だから・それで（結果）	The store was closed, so we went home.	その店は閉まっていたので、私たちは家に帰りました。	結果の前に置き、前にコンマ		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-005	I think (that) ~	私は〜だと思う	I think that science is fun.	私は理科は楽しいと思います。	that は省略できる		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-006	I don&#x27;t think ~	私は〜ではないと思う	I don&#x27;t think this bag is heavy.	このかばんは重くないと思います。	否定の don&#x27;t は think の前		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-007	I hope (that) ~	〜だといいなと思う	I hope you will visit Japan someday.	いつかあなたが日本に来てくれるといいなと思います。	願いを表す。うしろに主語 ＋ 動詞		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-008	I know (that) ~	私は〜だと知っている	I know that Daniel plays the guitar well.	ダニエルがギターを上手にひくことを、私は知っています。	k は発音しない		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-009	Do you think ~?	〜だと思いますか	Do you think this game will be exciting?	この試合はわくわくするものになると思いますか。	答えは I think so. / I don&#x27;t think so.		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-010	I think so.	そう思います。	Is this answer right? — Yes, I think so.	この答えは合っていますか。—はい、そう思います。	Do you think ~? への答え（3語）		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u02-011	What&#x27;s wrong?	どうしたの？	You look sad. What&#x27;s wrong?	悲しそうだね。どうしたの？	相手を気づかう2語。What is の短縮形		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u02-012	Take care.	お大事に・気をつけてね。	See you on Monday. Take care.	また月曜日にね。気をつけてね。	別れるときのひと言（2語）		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u02-013	for example	たとえば	Emma likes Japanese food. For example, she often eats sushi.	エマは日本の食べ物が好きです。たとえば、よくすしを食べます。	例をあげるとき（2語）		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-014	come home	家に帰る	My dad usually comes home at seven.	父はたいてい7時に家に帰ってきます。	home の前に to はつけない		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-015	wait for	〜を待つ	Please wait for me near the station.	駅の近くで私を待っていてください。	うしろに待つ相手		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::phrase
+g8-u02-016	easy	簡単な・やさしい	This English song is easy for me.	この英語の歌は、私には簡単です。	e で始まる4文字		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-017	difficult	難しい	Kanji is sometimes difficult for Emma.	漢字はエマにとって、ときどき難しいです。	f が2つ		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-018	important	大切な・重要な	Sleep is very important for students.	睡眠は生徒にとってとても大切です。	im で始まる		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-019	angry	怒っている	My brother was angry because I lost his pen.	私がペンをなくしたので、兄は怒っていました。	a で始まる5文字		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-020	excited	（人が）わくわくしている	The children were excited about the zoo trip.	子どもたちは動物園への遠足にわくわくしていました。	exciting（わくわくさせる）との区別		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-021	sick	具合が悪い・病気の	My cat was sick yesterday, but it is fine today.	昨日はネコの具合が悪かったのですが、今日は元気です。	ck で終わる		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-022	headache	頭痛	I have a bad headache this morning.	今朝はひどい頭痛がします。	head（頭）＋ ache（痛み）		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-023	fever	熱	Ken has a fever, so he is resting in bed.	ケンは熱があるので、ベッドで休んでいます。	have a ~ で「熱がある」		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-024	survey	アンケート・調査	We did a small survey in English class.	私たちは英語の授業で小さなアンケートをしました。	sur で始まる		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-025	result	結果	Everyone was surprised at the result.	みんなその結果に驚きました。	re で始まる6文字		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::word
+g8-u02-026	If it rains tomorrow, I&#x27;ll stay home.	もし明日雨が降ったら、私は家にいます。	If it rains tomorrow, I&#x27;ll stay home and read comics.	もし明日雨が降ったら、家にいてマンガを読みます。	if の中は現在形 rains		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u02-027	I was taking a bath when you called.	あなたが電話をくれたとき、私はお風呂に入っていました。	Sorry I didn&#x27;t answer. I was taking a bath when you called.	出られなくてごめんね。電話をくれたとき、お風呂に入っていたんだ。	過去進行形 ＋ when ＋ 過去形		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence
+g8-u02-028	I was sick, so I stayed home.	具合が悪かったので、私は家にいました。	I was sick last Friday, so I stayed home all day.	先週の金曜日は具合が悪かったので、一日中家にいました。	理由, so 結果		U02 接続詞　when / if / that / because	english-g8::u02 english-g8::sentence

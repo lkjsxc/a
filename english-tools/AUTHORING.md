@@ -28,7 +28,7 @@ The sum must equal the unit's total in BLUEPRINT.md exactly. Do not write the H1
 Put `{{unit_minutes}}` right after the goals list. Follow `english-g7/source/units/u06.md` for section order and tone.
 
 Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or starting with a quote):
-- `pattern`: `rows` of `[role, word, kind]`, where kind is s (subject), v (verb), n (not), c (rest), q (question word). Optional `caption`, `note`.
+- `pattern`: `rows` of `[role, word, kind]`, where kind is s (subject), v (verb), n (not), c (rest), q (question word, conjunction or that). Optional `caption`, `note`.
 - `practice`: `level` (基本|標準|入試, omit only for the end-of-unit check), `type`, `instruction`, `items`. Every item needs `a` and `note` (Japanese explanation); `trap` is optional.
   - `fill`: `q` uses `___` per blank (Japanese prompt line, then `\n`, then the English line). `a` is a string or list (one per blank). `full` is the complete English sentence; the build checks that the answers produce it and shows it in the answer as 完成文.
   - `choice`: `options` list (2–4); `a` must be one of them. Quote options YAML would read as true/false/null (`"no"`, `"yes"`, `"on"`, `"off"`). Japanese options are rendered without `lang="en"`.

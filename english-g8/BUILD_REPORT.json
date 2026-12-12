@@ -29,23 +29,38 @@
     "check": 5
    },
    "total": 57
+  },
+  {
+   "id": "u02",
+   "title": "接続詞　when / if / that / because",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "explain": 14,
+    "practice": 15,
+    "listening": 9,
+    "reading": 8,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 2,
-  "cards": 26,
-  "ankiCards": 52,
-  "apkgMedia": 52,
-  "siteAudio": 8,
-  "siteAudioSeconds": 402.8,
-  "diagrams": 2,
-  "listening_tracks": 4,
-  "practice_basic": 15,
-  "practice_exam": 15,
-  "practice_items": 82,
-  "practice_standard": 12,
-  "reading_passages": 2,
-  "speaking_tracks": 2
+  "units": 3,
+  "cards": 54,
+  "ankiCards": 108,
+  "apkgMedia": 108,
+  "siteAudio": 14,
+  "siteAudioSeconds": 700.6,
+  "diagrams": 5,
+  "listening_tracks": 7,
+  "practice_basic": 31,
+  "practice_exam": 30,
+  "practice_items": 141,
+  "practice_standard": 24,
+  "reading_passages": 3,
+  "speaking_tracks": 4
  },
  "audio": [
   {
@@ -111,6 +126,54 @@
    "duration": 51.89,
    "key": "a78c5b9c38947caf046ebe6eb02fc49632690a290505a76f2b9d53a4edac8ee2",
    "transcript": "Tom, are you going to play in the practice match this Saturday? Yes, I am. It starts at nine o'clock at our school. It will be an exciting match! Thanks! Mika, will you take some pictures of our team? Sure, no problem. I'll bring some cold water, too. Really? Thank you very much, Mika!"
+  },
+  {
+   "id": "u02-l1",
+   "file": "audio/u02-l1.mp3",
+   "kind": "listening",
+   "duration": 33.84,
+   "key": "addad1b5ebc63dea48996b72d262275af604e5e65a8d97acb0778637f7e2cf68",
+   "transcript": "Good morning, Ken. You look tired. What's wrong? Good morning, Yuki. I didn't sleep well last night. Really? Why? My dog was sick, so I stayed with him late last night. Oh, that's too bad. I called you at eight last night. Sorry! I was giving him some water when you called. I see. Is he OK this morning? Yes. He ate his breakfast, so I think he is fine now. Oh, good. Thanks. If he is fine this weekend, I'll take him to the park. Sounds good!"
+  },
+  {
+   "id": "u02-l2",
+   "file": "audio/u02-l2.mp3",
+   "kind": "listening",
+   "duration": 90.86,
+   "key": "07ef58b21a9d6358eb7117281304cf20ffa18a38f4c8b92b582affc2aa1e0685",
+   "transcript": "Number one. Did Emma finish her homework? Yes, she finished it before dinner. When I came home at six, she was playing the piano. I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? Number three. Good morning, Lisa. You are ten minutes late. What's wrong? I'm sorry, Mr. Brown. I forgot my notebook, so I went back home. I see. Please sit down. Question. Why was Lisa late for school? Number one. Did Emma finish her homework? Yes, she finished it before dinner. When I came home at six, she was playing the piano. I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? Number three. Good morning, Lisa. You are ten minutes late. What's wrong? I'm sorry, Mr. Brown. I forgot my notebook, so I went back home. I see. Please sit down. Question. Why was Lisa late for school?"
+  },
+  {
+   "id": "u02-l3",
+   "file": "audio/u02-l3.mp3",
+   "kind": "listening",
+   "duration": 65.16,
+   "key": "811bf71acda30b6581c73416fd3820f603e7526898c9b8f62fec05b12dfdddb1",
+   "transcript": "Good morning, everyone. Let's talk about our class trip to the zoo next Friday. Our bus will leave school at 8:00. Please come to school by 7:45. If you are late, the bus won't wait for you. When we get to the zoo, we will take a class picture first. If it rains next Friday, we will visit the science museum. We won't go to the zoo on a rainy day. Question one. What time will the bus leave school? Question two. Where will the class go if it rains? Good morning, everyone. Let's talk about our class trip to the zoo next Friday. Our bus will leave school at 8:00. Please come to school by 7:45. If you are late, the bus won't wait for you. When we get to the zoo, we will take a class picture first. If it rains next Friday, we will visit the science museum. We won't go to the zoo on a rainy day. Question one. What time will the bus leave school? Question two. Where will the class go if it rains?"
+  },
+  {
+   "id": "u02-r1",
+   "file": "audio/u02-r1.mp3",
+   "kind": "reading",
+   "duration": 44.28,
+   "key": "a3261d50297393a88b378d31f2483c382128b7969f24c1d08ae2d49f419ea0a0",
+   "transcript": "Hello, everyone. Today I want to tell you about my class survey. I asked thirty students in our class, \"What do you do when it rains on Sunday?\" Please look at the table for the results. Eleven students read books, and four of them go to the city library when it rains. Eight students watch movies at home. For example, Ken is in this group because he loves action movies. Six students play video games, and three students listen to music. I think many students stay home on rainy days. I am in the \"draw pictures\" group. When it rains, I stay in my room and draw pictures of cats. If it rains next Sunday, I'll draw a big picture for my grandmother. What do you do when it rains?"
+  },
+  {
+   "id": "u02-s1",
+   "file": "audio/u02-s1.mp3",
+   "kind": "speaking",
+   "duration": 18.14,
+   "key": "c86f811d2ffb89f3e8765022e60eb78e4d63319413ffac902a2f2cc16a0e63fe",
+   "transcript": "Hi, Mika. You don't look well. What's wrong? I have a headache. That's too bad. Do you think you have a fever? No, I don't think so. I'm just tired. If you're tired, go home and rest. I will. I hope I'll feel better tomorrow. Take care, Mika."
+  },
+  {
+   "id": "u02-s1-r",
+   "file": "audio/u02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 45.5,
+   "key": "c30067b3443fb0cc5b28c9c4e7ba1deade747ea8ddef9fd195a8a5b3603b1369",
+   "transcript": "Hi, Mika. You don't look well. What's wrong? I have a headache. That's too bad. Do you think you have a fever? No, I don't think so. I'm just tired. If you're tired, go home and rest. I will. I hope I'll feel better tomorrow. Take care, Mika."
   }
  ],
  "spellingUnknown": [],
@@ -140,6 +203,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "イエウアエイウアエイウアエウイイウアエイウアイウアイウア"
+  },
+  "source/units/u02.md": {
+   "items": 29,
+   "keys": {
+    "ア": 8,
+    "イ": 9,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.31,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウエアエイアウアエイイエアウウアイウエイアイイエイアウアイ"
   }
  },
  "tts": {

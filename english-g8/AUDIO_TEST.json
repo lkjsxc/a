@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 60,
- "exact": 58,
+ "files": 122,
+ "exact": 118,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -16,6 +16,21 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /kˈæɹi/ (phonemes reviewed); Whisper chose a near minimal pair."
+  },
+  "eg8-u02-002-w": {
+   "expected": "if",
+   "heard": "Yes",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated one-syllable function word with no context. Synthesized as stressed /ˈɪf/ (build.py rule; phonemes reviewed). Whisper hears \"Yes\", \"Ugh.\" or \"TIFF\" for every tested variant (/ɪf/, /ˈɪf/, /ʔˈɪf/, \"If.\", speed 0.7), so the mismatch is in recognition, not in the phonemes."
+  },
+  "u02-l2": {
+   "expected": "one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school",
+   "heard": "Number one. Did Emma finish her homework? Yes, she finished it before dinner. When I came home at six, she was playing the piano. I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? number three good morning Lisa you are 10 minutes late what's wrong I'm sorry mr. Brown I forgot my notebook so I went back home I see please sit down question why was Lisa late for school number one did Emma finish her homework yes she finished it before dinner when I came home at six she was playing the piano I I see. Question. What was Emma doing when her mother came home? Number two. What are you going to do tomorrow, Tom? If it is sunny, I'll ride my bike by the river. What will you do if it rains? If it rains, I'll watch a movie at home. Question. What will Tom do if it rains tomorrow? Number three. Good morning, Lisa. You are ten minutes late. What's wrong? I'm sorry, Mr. Brown. I forgot my notebook, so I went back home. I see. Please sit down. Question. Why was Lisa late for school?",
+   "errors": 1,
+   "words": 240,
+   "note": "second decode (VAD segmentation)",
+   "review": "Whisper doubled one word (\"I I see\") in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word."
   }
  },
  "unresolved": {},

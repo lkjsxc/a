@@ -164,6 +164,8 @@ PRONUNCIATION = [
     (r"\bread\b", "ɹˈɛd", r"eg7-u17-016-[ws]"),   # past tense card
     (r"\bheard\b", "hˈɜɹd", r"(eg7-)?u17a-.*"),   # eSpeak en-us gives non-rhotic /hˈɜːd/ (heard as "hard", "third"); A/B: "Heard" in small.en and medium.en
     (r"^I'll$", "ˈaɪl", r"eg8-u01-004-w"),        # vocabulary card alone: eSpeak gives unstressed /aɪl/ (heard as "Vile")
+    (r"^if$", "ˈɪf", r"eg8-u02-002-w"),           # vocabulary card alone: stressed citation form (eSpeak gives unstressed /ɪf/); reviewed in asr-review.yaml
+    (r"\bclose(?= the\b)", "klˈoʊz", r"eg8-.*"),  # the verb (close the window); eSpeak gives the adjective /klˈoʊs/. Grade 8 cards only: Grade 7 audio stays byte-identical
 ]
 
 

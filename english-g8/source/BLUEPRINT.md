@@ -35,7 +35,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 |---|---|---|---|---|---|
 | S00 | はじめに・中2の入口チェック (45 min) | 中2 第1部 | Grade 8 map, how the part works, 25-minute check of the Grade 7 foundations, routing table to Grade 7 units, review plan; no cards | U06–U17B | before Term 1 |
 | U01 | 未来の文 be going to / will (57 min, staged) | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
-| U02 | 接続詞 when / if / that・because | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
+| U02 | 接続詞 when / if / that / because (60 min, staged) | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
 | U03 | to不定詞①（〜すること）と動名詞 | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
 | R01 | 中2 1学期のまとめテスト | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
@@ -89,3 +89,23 @@ varied (Saturday rain vs Sunday sun in the exam listening, the morning in the di
 NoteIDs carry the course prefix `g8-` (course.yaml `anki.note_prefix`): without it a Grade 8 TSV row u01-001 overwrote
 the Grade 7 TSV note u01-001 on import (Anki 26.11). Will-contractions (I'll, won't, ...) are accepted automatically.
 Next: U02 when / if / that・because, opening with S00 第1問 問2, 第2問-5, 第3問B-3, 第6問.
+
+## U02 conjunctions (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-8izlvzn5, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Retrieval opener from S00 第1問 問2 / 第2問-5 / 第6問A (past
+progressive, written fresh), 第3問B-3 (because inside a sentence) and U01 will, so `If it rains tomorrow, I'll ~.` is the
+bridge. Teaching decisions: if versus when is decided by context only (a past event or a sure future → when; a
+condition that may not happen → if); a present habit never offers both; because versus so is decided by meaning (the
+wrong word reverses reason and result); one comma rule everywhere (when / if / because part first → comma, second → none;
+comma before so; no sentence starts with So); think / know / hope stay in the present before that, so tense agreement
+(Grade 9) never arises; `Because ~.` alone only answers Why ~?. Editor changes: Gemini's leaked self-corrections removed
+(six fields), a gerund (practiced running), glad to ~ (U04), What if, instead and By the way replaced, an ambiguous
+distractor (`I read a book when ...` is also past) replaced by reads, the order items shuffled and given the course's
+capitalisation, need (U03) kept out of the transfer models. Blind solve (fresh Sonnet, rendered page + transcripts): all 29 choice
+keys and both T/F matched; it exposed an odd order item (If you have time, I will help you → If I have time), an
+L3 rain plan split over two lines (now one if-sentence) and a vague reading line (quiet things → stay home). The first Grade 8 data reading: a 30-student survey table
+plus Mika's talk, one item from the table only, one needing table and text (11 − 4), one linking a person to a row.
+28 cards append the U02 subdeck (deck_offsets [u01, u02]); a learner who imported the U01-only deck keeps its notes,
+schedules and review log when importing this one. Next: U03 to-infinitive (noun) and gerund, opening with S00 第1問 問3,
+第2問-7, 第4問-1 / -3.
