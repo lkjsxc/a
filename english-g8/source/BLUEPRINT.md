@@ -34,7 +34,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
 | S00 | はじめに・中2の入口チェック (45 min) | 中2 第1部 | Grade 8 map, how the part works, 25-minute check of the Grade 7 foundations, routing table to Grade 7 units, review plan; no cards | U06–U17B | before Term 1 |
-| U01 | 未来の文 be going to / will | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
+| U01 | 未来の文 be going to / will (57 min, staged) | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
 | U02 | 接続詞 when / if / that・because | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
 | U03 | to不定詞①（〜すること）と動名詞 | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
@@ -77,3 +77,15 @@ reworded so it does not go stale when U01 appears. 25 items: listening 3 (2 choi
 wants to), verb forms 8, pronouns 2 + word order 3, error correction 4, reading 3 (2 choice + 1 written answer),
 writing 2. Twelve choice keys, ア3 イ3 ウ3 エ3, no letter twice in a row. When U01 is published, update S00 §6's
 "公開されしだい" line to link it.
+
+## U01 future (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-npxi5_g3, "4 Neon", Deeper analysis) from the editor's section-by-section
+design; Opus edited it and placed the choice keys. Editor changes: a Grade 9 form removed from a transfer model
+(help + O + base), unknown words replaced (too ~ for, arrive, won), a repeated example replaced, the three weather items
+varied (Saturday rain vs Sunday sun in the exam listening, the morning in the dialogue item), a defensible distractor
+(Yes, I will help.) replaced, card hints written in the course style. Retrieval opener from S00 第2問-2 (can + base),
+第2問-4 / 第4問-4 (were, be agreement), plus is + -ing. 26 cards create the first Grade 8 subdeck (deck_offsets [u01]).
+NoteIDs carry the course prefix `g8-` (course.yaml `anki.note_prefix`): without it a Grade 8 TSV row u01-001 overwrote
+the Grade 7 TSV note u01-001 on import (Anki 26.11). Will-contractions (I'll, won't, ...) are accepted automatically.
+Next: U02 when / if / that・because, opening with S00 第1問 問2, 第2問-5, 第3問B-3, 第6問.

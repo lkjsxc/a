@@ -1,0 +1,8 @@
+# Reviewed speech-recognition mismatches. Each entry is valid only while Whisper hears exactly `heard`;
+# any change to the audio invalidates it. Reasons cite the phonemes sent to Kokoro (eSpeak IPA).
+eg8-u01-001-w:
+  heard: Be going, too.
+  reason: Isolated phrase with no context. Synthesized as /biː ɡˈoʊɪŋ tuː/ (phonemes reviewed); citation-form "to" is /tuː/, so Whisper chose the homophone "too".
+eg8-u01-021-w:
+  heard: Terry
+  reason: Isolated word with no context. Synthesized as /kˈæɹi/ (phonemes reviewed); Whisper chose a near minimal pair.

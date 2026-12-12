@@ -133,9 +133,12 @@ async function checkCourse(id: string) {
     const ids = new Set<string>();
     for (const r of rows) {
       if (r.length !== 9) fail(`TSV ${r[0]}: ${r.length} fields`);
-      if (!/^[a-z]\d\d[a-z]?-\d{3}$/.test(r[0]) || ids.has(r[0])) fail(`TSV: bad or duplicate id ${r[0]}`);
+      // NoteID = course prefix (english-g8: g8-, english-g7: none) + card id; the prefix keeps TSV GUIDs unique across courses.
+      const prefix = id === 'english-g7' ? '' : `g${id.slice('english-g'.length)}-`;
+      const m = r[0].startsWith(prefix) ? r[0].slice(prefix.length).match(/^([a-z]\d\d[a-z]?)-\d{3}$/) : null;
+      if (!m || ids.has(r[0])) fail(`TSV: bad or duplicate id ${r[0]}`);
       ids.add(r[0]);
-      if (!r[8].split(' ').includes(`${id}::${r[0].split('-')[0]}`) || !new RegExp(`${id}::(word|phrase|sentence)`).test(r[8])) fail(`TSV ${r[0]}: tags ${r[8]}`);
+      if (!m || !r[8].split(' ').includes(`${id}::${m[1]}`) || !new RegExp(`${id}::(word|phrase|sentence)`).test(r[8])) fail(`TSV ${r[0]}: tags ${r[8]}`);
       if (r.slice(1, 5).some(v => !v.trim())) fail(`TSV ${r[0]}: empty required field`);
       if (/\{\{|TODO|TBD|XXX/.test(r.join(' '))) fail(`TSV ${r[0]}: placeholder text`);
     }

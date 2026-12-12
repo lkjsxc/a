@@ -14,18 +14,38 @@
     "check": 12
    },
    "total": 45
+  },
+  {
+   "id": "u01",
+   "title": "未来の文　be going to / will",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "explain": 12,
+    "practice": 15,
+    "listening": 9,
+    "reading": 7,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 57
   }
  ],
  "counts": {
-  "units": 1,
-  "cards": 0,
-  "ankiCards": 0,
-  "apkgMedia": 0,
-  "siteAudio": 2,
-  "siteAudioSeconds": 109.0,
-  "listening_tracks": 1,
-  "practice_items": 25,
-  "reading_passages": 1
+  "units": 2,
+  "cards": 26,
+  "ankiCards": 52,
+  "apkgMedia": 52,
+  "siteAudio": 8,
+  "siteAudioSeconds": 402.8,
+  "diagrams": 2,
+  "listening_tracks": 4,
+  "practice_basic": 15,
+  "practice_exam": 15,
+  "practice_items": 82,
+  "practice_standard": 12,
+  "reading_passages": 2,
+  "speaking_tracks": 2
  },
  "audio": [
   {
@@ -43,6 +63,54 @@
    "duration": 30.02,
    "key": "81181d998e0822777ecbd61537ec299880b1ed736ae5af69224a3750adf6e51f",
    "transcript": "Hi, Mika! Last Saturday, I went to a flower park with my mother. It was warm and sunny, and there were many yellow flowers near the pond. First, we took many pictures. At two in the afternoon, we were eating lunch under a big tree. Then I saw a small white bird near our bench. I felt very happy because the bird sang a nice song. After that, we bought two small plants for our garden. How was your spring vacation?"
+  },
+  {
+   "id": "u01-l1",
+   "file": "audio/u01-l1.mp3",
+   "kind": "listening",
+   "duration": 39.58,
+   "key": "17c31802033a24061e0da820646b238a077a462f27f2dfa92d7a7ba12c9213a5",
+   "transcript": "Hi, Emma. What are you going to do this weekend? Hi, Ken. I'm going to clean my room on Saturday morning. How about you? I'm going to watch a soccer game with my brother on Sunday. He bought the tickets last week. Really? That's great! Will it be sunny on Sunday? Yes, it will. It will be sunny and warm on Sunday. Nice! What are you going to do on Saturday afternoon? I'm going to practice tennis at the park with Tom. Sounds good. I'm free on Saturday afternoon. I'll come to the park and watch you! Great! See you tomorrow afternoon."
+  },
+  {
+   "id": "u01-l2",
+   "file": "audio/u01-l2.mp3",
+   "kind": "listening",
+   "duration": 80.57,
+   "key": "0c2e303ff6031d8f240d7f2e3cba94a928ed2c4a719d05bb0a9afd40f687ead3",
+   "transcript": "Number one. Tom, will it be sunny this weekend? No, it won't be sunny on Saturday. It will be rainy on Saturday. But it won't rain on Sunday. It will be sunny all day. Question. How will the weather be on Saturday? Number two. Are you going to play basketball next Sunday, Daniel? No, I'm not. I'm going to go to the museum with my dad at ten. Question. What is Daniel going to do next Sunday? Number three. Ken, this box is very heavy. Will you carry it to the classroom? Sure, no problem. Let's go. Question. What will Ken do for Mika? Number one. Tom, will it be sunny this weekend? No, it won't be sunny on Saturday. It will be rainy on Saturday. But it won't rain on Sunday. It will be sunny all day. Question. How will the weather be on Saturday? Number two. Are you going to play basketball next Sunday, Daniel? No, I'm not. I'm going to go to the museum with my dad at ten. Question. What is Daniel going to do next Sunday? Number three. Ken, this box is very heavy. Will you carry it to the classroom? Sure, no problem. Let's go. Question. What will Ken do for Mika?"
+  },
+  {
+   "id": "u01-l3",
+   "file": "audio/u01-l3.mp3",
+   "kind": "listening",
+   "duration": 56.54,
+   "key": "4c817e36c2fac0961ce1fecf154482e149be2dfde25936909b367be44177ba2b",
+   "transcript": "Good afternoon, everyone. Let's check the weather for tomorrow. It will be rainy tomorrow morning. It won't rain in the afternoon. It will be sunny and warm in the afternoon. The soccer club isn't going to practice in the morning. They are going to practice at three o'clock. Question one. How will the weather be tomorrow afternoon? Question two. What time is the soccer club going to practice tomorrow? Good afternoon, everyone. Let's check the weather for tomorrow. It will be rainy tomorrow morning. It won't rain in the afternoon. It will be sunny and warm in the afternoon. The soccer club isn't going to practice in the morning. They are going to practice at three o'clock. Question one. How will the weather be tomorrow afternoon? Question two. What time is the soccer club going to practice tomorrow?"
+  },
+  {
+   "id": "u01-r1",
+   "file": "audio/u01-r1.mp3",
+   "kind": "reading",
+   "duration": 45.41,
+   "key": "5cddd4b78b0120cc2ae3eb66c945dce95ebc3cddcb9d6cf170365e7ce68ab180",
+   "transcript": "Dear Grandma, How are you? Golden Week starts soon in Japan! My family is going to take a trip to Kyoto on May 3rd. Dad bought the train tickets last week. On May 3rd, we are going to visit old temples and walk near the river. On May 4th, we aren't going to go out in the morning. We are going to rest at the hotel because we will be tired. In the afternoon, we are going to eat ramen and buy some gifts for you. It will be sunny and warm on May 3rd and May 4th. I am very happy about that! Oh, I have a good idea! I'll take a lot of pictures in Kyoto and send them to you next week. What are you going to do in Canada next week? Love, Emma"
+  },
+  {
+   "id": "u01-s1",
+   "file": "audio/u01-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.78,
+   "key": "c5f1431bd8489883e3ee6fea7e4f30d70a05fb8abf7097dede8b4954f3fc48d6",
+   "transcript": "Tom, are you going to play in the practice match this Saturday? Yes, I am. It starts at nine o'clock at our school. It will be an exciting match! Thanks! Mika, will you take some pictures of our team? Sure, no problem. I'll bring some cold water, too. Really? Thank you very much, Mika!"
+  },
+  {
+   "id": "u01-s1-r",
+   "file": "audio/u01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 51.89,
+   "key": "a78c5b9c38947caf046ebe6eb02fc49632690a290505a76f2b9d53a4edac8ee2",
+   "transcript": "Tom, are you going to play in the practice match this Saturday? Yes, I am. It starts at nine o'clock at our school. It will be an exciting match! Thanks! Mika, will you take some pictures of our team? Sure, no problem. I'll bring some cold water, too. Really? Thank you very much, Mika!"
   }
  ],
  "spellingUnknown": [],
@@ -59,6 +127,19 @@
    "limit": 0.35,
    "longestRun": 1,
    "sequence": "ウアイエアウエイアウイエ"
+  },
+  "source/units/u01.md": {
+   "items": 28,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 5
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イエウアエイウアエイウアエウイイウアエイウアイウアイウア"
   }
  },
  "tts": {

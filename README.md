@@ -4,7 +4,7 @@
 
 **[学習サイトを開く](https://lkjsxc.github.io/a/)**
 
-[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [中1英語の目次](https://lkjsxc.github.io/a/english-g7/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
+[社会の目次](https://lkjsxc.github.io/a/social-studies/) / [理科の目次](https://lkjsxc.github.io/a/000005/) / [中1英語の目次](https://lkjsxc.github.io/a/english-g7/) / [中2英語のページ一覧](https://lkjsxc.github.io/a/english-g8/) / [教材一覧](https://lkjsxc.github.io/a/library.html) / [ダウンロード](https://lkjsxc.github.io/a/downloads.html)
 
 ## 構成
 
@@ -19,6 +19,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 |[social-studies](social-studies/README.md)|中学校3年間の社会。76単元、確認問題228問、総合問題3回・72問、Ankiカード1,293枚|
 |[000005](000005/README.md)|小学校・中学校の理科。本文・資料、全857枚のカードと基礎150枚の選択版|
 |[english-g7](english-g7/README.md)|中1英語（ゼロから3学期の先取りまで）。文字と音から2学期末までの文法、3学期の先取り（U17B・総まとめテストR03）、練習問題、音声付きのAnkiデータ|
+|[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
 |[000001.csv](000001.csv)|英単語・対訳2,286枚|
 |[000002.csv](000002.csv)|初級英会話・語彙206枚|
 |[000003.csv](000003.csv)|色彩理論・絵画62枚|

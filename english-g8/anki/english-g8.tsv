@@ -1,0 +1,31 @@
+#separator:tab
+#html:true
+#guid column:1
+#tags column:9
+#columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+g8-u01-001	be going to	〜するつもりだ・〜する予定だ	My brother is going to cook dinner this evening.	兄は今晩、夕食を作る予定です。	be は主語に合わせて am / is / are		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-002	will	〜でしょう・〜します（未来）	She will be a good teacher someday.	彼女はいつか、よい先生になるでしょう。	主語が何でも形は同じ。あとは動詞の原形		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-003	won&#x27;t	〜しないでしょう・〜しません（will not）	He won&#x27;t forget your birthday.	彼はあなたの誕生日を忘れないでしょう。	will not の短縮形		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-004	I&#x27;ll	私は〜します（I will）	I&#x27;ll call you after dinner.	夕食のあとに電話しますね。	I will の短縮形		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-005	Will you open the window?	窓を開けてくれませんか。	It&#x27;s hot in this room. Will you open the window?	この部屋は暑いですね。窓を開けてくれませんか。	依頼の Will you ~?		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
+g8-u01-006	Sure.	いいですよ・もちろん。	Will you pass me the salt? — Sure.	塩を取ってくれませんか。—いいですよ。	依頼への返事		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-007	No problem.	いいですよ・問題ありません。	Will you help me with this box? — No problem.	この箱を運ぶのを手伝ってくれませんか。—いいですよ。	依頼への返事（2語）		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-008	tomorrow	明日	Our school festival starts tomorrow.	私たちの学校の文化祭は明日始まります。	Our school festival starts t＿＿＿＿＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-009	tomorrow morning	明日の朝	I&#x27;m going to get up at six tomorrow morning.	私は明日の朝、6時に起きるつもりです。	I&#x27;m going to get up at six ＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-010	tonight	今夜	Are you going to stay home tonight?	あなたは今夜、家にいる予定ですか。	Are you going to stay home t＿＿＿＿＿＿?		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-011	this weekend	今週末	We&#x27;re going to have a picnic this weekend.	私たちは今週末、ピクニックをする予定です。	前置詞はつけない		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-012	next week	来週	Mr. Brown will teach us a new song next week.	ブラウン先生は来週、私たちに新しい歌を教えてくれるでしょう。	前置詞はつけない		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-013	next month	来月	My cousin is going to come to Japan next month.	私のいとこは来月、日本に来る予定です。	My cousin is going to come to Japan ＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-014	soon	もうすぐ・すぐに	Summer vacation will start soon.	もうすぐ夏休みが始まります。	Summer vacation will start s＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-015	someday	いつか	I want to visit Australia someday.	私はいつか、オーストラリアを訪れたいです。	I want to visit Australia s＿＿＿＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-016	in the future	将来	What do you want to be in the future?	あなたは将来、何になりたいですか。	What do you want to be ＿＿＿?		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-017	plan	予定・計画	Do you have any plans for this weekend?	今週末、何か予定はありますか。	名詞		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-018	weather	天気	The weather will be nice this Friday.	今週の金曜日は、よい天気になるでしょう。	The w＿＿＿＿＿＿ will be nice this Friday.		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-019	weather forecast	天気予報	Dad watches the weather forecast every morning.	父は毎朝、天気予報を見ます。	Dad watches the ＿＿＿ every morning.		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-020	heavy	重い	This box is very heavy.	この箱はとても重いです。	This box is very h＿＿＿＿.		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-021	carry	運ぶ	Can you carry these books to the library?	これらの本を図書館へ運んでくれますか。	Can you c＿＿＿＿ these books to the library?		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
+g8-u01-022	Golden Week	ゴールデンウィーク	We&#x27;re going to visit Nagano during Golden Week.	私たちはゴールデンウィークに長野を訪れる予定です。	2語とも大文字で始める		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-023	practice match	練習試合	We are going to have a practice match next Saturday.	私たちは次の土曜日に練習試合をする予定です。	We are going to have a ＿＿＿ next Saturday.		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
+g8-u01-024	What are you going to do?	何をする予定ですか。	We have no school tomorrow. What are you going to do?	明日は学校が休みですね。何をする予定ですか。	予定をたずねる		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
+g8-u01-025	It will be sunny tomorrow.	明日は晴れるでしょう。	Let&#x27;s play tennis in the park. It will be sunny tomorrow.	公園でテニスをしよう。明日は晴れるよ。	天気の予想。be を忘れない		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence
+g8-u01-026	I&#x27;ll get it.	私が出ます・私が取ります。	Someone is at the door. I&#x27;ll get it.	だれか玄関に来ています。私が出ますね。	その場で決めたこと		U01 未来の文　be going to / will	english-g8::u01 english-g8::sentence

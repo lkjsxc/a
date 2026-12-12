@@ -10,7 +10,9 @@ A release build is `python english-tools/build.py <course> --verify-asr --verify
 
 `id` (the directory name), `title`, `label` (prefix of unit labels in titles: empty for Grade 7, `中2 ` for Grade 8, so the
 shared English sidebar never shows two plain S00), `units` with their sidebar `group`, and `anki`: note type `model_id` and
-`model_name`, parent `deck` name, `deck_base_id`, card `media_prefix` and `deck_offsets`. Each course has its own note type
+`model_name`, parent `deck` name, `deck_base_id`, card `media_prefix`, `note_prefix` and `deck_offsets`. `note_prefix` (Grade 8: `g8-`, Grade 7: none)
+starts the NoteID field, which is also the TSV GUID column: card ids restart at `u01-001` in each course, and without the prefix a
+Grade 8 TSV row replaced the Grade 7 TSV note with the same id on import (Anki 26.11). APKG GUIDs hash course id + card id. Each course has its own note type
 and deck, so importing one course never changes another course's notes or study records. Never change a published ID or
 deck name: Anki keys decks by ID and a renamed parent splits learners' subdecks on upgrade (tested with Anki 26.11, b2f1b04).
 The site lists the courses in `site/build.ts` (`englishCourses`) and checks each in `site/check-english.ts`.

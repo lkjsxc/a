@@ -87,7 +87,10 @@ CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she
                 ("it's", "it is"), ("we're", "we are"), ("they're", "they are"), ("that's", "that is"),
                 ("what's", "what is"), ("who's", "who is"), ("where's", "where is"), ("how's", "how is"),
                 ("isn't", "is not"), ("aren't", "are not"), ("don't", "do not"), ("doesn't", "does not"),
-                ("can't", "cannot"), ("I'm not", "I am not")]
+                ("can't", "cannot"), ("I'm not", "I am not"),
+                # will (english-g8 U01 on): no Grade 7 or S00 source contains these, so their pages do not change
+                ("I'll", "I will"), ("you'll", "you will"), ("he'll", "he will"), ("she'll", "she will"),
+                ("it'll", "it will"), ("we'll", "we will"), ("they'll", "they will"), ("won't", "will not")]
 
 
 class ContentError(Exception):
@@ -160,6 +163,7 @@ PRONUNCIATION = [
     (r"^Close\b", "klˈoʊz", None),                 # imperative verb
     (r"\bread\b", "ɹˈɛd", r"eg7-u17-016-[ws]"),   # past tense card
     (r"\bheard\b", "hˈɜɹd", r"(eg7-)?u17a-.*"),   # eSpeak en-us gives non-rhotic /hˈɜːd/ (heard as "hard", "third"); A/B: "Heard" in small.en and medium.en
+    (r"^I'll$", "ˈaɪl", r"eg8-u01-004-w"),        # vocabulary card alone: eSpeak gives unstressed /aɪl/ (heard as "Vile")
 ]
 
 
@@ -623,8 +627,14 @@ def hint_for(card: dict) -> str:
     return ""
 
 
+def note_id(c: dict) -> str:
+    """NoteID field = TSV GUID column. The course prefix (english-g8: "g8-") keeps it unique across courses: without it
+    a Grade 8 TSV row u01-001 overwrote the Grade 7 TSV note u01-001 on import (tested with Anki 26.11). Grade 7 has none."""
+    return COURSE["anki"].get("note_prefix", "") + c["id"]
+
+
 def card_fields(c: dict, with_audio: bool) -> list[str]:
-    return [c["id"], esc(c["en"]), esc(c["ja"]), esc(c["ex"]), esc(c["exja"]), esc(hint_for(c)), esc(c.get("note", "")),
+    return [note_id(c), esc(c["en"]), esc(c["ja"]), esc(c["ex"]), esc(c["exja"]), esc(hint_for(c)), esc(c.get("note", "")),
             f"[sound:{media(c['id'], 'w')}.mp3]" if with_audio else "", f"[sound:{media(c['id'], 's')}.mp3]" if with_audio else "",
             esc(f"{c['unit'].upper()} {c['unit_title']}")]
 
@@ -817,7 +827,7 @@ def anki_verify(apkg: Path, tsv: Path, cards: list[dict]) -> dict:
     tnids = col.find_notes("")
     tguids = {col.get_note(n).guid for n in tnids}
     tags = sorted({t for n in tnids for t in col.get_note(n).tags})
-    report["tsv"] = {"notes": len(tnids), "guidsMatchIds": tguids == {c["id"] for c in cards},
+    report["tsv"] = {"notes": len(tnids), "guidsMatchIds": tguids == {note_id(c) for c in cards},
                      "delimiter": meta.delimiter, "isHtml": meta.is_html, "guidColumn": meta.guid_column, "tagsColumn": meta.tags_column,
                      "tagSample": tags[:5], "tagCount": len(tags)}
     col.import_csv(req)

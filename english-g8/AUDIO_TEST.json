@@ -1,8 +1,23 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 2,
- "exact": 2,
- "reviewed": {},
+ "files": 60,
+ "exact": 58,
+ "reviewed": {
+  "eg8-u01-001-w": {
+   "expected": "be going to",
+   "heard": "Be going, too.",
+   "errors": 1,
+   "words": 3,
+   "review": "Isolated phrase with no context. Synthesized as /biː ɡˈoʊɪŋ tuː/ (phonemes reviewed); citation-form \"to\" is /tuː/, so Whisper chose the homophone \"too\"."
+  },
+  "eg8-u01-021-w": {
+   "expected": "carry",
+   "heard": "Terry",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /kˈæɹi/ (phonemes reviewed); Whisper chose a near minimal pair."
+  }
+ },
  "unresolved": {},
  "passed": true
 }

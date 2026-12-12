@@ -7,7 +7,9 @@ anki:  # separate note type and deck: importing Grade 8 never touches the Grade 
   deck: 英語 中2
   deck_base_id: 1733900001000  # Grade 7 subdecks use 1733900000800 + offset
   media_prefix: eg8
+  note_prefix: g8-  # NoteID / TSV GUID column: keeps g8-u01-001 apart from the Grade 7 note u01-001 (Anki 26.11 TSV test)
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder. S00 has no cards.
-  deck_offsets: []
+  deck_offsets: [u01]
 units:
   - {id: s00, group: 中2 第1部 1学期の文法}
+  - {id: u01, group: 中2 第1部 1学期の文法}
