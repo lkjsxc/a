@@ -23,7 +23,9 @@ async function walk(dir: string) {
     if (item.isDirectory()) await walk(name); else files.push(name);
   }
 }
-await walk('social-studies'); await walk('000005'); await walk('english-g7');
+// English courses in learning order: one English room, Grade 7 then Grade 8 (each has its own source, build and deck).
+const englishCourses = ['english-g7', 'english-g8'];
+await walk('social-studies'); await walk('000005'); for (const c of englishCourses) await walk(c);
 files.push('000001.csv', '000002.csv', '000003.csv', '000004.json', 'LICENSE', 'NOTICE');
 const markdown = files.filter(f => f.endsWith('.md'));
 const sources = new Set(markdown);
@@ -68,15 +70,17 @@ for (const d of decks) if (d.cards.some(c => !c.front || !c.back || /<script|\bo
 const pages: Page[] = [];
 const publishedTargets = new Set([...copied, ...markdown.map(route)]);
 for (const source of markdown) pages.push(render(source, await readFile(path.join(root, source), 'utf8'), sources, publishedTargets, images, base));
-// English unit order and parts come from the course build report, so r01 sorts after u11, not after u17.
-const englishUnits = (JSON.parse(await readFile(path.join(root, 'english-g7/BUILD_REPORT.json'), 'utf8')) as { units: { id: string; group: string }[] }).units;
+// English unit order and parts come from each course's build report, so r01 sorts after u11, not after u17, and the
+// Grade 8 units follow the last Grade 7 unit.
+const englishUnits: { source: string; group: string }[] = [];
+for (const c of englishCourses) for (const u of (JSON.parse(await readFile(path.join(root, c, 'BUILD_REPORT.json'), 'utf8')) as { units: { id: string; group: string }[] }).units) englishUnits.push({ source: `${c}/units/${u.id}.md`, group: u.group });
 for (const p of pages.filter(p => p.section === '英語' && p.lesson)) {
-  const unit = englishUnits.find(u => `english-g7/units/${u.id}.md` === p.source);
+  const unit = englishUnits.find(u => u.source === p.source);
   if (!unit) throw new Error(`English unit missing from BUILD_REPORT.json: ${p.source}`);
   p.group = unit.group;
 }
 const scienceOrder = ['00_start_here', '01_skills', '02_grade_maps', 'inquiry', 'physics', 'chemistry', 'biology', 'earth_science'];
-const englishRank = (p: Page) => { const i = englishUnits.findIndex(u => `english-g7/units/${u.id}.md` === p.source); return 10 + (i < 0 ? 0.99 : i / 100); };
+const englishRank = (p: Page) => { const i = englishUnits.findIndex(u => u.source === p.source); return 10 + (i < 0 ? 0.99 : i / 1000); };
 const rank = (p: Page) => p.section === '英語' ? englishRank(p) : p.section === '社会' ? ({ F: 0, G: 1, H: 2, C: 3 }[path.basename(p.path)[0]] ?? 4) : 5 + (scienceOrder.indexOf(p.source.split('/')[2]) + 1) / 10;
 const startRank = (p: Page) => p.source.endsWith('/learning_plan.md') ? 0 : p.source.endsWith('/how_to_read_cards.md') ? 1 : 2;
 pages.sort((a, b) => rank(a) - rank(b) || startRank(a) - startRank(b) || a.source.localeCompare(b.source, 'en'));

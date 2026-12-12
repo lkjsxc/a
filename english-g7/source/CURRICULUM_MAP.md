@@ -88,7 +88,7 @@ Absent or near-absent at the first checkpoint (U14A then added Me, too, Sounds g
 
 ## Grades 8–9 and the advanced stage (sequence after Grade 7)
 
-1. Grade 8 core: will / be going to; must / have to / should / may; when / if / because / that clauses; to-infinitive (three uses) and gerunds; comparison; SVOO and SVOC; There was; It is ~ for ~ to ~. Each unit recycles Grade 7 words on cards with new examples and opens with retrieval items from two earlier units.
+1. Grade 8 core: mapped unit by unit in `english-g8/source/BLUEPRINT.md` (separate course `english-g8`, staged from its entry check S00). There was / were is no longer on this list: U17B teaches it.
 2. Grade 9 core: present perfect (experience, completion, continuation) and perfect progressive; passive; participles as modifiers; relative pronouns; indirect questions; tell/want + O + to, make/let/help + O + bare infinitive; basic subjunctive.
 3. Cumulative skills strand from Grade 8 on: listening with written answers, survey/graph reading, e-mail and opinion writing with reasons (25–50 words), story reading for feelings and actions, and a speaking task per unit with a model answer and rubric.
 4. Advanced entrance sets: original timed mixed sets in three tiers (standard, upper, all-English upper tier on the Osaka C model), each with an unseen listening, a data task, a long dialogue, a story or essay, and free writing. Errors on a fresh set select remediation units.
@@ -96,5 +96,5 @@ Absent or near-absent at the first checkpoint (U14A then added Me, too, Sounds g
 ## Checkpoint rules for each increment
 
 Gemini drafts learner prose from this map and public or original inputs only. Opus reviews answer keys, alternatives and
-prerequisite order, then runs `python english-g7/tools/build.py --verify-asr --verify-anki`, `npm run verify` and
+prerequisite order, then runs `python english-tools/build.py <course> --verify-asr --verify-anki`, `npm run verify` and
 `npm run test:browser`. Existing note IDs, page URLs and the other subjects must survive every increment.

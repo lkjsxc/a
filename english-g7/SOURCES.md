@@ -24,7 +24,7 @@
 - Anki Manual, Importing — Text Files https://docs.ankiweb.net/manual/importing/text-files
 - Anki Manual, Importing — Packaged Decks https://docs.ankiweb.net/manual/importing/packaged-decks
 
-APKGは生成スクリプト（`english-g7/tools/build.py`、genanki 0.13.1を使用）で作成しています。NoteIDから決まるGUIDを使うため、再生成しても同じカードとして更新されます。
+APKGは生成スクリプト（`english-tools/build.py`、genanki 0.13.1を使用）で作成しています。NoteIDから決まるGUIDを使うため、再生成しても同じカードとして更新されます。
 
 ## 音声
 

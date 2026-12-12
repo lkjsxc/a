@@ -50,7 +50,7 @@ Supplementary lessons take the id of the unit they follow plus a letter (u14a), 
 
 ## Audio
 
-Kokoro-82M v1.0 (Apache-2.0) via kokoro-onnx; American English voices; cast in `tools/build.py` (`CAST`).
+Kokoro-82M v1.0 (Apache-2.0) via kokoro-onnx; American English voices; cast in `english-tools/build.py` (`CAST`).
 Every file is verified by faster-whisper `small.en` against its transcript (`AUDIO_TEST.json`), duration and stream checked by mutagen and by `site/check-english.ts`.
 
 ## Anki

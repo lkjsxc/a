@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
-"""Build the Grade 7 English course from english-g7/source/.
+"""Build one English course (english-g7, english-g8, ...) from <course>/source/.
+
+Usage: python english-tools/build.py <course> [options]
 
 Outputs (all committed, all published by site/build.ts):
-  english-g7/*.md, english-g7/units/*.md   rendered study documents (Markdown + safe HTML)
-  english-g7/audio/*.mp3                    listening, reading and shadowing audio (Kokoro-82M TTS)
-  english-g7/anki/english-g7.apkg           Anki package with embedded card audio
-  english-g7/anki/english-g7.tsv            the same notes as UTF-8 TSV
-  english-g7/BUILD_REPORT.json              minutes, counts, audio inventory and content-check results
+  <course>/*.md, <course>/units/*.md   rendered study documents (Markdown + safe HTML)
+  <course>/audio/*.mp3                  listening, reading and shadowing audio (Kokoro-82M TTS)
+  <course>/anki/<course>.apkg           Anki package with embedded card audio (only when the course has cards)
+  <course>/anki/<course>.tsv            the same notes as UTF-8 TSV
+  <course>/BUILD_REPORT.json            minutes, counts, audio inventory and content-check results
+
+Per-course settings live in <course>/source/course.yaml: the unit label, the Anki note type, deck names and IDs, the
+card media prefix and the frozen subdeck offsets.
 
 Options:
   --verify-asr    transcribe every audio file with faster-whisper and compare with its transcript
@@ -37,14 +42,33 @@ import yaml
 for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ.setdefault(_var, "1")
 
-ROOT = Path(__file__).resolve().parents[1]
-REPO = ROOT.parent
-SRC = ROOT / "source"
-AUDIO = ROOT / "audio"
-ASR_CACHE = Path.home() / ".cache" / "eng-g7-asr" / "small.en-int8-beam5"  # raw transcripts by audio key
-ANKI = ROOT / "anki"
-CACHE = Path(os.environ.get("ENGLISH_G7_CACHE", Path.home() / ".cache" / "english-g7"))
+REPO = Path(__file__).resolve().parents[1]
+# Set by configure() for the course being built; ProcessPoolExecutor workers inherit them (fork).
+ROOT = SRC = AUDIO = ANKI = CACHE = Path()
+COURSE: dict = {}
+# Raw transcripts keyed by the audio content hash, shared by every course (the name predates english-g8).
+ASR_CACHE = Path.home() / ".cache" / "eng-g7-asr" / "small.en-int8-beam5"
 MODEL_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "eng-g7-models"))
+
+
+def configure(course_id: str) -> dict:
+    """Point the build at REPO/<course_id> and load its course.yaml."""
+    global ROOT, SRC, AUDIO, ANKI, CACHE, COURSE
+    if not re.fullmatch(r"english-[a-z0-9-]+", course_id) or not (REPO / course_id / "source" / "course.yaml").exists():
+        raise SystemExit(f"unknown course {course_id!r}: expected a directory with source/course.yaml")
+    ROOT = REPO / course_id
+    SRC, AUDIO, ANKI = ROOT / "source", ROOT / "audio", ROOT / "anki"
+    CACHE = Path.home() / ".cache" / course_id
+    COURSE = yaml.safe_load((SRC / "course.yaml").read_text(encoding="utf-8"))
+    if COURSE.get("id") != course_id:
+        raise ContentError(f"{SRC / 'course.yaml'}: id must be {course_id}")
+    return COURSE
+
+
+def label(uid: str) -> str:
+    """Unit label shown in titles and lists: the course prefix (中2 for english-g8) plus the id (S00, U14A)."""
+    return f"{COURSE.get('label', '')}{uid.upper()}"
+
 MODEL_FILES = {"kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
                "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"}
 
@@ -433,7 +457,7 @@ class Compiler:
             if not re.fullmatch(rf"{unit['id']}-\d{{3}}", c["id"]):
                 raise ContentError(f"{where}: card id {c['id']} must look like {unit['id']}-001")
             self.uid(c["id"], where)
-            c = dict(c, unit=unit["id"], unit_title=unit["title"], tags=f"english-g7::{unit['id']} english-g7::{c.get('kind', 'word')}")
+            c = dict(c, unit=unit["id"], unit_title=unit["title"], tags=f"{COURSE['id']}::{unit['id']} {COURSE['id']}::{c.get('kind', 'word')}")
             self.cards.append(c)
             self.english.append((where, c["en"]))
             self.english.append((where, c["ex"]))
@@ -571,13 +595,13 @@ def probe_duration(path: Path) -> float:
 
 
 # --------------------------------------------------------------------------- Anki
-MODEL_ID, DECK_BASE_ID = 1733900000701, 1733900000800
+# Anki identity per course (course.yaml `anki`): note type ID and name, deck name and base ID, card media prefix.
 # Subdeck IDs are frozen per unit id: Anki keys decks by ID, so a position-based ID would move learners' existing
-# subdecks whenever a lesson is inserted. Append new unit ids here with the next free offset; never reorder.
-DECK_OFFSETS = {uid: i for i, uid in enumerate(
-    ["s00", "u01", "u02", "u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "r01", "u12", "u13", "u14",
-     "u15", "u16", "u17", "r02",  # published 2026-12-12 in this order (offsets 0-19)
-     "u14a", "u15a", "u17a", "u17b", "r03"])}
+# subdecks whenever a lesson is inserted. `deck_offsets` only grows at the end; never reorder it.
+def media(card_id: str, kind: str) -> str:
+    return f"{COURSE['anki']['media_prefix']}-{card_id}-{kind}"
+
+
 CARD_CSS = """.card{font-family:system-ui,"Noto Sans JP","Hiragino Sans",sans-serif;font-size:22px;line-height:1.6;text-align:center;color:#20252c;background:#fff}
 .en{font-size:30px;font-weight:600}.ja{font-size:22px}.ex{font-size:19px;margin-top:.8em}.exja{font-size:16px;color:#555e68}.note{font-size:15px;color:#424b56;margin-top:.8em;text-align:left;display:inline-block}.hint{font-size:18px;color:#424b56;margin-top:.6em}.unit{font-size:12px;color:#6b7480;margin-top:1.2em}
 .nightMode .card,.night_mode .card{color:#e8eaed;background:#1e1f22}.nightMode .exja,.nightMode .note,.nightMode .hint,.nightMode .unit{color:#b4bac2}
@@ -601,27 +625,31 @@ def hint_for(card: dict) -> str:
 
 def card_fields(c: dict, with_audio: bool) -> list[str]:
     return [c["id"], esc(c["en"]), esc(c["ja"]), esc(c["ex"]), esc(c["exja"]), esc(hint_for(c)), esc(c.get("note", "")),
-            f"[sound:eg7-{c['id']}-w.mp3]" if with_audio else "", f"[sound:eg7-{c['id']}-s.mp3]" if with_audio else "",
+            f"[sound:{media(c['id'], 'w')}.mp3]" if with_audio else "", f"[sound:{media(c['id'], 's')}.mp3]" if with_audio else "",
             esc(f"{c['unit'].upper()} {c['unit_title']}")]
 
 
 def build_apkg(cards: list[dict], units: list[dict], media_dir: Path, target: Path):
     import genanki
-    model = genanki.Model(MODEL_ID, "英語中1（音声・つづり）", fields=[{"name": f} for f in FIELDS],
+    cfg = COURSE["anki"]
+    offsets = {uid: i for i, uid in enumerate(cfg["deck_offsets"])}
+    if len(offsets) != len(cfg["deck_offsets"]):
+        raise ContentError("course.yaml anki.deck_offsets: duplicate unit id")
+    model = genanki.Model(cfg["model_id"], cfg["model_name"], fields=[{"name": f} for f in FIELDS],
                           templates=[{"name": "英語→意味", "qfmt": FRONT_EN, "afmt": BACK_EN},
                                      {"name": "意味→英語（入力）", "qfmt": FRONT_JA, "afmt": BACK_JA}],
                           css=CARD_CSS, sort_field_index=0)
-    decks, media = [], []
+    decks, files = [], []
     for u in units:
         uc = [c for c in cards if c["unit"] == u["id"]]
         if not uc:
             continue
-        if u["id"] not in DECK_OFFSETS:
-            raise ContentError(f"{u['id']}: add the unit to DECK_OFFSETS")
-        deck = genanki.Deck(DECK_BASE_ID + DECK_OFFSETS[u["id"]], f"英語 中1（2学期末まで）::{u['id'].upper()} {u['title']}")
+        if u["id"] not in offsets:
+            raise ContentError(f"{u['id']}: append the unit to anki.deck_offsets in course.yaml")
+        deck = genanki.Deck(cfg["deck_base_id"] + offsets[u["id"]], f"{cfg['deck']}::{u['id'].upper()} {u['title']}")
         for c in uc:
-            deck.add_note(genanki.Note(model=model, fields=card_fields(c, True), tags=c["tags"].split(), guid=genanki.guid_for("english-g7", c["id"])))
-            media += [media_dir / f"eg7-{c['id']}-w.mp3", media_dir / f"eg7-{c['id']}-s.mp3"]
+            deck.add_note(genanki.Note(model=model, fields=card_fields(c, True), tags=c["tags"].split(), guid=genanki.guid_for(COURSE["id"], c["id"])))
+            files += [media_dir / f"{media(c['id'], 'w')}.mp3", media_dir / f"{media(c['id'], 's')}.mp3"]
         decks.append(deck)
     tmp = Path(tempfile.mkdtemp())
     db = tmp / "collection.anki2"
@@ -639,11 +667,11 @@ def build_apkg(cards: list[dict], units: list[dict], media_dir: Path, target: Pa
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, data)
         put("collection.anki2", db.read_bytes())
-        put("media", json.dumps({str(i): p.name for i, p in enumerate(media)}, ensure_ascii=False))
-        for i, p in enumerate(media):
+        put("media", json.dumps({str(i): p.name for i, p in enumerate(files)}, ensure_ascii=False))
+        for i, p in enumerate(files):
             put(str(i), p.read_bytes())
     shutil.rmtree(tmp)
-    return len(media)
+    return len(files)
 
 
 def build_tsv(cards: list[dict], target: Path):
@@ -765,13 +793,13 @@ def anki_verify(apkg: Path, tsv: Path, cards: list[dict]) -> dict:
     col.import_anki_package(ImportAnkiPackageRequest(package_path=str(apkg), options=ImportAnkiPackageOptions(with_scheduling=False)))
     nids = col.find_notes("")
     guids = {col.get_note(n).guid for n in nids}
-    expected = {genanki.guid_for("english-g7", c["id"]) for c in cards}
+    expected = {genanki.guid_for(COURSE["id"], c["id"]) for c in cards}
     media_dir = Path(col.media.dir())
-    missing = [f"eg7-{c['id']}-{k}.mp3" for c in cards for k in "ws" if not (media_dir / f"eg7-{c['id']}-{k}.mp3").stat().st_size]
+    missing = [f"{media(c['id'], k)}.mp3" for c in cards for k in "ws" if not (media_dir / f"{media(c['id'], k)}.mp3").stat().st_size]
     sample = col.get_note(nids[0])
     report["apkg"] = {"notes": len(nids), "cards": len(col.find_cards("")), "guidsMatch": guids == expected,
                       "fields": list(sample.keys()), "mediaFiles": len(list(media_dir.iterdir())), "missingMedia": missing,
-                      "decks": len([d for d in col.decks.all_names_and_ids() if d.name.startswith("英語 中1")]),
+                      "decks": len([d for d in col.decks.all_names_and_ids() if d.name.startswith(COURSE["anki"]["deck"])]),
                       "templateErrors": [c for c in col.find_cards("") if not col.get_card(c).question().strip()][:5]}
     # Re-import must update in place rather than duplicate.
     col.import_anki_package(ImportAnkiPackageRequest(package_path=str(apkg), options=ImportAnkiPackageOptions(with_scheduling=False)))
@@ -806,6 +834,7 @@ def anki_verify(apkg: Path, tsv: Path, cards: list[dict]) -> dict:
 # --------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("course", help="course directory name, for example english-g7")
     ap.add_argument("--verify-asr", action="store_true")
     ap.add_argument("--verify-anki", action="store_true")
     ap.add_argument("--jobs", type=int, default=4)
@@ -813,7 +842,7 @@ def main():
     ap.add_argument("--draft", action="store_true", help="allow missing units while authoring (never for a release)")
     args = ap.parse_args()
 
-    course = yaml.safe_load((SRC / "course.yaml").read_text(encoding="utf-8"))
+    course = configure(args.course)
     comp = Compiler()
     units, outputs = [], {}
     sources = sorted((SRC / "units").glob("*.md")) + sorted((SRC / "pages").glob("**/*.md"))
@@ -847,7 +876,7 @@ def main():
         rows, group = [], None
         for u in units:
             mins = u.get("minutes") or {}
-            link = f"[{u['id'].upper()}](units/{u['id']}.md)"
+            link = f"[{label(u['id'])}](units/{u['id']}.md)"
             rows.append(f"|{link}|{u['title']}|" + "|".join(str(mins.get(k, "")) if mins.get(k) else "" for k, _ in CATEGORIES) + f"|{u['total']}|")
         return head + "\n".join(rows)
 
@@ -857,7 +886,7 @@ def main():
             if u["group"] != group:
                 group = u["group"]
                 out.append(f"\n### {group}\n")
-            out.append(f"- [{u['id'].upper()}　{u['title']}]({prefix}units/{u['id']}.md)（{u['total']}分）")
+            out.append(f"- [{label(u['id'])}　{u['title']}]({prefix}units/{u['id']}.md)（{u['total']}分）")
         return "\n".join(out).strip()
 
     rendered = {}
@@ -873,7 +902,7 @@ def main():
             table = ("|" + "|".join(lbl for k, lbl in CATEGORIES if mins.get(k)) + "|合計の目安|\n|" + "---:|" * (len([k for k, _ in CATEGORIES if mins.get(k)]) + 1)
                      + "\n|" + "|".join(f"{mins[k]}分" for k, _ in CATEGORIES if mins.get(k)) + f"|**{u['total']}分**|")
             body = body.replace("{{unit_minutes}}", table)
-            body = f"# {meta['id'].upper()}　{meta['title']}\n\n" + body
+            body = f"# {label(meta['id'])}　{meta['title']}\n\n" + body
         body = body.replace("{{minutes_table}}", minutes_table())
         body = body.replace("{{unit_list}}", unit_list("" if src.parent.name != "units" else "../"))
         rendered[src] = (out_rel, meta, body)
@@ -887,9 +916,9 @@ def main():
         return re.sub(r"\s+", " ", text.replace("~", " ")).replace(" ?", "?").replace(" .", ".").strip()
     for c in comp.cards:
         voice = c.get("voice", CARD_VOICE)
-        comp.audio.add(f"eg7-{c['id']}-w", [(voice, c.get("say", spoken(c["en"])), 0.2)], spoken(c["en"]), "card", 0.85)
-        comp.audio.add(f"eg7-{c['id']}-s", [(voice, spoken(c["ex"]), 0.2)], spoken(c["ex"]), "card", 0.9)
-    card_jobs = {k for k in comp.audio.jobs if k.startswith("eg7-")}
+        comp.audio.add(media(c["id"], "w"), [(voice, c.get("say", spoken(c["en"])), 0.2)], spoken(c["en"]), "card", 0.85)
+        comp.audio.add(media(c["id"], "s"), [(voice, spoken(c["ex"]), 0.2)], spoken(c["ex"]), "card", 0.9)
+    card_jobs = {k for k in comp.audio.jobs if k.startswith(COURSE["anki"]["media_prefix"] + "-")}
     for k in card_jobs:
         comp.audio.jobs[k]["file"] = f"../.cache-media/{k}.mp3"  # placeholder, replaced below
 
@@ -950,8 +979,14 @@ def main():
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(text.rstrip() + "\n", encoding="utf-8")
 
-    media_count = build_apkg(comp.cards, units, media_dir, ANKI / "english-g7.apkg")
-    build_tsv(comp.cards, ANKI / "english-g7.tsv")
+    apkg, tsv = ANKI / f"{course['id']}.apkg", ANKI / f"{course['id']}.tsv"
+    if comp.cards:
+        media_count = build_apkg(comp.cards, units, media_dir, apkg)
+        build_tsv(comp.cards, tsv)
+    else:  # Deck files exist exactly when the course has cards (english-g8 starts with an entry check and no cards).
+        media_count = 0
+        for f in (apkg, tsv, ROOT / "ANKI_IMPORT_TEST.json"):
+            f.unlink(missing_ok=True)
 
     site_jobs = {k: j for k, j in comp.audio.jobs.items() if k not in card_jobs}
     report = {
@@ -981,8 +1016,10 @@ def main():
                "unresolved": unresolved, "passed": not unresolved}
         (ROOT / "AUDIO_TEST.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"ASR: {out['exact']}/{len(res)} exact, {len(unresolved)} unresolved")
-    if args.verify_anki:
-        rep = anki_verify(ANKI / "english-g7.apkg", ANKI / "english-g7.tsv", comp.cards)
+    if args.verify_anki and not comp.cards:
+        print("Anki import: skipped, the course has no cards and no deck files")
+    elif args.verify_anki:
+        rep = anki_verify(apkg, tsv, comp.cards)
         import anki
         rep["anki"] = anki.version if hasattr(anki, "version") else "26.11"
         (ROOT / "ANKI_IMPORT_TEST.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

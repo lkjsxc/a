@@ -1,18 +1,29 @@
-# Authoring guide (english-g7/source)
+# Authoring guide (every English course: english-g7, english-g8)
 
-Edit only `source/`; `python english-g7/tools/build.py` generates `english-g7/*.md`, `units/*.md`, `audio/`, `anki/`.
-Check while writing: `python english-g7/tools/build.py --draft --only-check` (venv `~/.cache/eng-g7-venv`). It must print JSON with
+Edit only `<course>/source/`; `python english-tools/build.py <course>` generates `<course>/*.md`, `units/*.md`, `audio/`,
+`anki/` (the deck files only when the course has cards). Check while writing:
+`python english-tools/build.py <course> --draft --only-check` (venv `~/.cache/eng-g7-venv`). It must print JSON with
 no `content error`; every word in `spelling` must be a real proper noun (add it to `source/wordlist-<unit>.txt`, one per line) or fixed.
+A release build is `python english-tools/build.py <course> --verify-asr --verify-anki`; then `npm run verify` and `npm run test:browser`.
+
+## Course file `source/course.yaml`
+
+`id` (the directory name), `title`, `label` (prefix of unit labels in titles: empty for Grade 7, `中2 ` for Grade 8, so the
+shared English sidebar never shows two plain S00), `units` with their sidebar `group`, and `anki`: note type `model_id` and
+`model_name`, parent `deck` name, `deck_base_id`, card `media_prefix` and `deck_offsets`. Each course has its own note type
+and deck, so importing one course never changes another course's notes or study records. Never change a published ID or
+deck name: Anki keys decks by ID and a renamed parent splits learners' subdecks on upgrade (tested with Anki 26.11, b2f1b04).
+The site lists the courses in `site/build.ts` (`englishCourses`) and checks each in `site/check-english.ts`.
 
 ## Unit file `units/<id>.md`
 
 A supplementary lesson takes the id of the unit it follows plus a letter (`u14a`), is listed after that unit in `course.yaml`,
-and gets the next free offset in `DECK_OFFSETS` in `tools/build.py`, so existing URLs, note IDs and subdeck IDs never move.
+and its id is appended to `anki.deck_offsets` in `course.yaml` once it has cards, so existing URLs, note IDs and subdeck IDs never move.
 Minutes are per-unit estimates; the course has no fixed total and no score target (owner Post 233400).
 
 Front matter: `id`, `title`, `minutes` with keys from explain, practice, listening, reading, writing, speaking, check.
 The sum must equal the unit's total in BLUEPRINT.md exactly. Do not write the H1; the build adds `# U06　title`.
-Put `{{unit_minutes}}` right after the goals list. Follow `units/u06.md` for section order and tone.
+Put `{{unit_minutes}}` right after the goals list. Follow `english-g7/source/units/u06.md` for section order and tone.
 
 Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or starting with a quote):
 - `pattern`: `rows` of `[role, word, kind]`, where kind is s (subject), v (verb), n (not), c (rest), q (question word). Optional `caption`, `note`.

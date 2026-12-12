@@ -1,0 +1,79 @@
+# Course blueprint — 中2英語（中1の総点検から）
+
+Owner Posts 228387 and 233400 (2026-12-12): extend the school course from Grade 7 through junior-high completion and
+entrance-exam preparation; quality decides length; no fixed total and no score target. Post 232516: Gemini writes the
+learner-facing prose; Opus owns interface, editorial integration and educational QA. This file is the Grade 8 map for
+authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the junior-high gap map is
+`english-g7/source/CURRICULUM_MAP.md`.
+
+## Course identity (decided 2026-12-13, Opus)
+
+- Separate course `english-g8` with its own source, build report, audio and (once a unit has cards) its own Anki note
+  type and deck: model 1733900000702 「英語中2（音声・つづり）」, parent deck 「英語 中2」, subdeck IDs
+  1733900001000 + offset, media prefix `eg8`. Importing it never touches the Grade 7 notes, decks or review history,
+  and the Grade 7 package stays byte-identical.
+- One English room: the site lists Grade 7 then Grade 8 in the same sidebar and page order, so R03's next page is
+  中2 S00. Unit labels carry the prefix `中2 ` (course.yaml `label`) so the sidebar never shows two plain S00 entries.
+- The same builder (`english-tools/build.py <course>`), authoring rules (`english-tools/AUTHORING.md`), choice-key
+  balance guard, option-type guard and site checks apply from the first page.
+
+## Sources checked on 2026-12-13
+
+| Source | Used for |
+|---|---|
+| MEXT 学習指導要領解説 外国語編 (see CURRICULUM_MAP) | the Grade 8 grammar items (文構造, 助動詞, 不定詞, 動名詞, 比較, 受け身) |
+| 日野第一中 令和7年度 2年 年間指導計画 ([PDF](https://www.hino-tky.ed.jp/j-hino1/wysiwyg/file/download/1/6055)); the plan does not name the textbook; its unit features (Daily Life, Active Grammar, You Can Do It!, Let's Read) match NEW HORIZON | Apr U1 past, when, look/sound + adj; May U2 gerund, to-inf (noun), I think that; Jun U3 be going to, will, if; Sep U4 There is, SVOO, to-inf (adj); Oct U5 must, have to, It ~ to; U6 to-inf (purpose, emotion), because; U7 comparison; U8 want/make + O + adj |
+| 江戸川区内中学 令和8年度用 SUNSHINE 2 年間指導計画 ([PDF](https://edogawa.schoolweb.ne.jp/1320040/download/document/18281263)) | Apr P1 future, gerund; May P2 that, when, if; Jun P3 to-inf (three uses); Sep P4 to-inf (emotion), must, have to; Oct P5 how to, look + adj, give + 人 + 物; Nov P6 comparison; Jan P7 like ~ better, teach/tell + 人 + how to; Feb P8 passive |
+| NEW CROWN 2, Here We Go! 2 | not confirmed this round (no readable 2025 plan found); confirm before writing their columns |
+
+Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
+Term 2, comparison in November, and (SUNSHINE) the passive in February.
+
+## Route (S00 staged; the rest planned in this order)
+
+| Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
+|---|---|---|---|---|---|
+| S00 | はじめに・中2の入口チェック (45 min) | 中2 第1部 | Grade 8 map, how the part works, 25-minute check of the Grade 7 foundations, routing table to Grade 7 units, review plan; no cards | U06–U17B | before Term 1 |
+| U01 | 未来の文 be going to / will | 中2 第1部 | be going to + base (am/is/are by subject), will / won't, Will you ~? (request vs question), plans vs decisions on the spot, tomorrow / next ~ / this weekend, weather forecast listening | U06, U09 (modal + base), U16, U17B | SS P1 Apr; NH-type U3 Jun |
+| U02 | 接続詞 when / if / that・because | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
+| U03 | to不定詞①（〜すること）と動名詞 | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
+| U04 | to不定詞②（〜するために・〜するための・感情の原因） | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
+| R01 | 中2 1学期のまとめテスト | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
+| U05 | 助動詞 must / have to / should / may・会話の助動詞 | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
+| U06 | 文の形 SVC・SVOO・SVOC | 中2 第2部 | look / sound / feel / become / get + adj, give / show / tell / teach / send / buy / make + 人 + 物 (to / for), call / name / make + O + C | U14, U16, U17A | SS P5 Oct; NH-type U4/U8 |
+| U07 | It is ~ (for ~) to ~・how to ~ | 中2 第2部 | It is easy / important / difficult (for me) to ~; how to / what to / where to; tell / teach + 人 + how to ~ | U06, U04 | NH-type U5; SS P5/P7 |
+| U08 | 比較① -er / -est・as ~ as | 中2 第2部 | spelling (bigger, easier), than, the -est in / of, as ~ as, not as ~ as, Which is ~er, A or B? | U10, U13, U16 | SS P6 Nov; NH-type U7 |
+| U09 | 比較② more / most・better / best | 中2 第2部 | more / most, good / well → better / best, like A better than B, like ~ the best, survey-graph reading | U08, U15A | SS P6–P7; NH-type U7 |
+| R02 | 中2 2学期のまとめテスト | 中2 第2部 | cumulative U01–U09, data task, story, opinion writing with reasons | all above | end of Term 2 |
+| U10 | 受け身（先取り） | 中2 第3部 | be + past participle, by ~, made in / of, irregular past participles from the 36 Grade 7 past forms, Is ~ spoken ~? | U17, U17A, U17B | SS P8 Feb; others Grade 8–9 |
+| R03 | 中2総まとめテスト | 中2 第3部 | cumulative Grade 8 final in the Tokyo format, error analysis by unit, Grade 9 plan | all | end of Term 3 |
+
+Minutes are set per unit when it is written. R01–R03 here are Grade 8 pages (english-g8/units/r01.md …); their labels
+read 中2 R01 and so on.
+
+## Every Grade 8 unit
+
+- **Retrieval opener** (3–4 items) from the S00 routing rows that feed it, written fresh, never copied: U01 ← S00
+  第2問-2/-4, 第4問-4 (modal + base, be agreement); U02 ← 第1問 問2, 第2問-5, 第3問B-3, 第6問 (past progressive,
+  because); U03/U04 ← 第1問 問3, 第2問-7, 第4問-1/-3 (want to + base, -ing); U05 ← 第2問-1/-8 (third person, doesn't);
+  U06/U07 ← 第3問A-1/A-2, B-1 (object pronouns, give + 人 + 物); U08/U09 ← 第2問-1, 第3問A-2 (third person, Ken's / mine).
+  The same rows map to R03's error-analysis table, so a learner's R03 and S00 marks feed one review list.
+- **Vocabulary**: 15–30 cards per grammar unit, prioritising the CEFR-J A1 words measured absent in CURRICULUM_MAP
+  (Grade 8 units take could / must / should / would / than, the family, health, town and school nouns, and the
+  adjectives easy, difficult, important, different, famous, expensive, delicious, excited / exciting, boring, angry).
+  Re-measure coverage after each unit.
+- **Skills strand** (CURRICULUM_MAP §3): a listening track with a written English answer, one data or survey reading
+  from U02 on, e-mail or opinion writing with reasons (25–50 words), story reading for feelings and actions, a speaking
+  task with a model answer and rubric.
+- **Checks**: the key-balance guard, a blind solve of each test page from the rendered page, independent review of
+  keys, alternatives and prerequisite order, `--verify-asr --verify-anki`, `npm run verify`, `npm run test:browser`,
+  and an APKG compare proving the Grade 7 deck unchanged.
+
+## S00 entry check (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-p1l8sbrp) from the editor's design; editor decisions: option order, part
+labels (A/B, 問1–3) matching the routing table, LINK lines appended to each explanation, the opening paragraph
+reworded so it does not go stale when U01 appears. 25 items: listening 3 (2 choice + 1 written answer checking
+wants to), verb forms 8, pronouns 2 + word order 3, error correction 4, reading 3 (2 choice + 1 written answer),
+writing 2. Twelve choice keys, ア3 イ3 ウ3 エ3, no letter twice in a row. When U01 is published, update S00 §6's
+"公開されしだい" line to link it.

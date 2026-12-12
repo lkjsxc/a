@@ -1,0 +1,8 @@
+{
+ "model": "faster-whisper small.en int8",
+ "files": 2,
+ "exact": 2,
+ "reviewed": {},
+ "unresolved": {},
+ "passed": true
+}

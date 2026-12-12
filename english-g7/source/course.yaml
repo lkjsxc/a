@@ -1,4 +1,15 @@
+id: english-g7
 title: 中1英語（ゼロから3学期の先取りまで）
+label: ""  # unit labels in titles stay S00, U06, R03
+anki:  # Anki identity: never change an ID or a published name, or learners' decks and study records split (see BLUEPRINT)
+  model_id: 1733900000701
+  model_name: 英語中1（音声・つづり）
+  deck: 英語 中1（2学期末まで）  # kept on retitling: renaming the parent duplicates subdecks on upgrade (Anki 26.11 test, b2f1b04)
+  deck_base_id: 1733900000800
+  media_prefix: eg7
+  # Frozen subdeck offsets: append new unit ids at the end, never reorder.
+  deck_offsets: [s00, u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, r01, u12, u13, u14, u15, u16, u17, r02,  # published 2026-12-12
+                 u14a, u15a, u17a, u17b, r03]
 units:
   - {id: s00, group: 第1部 文字と音}
   - {id: u01, group: 第1部 文字と音}

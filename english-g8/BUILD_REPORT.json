@@ -1,0 +1,83 @@
+{
+ "course": "中2英語（中1の総点検から）",
+ "units": [
+  {
+   "id": "s00",
+   "title": "はじめに・中2の入口チェック",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "explain": 8,
+    "listening": 5,
+    "practice": 12,
+    "reading": 4,
+    "writing": 4,
+    "check": 12
+   },
+   "total": 45
+  }
+ ],
+ "counts": {
+  "units": 1,
+  "cards": 0,
+  "ankiCards": 0,
+  "apkgMedia": 0,
+  "siteAudio": 2,
+  "siteAudioSeconds": 109.0,
+  "listening_tracks": 1,
+  "practice_items": 25,
+  "reading_passages": 1
+ },
+ "audio": [
+  {
+   "id": "s00-l1",
+   "file": "audio/s00-l1.mp3",
+   "kind": "listening",
+   "duration": 79.03,
+   "key": "43197a57a88b1a38fe1fd05d5709209988bf087663f99840d390bd3428c95881",
+   "transcript": "Good morning, Ken! How was your spring vacation? Good morning, Emma! It was great. I went to Nagano with my family. Really? What did you do there? We took many pictures and ate good food. At seven in the morning, we were walking in a big park. How nice! How about you, Emma? What did you do? I met my friends and we sang songs. I also made a cake with my mom. Sounds good! I want to join the basketball club this year. I want to read ten English books this year. Question. What does Emma want to do this year? Good morning, Ken! How was your spring vacation? Good morning, Emma! It was great. I went to Nagano with my family. Really? What did you do there? We took many pictures and ate good food. At seven in the morning, we were walking in a big park. How nice! How about you, Emma? What did you do? I met my friends and we sang songs. I also made a cake with my mom. Sounds good! I want to join the basketball club this year. I want to read ten English books this year. Question. What does Emma want to do this year?"
+  },
+  {
+   "id": "s00-r1",
+   "file": "audio/s00-r1.mp3",
+   "kind": "reading",
+   "duration": 30.02,
+   "key": "81181d998e0822777ecbd61537ec299880b1ed736ae5af69224a3750adf6e51f",
+   "transcript": "Hi, Mika! Last Saturday, I went to a flower park with my mother. It was warm and sunny, and there were many yellow flowers near the pond. First, we took many pictures. At two in the afternoon, we were eating lunch under a big tree. Then I saw a small white bird near our bench. I felt very happy because the bird sang a nice song. After that, we bought two small plants for our garden. How was your spring vacation?"
+  }
+ ],
+ "spellingUnknown": [],
+ "choiceKeyBalance": {
+  "source/units/s00.md": {
+   "items": 12,
+   "keys": {
+    "ア": 3,
+    "イ": 3,
+    "ウ": 3,
+    "エ": 3
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "ウアイエアウエイアウイエ"
+  }
+ },
+ "tts": {
+  "engine": "kokoro-onnx 0.6.1",
+  "model": "Kokoro-82M v1.0 (Apache-2.0)",
+  "files": {
+   "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+   "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "voices": [
+   "af_bella",
+   "af_heart",
+   "af_kore",
+   "af_sarah",
+   "am_adam",
+   "am_eric",
+   "am_fenrir",
+   "am_michael",
+   "am_puck"
+  ]
+ }
+}
