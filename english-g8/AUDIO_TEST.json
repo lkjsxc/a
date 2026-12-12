@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 246,
- "exact": 232,
+ "files": 277,
+ "exact": 261,
  "reviewed": {
   "eg8-u01-001-w": {
    "expected": "be going to",
@@ -79,6 +79,20 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /sˈɛl/ (phonemes reviewed); Whisper chose the name \"Sal\", a near minimal pair, as with \"carry\" heard as \"Terry\" in U01. The example sentence (\"The shop near the station sells delicious cakes.\") is heard exactly."
+  },
+  "r01-l3": {
+   "expected": "good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains good morning everyone i want to tell you about our school event next friday next friday we are going to go to midori park to pick up trash we will meet at the school gate at eight thirty in the morning please bring something to drink and a cap because it will be hot if it rains we will watch a movie about the sea in the gym i think that cleaning the park is important for our town i am excited to work with you next week question one why are the students going to go to midori park next friday question two what will the students do if it rains",
+   "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
+   "errors": 1,
+   "words": 224,
+   "review": "In the second play only, Whisper heard \"about the sea in the gym\" as \"about the sea and the gym\"; the first play of the same synthesized segment is heard exactly, and the second play is otherwise word-for-word (\"8, 30\" is the clock time 8:30)."
+  },
+  "r01-r1": {
+   "expected": "hello everyone i asked thirty students in our class about summer vacation each student chose one answer please look at the table five students in the swimming group are going to go to the sea and the others are going to go to the pool many students want to visit their grandparents because their grandparents live far away for example tom is going to go to hokkaido to see his grandparents lisa is in the reading group she has a lot of books to read for her summer homework i am in the reading group too i am going to read ten books this summer i think that reading is fun what are you going to do during summer vacation",
+   "heard": "Hello, everyone. I asked 30 students in our class about summer vacation. Each student chose one answer. Please look at the table. Five students in the swimming group are going to go to the sea, and the others are going to go to the pool. Many students want to visit their grandparents because their grandparents live far away. For example, Tom is going to to go to Hokkaido to see his grandparents. Lisa is in the reading group. She has a lot of books to read for her summer homework. I'm in the reading group too. I'm going to read 10 books this summer. I think that reading is fun. What are you going to do during summer vacation?",
+   "errors": 1,
+   "words": 120,
+   "review": "Whisper inserted a second \"to\" in \"Tom is going to go to Hokkaido\"; the phonemes of that sentence are unchanged from the previous synthesis, where it was heard exactly (\"going to go to\"), and the passage is otherwise word-for-word. Two pronunciation rules apply here (build.py PRONUNCIATION): \"live far away\" as the verb /lˈɪv/ (eSpeak gave /lˈaɪv/, heard as \"lie\") and Hokkaido as /hoʊkˈaɪdoʊ/ (eSpeak gave /həkˈeɪdoʊ/, heard as \"hakado\")."
   },
   "u02-l2": {
    "expected": "one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school one did emma finish her homework yes she finished it before dinner when i came home at six she was playing the piano i see question what was emma doing when her mother came home two what are you going to do tomorrow tom if it is sunny i will ride my bike by the river what will you do if it rains if it rains i will watch a movie at home question what will tom do if it rains tomorrow three good morning lisa you are ten minutes late what is wrong i am sorry mr brown i forgot my notebook so i went back home i see please sit down question why was lisa late for school",

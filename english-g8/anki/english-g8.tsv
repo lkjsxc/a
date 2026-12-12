@@ -3,6 +3,18 @@
 #guid column:1
 #tags column:9
 #columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+g8-r01-001	My sister is going to join the art club.	姉は美術部に入るつもりです。	Is your brother going to watch the game tonight?	あなたのお兄さんは今夜その試合を見るつもりですか。	主語が三人称単数なら is going to		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-002	If it is sunny on Sunday, we will play baseball.	日曜日に晴れたら、私たちは野球をします。	If you have time tomorrow, I will show you my pictures.	明日時間があれば、私の写真を見せてあげます。	if の中は未来のことでも現在形		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-003	I was watching TV when my mother came home.	母が帰ってきたとき、私はテレビを見ていました。	Tom was running in the park when it started to rain.	雨が降り始めたとき、トムは公園で走っていました。	when のあとが過去形なら、そのときしていたことは was ＋ -ing		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-004	The bus was late, so I ran to school.	バスが遅れたので、私は学校まで走りました。	I didn&#x27;t have an umbrella, so I bought one at the store.	かさを持っていなかったので、店で1本買いました。	so の前が理由、うしろが結果。so の前にコンマ		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-005	I think that Ms. Green is a kind teacher.	グリーン先生は親切な先生だと思います。	I know that Emma likes Japanese food.	私はエマが日本の食べ物を好きだと知っています。	think / know のうしろは 主語 ＋ 動詞		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-006	My father enjoys cooking on Sundays.	父は日曜日に料理を楽しみます。	Did you enjoy talking with Daniel?	ダニエルと話すのは楽しかったですか。	enjoy のうしろは -ing。to は使わない		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-007	I decided to practice the piano every day.	私は毎日ピアノを練習することに決めました。	Lisa decided to join the volleyball team.	リサはバレーボール部に入ることに決めました。	decide のうしろは to ＋ 動詞の原形		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-008	Ken went to the park to play baseball.	ケンは野球をするために公園へ行きました。	I got up early to make breakfast for my family.	私は家族に朝ごはんを作るために早く起きました。	文のあとの to ＋ 動詞の原形は「〜するために」		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-009	I was happy to get your letter.	あなたの手紙をもらってうれしかったです。	We were surprised to see a big dog in the classroom.	私たちは教室で大きな犬を見て驚きました。	気持ちの語のうしろの to ＋ 動詞の原形は「〜して」		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-010	Why did you call Mika? — To ask about our homework.	なぜミカに電話したのですか。—宿題について聞くためです。	Why did Tom go to the station? — To meet his aunt.	トムはなぜ駅へ行ったのですか。—おばさんに会うためです。	Why ~? には To ~. でも Because ~. でも答えられる		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::sentence
+g8-r01-011	during summer vacation	夏休みの間に	I&#x27;m going to swim in the sea during summer vacation.	私は夏休みの間に海で泳ぐつもりです。	during のうしろは期間を表す名詞		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::phrase
+g8-r01-012	pick up trash	ごみを拾う	Let&#x27;s pick up trash on the beach this Saturday.	今週の土曜日に、浜辺でごみを拾いましょう。	Let&#x27;s ＿＿＿ on the beach this Saturday.		R01 1学期のまとめテスト（50分・100点）	english-g8::r01 english-g8::phrase
 g8-u01-001	be going to	〜するつもりだ・〜する予定だ	My brother is going to cook dinner this evening.	兄は今晩、夕食を作る予定です。	be は主語に合わせて am / is / are		U01 未来の文　be going to / will	english-g8::u01 english-g8::phrase
 g8-u01-002	will	〜でしょう・〜します（未来）	She will be a good teacher someday.	彼女はいつか、よい先生になるでしょう。	主語が何でも形は同じ。あとは動詞の原形		U01 未来の文　be going to / will	english-g8::u01 english-g8::word
 g8-u01-003	won&#x27;t	〜しないでしょう・〜しません（will not）	He won&#x27;t forget your birthday.	彼はあなたの誕生日を忘れないでしょう。	will not の短縮形		U01 未来の文　be going to / will	english-g8::u01 english-g8::word

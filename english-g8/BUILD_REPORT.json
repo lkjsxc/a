@@ -74,25 +74,95 @@
     "check": 5
    },
    "total": 60
+  },
+  {
+   "id": "r01",
+   "title": "1学期のまとめテスト（50分・100点）",
+   "group": "中2 第1部 1学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 5,
-  "cards": 110,
-  "ankiCards": 220,
-  "apkgMedia": 220,
-  "siteAudio": 26,
-  "siteAudioSeconds": 1457.0,
+  "units": 6,
+  "cards": 122,
+  "ankiCards": 244,
+  "apkgMedia": 244,
+  "siteAudio": 33,
+  "siteAudioSeconds": 1982.4,
   "diagrams": 10,
-  "listening_tracks": 13,
+  "listening_tracks": 16,
   "practice_basic": 63,
-  "practice_exam": 60,
-  "practice_items": 259,
+  "practice_exam": 80,
+  "practice_items": 294,
   "practice_standard": 48,
-  "reading_passages": 5,
-  "speaking_tracks": 8
+  "reading_passages": 7,
+  "speaking_tracks": 10
  },
  "audio": [
+  {
+   "id": "r01-l1",
+   "file": "audio/r01-l1.mp3",
+   "kind": "listening",
+   "duration": 148.13,
+   "key": "ca06af5336e1db6bfef8b237feaae1bcc216747e417c6285ba43c56abd7eb405",
+   "transcript": "Number one. What are your plans for this weekend, Ken? I'm going to play in a soccer practice match on Saturday. On Sunday, I'm going to visit my grandmother. That's nice. I'll study at the library on Sunday. Question. What is Ken going to do on Sunday? Number two. Ken, the weather forecast says it will rain tomorrow. Really? If it rains, let's go to the museum. If it's sunny, let's go to the park. Sounds good. Let's ask Mika, too. Question. Where will they go if it rains tomorrow? Number three. Are you going out, Ken? Why are you going to the supermarket? To buy some bread for breakfast. After that, I'm going to meet Daniel at the park. OK. Please come home before six. Question. Why is Ken going to the supermarket? Number four. Yuki, what do you enjoy doing in your free time? I enjoy taking pictures of flowers. My dream is to be a photographer. That's wonderful! My dream is to be a soccer player, and I also like reading stories. Question. What does Yuki want to be in the future? Number one. What are your plans for this weekend, Ken? I'm going to play in a soccer practice match on Saturday. On Sunday, I'm going to visit my grandmother. That's nice. I'll study at the library on Sunday. Question. What is Ken going to do on Sunday? Number two. Ken, the weather forecast says it will rain tomorrow. Really? If it rains, let's go to the museum. If it's sunny, let's go to the park. Sounds good. Let's ask Mika, too. Question. Where will they go if it rains tomorrow? Number three. Are you going out, Ken? Why are you going to the supermarket? To buy some bread for breakfast. After that, I'm going to meet Daniel at the park. OK. Please come home before six. Question. Why is Ken going to the supermarket? Number four. Yuki, what do you enjoy doing in your free time? I enjoy taking pictures of flowers. My dream is to be a photographer. That's wonderful! My dream is to be a soccer player, and I also like reading stories. Question. What does Yuki want to be in the future?"
+  },
+  {
+   "id": "r01-l2",
+   "file": "audio/r01-l2.mp3",
+   "kind": "listening",
+   "duration": 99.82,
+   "key": "318f039b1961dd77da50c19536632498a5c8ae3688e40335e903a5a066757eb5",
+   "transcript": "Good morning, Ken. Did you have a good weekend? Good morning, Emma. Yes, I did. Sorry about Saturday evening. That's OK. I called you at seven, but you didn't answer. I was cooking dinner with my father when you called. Oh, I see. Did you cook something special? Yes, we made a big cake for my sister's birthday. After dinner, I was very tired, so I went to bed early. On Sunday, I went to a new restaurant near the station to eat lunch with my family. I was surprised to see Mr. Brown there! Really? I think that Mr. Brown loves Japanese food. I think so, too. Next Sunday, I'm going to visit the science museum. Will you come with me? Sure! Let's meet at the station at ten. Good morning, Ken. Did you have a good weekend? Good morning, Emma. Yes, I did. Sorry about Saturday evening. That's OK. I called you at seven, but you didn't answer. I was cooking dinner with my father when you called. Oh, I see. Did you cook something special? Yes, we made a big cake for my sister's birthday. After dinner, I was very tired, so I went to bed early. On Sunday, I went to a new restaurant near the station to eat lunch with my family. I was surprised to see Mr. Brown there! Really? I think that Mr. Brown loves Japanese food. I think so, too. Next Sunday, I'm going to visit the science museum. Will you come with me? Sure! Let's meet at the station at ten."
+  },
+  {
+   "id": "r01-l3",
+   "file": "audio/r01-l3.mp3",
+   "kind": "listening",
+   "duration": 75.26,
+   "key": "5c1dc7dd0de4a9ac7442d591e92d2be6ca0083d8e289e87fe94ca6e3055087f6",
+   "transcript": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8:30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week! Question one. Why are the students going to go to Midori Park next Friday? Question two. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8:30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week! Question one. Why are the students going to go to Midori Park next Friday? Question two. What will the students do if it rains?"
+  },
+  {
+   "id": "r01-r1",
+   "file": "audio/r01-r1.mp3",
+   "kind": "reading",
+   "duration": 44.95,
+   "key": "de1c53ed9cbd5e6119bd943dd6a16054d643ed4aaa1a66ed849325577a030f83",
+   "transcript": "Hello, everyone. I asked thirty students in our class about summer vacation. Each student chose one answer. Please look at the table. Five students in the swimming group are going to go to the sea, and the others are going to go to the pool. Many students want to visit their grandparents because their grandparents live far away. For example, Tom is going to go to Hokkaido to see his grandparents. Lisa is in the reading group. She has a lot of books to read for her summer homework. I'm in the reading group, too. I'm going to read ten books this summer. I think that reading is fun. What are you going to do during summer vacation?"
+  },
+  {
+   "id": "r01-r2",
+   "file": "audio/r01-r2.mp3",
+   "kind": "reading",
+   "duration": 61.25,
+   "key": "2b31dc2dfdeaad23ec5d244a710ba9ad5edde14822b4381d39d02ebc0d5d444d",
+   "transcript": "Last Saturday was Yuki's grandfather's birthday. Two days before his birthday, Yuki decided to make a cake for him. She wanted to give him a special present. On Saturday morning, Yuki went to the kitchen and started to make the cake. When she was cooking, she looked for the sugar. But there was no sugar in the kitchen! Yuki felt very sad. Then her brother came into the kitchen. He said, \"If you go to the supermarket now, you will finish the cake before dinner. I think that Grandpa will love it.\" After that, Yuki ran to the supermarket to buy some sugar. At the supermarket, she was surprised to see her grandfather. He was buying some juice for the party. Yuki said hello, but she didn't tell him about the cake. That evening, Yuki's family had a birthday party. Her grandfather ate the cake and smiled. He was very glad to get her present. Now Yuki enjoys making cakes, and she is going to make one for her mother next month."
+  },
+  {
+   "id": "r01-s1",
+   "file": "audio/r01-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.97,
+   "key": "57548f7f1bc5a969a54976c365e1524b2cb654c7935ed5abf6ef6ce977ed1871",
+   "transcript": "Two days before his birthday, Yuki decided to make a cake for him. When she was cooking, she looked for the sugar. If you go to the supermarket now, you will finish the cake before dinner. After that, Yuki ran to the supermarket to buy some sugar. At the supermarket, she was surprised to see her grandfather. Now Yuki enjoys making cakes, and she is going to make one for her mother next month."
+  },
+  {
+   "id": "r01-s1-r",
+   "file": "audio/r01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 70.06,
+   "key": "e727a9d1a718bf4ddb0c4f6b294c829d591fd0827e6998c81d0832b545eb99d3",
+   "transcript": "Two days before his birthday, Yuki decided to make a cake for him. When she was cooking, she looked for the sugar. If you go to the supermarket now, you will finish the cake before dinner. After that, Yuki ran to the supermarket to buy some sugar. At the supermarket, she was surprised to see her grandfather. Now Yuki enjoys making cakes, and she is going to make one for her mother next month."
+  },
   {
    "id": "s00-l1",
    "file": "audio/s00-l1.mp3",
@@ -304,6 +374,19 @@
  ],
  "spellingUnknown": [],
  "choiceKeyBalance": {
+  "source/units/r01.md": {
+   "items": 18,
+   "keys": {
+    "ア": 4,
+    "イ": 5,
+    "ウ": 4,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアエイイエアウアエイウウイエアエイ"
+  },
   "source/units/s00.md": {
    "items": 12,
    "keys": {

@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U04 staged; the rest planned in this order)
+## Route (S00–R01 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U02 | 接続詞 when / if / that / because (60 min, staged) | 中2 第1部 | when + past (I was ~ing when ...), if + present for the future, I think / know / hope that ~, because vs so, comma rules | U13, U17A, U17B, U01 | SS P2 May; NH-type U1–U3 |
 | U03 | to不定詞①（〜すること）と動名詞 (60 min, staged) | 中2 第1部 | want / like / try / need / hope / decide to; enjoy / finish / stop -ing; like to vs like -ing; gerund as subject | U07, U16 | SS P1/P3; NH-type U2 May |
 | U04 | to不定詞②（〜するために・〜するための・感情の原因） (60 min, staged) | 中2 第1部 | purpose (went to ~ to ~), Why? — To ~., something to drink, time to ~, glad / sad to ~ | U13 (why / because), U03 | SS P3–P4; NH-type U4/U6 |
-| R01 | 中2 1学期のまとめテスト | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
+| R01 | 中2 1学期のまとめテスト (85 min, staged) | 中2 第1部 | cumulative U01–U04 + Grade 7 recycling, written-answer listening, e-mail reply | S00–U04 | end of Term 1 |
 | U05 | 助動詞 must / have to / should / may・会話の助動詞 | 中2 第2部 | must / must not vs don't have to, has to, had to, should, may (permission, possibility), Shall I / we ~?, Would you like ~?, Could you ~? | U09, U15, U17 | SS P4 Sep; NH-type U5 Oct |
 | U06 | 文の形 SVC・SVOO・SVOC | 中2 第2部 | look / sound / feel / become / get + adj, give / show / tell / teach / send / buy / make + 人 + 物 (to / for), call / name / make + O + C | U14, U16, U17A | SS P5 Oct; NH-type U4/U8 |
 | U07 | It is ~ (for ~) to ~・how to ~ | 中2 第2部 | It is easy / important / difficult (for me) to ~; how to / what to / where to; tell / teach + 人 + how to ~ | U06, U04 | NH-type U5; SS P5/P7 |
@@ -149,3 +149,20 @@ a front-placed purpose (`To borrow two books, I went ~.`), `In my town, there ar
 accepted. The first Grade 8 notice-plus-e-mail data reading (a four-row library table with a Bring column) and the first
 e-mail reply with a recommendation (two models). 28 cards append the U04 subdeck (deck_offsets [u01, u02, u03, u04]).
 Next: R01, the Term 1 cumulative test (U01–U04 with Grade 7 recycling, written-answer listening, an e-mail reply).
+
+## R01 Term 1 cumulative test (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-256gi2fr, "4 Neon", Deeper analysis) from the editor's item-by-item design;
+Opus edited it, placed the choice keys and wrote the answer table, the time plan and the integration. Shape and point
+split follow Grade 7 R03 (50-minute test + 35 minutes of marking and review, 85 min; listening 20, grammar 16, order 12,
+correction 8, table + text 12, story 16, writing 16). Every section mixes U01–U04, so most items need a decision between
+two Grade 8 forms (will versus the present after if, to versus -ing, purpose to versus noun + to, because versus so)
+or between a Grade 8 form and a Grade 7 form (be agreement, past progressive, taught). The U01–U04 teaching decisions hold:
+no choice item offers two fully correct forms; every Why item accepts To ~. and Because ~.; glad and happy are both
+accepted; the translation with 〜するつもりです accepts will and be going to, a book / books / some books, and the if-part
+in either place. Editor changes: the survey talk no longer repeats the table's numbers (the table-only question asks
+for the grandparents row; the pool question needs 12 − 5 from table and text); the story's brother is unnamed (Tom is a
+classmate elsewhere) and the party moved to the same evening; Ken answers Mom's Why with To ~. in the listening; a cap
+replaces a bag brought "because it will be hot"; the card examples were written fresh (the draft repeated each card
+sentence). The error-analysis table links each item to its Grade 8 unit and the Grade 7 unit page. 12 cards append the
+R01 subdeck (deck_offsets [u01, u02, u03, u04, r01]). Next: U05 modals (must / have to / should / may, Shall I ~?).
