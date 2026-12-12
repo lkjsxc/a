@@ -163,23 +163,37 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "r02",
+   "title": "2学期のまとめテスト（50分・100点）",
+   "group": "中2 第2部 2学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 11,
-  "cards": 262,
-  "ankiCards": 524,
-  "apkgMedia": 524,
-  "siteAudio": 63,
-  "siteAudioSeconds": 3659.1,
+  "units": 12,
+  "cards": 274,
+  "ankiCards": 548,
+  "apkgMedia": 548,
+  "siteAudio": 70,
+  "siteAudioSeconds": 4222.7,
   "diagrams": 28,
-  "listening_tracks": 31,
+  "listening_tracks": 34,
   "practice_basic": 139,
-  "practice_exam": 155,
-  "practice_items": 585,
+  "practice_exam": 175,
+  "practice_items": 620,
   "practice_standard": 108,
-  "reading_passages": 12,
-  "speaking_tracks": 20
+  "reading_passages": 14,
+  "speaking_tracks": 22
  },
  "audio": [
   {
@@ -237,6 +251,62 @@
    "duration": 70.06,
    "key": "e727a9d1a718bf4ddb0c4f6b294c829d591fd0827e6998c81d0832b545eb99d3",
    "transcript": "Two days before his birthday, Yuki decided to make a cake for him. When she was cooking, she looked for the sugar. If you go to the supermarket now, you will finish the cake before dinner. After that, Yuki ran to the supermarket to buy some sugar. At the supermarket, she was surprised to see her grandfather. Now Yuki enjoys making cakes, and she is going to make one for her mother next month."
+  },
+  {
+   "id": "r02-l1",
+   "file": "audio/r02-l1.mp3",
+   "kind": "listening",
+   "duration": 151.46,
+   "key": "5945e58425e7a2e1656ae4a682fd41907f88a3021dcce45c82b5d94404e1896b",
+   "transcript": "Number one. Ken, tomorrow is Saturday, so you don't have to get up early. Great! I'm going to sleep late. That's fine, but you have to clean your room before lunch. I'll go to the supermarket in the morning. OK, Mom. I will. Question. What does Ken have to do tomorrow? Number two. Ms. Green, you have a lot of books. Shall I carry some of them for you? Yes, please. These books are from the library. Can you take them to the teachers' room? Sure. After that, I'm going to go to my classroom. Question. Where will Tom take the books? Number three. Can I help you? Yes. I want a new cap. Which is better, the blue one or the white one? The blue one is cheaper than the white one, but the white one is more popular. I like white better. I'll take the white one. Question. Which cap will Lisa buy? Number four. Daniel, I want to go to Midori Library. Could you tell me how to get there? Sure. Go straight, and don't turn at the first corner. Turn left at the second corner. The library is near the station. It's on your right. Thank you, Daniel. Question. Where should Emma turn left? Number one. Ken, tomorrow is Saturday, so you don't have to get up early. Great! I'm going to sleep late. That's fine, but you have to clean your room before lunch. I'll go to the supermarket in the morning. OK, Mom. I will. Question. What does Ken have to do tomorrow? Number two. Ms. Green, you have a lot of books. Shall I carry some of them for you? Yes, please. These books are from the library. Can you take them to the teachers' room? Sure. After that, I'm going to go to my classroom. Question. Where will Tom take the books? Number three. Can I help you? Yes. I want a new cap. Which is better, the blue one or the white one? The blue one is cheaper than the white one, but the white one is more popular. I like white better. I'll take the white one. Question. Which cap will Lisa buy? Number four. Daniel, I want to go to Midori Library. Could you tell me how to get there? Sure. Go straight, and don't turn at the first corner. Turn left at the second corner. The library is near the station. It's on your right. Thank you, Daniel. Question. Where should Emma turn left?"
+  },
+  {
+   "id": "r02-l2",
+   "file": "audio/r02-l2.mp3",
+   "kind": "listening",
+   "duration": 113.11,
+   "key": "c2ccff83162d75ae97ad35e34072dbd57a8e1cf24f299aadeff4ef5da67ef2ef",
+   "transcript": "Yuki, next Wednesday is Ms. Green's birthday. Let's give her something. That's a great idea! She always helps us with our English. What should we give her? Well, I don't know what to buy. How about a pretty cup? Pretty cups are usually expensive. It is difficult for us to buy an expensive present. You're right. How about flowers? She looked happy when she got flowers at the school festival. Yes. Flowers are more beautiful than a cup, and they are cheaper, too. Let's give her flowers and a birthday card! A card with our messages is better than an expensive present. Good idea. We should talk to our classmates tomorrow. They will want to write messages, too. Are you free this Saturday? Let's go to Midori Mall to buy the flowers and a card. Yes. Let's go on Saturday afternoon. I'll write my message in English on Sunday. Yuki, next Wednesday is Ms. Green's birthday. Let's give her something. That's a great idea! She always helps us with our English. What should we give her? Well, I don't know what to buy. How about a pretty cup? Pretty cups are usually expensive. It is difficult for us to buy an expensive present. You're right. How about flowers? She looked happy when she got flowers at the school festival. Yes. Flowers are more beautiful than a cup, and they are cheaper, too. Let's give her flowers and a birthday card! A card with our messages is better than an expensive present. Good idea. We should talk to our classmates tomorrow. They will want to write messages, too. Are you free this Saturday? Let's go to Midori Mall to buy the flowers and a card. Yes. Let's go on Saturday afternoon. I'll write my message in English on Sunday."
+  },
+  {
+   "id": "r02-l3",
+   "file": "audio/r02-l3.mp3",
+   "kind": "listening",
+   "duration": 80.47,
+   "key": "75a8a47448f5dae430ee720b07ae508300e5f110e6af7a41b11b7bb28051f0d3",
+   "transcript": "Good morning, everyone. Next Thursday, the second-year students are going to have English Cooking Day in the cooking room. On that day, I'm going to show you how to make pancakes. You have to bring an apron, but you don't have to bring eggs or milk. The school will buy all the food for you. First, it is very important to wash your hands. Then you will cook in small teams, and the team with the best pancakes will get a small present. I think pancakes are more delicious than cake. Let's enjoy cooking together! Question one. What do the students have to bring? Question two. What will Mr. Brown show the students? Good morning, everyone. Next Thursday, the second-year students are going to have English Cooking Day in the cooking room. On that day, I'm going to show you how to make pancakes. You have to bring an apron, but you don't have to bring eggs or milk. The school will buy all the food for you. First, it is very important to wash your hands. Then you will cook in small teams, and the team with the best pancakes will get a small present. I think pancakes are more delicious than cake. Let's enjoy cooking together! Question one. What do the students have to bring? Question two. What will Mr. Brown show the students?"
+  },
+  {
+   "id": "r02-r1",
+   "file": "audio/r02-r1.mp3",
+   "kind": "reading",
+   "duration": 35.45,
+   "key": "195897ce57e856b9c9cb8b2b962f8b265e0f2506d304719d24217cbd638ae3d8",
+   "transcript": "Hi Emma, I found a leaflet about winter classes at Midori Sports Center. I think we should take a class together. Dance is the cheapest, but it is on Friday. I have piano lessons on Fridays, so I can't go. Swimming is in the morning, and it is hard for me to get up early on Saturdays in winter. I think tennis is the most exciting of the four, and we don't have to bring rackets. Shall we take the tennis class? It is fun to play sports with a friend. The teacher will show us how to hit the ball. Which class do you like the best? Mika"
+  },
+  {
+   "id": "r02-r2",
+   "file": "audio/r02-r2.mp3",
+   "kind": "reading",
+   "duration": 59.74,
+   "key": "096aab8009dcc6b5a0412e48f0f3fb98a232311d8bb5d4544969392c82e5ebbf",
+   "transcript": "Last summer, Ken's grandmother got a new smartphone because she wanted to send messages to her friends. When she tried to use it, it was difficult for her to read the small letters on the screen. She looked sad. Then Ken visited her every Sunday to teach her how to send messages and how to take pictures. At first, she had to ask him the same question again and again. Ken did not get angry, and he showed her again slowly. After that, his grandmother practiced every day. One evening in October, she sent Ken a message with a photo of her cat. He was very surprised and glad to get it. He called her soon, and they laughed together. Now she sends messages to her friends every day, and she calls Ken \"my teacher.\" Ken thinks her messages are longer than his, and he thinks she is the busiest person in the family now. Next Sunday, he is going to show her how to send photos to her friends."
+  },
+  {
+   "id": "r02-s1",
+   "file": "audio/r02-s1.mp3",
+   "kind": "speaking",
+   "duration": 33.53,
+   "key": "632dd811f4aeae41a039b4e583ac28d15944bae589ebaa60dfa9fb2a20bf1e20",
+   "transcript": "When she tried to use it, it was difficult for her to read the small letters on the screen. Then Ken visited her every Sunday to teach her how to send messages and how to take pictures. At first, she had to ask him the same question again and again. One evening in October, she sent Ken a message with a photo of her cat. Now she sends messages to her friends every day, and she calls Ken \"my teacher.\" Ken thinks her messages are longer than his, and he thinks she is the busiest person in the family now."
+  },
+  {
+   "id": "r02-s1-r",
+   "file": "audio/r02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 89.83,
+   "key": "ba3d10e271bec44a0b90b42e0f5fa8933d677476b064cc23d39ba9b8c39e8468",
+   "transcript": "When she tried to use it, it was difficult for her to read the small letters on the screen. Then Ken visited her every Sunday to teach her how to send messages and how to take pictures. At first, she had to ask him the same question again and again. One evening in October, she sent Ken a message with a photo of her cat. Now she sends messages to her friends every day, and she calls Ken \"my teacher.\" Ken thinks her messages are longer than his, and he thinks she is the busiest person in the family now."
   },
   {
    "id": "s00-l1",
@@ -702,6 +772,19 @@
    "longestRun": 2,
    "sequence": "ウアエイイエアウアエイウウイエアエイ"
   },
+  "source/units/r02.md": {
+   "items": 18,
+   "keys": {
+    "ア": 5,
+    "イ": 4,
+    "ウ": 5,
+    "エ": 4
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "ウアエイエアウアイウアウエイエウアイ"
+  },
   "source/units/s00.md": {
    "items": 12,
    "keys": {
@@ -844,6 +927,7 @@
    "af_bella",
    "af_heart",
    "af_kore",
+   "af_nicole",
    "af_sarah",
    "am_adam",
    "am_eric",

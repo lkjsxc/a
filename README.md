@@ -19,7 +19,7 @@ HTMLとCSSによる静的なドキュメントサイトです。目次、本文�
 |[social-studies](social-studies/README.md)|中学校3年間の社会。76単元、確認問題228問、総合問題3回・72問、Ankiカード1,293枚|
 |[000005](000005/README.md)|小学校・中学校の理科。本文・資料、全857枚のカードと基礎150枚の選択版|
 |[english-g7](english-g7/README.md)|中1英語（ゼロから3学期の先取りまで）。文字と音から2学期末までの文法、3学期の先取り（U17B・総まとめテストR03）、練習問題、音声付きのAnkiデータ|
-|[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）、接続詞 when / if / that / because（中2 U02）、to不定詞①と動名詞（中2 U03）、to不定詞②（中2 U04）、1学期のまとめテスト（中2 R01）、助動詞 must / have to / should / may と会話の表現（中2 U05）、文の形 look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B（中2 U06）、It is ～ (for ～) to ～・how to ～（中2 U07）、比較① -er / -est・as ～ as（中2 U08）、比較② more / most・better / best（中2 U09）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
+|[english-g8](english-g8/README.md)|中2英語。中1の総点検（入口チェック 中2 S00）と未来の文（中2 U01）、接続詞 when / if / that / because（中2 U02）、to不定詞①と動名詞（中2 U03）、to不定詞②（中2 U04）、1学期のまとめテスト（中2 R01）、助動詞 must / have to / should / may と会話の表現（中2 U05）、文の形 look ＋ 形容詞・give ＋ 人 ＋ 物・call ＋ A ＋ B（中2 U06）、It is ～ (for ～) to ～・how to ～（中2 U07）、比較① -er / -est・as ～ as（中2 U08）、比較② more / most・better / best（中2 U09）、2学期のまとめテスト（中2 R02）。練習問題、音声付きのAnkiデータ（中1とは別のデッキ）|
 |[english-adult](english-adult/README.md)|大人の英語（ゼロから）。中学英語とは別のコース。10分の入口チェック（大人 P00）、カフェで注文する（大人 A01）、ゆっくり・文の型つきのやり直し（大人 A01A）、美術館のチケット売り場（大人 A01B）。台本なしで話す課題と、評価基準付きの書く課題、音声付きのAnkiデータ（別のデッキ「大人の英語」）|
 |[000001.csv](000001.csv)|英単語・対訳2,286枚|
 |[000002.csv](000002.csv)|初級英会話・語彙206枚|

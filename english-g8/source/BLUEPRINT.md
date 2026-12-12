@@ -29,7 +29,7 @@ authoring; it is not published. Grade 7 is `english-g7/source/BLUEPRINT.md`; the
 Both readable plans put the future, conjunctions and infinitives/gerunds in Term 1, modals and sentence patterns in
 Term 2, comparison in November, and (SUNSHINE) the passive in February.
 
-## Route (S00–U09 staged; the rest planned in this order)
+## Route (S00–R02 staged; the rest planned in this order)
 
 | Id | Title (working) | Group | Main content | Builds on (Grade 7) | Textbook placement |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Term 2, comparison in November, and (SUNSHINE) the passive in February.
 | U07 | It is ～ (for ～) to ～・how to ～ (63 min, staged) | 中2 第2部 | It is easy / difficult / hard / important / necessary (for + object pronoun) to ~, Is it ~ for you to ~?, the same meaning as a gerund subject; how / what / where to ~ after know / learn / decide; tell / teach / show + 人 + how to ~; asking and giving the way (get to, Go straight, turn left / right, on your left) | U14, U17A, 中2 U02–U04, U06 | NH-type U5; SS P5/P7 |
 | U08 | 比較①　-er / -est・as ～ as (63 min, staged) | 中2 第2部 | spelling (bigger, easier, larger), than, the -est in / of, as ~ as, not as ~ as, Which / Who is ~er, A or B? — A is. / A does. | U10, U13, U14, U15, U16 | SS P6 Nov; NH-type U7 |
 | U09 | 比較②　more / most・better / best (63 min, staged) | 中2 第2部 | more / most with long adjectives, good / well → better / best, many / much → more / most, like A better than B, like ~ the best, Which do you like better, A or B?, survey-graph reading | U08, U13, U15, U15A | SS P6–P7; NH-type U7 |
-| R02 | 中2 2学期のまとめテスト | 中2 第2部 | cumulative U01–U09, data task, story, opinion writing with reasons | all above | end of Term 2 |
+| R02 | 中2 2学期のまとめテスト (85 min, staged) | 中2 第2部 | cumulative U05–U09 + U01–U04 and Grade 7 recycling, written-answer listening, class table + e-mail, story, opinion writing with reasons | S00–U09 | end of Term 2 |
 | U10 | 受け身（先取り） | 中2 第3部 | be + past participle, by ~, made in / of, irregular past participles from the 36 Grade 7 past forms, Is ~ spoken ~? | U17, U17A, U17B | SS P8 Feb; others Grade 8–9 |
 | R03 | 中2総まとめテスト | 中2 第3部 | cumulative Grade 8 final in the Tokyo format, error analysis by unit, Grade 9 plan | all | end of Term 3 |
 
@@ -320,3 +320,27 @@ a line in the dialogue; declined: will, when + past and umbrella as unknown (U01
 Lisa's report: her season is only in the report, its count only in the graph) and the first opinion writing with a reason
 (books or movies; two models). 28 cards append the U09 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08, u09]).
 Next: R02, the Term 2 cumulative test (U05–U09 with U01–U04 and Grade 7 recycling, data task, story, opinion writing).
+
+## R02 Term 2 cumulative test (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-rsxec55q, "4 Neon", Deeper analysis) from the editor's item-by-item design;
+Opus edited it, placed the choice keys (12 points per letter, no four alike in a row) and wrote the answer table, the time
+plan and the integration. Shape and point split follow R01 (50-minute test + 35 minutes of marking and review, 85 min;
+listening 20, grammar 16, order 12, correction 8, table + text 12, story 16, writing 16). Every section mixes U05–U09, so
+most items need a decision between two Grade 8 forms (must not versus don't have to, look versus look like, show it to me,
+how to versus what to, for in It is ~ for ~ to ~, not as + plain form + as, better from well, -er versus more) or between a
+Grade 8 form and a Grade 7 form (has to with Ken, must + base form, gave / bought). The U05–U09 teaching decisions hold: no
+choice item offers two fully correct forms; every しなければならない answer accepts have to, must and need to; every 難しい
+translation accepts difficult and hard and the -ing and to subjects; Why accepts To ~. and Because ~.; like takes better and
+is never offered more. Formats: written-answer listening (have to, show + them + how to ~ with you → they / I → he), a class
+table + Mika's e-mail where prices and times are only in the table (the class she wants is only in the e-mail, its day only
+in the table), a story read by its connectives (Last summer, Then, One evening in October, Now, Next Sunday) with a feeling
+and its cause (surprised and glad to get it) and a comparison whose direction is tested (her messages are longer than his),
+and an opinion with four conditions (better, because, It is ~ for me to ~, should / must / have to; two models, morning and
+night). Editor changes: every test sentence that repeated a U05–U09 sentence was rewritten (2A-2 You look cold + Shall I close
+the window, 2A-3 answer this question, 2B-2 this computer, order 3 Which fruit, correction 2 Lisa looked like happy,
+correction 3 Tom's dog more bigger, 7A-1 sing English songs, 7A-2 my uncle + a T-shirt, the second writing model); the
+stranger in the way-finding dialogue became Emma (no unnamed voice), with "don't turn at the first corner" so the wrong option
+is heard; "What about" and "so many" became known forms; the gift dialogue's cup is "usually expensive"; four cards whose
+sentence or example repeated U05 / U07 / U09 were rewritten (at first is already a U07 card and became in the morning).
+12 cards append the R02 subdeck (deck_offsets [..., u08, u09, r02]). Next: U10 受け身（先取り）.
