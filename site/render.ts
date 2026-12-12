@@ -8,8 +8,8 @@ import { rubyHTML } from './ruby.ts';
 
 export function clean(html: string): string {
   return sanitize(html, {
-    allowedTags: [...sanitize.defaults.allowedTags, 'ruby', 'rt', 'rp', 'details', 'summary', 'img', 'figure', 'figcaption'],
-    allowedAttributes: { '*': ['id', 'class'], a: ['href', 'title'], img: ['src', 'alt', 'width', 'height', 'loading', 'decoding'], th: ['align', 'colspan', 'rowspan', 'scope'], td: ['align', 'colspan', 'rowspan'], details: ['open'] },
+    allowedTags: [...sanitize.defaults.allowedTags, 'ruby', 'rt', 'rp', 'details', 'summary', 'img', 'figure', 'figcaption', 'audio'],
+    allowedAttributes: { '*': ['id', 'class', 'lang'], a: ['href', 'title'], audio: ['src', 'controls', 'preload'], img: ['src', 'alt', 'width', 'height', 'loading', 'decoding'], th: ['align', 'colspan', 'rowspan', 'scope'], td: ['align', 'colspan', 'rowspan'], details: ['open'] },
     allowedSchemes: ['https', 'http', 'mailto'], allowProtocolRelative: false,
   });
 }
@@ -67,6 +67,13 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     }
     image.setAttribute('loading', 'lazy'); image.setAttribute('decoding', 'async');
   }
+  // Native audio controls only: the file must be published, and nothing autoplays.
+  for (const audio of document.querySelectorAll('audio')) {
+    const target = localTarget(audio.getAttribute('src') || '', source);
+    if (!target || !files.has(target.path)) throw new Error(`Missing audio: ${source} -> ${audio.getAttribute('src')}`);
+    audio.setAttribute('src', `${base}${encodeURI(target.path)}`);
+    audio.setAttribute('controls', ''); audio.setAttribute('preload', 'metadata');
+  }
   for (const table of document.querySelectorAll('table')) {
     const wrapper = document.createElement('div'); wrapper.className = 'table-scroll';
     wrapper.setAttribute('tabindex', '0'); wrapper.setAttribute('role', 'region'); wrapper.setAttribute('aria-label', '横にスクロールできる表');
@@ -87,6 +94,10 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     details.after(printed);
   }
   const social = source.startsWith('social-studies/');
+  if (source.startsWith('english-g7/')) {
+    const lesson = /^english-g7\/units\/[a-z]\d\d\.md$/.test(source);
+    return { source, path: route(source), title, section: '英語', group: lesson ? '' : '英語の資料', body: document.body.innerHTML, headings, lesson };
+  }
   const code = posix.basename(source, '.md');
   const category = source.split('/')[2];
   const lesson = social ? /^textbook\/[FGHC]\d\d\.md$/.test(source.slice(15)) : source.startsWith('000005/reading/') && !source.endsWith('README.md');

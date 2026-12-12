@@ -45,8 +45,9 @@ for (const file of [...files].filter(f => f.endsWith('.html'))) {
 let links = 0, fragments = 0;
 for (const [file, document] of documents) {
   const from = new URL(`${base}${encodeURI(file)}`, origin);
-  for (const element of document.querySelectorAll('a[href],img[src],script[src],link[rel=stylesheet],link[rel=icon]')) {
+  for (const element of document.querySelectorAll('a[href],img[src],audio[src],script[src],link[rel=stylesheet],link[rel=icon]')) {
     const raw = element.getAttribute('href') || element.getAttribute('src') || '';
+    if (element.localName === 'audio' && (!element.hasAttribute('controls') || element.getAttribute('preload') !== 'metadata' || element.hasAttribute('autoplay'))) errors.push(`${file}: audio must use native controls without autoplay`);
     let url: URL;
     try { url = new URL(raw, from); } catch { errors.push(`${file}: invalid URL ${raw}`); continue; }
     if (url.origin !== origin) continue;
@@ -67,7 +68,8 @@ assert.equal(documents.size, report.pages);
 const catalog = JSON.parse(await readFile(path.join(out, 'catalog.json'), 'utf8')) as { path: string; section: string; lesson: boolean }[];
 assert.equal(catalog.filter(p => p.section === '社会' && p.lesson).length, 76, 'All 76 original social units must remain');
 assert.equal(catalog.filter(p => p.lesson).length, report.lessons);
-const expected: Record<string, number> = { social: 2105, science: 857, english: 2286, conversation: 206, art: 62, basics: 500 };
+const englishReport = JSON.parse(await readFile(path.join(root, 'english-g7/BUILD_REPORT.json'), 'utf8'));
+const expected: Record<string, number> = { social: 2105, science: 857, 'english-g7': englishReport.counts.cards, english: 2286, conversation: 206, art: 62, basics: 500 };
 assert.deepEqual(Object.fromEntries(report.decks.map((d: { id: string; count: number }) => [d.id, d.count])), expected, 'All downloadable card counts must remain unchanged');
 assert(!files.has('search.json'), 'No application search index');
 assert(![...files].some(f => f.startsWith('data/') || /\.(?:m?js|map)$/.test(f)), 'No application payloads');

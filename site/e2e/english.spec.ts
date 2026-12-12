@@ -1,0 +1,102 @@
+import { test, expect } from '@playwright/test';
+import { AxeBuilder } from '@axe-core/playwright';
+
+const pages = ['english-g7/index.html', 'english-g7/units/s00.html', 'english-g7/units/u01.html', 'english-g7/units/u06.html', 'english-g7/units/u15.html', 'english-g7/units/r02.html', 'english-g7/guide.html', 'english-g7/scope.html', 'english-g7/anki/index.html'];
+
+for (const route of pages) test(`English static document: ${route}`, async ({ page }) => {
+  const active: string[] = [], errors: string[] = [];
+  page.on('request', r => { if (['script', 'xhr', 'fetch', 'websocket'].includes(r.resourceType())) active.push(r.url()); });
+  page.on('pageerror', e => errors.push(e.message));
+  expect((await page.goto(route))?.status()).toBe(200);
+  await expect(page.locator('main h1')).toHaveCount(1);
+  await expect(page.locator('script,form,input,button,dialog,audio[autoplay]')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  expect(active).toEqual([]); expect(errors).toEqual([]);
+});
+
+test('the English room links every unit in order and pages turn forward', async ({ page, request }) => {
+  const catalog = await (await request.get('catalog.json')).json() as { path: string; section: string; lesson: boolean }[];
+  const units = catalog.filter(p => p.section === '英語' && p.lesson);
+  expect(units).toHaveLength(20);
+  expect(units[0].path).toBe('english-g7/units/s00.html');
+  expect(units.findIndex(p => p.path.endsWith('r01.html'))).toBe(units.findIndex(p => p.path.endsWith('u11.html')) + 1);
+  await page.goto('english-g7/index.html');
+  for (const p of units) expect(await page.locator(`main a[href$="${p.path}"]`).count(), p.path).toBeGreaterThan(0);
+  await page.goto('english-g7/units/u06.html');
+  await page.locator('.page-turn a').last().click();
+  await expect(page).toHaveURL(/u07\.html$/);
+  await page.goto('');
+  await expect(page.getByRole('navigation', { name: 'メイン' }).getByRole('link', { name: '英語' })).toBeVisible();
+});
+
+test('every audio player on a unit loads real audio metadata', async ({ page, request }) => {
+  await page.goto('english-g7/units/u06.html');
+  const players = page.locator('main audio');
+  expect(await players.count()).toBeGreaterThanOrEqual(5);
+  for (const audio of await players.all()) {
+    await expect(audio).toHaveAttribute('controls', '');
+    await expect(audio).toHaveAttribute('preload', 'metadata');
+    const src = await audio.getAttribute('src');
+    const response = await request.get(src!);
+    expect(response.ok(), src!).toBe(true);
+    expect(response.headers()['content-type']).toContain('audio/mpeg');
+    expect((await response.body()).length).toBeGreaterThan(2000);
+  }
+  // Decoding is engine-dependent; Chromium ships an MP3 decoder, so assert real durations there.
+  if (test.info().project.name.includes('chromium')) {
+    const durations = await players.evaluateAll(async (els: HTMLAudioElement[]) => Promise.all(els.map(el => new Promise<number>(resolve => {
+      if (el.readyState >= 1) return resolve(el.duration);
+      el.addEventListener('loadedmetadata', () => resolve(el.duration), { once: true });
+      el.addEventListener('error', () => resolve(-1), { once: true });
+      el.load();
+    }))));
+    for (const d of durations) expect(d).toBeGreaterThan(1);
+  }
+});
+
+test('answers, transcripts and translations open without JavaScript', async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ baseURL, javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
+  const page = await context.newPage();
+  await page.goto('english-g7/units/u06.html');
+  for (const label of ['解答・解説', 'スクリプトと和訳', '全文の和訳']) {
+    const details = page.locator('.prose details').filter({ has: page.locator('summary', { hasText: label }) }).first();
+    await details.locator('summary').click();
+    await expect(details).toHaveAttribute('open', '');
+    await expect(details.locator('ol,table,p').first()).toBeVisible();
+  }
+  await context.close();
+});
+
+test('English answers print without opening them', async ({ page }) => {
+  await page.goto('english-g7/units/u06.html');
+  await page.emulateMedia({ media: 'print' });
+  await expect(page.locator('.prose .print-answer').first()).toBeVisible();
+  await expect(page.locator('main audio').first()).not.toBeVisible();
+  await expect(page.locator('.prose details').first()).not.toHaveAttribute('open');
+});
+
+test('English pages fit narrow screens', async ({ page }) => {
+  for (const width of [320, 390, 768]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const route of ['english-g7/units/u06.html', 'english-g7/units/u15.html', 'english-g7/guide.html', 'english-g7/scope.html']) {
+      await page.goto(route);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
+    }
+  }
+});
+
+test('English downloads resolve to the Anki package and TSV', async ({ page, request }) => {
+  await page.goto('downloads.html');
+  for (const name of ['english-g7.apkg', 'english-g7.tsv']) {
+    const href = await page.locator(`a[download][href$="${name}"]`).getAttribute('href');
+    const response = await request.get(href!);
+    expect(response.ok(), name).toBe(true);
+    expect((await response.body()).length).toBeGreaterThan(1000);
+  }
+});
+
+for (const route of ['english-g7/index.html', 'english-g7/units/u06.html', 'english-g7/units/u15.html', 'english-g7/units/r02.html', 'english-g7/scope.html']) test(`accessibility: ${route}`, async ({ page }) => {
+  await page.goto(route);
+  const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
+  expect(result.violations).toEqual([]);
+});

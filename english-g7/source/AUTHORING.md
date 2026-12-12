@@ -1,0 +1,35 @@
+# Authoring guide (english-g7/source)
+
+Edit only `source/`; `python english-g7/tools/build.py` generates `english-g7/*.md`, `units/*.md`, `audio/`, `anki/`.
+Check while writing: `python english-g7/tools/build.py --draft --only-check` (venv `~/.cache/eng-g7-venv`). It must print JSON with
+no `content error`; every word in `spelling` must be a real proper noun (add it to `source/wordlist-<unit>.txt`, one per line) or fixed.
+
+## Unit file `units/<id>.md`
+
+Front matter: `id`, `title`, `minutes` with keys from explain, practice, listening, reading, writing, speaking, check.
+The sum must equal the unit's total in BLUEPRINT.md exactly. Do not write the H1; the build adds `# U06　title`.
+Put `{{unit_minutes}}` right after the goals list. Follow `units/u06.md` for section order and tone.
+
+Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or starting with a quote):
+- `pattern`: `rows` of `[role, word, kind]`, where kind is s (subject), v (verb), n (not), c (rest), q (question word). Optional `caption`, `note`.
+- `practice`: `level` (基本|標準|入試, omit only for the end-of-unit check), `type`, `instruction`, `items`. Every item needs `a` and `note` (Japanese explanation); `trap` is optional.
+  - `fill`: `q` uses `___` per blank (Japanese prompt line, then `\n`, then the English line). `a` is a string or list (one per blank). `full` is the complete English sentence; the build checks that the answers produce it.
+  - `choice`: `options` list (2–4); `a` must be one of them.
+  - `order`: `words`; `a` must use exactly those words (case-insensitive); set `extra: 1` if one word is unused.
+  - `correct`: `q` has exactly one error; `a` is the corrected sentence.
+  - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Contraction variants (I'm/I am, don't/do not…) are added automatically. Set `strict: "理由"` if only one form may be accepted.
+  - `tf`: `a` is T or F. `short`: free short answer (Japanese or English).
+- `listen`: `id` `<unit>-l1`…, `title`, `task`, `lines` [{s: speaker, en, ja}], optional `repeat: 2`, `questions` (a practice block), `after`.
+  Speakers: Narrator, Mika, Ken, Emma, Mr. Brown, Ms. Green, Mom, Dad, Tom, Lisa, Clerk, Daniel, Yuki.
+- `reading`: `id` `<unit>-r1`, `title`, `voice`, `text` (paragraph list), `glossary`, `questions`, `chunks` [[en, ja]], `translation`.
+- `speak`: `id` `<unit>-s1`, `title`, `lines` [{s, en, ja}], `tip`. Produces a full track and a repeat-after-me track.
+- `cards`: list of {id `<unit>-001`…, en, ja, ex, exja, kind word|phrase|sentence, optional hint, note}. 15–30 per grammar unit.
+
+## Content rules
+- Japanese: warm, precise, plain style (です・ます), for a student who has just entered junior high. No childish address, no hype.
+- Teach before testing: use only grammar from earlier units (see BLUEPRINT order). New words in a passage go in `glossary`.
+- English must be natural American English. Original characters only (Mika, Ken, Emma Wilson from Canada, Mr. Brown the ALT, Ms. Green, Daniel, Yuki, Tom, Lisa).
+  Avoid the name "Aoi" (the voice reads it as "AI"). Avoid symbols such as ~ inside audio lines. Write numbers in audio lines as words unless they are times (7:30) or ordinals (May 5th).
+- Each grammar unit: 25–40 practice items across 基本/標準/入試, at least 2 listening tracks (one entrance-exam style with `repeat: 2`), 1 reading, 1 writing task with model answer and a 4-point self-check rubric table, 1 speak block, a 5-item end check, and cards.
+- Answer keys must be unambiguous. If two answers are correct, list both in `alt`, or reword the question.
+- Entrance-exam habits: exact spelling, capitals and punctuation, error diagnosis, listening discrimination, chunk reading, cumulative mixed review.

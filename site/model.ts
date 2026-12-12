@@ -1,4 +1,4 @@
-export type Section = '社会' | '理科';
+export type Section = '社会' | '理科' | '英語';
 export type Page = {
   source: string; path: string; title: string; section: Section;
   group: string; body: string;

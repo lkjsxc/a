@@ -1,0 +1,850 @@
+#!/usr/bin/env python3
+"""Build the Grade 7 English course from english-g7/source/.
+
+Outputs (all committed, all published by site/build.ts):
+  english-g7/*.md, english-g7/units/*.md   rendered study documents (Markdown + safe HTML)
+  english-g7/audio/*.mp3                    listening, reading and shadowing audio (Kokoro-82M TTS)
+  english-g7/anki/english-g7.apkg           Anki package with embedded card audio
+  english-g7/anki/english-g7.tsv            the same notes as UTF-8 TSV
+  english-g7/BUILD_REPORT.json              minutes, counts, audio inventory and content-check results
+
+Options:
+  --verify-asr    transcribe every audio file with faster-whisper and compare with its transcript
+  --verify-anki   import the APKG and TSV into fresh collections with the official Anki backend
+Neither verification is recorded as passed unless it actually ran.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+import zipfile
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+REPO = ROOT.parent
+SRC = ROOT / "source"
+AUDIO = ROOT / "audio"
+ANKI = ROOT / "anki"
+CACHE = Path(os.environ.get("ENGLISH_G7_CACHE", Path.home() / ".cache" / "english-g7"))
+MODEL_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / ".cache" / "eng-g7-models"))
+MODEL_FILES = {"kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+               "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"}
+
+CATEGORIES = [("explain", "解説"), ("practice", "練習"), ("listening", "聞く"), ("reading", "読む"),
+              ("writing", "書く"), ("speaking", "話す"), ("check", "確認")]
+CAST = {  # speaker label -> Kokoro voice. All characters are original to this course.
+    "Narrator": "af_heart", "Mika": "af_sarah", "Ken": "am_michael", "Emma": "af_bella",
+    "Mr. Brown": "am_fenrir", "Ms. Green": "af_heart", "Mom": "af_kore", "Dad": "am_puck",
+    "Tom": "am_puck", "Lisa": "af_kore", "Clerk": "am_eric", "Daniel": "am_adam", "Yuki": "af_kore",
+}
+CARD_VOICE = "af_bella"
+LEVELS = {"基本": "basic", "標準": "standard", "入試": "exam"}
+LEVEL_LABEL = {"基本": "基本", "標準": "標準", "入試": "入試チャレンジ"}
+KANA = "アイウエオカキク"
+CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she's", "she is"),
+                ("it's", "it is"), ("we're", "we are"), ("they're", "they are"), ("that's", "that is"),
+                ("what's", "what is"), ("who's", "who is"), ("where's", "where is"), ("how's", "how is"),
+                ("isn't", "is not"), ("aren't", "are not"), ("don't", "do not"), ("doesn't", "does not"),
+                ("can't", "cannot"), ("I'm not", "I am not")]
+
+
+class ContentError(Exception):
+    pass
+
+
+def esc(text) -> str:
+    return html.escape(str(text), quote=True)
+
+
+def inline(text) -> str:
+    """Tiny, safe inline markup for YAML strings: **bold**, ___ blank, `code`."""
+    out = esc(text)
+    out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
+    out = re.sub(r"`(.+?)`", r"<code>\1</code>", out)
+    out = out.replace("___", "（　　　）")
+    return out
+
+
+def en(text) -> str:
+    return f'<span lang="en">{inline(text)}</span>'
+
+
+def norm_words(text: str) -> list[str]:
+    text = text.lower().replace("’", "'")
+    text = re.sub(r"[^a-z0-9' ]+", " ", text)
+    return [w.strip("'") for w in text.split() if w.strip("'")]
+
+
+def variants(sentence: str) -> list[str]:
+    """Contraction / full-form variants that must be accepted as alternative answers."""
+    found = {sentence}
+    for short, full in CONTRACTIONS:
+        for s in list(found):
+            for a, b in ((short, full), (full, short)):
+                pattern = re.compile(r"(?<![A-Za-z'])" + re.escape(a) + r"(?![A-Za-z'])", re.I)
+                if pattern.search(s):
+                    def repl(m, b=b):
+                        w = m.group(0)
+                        return b[0].upper() + b[1:] if w[0].isupper() else (b if b.startswith("I") else b.lower())
+                    found.add(pattern.sub(repl, s, count=1))
+    return sorted(found - {sentence})
+
+
+# --------------------------------------------------------------------------- audio jobs
+class Audio:
+    def __init__(self):
+        self.jobs: dict[str, dict] = {}
+
+    def add(self, aid: str, segments: list[tuple[str, str, float]], transcript: str, kind: str, speed: float, display: str = "") -> str:
+        if not re.fullmatch(r"[a-z0-9-]+", aid):
+            raise ContentError(f"bad audio id {aid}")
+        if aid in self.jobs:
+            raise ContentError(f"duplicate audio id {aid}")
+        for voice, text, _ in segments:
+            if not text.strip():
+                raise ContentError(f"empty audio segment in {aid}")
+        key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES], ensure_ascii=False).encode()).hexdigest()
+        self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
+                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript}
+        return f"audio/{aid}.mp3"
+
+
+def audio_tag(rel: str, label: str) -> str:
+    return (f'<audio controls preload="metadata" src="{esc(rel)}">'
+            f'<a href="{esc(rel)}">{esc(label)}（MP3）</a></audio>')
+
+
+# --------------------------------------------------------------------------- page compiler
+class Compiler:
+    def __init__(self):
+        self.audio = Audio()
+        self.cards: list[dict] = []
+        self.issues: list[str] = []
+        self.stats = Counter()
+        self.ids: set[str] = set()
+        self.english: list[tuple[str, str]] = []  # (where, text) for spelling and vocabulary checks
+
+    def uid(self, value: str, where: str):
+        if value in self.ids:
+            raise ContentError(f"{where}: duplicate id {value}")
+        self.ids.add(value)
+
+    def rel(self, page_path: str, target: str) -> str:
+        return os.path.relpath(ROOT / target, (ROOT / page_path).parent).replace(os.sep, "/")
+
+    # -- practice ---------------------------------------------------------------
+    def check_item(self, kind: str, item: dict, where: str):
+        a = item.get("a")
+        if a in (None, "", []):
+            raise ContentError(f"{where}: missing answer")
+        if not item.get("note"):
+            raise ContentError(f"{where}: every item needs a Japanese explanation (note)")
+        if kind == "fill":
+            q = item["q"]
+            answers = a if isinstance(a, list) else [a]
+            if q.count("___") != len(answers):
+                raise ContentError(f"{where}: {q.count('___')} blanks but {len(answers)} answers")
+            if "full" in item:
+                filled = q
+                for x in answers:
+                    filled = filled.replace("___", x, 1)
+                if f" {' '.join(norm_words(item['full']))} " not in f" {' '.join(norm_words(filled))} ":
+                    raise ContentError(f"{where}: answer does not produce full sentence: {filled!r} vs {item['full']!r}")
+        elif kind == "choice":
+            if a not in item["options"]:
+                raise ContentError(f"{where}: answer {a!r} not in options")
+            if len(set(item["options"])) != len(item["options"]):
+                raise ContentError(f"{where}: duplicate options")
+        elif kind == "order":
+            words = [w.lower() for w in item["words"]]
+            target = Counter(w.lower() for w in norm_words(a))
+            given = Counter(w for x in words for w in norm_words(x))
+            extra = given - target
+            if target - given:
+                raise ContentError(f"{where}: answer uses words not given: {sorted((target - given).elements())}")
+            if sum(extra.values()) != item.get("extra", 0):
+                raise ContentError(f"{where}: unexpected unused words {sorted(extra.elements())}")
+        elif kind == "correct":
+            if item["q"].strip() == str(a).strip():
+                raise ContentError(f"{where}: correction equals the original")
+        elif kind == "tf":
+            if a not in ("T", "F"):
+                raise ContentError(f"{where}: tf answer must be T or F")
+
+    def practice(self, block: dict, where: str, heading_level: int = 4) -> str:
+        kind = block.get("type", "fill")
+        level = block.get("level")
+        if level and level not in LEVELS:
+            raise ContentError(f"{where}: unknown level {level}")
+        items = block.get("items") or []
+        if not items:
+            raise ContentError(f"{where}: practice without items")
+        self.stats["practice_items"] += len(items)
+        if level:
+            self.stats[f"practice_{LEVELS[level]}"] += len(items)
+        head = ""
+        if level:
+            head += f'<span class="level level-{LEVELS[level]}">{LEVEL_LABEL[level]}</span> '
+        head += inline(block.get("instruction", ""))
+        qs, ans = [], []
+        for n, item in enumerate(items, 1):
+            loc = f"{where} item {n}"
+            self.check_item(kind, item, loc)
+            q = item.get("q", "")
+            body = ""
+            if kind == "fill":
+                parts = q.split("\n")
+                body = "<br>".join(en(p) if re.search(r"[A-Za-z]", p) and not re.search(r"[ぁ-んァ-ヶ一-龠]", p) else inline(p) for p in parts)
+                for p in parts:
+                    if re.search(r"[A-Za-z]", p) and not re.search(r"[ぁ-んァ-ヶ一-龠]", p):
+                        self.english.append((loc, p.replace("___", " ")))
+            elif kind == "choice":
+                opts = "　".join(f"{KANA[i]}&nbsp;{en(o)}" for i, o in enumerate(item["options"]))
+                body = f'{inline(q)}<br><span class="options">{opts}</span>'
+            elif kind == "order":
+                body = (f'{inline(q)}<br><span class="words" lang="en">［ {" / ".join(esc(w) for w in item["words"])} ］</span>'
+                        + ('<span class="extra">（1語不要）</span>' if item.get("extra") == 1 else
+                           f'<span class="extra">（{item["extra"]}語不要）</span>' if item.get("extra") else ""))
+            elif kind == "correct":
+                body = f'{en(q)}'
+                self.english.append((loc, q))
+            elif kind == "tf":
+                body = en(q) if not re.search(r"[ぁ-んァ-ヶ一-龠]", q) else inline(q)
+            else:  # translate, write, short
+                body = inline(q)
+            qs.append(f"<li>{body}</li>")
+            # answer
+            a = item["a"]
+            if kind == "fill":
+                shown = " ／ ".join(en(x) for x in (a if isinstance(a, list) else [a]))
+            elif kind == "choice":
+                shown = f"{KANA[item['options'].index(a)]}（{en(a)}）"
+            elif kind == "tf":
+                shown = "〇（正しい）" if a == "T" else "×（正しくない）"
+            elif kind in ("translate", "write", "order", "correct"):
+                shown = en(a)
+            else:
+                shown = en(a) if re.search(r"[A-Za-z]", str(a)) and not re.search(r"[ぁ-んァ-ヶ一-龠]", str(a)) else inline(a)
+            if kind in ("translate", "write", "order", "correct") or (kind == "short" and not re.search(r"[ぁ-んァ-ヶ一-龠]", str(a))):
+                self.english.append((loc, str(a)))
+            alts = list(item.get("alt") or [])
+            if kind in ("translate", "write", "short", "correct") and not item.get("strict"):
+                for base in [str(a)] + list(alts):
+                    for v in variants(base):
+                        if v not in alts and v != a:
+                            alts.append(v)
+            for x in item.get("alt") or []:
+                self.english.append((loc, x))
+            extra = ""
+            if alts:
+                extra += f'<br><span class="alt">別解：{"／".join(en(x) for x in alts)}</span>'
+            if item.get("strict"):
+                extra += f'<br><span class="alt">{inline(item["strict"]) if isinstance(item["strict"], str) else "この問題は指定の形だけを正解とします。"}</span>'
+            note = f'<br>{inline(item["note"])}'
+            trap = f'<br><span class="trap">注意：{inline(item["trap"])}</span>' if item.get("trap") else ""
+            ans.append(f"<li>{shown}{extra}{note}{trap}</li>")
+        label = block.get("answer_label", "解答・解説")
+        return (f'<div class="practice"><p class="practice-head">{head}</p><ol>{"".join(qs)}</ol>'
+                f'<details><summary>{esc(label)}</summary><ol>{"".join(ans)}</ol></details></div>')
+
+    # -- audio blocks ------------------------------------------------------------
+    def listen(self, block: dict, page: str, where: str) -> str:
+        aid = block["id"]
+        self.uid(aid, where)
+        lines = block["lines"]
+        repeat = int(block.get("repeat", 1))
+        speed = float(block.get("speed", 0.9))
+        segs, words = [], []
+        for _ in range(repeat):
+            for i, line in enumerate(lines):
+                s = line.get("s", "Narrator")
+                if s not in CAST:
+                    raise ContentError(f"{where}: unknown speaker {s}")
+                if not line.get("ja"):
+                    raise ContentError(f"{where}: line without Japanese translation")
+                segs.append((CAST[s], line.get("say", line["en"].replace("—", ",")), 0.55))
+                words.append(line["en"])
+            segs[-1] = (segs[-1][0], segs[-1][1], 2.5)
+        segs[-1] = (segs[-1][0], segs[-1][1], 0.3)
+        for line in lines:
+            self.english.append((where, line["en"]))
+        rel = self.rel(page, self.audio.add(aid, segs, " ".join(words), "listening", speed))
+        title = block.get("title", "")
+        out = [f'<div class="listening"><p class="audio-title">音声 {esc(aid.upper())}：{inline(title)}'
+               + ("（2回流れます）" if repeat == 2 else "") + "</p>", audio_tag(rel, "音声ファイル")]
+        if block.get("task"):
+            out.append(f"<p>{inline(block['task'])}</p>")
+        if block.get("questions"):
+            out.append(self.practice(block["questions"], f"{where} questions"))
+        rows = "".join(f'<tr><td>{esc(l.get("s", "Narrator") if l.get("s", "Narrator") != "Narrator" else "")}</td><td>{en(l["en"])}</td><td>{inline(l["ja"])}</td></tr>' for l in lines)
+        out.append(f'<details><summary>スクリプトと和訳</summary><table><thead><tr><th>話す人</th><th>英語</th><th>日本語</th></tr></thead><tbody>{rows}</tbody></table>'
+                   + (f'<p>{inline(block["after"])}</p>' if block.get("after") else "") + "</details></div>")
+        self.stats["listening_tracks"] += 1
+        return "".join(out)
+
+    def speak(self, block: dict, page: str, where: str) -> str:
+        aid = block["id"]
+        self.uid(aid, where)
+        lines = block["lines"]
+        speed = float(block.get("speed", 0.9))
+        normal, rep = [], []
+        for line in lines:
+            voice = CAST[line.get("s", "Narrator")]
+            text = line.get("say", line["en"])
+            normal.append((voice, text, 0.6))
+            gap = max(1.6, 0.11 * len(text) + 0.8)  # time to repeat aloud after each sentence
+            rep.append((voice, text, gap))
+            self.english.append((where, line["en"]))
+        transcript = " ".join(l["en"] for l in lines)
+        r1 = self.rel(page, self.audio.add(aid, normal, transcript, "speaking", speed))
+        r2 = self.rel(page, self.audio.add(aid + "-r", rep, transcript, "repeat", speed))
+        rows = "".join(f'<tr><td>{en(l["en"])}</td><td>{inline(l["ja"])}</td></tr>' for l in lines)
+        self.stats["speaking_tracks"] += 2
+        return (f'<div class="speaking"><p class="audio-title">音読 {esc(aid.upper())}：{inline(block.get("title", ""))}</p>'
+                f'<p class="audio-label">通して聞く</p>{audio_tag(r1, "通しの音声")}'
+                f'<p class="audio-label">リピート用（1文ごとに言う時間があります）</p>{audio_tag(r2, "リピート用の音声")}'
+                f'<table><thead><tr><th>英語</th><th>日本語</th></tr></thead><tbody>{rows}</tbody></table>'
+                + (f'<p>{inline(block["tip"])}</p>' if block.get("tip") else "") + "</div>")
+
+    def reading(self, block: dict, page: str, where: str) -> str:
+        rid = block["id"]
+        self.uid(rid, where)
+        paras = block["text"]
+        out = [f'<div class="reading"><p class="audio-title">読解 {esc(rid.upper())}：{inline(block.get("title", ""))}</p>']
+        if block.get("audio", True):
+            voice = block.get("voice", "Narrator")
+            segs = [(CAST[voice], p, 0.8) for p in paras]
+            rel = self.rel(page, self.audio.add(rid, segs, " ".join(paras), "reading", float(block.get("speed", 0.9))))
+            out.append(audio_tag(rel, "本文の音声"))
+        out.append('<div class="passage" lang="en">' + "".join(f"<p>{esc(p)}</p>" for p in paras) + "</div>")
+        for p in paras:
+            self.english.append((where, p))
+        if block.get("glossary"):
+            out.append('<p class="gloss">' + "　".join(f'{en(k)}：{inline(v)}' for k, v in block["glossary"].items()) + "</p>")
+        if block.get("questions"):
+            out.append(self.practice(block["questions"], f"{where} questions"))
+        if block.get("chunks"):
+            rows = "".join(f'<tr><td>{en(c[0])}</td><td>{inline(c[1])}</td></tr>' for c in block["chunks"])
+            out.append(f'<details><summary>意味のまとまりごとの訳</summary><table><thead><tr><th>英語</th><th>日本語</th></tr></thead><tbody>{rows}</tbody></table></details>')
+        if block.get("translation"):
+            out.append(f'<details><summary>全文の和訳</summary>{"".join(f"<p>{inline(t)}</p>" for t in block["translation"])}</details>')
+        self.stats["reading_passages"] += 1
+        return "".join(out) + "</div>"
+
+    def pattern(self, block: dict, where: str) -> str:
+        rows = []
+        for row in block["rows"]:
+            slots = "".join(f'<span class="slot{" slot-" + esc(s[2]) if len(s) > 2 else ""}"><span class="role">{inline(s[0])}</span><span class="word" lang="en">{esc(s[1])}</span></span>' for s in row)
+            rows.append(f'<div class="pattern-row">{slots}</div>')
+            self.english.append((where, " ".join(s[1] for s in row)))
+        cap = f'<figcaption>{inline(block["caption"])}</figcaption>' if block.get("caption") else ""
+        note = f'<p class="pattern-note">{inline(block["note"])}</p>' if block.get("note") else ""
+        self.stats["diagrams"] += 1
+        return f'<figure class="pattern">{"".join(rows)}{note}{cap}</figure>'
+
+    def cards_block(self, block: list, unit: dict, where: str) -> str:
+        rows = []
+        for c in block:
+            for k in ("id", "en", "ja", "ex", "exja"):
+                if not c.get(k):
+                    raise ContentError(f"{where}: card missing {k}: {c}")
+            if not re.fullmatch(rf"{unit['id']}-\d{{3}}", c["id"]):
+                raise ContentError(f"{where}: card id {c['id']} must look like {unit['id']}-001")
+            self.uid(c["id"], where)
+            c = dict(c, unit=unit["id"], unit_title=unit["title"], tags=f"english-g7::{unit['id']} english-g7::{c.get('kind', 'word')}")
+            self.cards.append(c)
+            self.english.append((where, c["en"]))
+            self.english.append((where, c["ex"]))
+            rows.append(f'<tr><td>{en(c["en"])}</td><td>{inline(c["ja"])}</td><td>{en(c["ex"])}<br>{inline(c["exja"])}</td></tr>')
+        return ('<table class="cards"><thead><tr><th>英語</th><th>意味</th><th>例文</th></tr></thead><tbody>'
+                + "".join(rows) + "</tbody></table>")
+
+    # -- page --------------------------------------------------------------------
+    def page(self, src: Path, out_rel: str, meta: dict, body: str) -> str:
+        def block(m):
+            lang, content = m.group(1), m.group(2)
+            where = f"{src.relative_to(ROOT)}:{lang}"
+            try:
+                data = yaml.safe_load(content)
+            except yaml.YAMLError as e:
+                raise ContentError(f"{where}: YAML error {e}")
+            if lang == "practice":
+                return "\n" + self.practice(data, where) + "\n"
+            if lang == "listen":
+                return "\n" + self.listen(data, out_rel, where) + "\n"
+            if lang == "speak":
+                return "\n" + self.speak(data, out_rel, where) + "\n"
+            if lang == "reading":
+                return "\n" + self.reading(data, out_rel, where) + "\n"
+            if lang == "pattern":
+                return "\n" + self.pattern(data, where) + "\n"
+            if lang == "cards":
+                return "\n" + self.cards_block(data, meta, where) + "\n"
+            raise ContentError(f"{where}: unknown block")
+        return re.sub(r"^```(practice|listen|speak|reading|pattern|cards)\n(.*?)^```\s*$", block, body, flags=re.S | re.M)
+
+
+def split_front(text: str, path: Path) -> tuple[dict, str]:
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        raise ContentError(f"{path}: missing front matter")
+    return yaml.safe_load(m.group(1)), text[m.end():]
+
+
+def fmt_minutes(m: int) -> str:
+    h, r = divmod(m, 60)
+    return f"{h}時間{r:02d}分" if h else f"{r}分"
+
+
+# --------------------------------------------------------------------------- TTS worker
+_tts = None
+
+
+def _synth(job: dict) -> dict:
+    global _tts
+    import numpy as np
+    import soundfile as sf
+    if _tts is None:
+        os.environ.setdefault("OMP_NUM_THREADS", "4")
+        from kokoro_onnx import Kokoro
+        _tts = Kokoro(str(MODEL_DIR / "kokoro-v1.0.onnx"), str(MODEL_DIR / "voices-v1.0.bin"))
+    pieces, sr = [], 24000
+    for voice, text, pause in job["segments"]:
+        samples, sr = _tts.create(text, voice=voice, speed=job["speed"], lang="en-us")
+        samples = np.asarray(samples, dtype=np.float32)
+        nz = np.flatnonzero(np.abs(samples) > 0.004)  # trim model padding so pauses are exact
+        if len(nz) == 0:
+            raise RuntimeError(f"silent TTS output for {job['id']}: {text}")
+        samples = samples[max(0, nz[0] - 1200): nz[-1] + 2400]
+        pieces.append(samples)
+        pieces.append(np.zeros(int(sr * pause), dtype=np.float32))
+    audio = np.concatenate([np.zeros(int(sr * 0.25), dtype=np.float32)] + pieces)
+    peak = float(np.max(np.abs(audio)))
+    audio = audio * (0.89 / peak) if peak > 0 else audio
+    tmp = Path(tempfile.mkdtemp())
+    wav = tmp / "a.wav"
+    sf.write(wav, audio, sr, subtype="PCM_16")
+    out = ROOT / job["file"]
+    out.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([ffmpeg(), "-v", "error", "-y", "-i", str(wav), "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame",
+                    "-b:a", "48k", "-map_metadata", "-1", "-id3v2_version", "0", "-write_xing", "1",
+                    "-fflags", "+bitexact", "-flags:a", "+bitexact", str(out)], check=True)
+    shutil.rmtree(tmp)
+    return {"id": job["id"], "duration": round(len(audio) / sr, 2)}
+
+
+def ffmpeg() -> str:
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def probe_duration(path: Path) -> float:
+    from mutagen.mp3 import MP3
+    info = MP3(path).info
+    if info.length <= 0 or info.sample_rate != 24000 or info.channels != 1:
+        raise ContentError(f"invalid audio stream {path}")
+    return round(info.length, 2)
+
+
+# --------------------------------------------------------------------------- Anki
+MODEL_ID, DECK_BASE_ID = 1733900000701, 1733900000800
+CARD_CSS = """.card{font-family:system-ui,"Noto Sans JP","Hiragino Sans",sans-serif;font-size:22px;line-height:1.6;text-align:center;color:#20252c;background:#fff}
+.en{font-size:30px;font-weight:600}.ja{font-size:22px}.ex{font-size:19px;margin-top:.8em}.exja{font-size:16px;color:#555e68}.note{font-size:15px;color:#424b56;margin-top:.8em;text-align:left;display:inline-block}.hint{font-size:18px;color:#424b56;margin-top:.6em}.unit{font-size:12px;color:#6b7480;margin-top:1.2em}
+.nightMode .card,.night_mode .card{color:#e8eaed;background:#1e1f22}.nightMode .exja,.nightMode .note,.nightMode .hint,.nightMode .unit{color:#b4bac2}
+#typeans{font-size:22px}"""
+FRONT_EN = '<div class="en">{{English}}</div>{{WordAudio}}'
+BACK_EN = '{{FrontSide}}<hr id="answer"><div class="ja">{{Japanese}}</div><div class="ex">{{Example}} {{ExampleAudio}}</div><div class="exja">{{ExampleJa}}</div>{{#Note}}<div class="note">{{Note}}</div>{{/Note}}<div class="unit">{{Unit}}</div>'
+FRONT_JA = '<div class="ja">{{Japanese}}</div>{{#Hint}}<div class="hint">{{Hint}}</div>{{/Hint}}<div>{{type:English}}</div>'
+BACK_JA = '<div class="ja">{{Japanese}}</div>{{#Hint}}<div class="hint">{{Hint}}</div>{{/Hint}}<hr id="answer"><div>{{type:English}}</div><div class="en">{{English}}</div>{{WordAudio}}<div class="ex">{{Example}} {{ExampleAudio}}</div><div class="exja">{{ExampleJa}}</div>{{#Note}}<div class="note">{{Note}}</div>{{/Note}}<div class="unit">{{Unit}}</div>'
+FIELDS = ["NoteID", "English", "Japanese", "Example", "ExampleJa", "Hint", "Note", "WordAudio", "ExampleAudio", "Unit"]
+
+
+def hint_for(card: dict) -> str:
+    if card.get("hint"):
+        return card["hint"]
+    word = card["en"]
+    pat = re.compile(r"(?<![A-Za-z'])" + re.escape(word) + r"(?![A-Za-z'])", re.I)
+    if pat.search(card["ex"]):
+        return pat.sub(lambda m: m.group(0)[0] + "＿" * max(2, len(m.group(0)) - 1) if " " not in word else "＿＿＿", card["ex"], count=1)
+    return ""
+
+
+def card_fields(c: dict, with_audio: bool) -> list[str]:
+    return [c["id"], esc(c["en"]), esc(c["ja"]), esc(c["ex"]), esc(c["exja"]), esc(hint_for(c)), esc(c.get("note", "")),
+            f"[sound:eg7-{c['id']}-w.mp3]" if with_audio else "", f"[sound:eg7-{c['id']}-s.mp3]" if with_audio else "",
+            esc(f"{c['unit'].upper()} {c['unit_title']}")]
+
+
+def build_apkg(cards: list[dict], units: list[dict], media_dir: Path, target: Path):
+    import genanki
+    model = genanki.Model(MODEL_ID, "英語中1（音声・つづり）", fields=[{"name": f} for f in FIELDS],
+                          templates=[{"name": "英語→意味", "qfmt": FRONT_EN, "afmt": BACK_EN},
+                                     {"name": "意味→英語（入力）", "qfmt": FRONT_JA, "afmt": BACK_JA}],
+                          css=CARD_CSS, sort_field_index=0)
+    decks, media = [], []
+    order = {u["id"]: i for i, u in enumerate(units)}
+    for u in units:
+        uc = [c for c in cards if c["unit"] == u["id"]]
+        if not uc:
+            continue
+        deck = genanki.Deck(DECK_BASE_ID + order[u["id"]], f"英語 中1（2学期末まで）::{u['id'].upper()} {u['title']}")
+        for c in uc:
+            deck.add_note(genanki.Note(model=model, fields=card_fields(c, True), tags=c["tags"].split(), guid=genanki.guid_for("english-g7", c["id"])))
+            media += [media_dir / f"eg7-{c['id']}-w.mp3", media_dir / f"eg7-{c['id']}-s.mp3"]
+        decks.append(deck)
+    tmp = Path(tempfile.mkdtemp())
+    db = tmp / "collection.anki2"
+    conn = sqlite3.connect(db)
+    import itertools
+    stamp = 1765497600.0  # fixed 2025-12-12T00:00:00Z so rebuilds are byte-identical
+    genanki.Package(decks).write_to_db(conn.cursor(), stamp, itertools.count(int(stamp * 1000)))
+    conn.commit()
+    conn.execute("VACUUM")
+    conn.close()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as z:
+        def put(name, data):
+            info = zipfile.ZipInfo(name, (2025, 12, 12, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, data)
+        put("collection.anki2", db.read_bytes())
+        put("media", json.dumps({str(i): p.name for i, p in enumerate(media)}, ensure_ascii=False))
+        for i, p in enumerate(media):
+            put(str(i), p.read_bytes())
+    shutil.rmtree(tmp)
+    return len(media)
+
+
+def build_tsv(cards: list[dict], target: Path):
+    header = ["#separator:tab", "#html:true", "#guid column:1", "#tags column:9",
+              "#columns:NoteID\tEnglish\tJapanese\tExample\tExampleJa\tHint\tNote\tUnit\tTags"]
+    rows = []
+    for c in cards:
+        f = card_fields(c, False)
+        row = [f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[9], c["tags"]]
+        for v in row:
+            if "\t" in v or "\n" in v:
+                raise ContentError(f"tab/newline in card {c['id']}")
+        rows.append("\t".join(row))
+    target.write_text("\n".join(header + rows) + "\n", encoding="utf-8")
+
+
+# --------------------------------------------------------------------------- checks
+def spelling(compiler: Compiler) -> list[str]:
+    from spellchecker import SpellChecker
+    allow = {w for f in sorted(SRC.glob("wordlist*.txt")) for w in f.read_text(encoding="utf-8").split()}
+    sp = SpellChecker()
+    unknown = Counter()
+    where = {}
+    for loc, text in compiler.english:
+        for w in re.findall(r"[A-Za-z][A-Za-z']*", text):
+            base = w.lower().strip("'")
+            base = re.sub(r"n't$", "", base)
+            base = re.sub(r"'(s|m|re|ll|ve|t|d)$", "", base)
+            if not base or base in allow or w in allow or len(base) == 1:
+                continue
+            if sp.unknown([base]):
+                unknown[w] += 1
+                where.setdefault(w, loc)
+    return [f"{w} ({where[w]})" for w in sorted(unknown)]
+
+
+def asr_verify(jobs: dict) -> dict:
+    import numpy as np
+    from faster_whisper import WhisperModel
+    from num2words import num2words
+    model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=16)
+    expand = dict((full.lower(), short.lower()) for short, full in CONTRACTIONS)
+
+    def canon(text: str) -> list[str]:
+        text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus")
+        text = re.sub(r"(\d+):(\d\d)", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)
+        text = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), text)
+        text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
+        text = text.replace("-", " ")
+        s = " ".join(norm_words(text))
+        for full, short in expand.items():
+            s = re.sub(rf"\b{re.escape(full)}\b", short, s)
+        return s.replace("mister", "mr").replace("miz", "ms").split()
+
+    import difflib
+    results = {}
+    for aid, job in sorted(jobs.items()):
+        raw = subprocess.run([ffmpeg(), "-v", "error", "-i", str(ROOT / job["file"]), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True, check=True).stdout
+        audio = np.frombuffer(raw, np.float32)
+        expected = canon(job["transcript"])
+        prompt = None if job["kind"] == "card" else None
+        segs, _ = model.transcribe(audio, beam_size=5, language="en", condition_on_previous_text=False, initial_prompt=prompt, vad_filter=False)
+        heard_text = " ".join(s.text.strip() for s in segs)
+        heard = canon(heard_text)
+        sm = difflib.SequenceMatcher(a=expected, b=heard, autojunk=False)
+        errors = sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal")
+        note = ""
+        if errors and job["kind"] == "card" and heard[:1] in (["a"], ["the"]) and heard[1:] == expected:
+            errors, note = 0, "single-word clip: Whisper prepends an article (observed for every voice and both small.en/medium.en)"
+        results[aid] = {"expected": " ".join(expected), "heard": heard_text, "errors": errors, "words": len(expected), **({"note": note} if note else {})}
+        print(f"asr {aid}: {errors} / {len(expected)}", flush=True)
+    return results
+
+
+def anki_verify(apkg: Path, tsv: Path, cards: list[dict]) -> dict:
+    from anki.collection import Collection, ImportAnkiPackageRequest, ImportAnkiPackageOptions
+    from anki import import_export_pb2 as ie
+    import genanki
+    tmp = Path(tempfile.mkdtemp())
+    report = {}
+    col = Collection(str(tmp / "a" / "collection.anki2")) if (tmp / "a").mkdir() is None else None
+    col.import_anki_package(ImportAnkiPackageRequest(package_path=str(apkg), options=ImportAnkiPackageOptions(with_scheduling=False)))
+    nids = col.find_notes("")
+    guids = {col.get_note(n).guid for n in nids}
+    expected = {genanki.guid_for("english-g7", c["id"]) for c in cards}
+    media_dir = Path(col.media.dir())
+    missing = [f"eg7-{c['id']}-{k}.mp3" for c in cards for k in "ws" if not (media_dir / f"eg7-{c['id']}-{k}.mp3").stat().st_size]
+    sample = col.get_note(nids[0])
+    report["apkg"] = {"notes": len(nids), "cards": len(col.find_cards("")), "guidsMatch": guids == expected,
+                      "fields": list(sample.keys()), "mediaFiles": len(list(media_dir.iterdir())), "missingMedia": missing,
+                      "decks": len([d for d in col.decks.all_names_and_ids() if d.name.startswith("英語 中1")]),
+                      "templateErrors": [c for c in col.find_cards("") if not col.get_card(c).question().strip()][:5]}
+    # Re-import must update in place rather than duplicate.
+    col.import_anki_package(ImportAnkiPackageRequest(package_path=str(apkg), options=ImportAnkiPackageOptions(with_scheduling=False)))
+    report["apkg"]["notesAfterReimport"] = len(col.find_notes(""))
+    col.close()
+    (tmp / "b").mkdir()
+    col = Collection(str(tmp / "b" / "collection.anki2"))
+    meta = col.get_csv_metadata(str(tsv), None)
+    basic = col.models.by_name("Basic") or col.models.all()[0]
+    meta.global_notetype.id = basic["id"]
+    meta.global_notetype.field_columns[:] = [2, 3]  # English -> Front, Japanese -> Back (1-based columns)
+    meta.deck_id = 1
+    req = ie.ImportCsvRequest(path=str(tsv), metadata=meta)
+    col.import_csv(req)
+    tnids = col.find_notes("")
+    tguids = {col.get_note(n).guid for n in tnids}
+    tags = sorted({t for n in tnids for t in col.get_note(n).tags})
+    report["tsv"] = {"notes": len(tnids), "guidsMatchIds": tguids == {c["id"] for c in cards},
+                     "delimiter": meta.delimiter, "isHtml": meta.is_html, "guidColumn": meta.guid_column, "tagsColumn": meta.tags_column,
+                     "tagSample": tags[:5], "tagCount": len(tags)}
+    col.import_csv(req)
+    report["tsv"]["notesAfterReimport"] = len(col.find_notes(""))
+    col.close()
+    shutil.rmtree(tmp)
+    report["passed"] = (report["apkg"]["notes"] == len(cards) and report["apkg"]["guidsMatch"] and not missing
+                        and report["apkg"]["notesAfterReimport"] == len(cards) and report["apkg"]["cards"] == 2 * len(cards)
+                        and report["tsv"]["notes"] == len(cards) and report["tsv"]["guidsMatchIds"]
+                        and report["tsv"]["notesAfterReimport"] == len(cards) and not report["apkg"]["templateErrors"])
+    return report
+
+
+# --------------------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--verify-asr", action="store_true")
+    ap.add_argument("--verify-anki", action="store_true")
+    ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--only-check", action="store_true", help="compile and check content without TTS or writing")
+    ap.add_argument("--draft", action="store_true", help="allow missing units while authoring (never for a release)")
+    args = ap.parse_args()
+
+    course = yaml.safe_load((SRC / "course.yaml").read_text(encoding="utf-8"))
+    comp = Compiler()
+    units, outputs = [], {}
+    sources = sorted((SRC / "units").glob("*.md")) + sorted((SRC / "pages").glob("**/*.md"))
+    metas = {}
+    for src in sources:
+        meta, body = split_front(src.read_text(encoding="utf-8"), src)
+        metas[src] = (meta, body)
+    order = [u["id"] for u in course["units"] if args.draft is False or (SRC / "units" / f"{u['id']}.md").exists()]
+    for u in [x for x in course["units"] if x["id"] in order]:
+        src = SRC / "units" / f"{u['id']}.md"
+        if src not in metas:
+            if args.draft:
+                continue
+            raise ContentError(f"missing unit source {src}")
+        meta = metas[src][0]
+        if meta["id"] != u["id"]:
+            raise ContentError(f"{src}: id mismatch")
+        mins = meta.get("minutes") or {}
+        if set(mins) - {k for k, _ in CATEGORIES}:
+            raise ContentError(f"{src}: unknown minute category {set(mins) - {k for k, _ in CATEGORIES}}")
+        units.append(dict(meta, group=u["group"], total=sum(mins.values())))
+    extra_units = {m[0]["id"] for s, m in metas.items() if s.parent.name == "units"} - set(order)
+    if extra_units:
+        raise ContentError(f"units not listed in course.yaml: {extra_units}")
+    total = sum(u["total"] for u in units)
+    if total != course["total_minutes"] and not args.draft:
+        raise ContentError(f"minutes sum {total} != {course['total_minutes']}")
+
+    # Course-wide tables used by placeholders.
+    def minutes_table() -> str:
+        head = "|単元|内容|" + "|".join(lbl for _, lbl in CATEGORIES) + "|合計|\n|---|---|" + "---:|" * (len(CATEGORIES) + 1) + "\n"
+        rows, group = [], None
+        sums = Counter()
+        for u in units:
+            mins = u.get("minutes") or {}
+            sums.update(mins)
+            link = f"[{u['id'].upper()}](units/{u['id']}.md)"
+            rows.append(f"|{link}|{u['title']}|" + "|".join(str(mins.get(k, "")) if mins.get(k) else "" for k, _ in CATEGORIES) + f"|{u['total']}|")
+        rows.append("|**合計**||" + "|".join(f"**{sums[k]}**" for k, _ in CATEGORIES) + f"|**{total}**|")
+        return head + "\n".join(rows)
+
+    def unit_list(prefix: str) -> str:
+        out, group = [], None
+        for u in units:
+            if u["group"] != group:
+                group = u["group"]
+                gm = sum(x["total"] for x in units if x["group"] == group)
+                out.append(f"\n### {group}（{fmt_minutes(gm)}）\n")
+            out.append(f"- [{u['id'].upper()}　{u['title']}]({prefix}units/{u['id']}.md)（{u['total']}分）")
+        return "\n".join(out).strip()
+
+    rendered = {}
+    for src in sources:
+        meta, body = metas[src]
+        out_rel = ("units/" if src.parent.name == "units" else "") + (src.relative_to(SRC / "pages").as_posix() if src.parent.name != "units" else src.name)
+        if src.parent.name == "units":
+            u = next(x for x in units if x["id"] == meta["id"])
+            mins = meta.get("minutes") or {}
+            idx = order.index(meta["id"])
+            prev_u = units[idx - 1] if idx else None
+            next_u = units[idx + 1] if idx + 1 < len(units) else None
+            table = ("|" + "|".join(lbl for k, lbl in CATEGORIES if mins.get(k)) + "|合計|\n|" + "---:|" * (len([k for k, _ in CATEGORIES if mins.get(k)]) + 1)
+                     + "\n|" + "|".join(f"{mins[k]}分" for k, _ in CATEGORIES if mins.get(k)) + f"|**{u['total']}分**|")
+            body = body.replace("{{unit_minutes}}", table)
+            body = f"# {meta['id'].upper()}　{meta['title']}\n\n" + body
+        body = body.replace("{{minutes_table}}", minutes_table()).replace("{{total_minutes}}", str(total))
+        body = body.replace("{{unit_list}}", unit_list("" if src.parent.name != "units" else "../"))
+        rendered[src] = (out_rel, meta, body)
+    for src, (out_rel, meta, body) in rendered.items():
+        outputs[out_rel] = comp.page(src, out_rel, meta if src.parent.name == "units" else {"id": "x", "title": ""}, body)
+
+    # Card audio jobs.
+    def spoken(text: str) -> str:  # symbols are for reading, not for speech ("~" would be read as "tilde")
+        text = re.sub(r"\s*[—–]\s*", ". ", text)
+        return re.sub(r"\s+", " ", text.replace("~", " ")).replace(" ?", "?").replace(" .", ".").strip()
+    for c in comp.cards:
+        voice = c.get("voice", CARD_VOICE)
+        comp.audio.add(f"eg7-{c['id']}-w", [(voice, c.get("say", spoken(c["en"])), 0.2)], spoken(c["en"]), "card", 0.85)
+        comp.audio.add(f"eg7-{c['id']}-s", [(voice, spoken(c["ex"]), 0.2)], spoken(c["ex"]), "card", 0.9)
+    card_jobs = {k for k in comp.audio.jobs if k.startswith("eg7-")}
+    for k in card_jobs:
+        comp.audio.jobs[k]["file"] = f"../.cache-media/{k}.mp3"  # placeholder, replaced below
+
+    # Second pass placeholders that need counts.
+    counts = {"cards": len(comp.cards), "audio": len([k for k in comp.audio.jobs if k not in card_jobs]),
+              "practice": comp.stats["practice_items"]}
+    for k in list(outputs):
+        outputs[k] = outputs[k].replace("{{card_count}}", str(counts["cards"])).replace("{{audio_count}}", str(counts["audio"])).replace("{{practice_count}}", str(counts["practice"]))
+        if "{{" in outputs[k]:
+            raise ContentError(f"unresolved placeholder in {k}: {re.findall(r'{{[^}]*}}', outputs[k])[:3]}")
+
+    misspelled = spelling(comp)
+    if args.only_check:
+        print(json.dumps({"minutes": total, "units": len(units), "cards": len(comp.cards), "audio": len(comp.audio.jobs),
+                          "stats": comp.stats, "spelling": misspelled}, ensure_ascii=False, indent=1))
+        return
+
+    # Card media lives in a cache directory and is embedded only in the APKG.
+    media_dir = CACHE / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    for k in card_jobs:
+        comp.audio.jobs[k]["file"] = os.path.relpath(media_dir / f"{k}.mp3", ROOT)
+
+    report_path = ROOT / "BUILD_REPORT.json"
+    old = json.loads(report_path.read_text()) if report_path.exists() else {}
+    old_audio = {a["id"]: a for a in old.get("audio", [])}
+    old_media = json.loads((media_dir / "index.json").read_text()) if (media_dir / "index.json").exists() else {}
+    for name, sha in MODEL_FILES.items():
+        if not (MODEL_DIR / name).exists():
+            raise SystemExit(f"Kokoro model file missing: {MODEL_DIR / name}")
+    todo = []
+    for aid, job in comp.audio.jobs.items():
+        prev = old_media.get(aid) if aid in card_jobs else old_audio.get(aid)
+        if prev and prev.get("key") == job["key"] and (ROOT / job["file"]).exists():
+            job["duration"] = prev["duration"]
+        else:
+            todo.append(job)
+    print(f"audio: {len(comp.audio.jobs)} total, {len(todo)} to synthesize", flush=True)
+    if todo:
+        with ProcessPoolExecutor(args.jobs) as pool:
+            for r in pool.map(_synth, todo, chunksize=4):
+                comp.audio.jobs[r["id"]]["duration"] = r["duration"]
+    for aid, job in comp.audio.jobs.items():
+        job["duration"] = probe_duration(ROOT / job["file"])
+    (media_dir / "index.json").write_text(json.dumps({k: {"key": comp.audio.jobs[k]["key"], "duration": comp.audio.jobs[k]["duration"]} for k in card_jobs}, indent=0))
+
+    # Remove stale generated files, then write documents.
+    site_audio = {Path(j["file"]).name for k, j in comp.audio.jobs.items() if k not in card_jobs}
+    for f in AUDIO.glob("*.mp3"):
+        if f.name not in site_audio:
+            f.unlink()
+    for f in list(ROOT.glob("*.md")) + list((ROOT / "units").glob("*.md")) + list((ROOT / "anki").glob("*.md")):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel not in outputs:
+            f.unlink()
+    for rel, text in outputs.items():
+        p = ROOT / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text.rstrip() + "\n", encoding="utf-8")
+
+    media_count = build_apkg(comp.cards, units, media_dir, ANKI / "english-g7.apkg")
+    build_tsv(comp.cards, ANKI / "english-g7.tsv")
+
+    site_jobs = {k: j for k, j in comp.audio.jobs.items() if k not in card_jobs}
+    report = {
+        "course": course["title"], "totalMinutes": total,
+        "units": [{"id": u["id"], "title": u["title"], "group": u["group"], "minutes": u.get("minutes") or {}, "total": u["total"]} for u in units],
+        "counts": {"units": len(units), "cards": len(comp.cards), "ankiCards": 2 * len(comp.cards), "apkgMedia": media_count,
+                   "siteAudio": len(site_jobs), "siteAudioSeconds": round(sum(j["duration"] for j in site_jobs.values()), 1),
+                   **{k: v for k, v in sorted(comp.stats.items())}},
+        "audio": [{"id": k, "file": j["file"], "kind": j["kind"], "duration": j["duration"], "key": j["key"], "transcript": j["transcript"]} for k, j in sorted(site_jobs.items())],
+        "spellingUnknown": misspelled,
+        "tts": {"engine": "kokoro-onnx 0.6.1", "model": "Kokoro-82M v1.0 (Apache-2.0)", "files": MODEL_FILES, "voices": sorted(set(CAST.values()))},
+    }
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(report["counts"], ensure_ascii=False, indent=1))
+    if misspelled:
+        print("UNKNOWN ENGLISH WORDS (add to source/wordlist.txt if correct):", ", ".join(misspelled))
+
+    if args.verify_asr:
+        res = asr_verify(comp.audio.jobs)
+        bad = {k: v for k, v in res.items() if v["errors"]}
+        waived = yaml.safe_load((SRC / "asr-review.yaml").read_text(encoding="utf-8")) if (SRC / "asr-review.yaml").exists() else {}
+        waived = waived or {}
+        unresolved = {k: v for k, v in bad.items() if not (k in waived and waived[k].get("heard") == v["heard"])}
+        out = {"model": "faster-whisper small.en int8", "files": len(res), "exact": len(res) - len(bad),
+               "reviewed": {k: dict(v, review=waived[k]["reason"]) for k, v in bad.items() if k not in unresolved},
+               "unresolved": unresolved, "passed": not unresolved}
+        (ROOT / "AUDIO_TEST.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"ASR: {out['exact']}/{len(res)} exact, {len(unresolved)} unresolved")
+    if args.verify_anki:
+        rep = anki_verify(ANKI / "english-g7.apkg", ANKI / "english-g7.tsv", comp.cards)
+        import anki
+        rep["anki"] = anki.version if hasattr(anki, "version") else "26.11"
+        (ROOT / "ANKI_IMPORT_TEST.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("Anki import:", "passed" if rep["passed"] else "FAILED", json.dumps(rep, ensure_ascii=False)[:600])
+        if not rep["passed"]:
+            sys.exit(1)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ContentError as e:
+        sys.exit(f"content error: {e}")
