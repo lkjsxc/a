@@ -24,7 +24,7 @@ for (const u of units) {
   const sum = Object.values(u.minutes).reduce((a, b) => a + b, 0);
   if (sum !== u.total) fail(`${u.id}: minutes ${sum} != total ${u.total}`);
   const page = await readFile(path.join(course, 'units', `${u.id}.md`), 'utf8');
-  if (!page.includes(`**${u.total}分**`)) fail(`${u.id}: unit page does not state its ${u.total} minutes`);
+  if (!page.includes(`<strong>${u.total}分</strong>`) && !page.includes(`**${u.total}分**`)) fail(`${u.id}: unit page does not state its ${u.total} minutes`);
 }
 const total = units.reduce((a, u) => a + u.total, 0);
 const unitPages = (await readdir(path.join(course, 'units'))).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3)).sort();

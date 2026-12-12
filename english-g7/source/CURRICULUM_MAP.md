@@ -51,8 +51,8 @@ Supplementary lessons take the id of the unit they follow plus a letter, so exis
 | Id | Lesson | Needs | Why now | Status |
 |---|---|---|---|---|
 | U14A | these / those, plural agreement, How much are these?, clothes and shopping, reactions | U08, U10, U13, U14 | Official 指示代名詞; absent from the delivered course (0 uses of *those*, 3 of *these*) | **Staged (pilot)** |
-| U15A | How often + frequency adverbs (always, usually, often, sometimes, never), every/once/twice, conversation moves (Me, too. / Me neither. / That's right. / That's too bad. / Let me see. / How about you?) | U15 | *sometimes* 0, *never* 0, *How often* 0 uses; reaction phrases carry Tokyo 大問1–3 dialogue items | Next |
-| U17A | Past tense in full: irregular verb set to ~40 verbs, What did you do?, past time adverbials (last ~, ~ ago, yesterday), a short past narrative | U17 | U17 is explicitly an entrance; Tokyo 大問4 (story) is the weakest reading area | Next |
+| U15A | How often + frequency adverbs (always, usually, often, sometimes, never), every/once/twice, conversation moves (Me, too. / Me neither. / That's right. / That's too bad. / Let me see. / How about you?) | U15 | *sometimes* 0, *never* 0, *How often* 0 uses; reaction phrases carry Tokyo 大問1–3 dialogue items | **Staged** (second checkpoint: also survey-data reading and an e-mail reply) |
+| U17A | Past tense in full: irregular verb set to ~40 verbs, What did you do?, past time adverbials (last ~, ~ ago, yesterday), a short past narrative | U17 | U17 is explicitly an entrance; Tokyo 大問4 (story) is the weakest reading area | **Next gap** |
 | U17B | was / were, There was/were, past progressive | U16, U17A | Taught in Grade 7 Term 3 in some series, Grade 8 in others; required before Grade 8 stories | Next |
 | R03 | Grade 7 cumulative test: unseen listening with written answers, a survey/chart task, an e-mail reply with a reason, a short story | all above | Matches the Tokyo item types with the lowest correct rates | Next |
 
@@ -84,7 +84,7 @@ A1 words outside Grade 7 grammar (could, must, should, would, than) belong to th
 
 Present and recycled: a lot of 13, look at 19, get up 39, go to bed 18, Nice to meet you 26, Excuse me 12, after school 27, every day 48, want to 39, good at 17.
 
-Absent or near-absent: in front of 0, next to 0, look for 0, come home 0, Me, too 0, That's right 0, Sounds good 0, That's too bad 0, What's wrong 0, Let me see 0, No problem 0, Take care 0, What kind of 0, Can I help you 0, How often 0, sometimes 0, never 0, also 0, a few 0, for example 0, first of all 0, I hope 0, talk about 0, wait for 0, How about 1, I think 1.
+Absent or near-absent at the first checkpoint (U14A then added Me, too, Sounds good, Can I help you and How about; U15A added That's right, That's too bad, Let me see, Me neither, How often, sometimes, never): in front of 0, next to 0, look for 0, come home 0, Me, too 0, That's right 0, Sounds good 0, That's too bad 0, What's wrong 0, Let me see 0, No problem 0, Take care 0, What kind of 0, Can I help you 0, How often 0, sometimes 0, never 0, also 0, a few 0, for example 0, first of all 0, I hope 0, talk about 0, wait for 0, How about 1, I think 1.
 
 ## Grades 8–9 and the advanced stage (sequence after Grade 7)
 

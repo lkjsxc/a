@@ -280,3 +280,15 @@ u15-r1:
     He doesn't use a smartphone, so he writes letters to me. I always enjoy his letters. Every summer, my family visits him. He cooks fresh vegetables for us. My brother doesn't like tomatoes, but he eats
     my grandfather's tomatoes. You
   reason: Whisper adds 'you' in the trailing silence (a known Whisper hallucination); every scripted word is heard.
+u15a-l2:
+  heard: 1. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how often does Mika practice the piano? 2. Does Mr. Brown go to the
+    library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question, when does Mr. Brown usually go to the library? 3. Can do you drink coffee? No, Mom, I never drink coffee, but I sometimes
+    drink green tea. Question, how often does Ken drink coffee? Number one. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how
+    often does Mika practice the piano? Number two. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question. When does Mr. Brown usually go to the library?
+    Number three. Ken, do you drink coffee? No, Mom. I never drink coffee. But I sometimes drink green tea. Question. How often does Ken drink coffee?
+  reason: 'Proper name Ken: Whisper wrote "Can" in the first play only; the identical second play is heard as "Ken". The rest of the track matches. Phonemes reviewed.'
+u15a-r1:
+  heard: Hello, everyone. I have a question for our class. How often do you read books? There are 30 students in our class. Six students read books every day. Twelve students read two or three times a week,
+    and eight students read once a week. Only four students never read books. My friend Tom often reads comic books after school. He usually goes to the library on Fridays. He sometimes reads English books,
+    too. I read every night. I always read a book in bed. My brother Soda never reads comic books, but he often reads books about animals. How about you? Let's enjoy books together.
+  reason: 'Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed.'

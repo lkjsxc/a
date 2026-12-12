@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1060,
- "exact": 975,
+ "files": 1117,
+ "exact": 1030,
  "reviewed": {
   "eg7-u01-002-w": {
    "expected": "pen",
@@ -602,6 +602,20 @@
    "errors": 1,
    "words": 81,
    "review": "Whisper adds 'you' in the trailing silence (a known Whisper hallucination); every scripted word is heard."
+  },
+  "u15a-l2": {
+   "expected": "one mika how often do you practice the piano twice a week on tuesdays and thursdays i have a lesson once a month question how often does mika practice the piano two does mr brown go to the library on saturdays no he does not he usually goes there on sundays question when does mr brown usually go to the library three ken do you drink coffee no mom i never drink coffee but i sometimes drink green tea question how often does ken drink coffee one mika how often do you practice the piano twice a week on tuesdays and thursdays i have a lesson once a month question how often does mika practice the piano two does mr brown go to the library on saturdays no he does not he usually goes there on sundays question when does mr brown usually go to the library three ken do you drink coffee no mom i never drink coffee but i sometimes drink green tea question how often does ken drink coffee",
+   "heard": "1. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how often does Mika practice the piano? 2. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question, when does Mr. Brown usually go to the library? 3. Can do you drink coffee? No, Mom, I never drink coffee, but I sometimes drink green tea. Question, how often does Ken drink coffee? Number one. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how often does Mika practice the piano? Number two. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question. When does Mr. Brown usually go to the library? Number three. Ken, do you drink coffee? No, Mom. I never drink coffee. But I sometimes drink green tea. Question. How often does Ken drink coffee?",
+   "errors": 1,
+   "words": 172,
+   "review": "Proper name Ken: Whisper wrote \"Can\" in the first play only; the identical second play is heard as \"Ken\". The rest of the track matches. Phonemes reviewed."
+  },
+  "u15a-r1": {
+   "expected": "hello everyone i have a question for our class how often do you read books there are thirty students in our class six students read books every day twelve students read two or three times a week and eight students read once a week only four students never read books my friend tom often reads comic books after school he usually goes to the library on fridays he sometimes reads english books too i read every night i always read a book in bed my brother sota never reads comic books but he often reads books about animals how about you let's enjoy books together",
+   "heard": "Hello, everyone. I have a question for our class. How often do you read books? There are 30 students in our class. Six students read books every day. Twelve students read two or three times a week, and eight students read once a week. Only four students never read books. My friend Tom often reads comic books after school. He usually goes to the library on Fridays. He sometimes reads English books, too. I read every night. I always read a book in bed. My brother Soda never reads comic books, but he often reads books about animals. How about you? Let's enjoy books together.",
+   "errors": 1,
+   "words": 105,
+   "review": "Proper name Sota: Whisper respells the name; the rest of the track matches. Phonemes reviewed."
   }
  },
  "unresolved": {},

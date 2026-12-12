@@ -3,7 +3,7 @@
 
 ## この教材の範囲
 
-学習指導要領（平成29年告示、2021年度から全面実施）の中学校外国語のうち、多くの学校で**中学1年の4月から12月（2学期末）まで**に学ぶ内容を扱います。教科書は学校によって異なり、文法を学ぶ順番も違います。下の表で、自分の教科書のどの部分にあたるかを確認してください。
+学習指導要領（平成29年告示、2021年度から全面実施）の中学校外国語のうち、多くの学校で<strong>中学1年の4月から12月（2学期末）まで</strong>に学ぶ内容を扱います。教科書は学校によって異なり、文法を学ぶ順番も違います。下の表で、自分の教科書のどの部分にあたるかを確認してください。
 
 小学校の外国語で、アルファベットや決まった表現（`I like ~.` `I can ~.` など）にはすでに触れています。この教材では、それを知らない人のために最初から説明し直します。
 
@@ -26,6 +26,7 @@
 |代名詞・所有、whose|U14|Unit 6（10月）|Lesson 3・5|Program 6、Power-Up 2|Unit 4（9〜10月）|
 |指示代名詞 these / those|U14A|—|—|—|—|
 |三人称単数現在|U15|Unit 5（9月）|Lesson 5（9月）|Program 5（9月）|Unit 6（11月）|
+|頻度を表す語（always など）、How often|U15A|—|—|—|—|
 |現在進行形|U16|Unit 7（11月）|Lesson 6（10〜11月）|Program 8（12月）|Unit 8（2月）|
 |感嘆文、look＋形容詞|U16|Unit 7〜8（11〜12月）|Lesson 8（look＋形容詞、1月）|—|—|
 |過去形|U17（入口）|Unit 9（1月）|Lesson 7（11月）|Program 9（1月）|Unit 7（1月）|
@@ -34,14 +35,15 @@
 
 ## 順番が違う主な項目
 
-- **can**：Here We Go!は4月のUnit 1、SUNSHINEは6月のProgram 3と、2か月ほどの差があります。
-- **he / she**：NEW HORIZONとNEW CROWNは1学期、SUNSHINEは7月、Here We Go!は9月です。
-- **三人称単数現在**：3社は9月、Here We Go!は11月です。
-- **現在進行形**：NEW CROWNは10月、NEW HORIZONは11月、SUNSHINEは12月、Here We Go!は2月（3学期）です。Here We Go!を使っている人にとって、U16は予習です。
-- **過去形**：NEW CROWNだけが11月に学び、ほかの3社は1月です。そのためU17は「入口」として、規則動詞と代表的な不規則動詞、`Did you ~?` に絞っています。
-- **There is / There are**：SUNSHINEは11月、NEW HORIZONは2月です。U13で扱います。
-- **these / those**：学習指導要領の「指示代名詞」にあたり、教科書の本文にも出てきますが、計画資料ではどの単元で文法として扱うかを確認できませんでした。U14Aは、U08（複数形）・U10（this / that）・U14（they）をまとめて使う補充単元です。
-- **will / be going to**：NEW CROWNだけが中学1年の2月に学びます。この教材の範囲外です。
+- <strong>can</strong>：Here We Go!は4月のUnit 1、SUNSHINEは6月のProgram 3と、2か月ほどの差があります。
+- <strong>he / she</strong>：NEW HORIZONとNEW CROWNは1学期、SUNSHINEは7月、Here We Go!は9月です。
+- <strong>三人称単数現在</strong>：3社は9月、Here We Go!は11月です。
+- <strong>現在進行形</strong>：NEW CROWNは10月、NEW HORIZONは11月、SUNSHINEは12月、Here We Go!は2月（3学期）です。Here We Go!を使っている人にとって、U16は予習です。
+- <strong>過去形</strong>：NEW CROWNだけが11月に学び、ほかの3社は1月です。そのためU17は「入口」として、規則動詞と代表的な不規則動詞、`Did you ~?` に絞っています。
+- <strong>There is / There are</strong>：SUNSHINEは11月、NEW HORIZONは2月です。U13で扱います。
+- <strong>these / those</strong>：学習指導要領の「指示代名詞」にあたり、教科書の本文にも出てきますが、計画資料ではどの単元で文法として扱うかを確認できませんでした。U14Aは、U08（複数形）・U10（this / that）・U14（they）をまとめて使う補充単元です。
+- <strong>頻度を表す語・How often</strong>：計画資料では、どの単元で文法として扱うかを確認できませんでした。U15Aは、U15（三人称単数現在）の文に `always / usually / often / sometimes / never` と `How often ~?` を加える補充単元です。
+- <strong>will / be going to</strong>：NEW CROWNだけが中学1年の2月に学びます。この教材の範囲外です。
 
 ## 学校の進度に合わせる方法
 

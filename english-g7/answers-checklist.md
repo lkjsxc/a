@@ -28,7 +28,7 @@
 |don't / doesn't / didn't|do not / does not / did not|
 |can't|cannot（can not と離して書く形も使われますが、ふつうは cannot）|
 
-**ただし次の場合は形が決まります。**
+<strong>ただし次の場合は形が決まります。</strong>
 
 - 空所の数が指定されている問題：1語なら短縮形、2語なら元の形。
 - 答えの文の最後：`Yes, I am.` `Yes, he is.` は短縮できません。`Yes, I'm.` は誤りです。

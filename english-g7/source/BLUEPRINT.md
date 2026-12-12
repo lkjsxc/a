@@ -26,6 +26,7 @@ Anki spaced-repetition review is **not** counted in the unit estimates. The site
 |U14|代名詞と所有|第3部|50|I-my-me-mine table, object pronouns, mine/yours, Whose ~?, 's|NH U6, NC L3/L5, SS P6, HWG U4|
 |U14A|these・those　2つ以上を指す|第3部|45|these/those vs this/that, plural agreement (are, they, plural nouns), What are these?, Are those ~? — Yes, they are., How much are these?, clothes and shopping words, reactions (Sounds good. / Really? / Me, too.)|NC/NH/SS Grade 7 指示代名詞 (pilot gap lesson, Post 233400)|
 |U15|三人称単数現在|第3部|85|when -s, spelling/pronunciation of -s, doesn't, Does ~?, What does ~?|NH U5 Sep, NC L5 Sep, SS P5 Sep, HWG U6 Nov|
+|U15A|頻度を表す語・How often　どのくらい〜する？|第3部|50|always/usually/often/sometimes/never on a scale, position (before a general verb, after be), -s kept after the adverb, never vs doesn't, How often ~? with once/twice/three times a week/month/year and every ~, conversation moves (Me, too. / Me neither. / That's right. / That's too bad. / Let me see. / How about you? / I see.), survey-data reading, e-mail reply|— (gap lesson from CURRICULUM_MAP.md, Post 233400)|
 |U16|現在進行形・感嘆文|第3部|60|be + -ing, spelling, now, What are you doing?, stative verbs, How/What exclamations, look + adj|NC L6 Oct, NH U7 Nov, SS P8 Dec, HWG U8 Feb|
 |U17|過去形の入口|第3部|45|-ed spelling/pronunciation, common irregular verbs, Did you ~?, didn't|NC L7 Nov; NH U9, SS P9, HWG U7 Jan|
 |R02|総まとめテスト（50分・100点）|第3部|85|entrance-exam style final, self-grading, error analysis, next plan|end of Term 2|

@@ -29,6 +29,7 @@ title: 学習範囲と教科書の対応表
 |代名詞・所有、whose|U14|Unit 6（10月）|Lesson 3・5|Program 6、Power-Up 2|Unit 4（9〜10月）|
 |指示代名詞 these / those|U14A|—|—|—|—|
 |三人称単数現在|U15|Unit 5（9月）|Lesson 5（9月）|Program 5（9月）|Unit 6（11月）|
+|頻度を表す語（always など）、How often|U15A|—|—|—|—|
 |現在進行形|U16|Unit 7（11月）|Lesson 6（10〜11月）|Program 8（12月）|Unit 8（2月）|
 |感嘆文、look＋形容詞|U16|Unit 7〜8（11〜12月）|Lesson 8（look＋形容詞、1月）|—|—|
 |過去形|U17（入口）|Unit 9（1月）|Lesson 7（11月）|Program 9（1月）|Unit 7（1月）|
@@ -44,6 +45,7 @@ title: 学習範囲と教科書の対応表
 - **過去形**：NEW CROWNだけが11月に学び、ほかの3社は1月です。そのためU17は「入口」として、規則動詞と代表的な不規則動詞、`Did you ~?` に絞っています。
 - **There is / There are**：SUNSHINEは11月、NEW HORIZONは2月です。U13で扱います。
 - **these / those**：学習指導要領の「指示代名詞」にあたり、教科書の本文にも出てきますが、計画資料ではどの単元で文法として扱うかを確認できませんでした。U14Aは、U08（複数形）・U10（this / that）・U14（they）をまとめて使う補充単元です。
+- **頻度を表す語・How often**：計画資料では、どの単元で文法として扱うかを確認できませんでした。U15Aは、U15（三人称単数現在）の文に `always / usually / often / sometimes / never` と `How often ~?` を加える補充単元です。
 - **will / be going to**：NEW CROWNだけが中学1年の2月に学びます。この教材の範囲外です。
 
 ## 学校の進度に合わせる方法

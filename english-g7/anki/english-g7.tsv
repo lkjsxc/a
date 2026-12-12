@@ -429,6 +429,32 @@ u15-025	grandfather	祖父	My grandfather lives in Nagano.	私の祖父は長野
 u15-026	on weekends	週末に	She plays tennis on weekends.	彼女は週末にテニスをします。	She plays tennis ＿＿＿.		U15 三人称単数現在	english-g7::u15 english-g7::phrase
 u15-027	drink	飲む	My father drinks coffee every morning.	父は毎朝コーヒーを飲みます。			U15 三人称単数現在	english-g7::u15 english-g7::word
 u15-028	wash the dishes	皿を洗う	Who washes the dishes? My brother does.	だれが皿を洗いますか。兄です。			U15 三人称単数現在	english-g7::u15 english-g7::phrase
+u15a-001	always	いつも	I always wash my hands before dinner.	私は夕食の前にいつも手を洗います。	100%		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-002	usually	たいてい、ふだんは	Ken usually goes to school by bike.	ケンはたいてい自転車で学校へ行きます。	80%くらい		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-003	often	よく、しばしば	We often play games after lunch.	私たちは昼食のあとよくゲームをします。	60〜70%くらい	ふつう t は発音しません。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-004	sometimes	ときどき	My mother sometimes makes curry.	母はときどきカレーを作ります。	30〜40%くらい		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-005	never	一度も〜ない、まったく〜ない	Tom never eats natto.	トムは納豆をまったく食べません。	0%	don&#x27;t / doesn&#x27;t といっしょに使いません。He never eats ... のように -s は付けます。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-006	How often ~?	どのくらいの頻度で〜しますか。	How often do you use the computer?	あなたはどのくらいコンピューターを使いますか。			U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-007	once	1回	I visit my grandmother once a year.	私は年に1回祖母をたずねます。	I visit my grandmother o＿＿＿ a year.	発音は /wʌns/。「ワンス」	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-008	twice	2回	She goes to the pool twice a week.	彼女は週に2回プールへ行きます。	She goes to the pool t＿＿＿＿ a week.	発音は /twaɪs/。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-009	three times	3回	I brush my teeth three times a day.	私は1日に3回歯をみがきます。	3回からは 数＋times		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-010	once a week	週に1回	We have music class once a week.	私たちは週に1回音楽の授業があります。	We have music class ＿＿＿.	この a は「〜につき」。once a month（月に1回）、once a year（年に1回）	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-011	twice a month	月に2回	My father buys a new book twice a month.	父は月に2回新しい本を買います。	My father buys a new book ＿＿＿.		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-012	every Sunday	毎週日曜日に	I play baseball with my father every Sunday.	私は毎週日曜日に父と野球をします。	on は付けない		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-013	breakfast	朝食、朝ごはん	Do you eat breakfast at seven?	あなたは7時に朝ごはんを食べますか。	Do you eat b＿＿＿＿＿＿＿＿ at seven?	eat breakfast のように a や the は付けません。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-014	take a bath	おふろに入る	I take a bath after dinner.	私は夕食のあとにおふろに入ります。	I ＿＿＿ after dinner.		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-015	clean my room	自分の部屋をそうじする	Mika cleans her room on Saturdays.	ミカは土曜日に自分の部屋をそうじします。		主語に合わせて my を her / his などに変えます。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-016	walk my dog	犬の散歩をする	Emma walks her dog every morning.	エマは毎朝犬の散歩をします。		主語に合わせて my を her / his などに変えます。	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::phrase
+u15a-017	early	早く、早い	My grandfather always gets up early.	祖父はいつも早く起きます。	反対は late		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-018	week	週	There are seven days in a week.	1週間は7日です。	There are seven days in a w＿＿＿.		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-019	month	月（1か月）	My birthday is this month.	私の誕生日は今月です。	My birthday is this m＿＿＿＿.		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-020	year	年	We visit Kyoto every year.	私たちは毎年京都をおとずれます。	We visit Kyoto every y＿＿＿.		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::word
+u15a-021	Me neither.	私も（〜しません）。	I don&#x27;t watch TV. — Me neither.	私はテレビを見ません。—私も見ません。	否定の文に同意する	肯定の文には Me, too.（U14A）	U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
+u15a-022	That&#x27;s right.	そのとおりです。	You like math, right? — That&#x27;s right.	数学が好きなんだよね。—そのとおりです。	You like math, right? — ＿＿＿		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
+u15a-023	That&#x27;s too bad.	それは残念ですね。それは大変ですね。	I can&#x27;t go to the park today. — That&#x27;s too bad.	今日は公園に行けないんだ。—それは残念だね。	I can&#x27;t go to the park today. — ＿＿＿		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
+u15a-024	Let me see.	ええと、そうですね。	How often do you swim? — Let me see. Once a week.	どのくらい泳ぐの？—ええと、週に1回です。	考えるとき		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
+u15a-025	How about you?	あなたはどうですか。	I often read books. How about you?	私はよく本を読みます。あなたはどうですか。	同じ質問を返す		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
+u15a-026	I see.	なるほど。わかりました。	I practice soccer every day. — I see.	毎日サッカーを練習します。—なるほど。	I practice soccer every day. — ＿＿＿		U15A 頻度を表す語・How often　どのくらい〜する？	english-g7::u15a english-g7::sentence
 u16-001	I&#x27;m cooking now.	私は今、料理をしています。	Are you busy? — Yes. I&#x27;m cooking now.	いそがしい？—うん。今、料理をしているの。	Are you busy? — Yes. ＿＿＿	be動詞とing形はセット	U16 現在進行形・感嘆文	english-g7::u16 english-g7::sentence
 u16-002	now	今	Ken is playing tennis now.	ケンは今テニスをしています。	Ken is playing tennis n＿＿.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::word
 u16-003	right now	ちょうど今	I&#x27;m doing my homework right now.	私はちょうど今、宿題をしています。	I&#x27;m doing my homework ＿＿＿.		U16 現在進行形・感嘆文	english-g7::u16 english-g7::phrase

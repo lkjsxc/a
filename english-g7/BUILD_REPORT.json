@@ -266,6 +266,21 @@
    "total": 85
   },
   {
+   "id": "u15a",
+   "title": "頻度を表す語・How often　どのくらい〜する？",
+   "group": "第3部 2学期の文法",
+   "minutes": {
+    "explain": 11,
+    "practice": 13,
+    "listening": 6,
+    "reading": 6,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 50
+  },
+  {
    "id": "u16",
    "title": "現在進行形・感嘆文",
    "group": "第3部 2学期の文法",
@@ -311,21 +326,21 @@
   }
  ],
  "counts": {
-  "units": 21,
-  "cards": 480,
-  "ankiCards": 960,
-  "apkgMedia": 960,
-  "siteAudio": 100,
-  "siteAudioSeconds": 2625.4,
-  "diagrams": 55,
+  "units": 22,
+  "cards": 506,
+  "ankiCards": 1012,
+  "apkgMedia": 1012,
+  "siteAudio": 105,
+  "siteAudioSeconds": 2851.1,
+  "diagrams": 58,
   "drill_items": 76,
-  "listening_tracks": 43,
-  "practice_basic": 216,
-  "practice_exam": 206,
-  "practice_items": 923,
-  "practice_standard": 191,
-  "reading_passages": 19,
-  "speaking_tracks": 38
+  "listening_tracks": 45,
+  "practice_basic": 231,
+  "practice_exam": 217,
+  "practice_items": 974,
+  "practice_standard": 201,
+  "reading_passages": 20,
+  "speaking_tracks": 40
  },
  "audio": [
   {
@@ -1047,6 +1062,46 @@
    "duration": 40.85,
    "key": "7f15ec113af1b11d47b5620fa3a83231e426aa1874728c1a91faf074cab02b21",
    "transcript": "Does your mother work, Emma? Yes, she does. She teaches English at a high school. Does she speak Japanese? Yes, a little. She studies it every night. What does she do on weekends? She plays tennis with my father."
+  },
+  {
+   "id": "u15a-l1",
+   "file": "audio/u15a-l1.mp3",
+   "kind": "listening",
+   "duration": 38.06,
+   "key": "25b5443638d11a5f1016a6e4fd7d4de99237d04f8d459b21dd100464b8fdeeda",
+   "transcript": "Emma, how often do you play tennis? Let me see. I play tennis three times a week. How about you, Ken? I never play tennis. But I always play soccer after school. Really? You're always busy! That's right. I'm sometimes tired on Fridays. That's too bad. Do you clean your room on weekends? Yes. I usually clean my room on Sundays. Me, too. And I walk my dog every day. I see. I don't have a dog, but I want a dog. Come to my house on Sunday. Let's walk my dog together. Sounds good!"
+  },
+  {
+   "id": "u15a-l2",
+   "file": "audio/u15a-l2.mp3",
+   "kind": "listening",
+   "duration": 77.4,
+   "key": "c2a241e36adc7dc7aedf878c8226ab5fb7f94ba76c939f697a9e072a1ef9e94f",
+   "transcript": "Number one. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question. How often does Mika practice the piano? Number two. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question. When does Mr. Brown usually go to the library? Number three. Ken, do you drink coffee? No, Mom. I never drink coffee. But I sometimes drink green tea. Question. How often does Ken drink coffee? Number one. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question. How often does Mika practice the piano? Number two. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question. When does Mr. Brown usually go to the library? Number three. Ken, do you drink coffee? No, Mom. I never drink coffee. But I sometimes drink green tea. Question. How often does Ken drink coffee?"
+  },
+  {
+   "id": "u15a-r1",
+   "file": "audio/u15a-r1.mp3",
+   "kind": "reading",
+   "duration": 38.95,
+   "key": "86d21417023bddf9d8f0d70ca74870e68b335ef20c46a223c61310af4a8b8b20",
+   "transcript": "Hello, everyone. I have a question for our class. How often do you read books? There are thirty students in our class. Six students read books every day. Twelve students read two or three times a week, and eight students read once a week. Only four students never read books. My friend Tom often reads comic books after school. He usually goes to the library on Fridays. He sometimes reads English books, too. I read every night. I always read a book in bed. My brother Sota never reads comic books, but he often reads books about animals. How about you? Let's enjoy books together!"
+  },
+  {
+   "id": "u15a-s1",
+   "file": "audio/u15a-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.97,
+   "key": "402b809c87fb69a43e32a9e16dcf8664dc3b266f7913078318f98ab09e30cadf",
+   "transcript": "Daniel, how often do you take a bath? Let me see. I usually take a bath every night. How about you? Me, too. I always take a bath at eight. I see. How often do you help your mom? I often cook dinner on weekends. Really? That's nice! I never cook, but I clean my room once a week."
+  },
+  {
+   "id": "u15a-s1-r",
+   "file": "audio/u15a-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 51.29,
+   "key": "e4b80f557e0ea57a7a39a2db2c6aba52997e3902ad07a036d6e928acdd17d369",
+   "transcript": "Daniel, how often do you take a bath? Let me see. I usually take a bath every night. How about you? Me, too. I always take a bath at eight. I see. How often do you help your mom? I often cook dinner on weekends. Really? That's nice! I never cook, but I clean my room once a week."
   },
   {
    "id": "u16-l1",
