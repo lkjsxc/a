@@ -168,3 +168,28 @@ Mika's essay (R1, the card with no name) closes with want to know when ～; the 
 26 cards append the U04 subdeck (deck_offsets [u01, u02, u03, u04]). ASR: u04-l2 "Ms. Green" written "Miss Green" in the second
 play only, reviewed as in G7 / G8.
 Next: R01, the Term 1 test (U01–U04 plus Grade 8 recycling, 50 + 35 minutes in the english-g8 R01 shape).
+
+## R01 Term 1 cumulative test (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-03o76yix, "4 Neon", Deeper analysis) from the editor's item-by-item design and
+the U01–U04 key rules; a Sonnet agent converted it in the english-g8 R01 shape (correct option first), Opus edited it,
+placed the keys with a seeded script (ア5 イ5 ウ3 エ5) and re-lettered the answer table. Shape and point split follow
+Grade 8 R01 (50-minute test + 35 minutes of marking and review, 85 min; listening 20, grammar 16, order 12, correction 8,
+table + text 12, story 16, writing 16). Every section mixes U01–U04 with Grade 8 recycling (passive, comparative,
+It is ～ to ～, purpose to ～). Low-rate exam formats: two listening answers written in English (How long have ～? and
+want ＋ 人 ＋ to ～ turned into he / they, partial credit stated), a survey table plus a talk with a subtraction question
+(9 − 4), a story order item, and an e-mail reply under four conditions (have ＋ 過去分詞, want ＋ 人 ＋ to ～ or
+tell ＋ 人 ＋ that ～, an indirect question at the end). The U01–U04 key rules hold: no simple-past option without a
+finished-time word, never gone against been, never two fully correct forms; 頼む decides ask; 教えていただけますか takes
+Could you tell me ～?. Editor changes: the story's "A new, large bridge was built next to the old one." became "There was a
+new, large bridge next to the old one." (the past perfect is not known and was built read as built at that moment), so
+問2 now reviews When ～ (中2 U02); the second model reply loves the zoo instead of "knowing" it and goes there on sunny days;
+the Q2 listening answer also accepts tell them what they like about Midori City and talk to; They studied ～ for two
+years. is stated as one form error (2 points); elder brother added; the table-only question reviews a count of students.
+Blind solve (fresh Sonnet, test cut at 3. 採点と復習): 18/18 keys; applied from its flags: the story order events are
+lettered A–D so they no longer share ア–エ with the options; the rubric note on condition ④ now matches the condition
+(any indirect question, not only Do you know ～?); "in English" missing in the Q2 listening answer is 2 points; the fill
+note says why told does not fit 頼む. Declined: Can / Would you for 教えていただけますか (the course decision is Could),
+cooked for 作った, the bridge identity in 問3 (the story calls the pictured bridge the old bridge), the 1B numbering (the
+page numbers list items). 12 cards append the R01 subdeck (deck_offsets [u01, u02, u03, u04, r01]).
+Next: U05 participles after a noun (a boy playing ～ / a picture taken by ～).

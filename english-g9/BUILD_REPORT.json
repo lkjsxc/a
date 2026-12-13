@@ -60,25 +60,95 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "r01",
+   "title": "1学期のまとめテスト（50分・100点）",
+   "group": "中3 第1部 1学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 4,
-  "cards": 104,
-  "ankiCards": 208,
-  "apkgMedia": 208,
-  "siteAudio": 24,
-  "siteAudioSeconds": 1316.3,
+  "units": 5,
+  "cards": 116,
+  "ankiCards": 232,
+  "apkgMedia": 232,
+  "siteAudio": 31,
+  "siteAudioSeconds": 1840.2,
   "diagrams": 14,
-  "listening_tracks": 12,
+  "listening_tracks": 15,
   "practice_basic": 60,
-  "practice_exam": 60,
-  "practice_items": 232,
+  "practice_exam": 80,
+  "practice_items": 267,
   "practice_standard": 48,
-  "reading_passages": 4,
-  "speaking_tracks": 8
+  "reading_passages": 6,
+  "speaking_tracks": 10
  },
  "audio": [
+  {
+   "id": "r01-l1",
+   "file": "audio/r01-l1.mp3",
+   "kind": "listening",
+   "duration": 141.41,
+   "key": "c5f559ce23a2efacd710faea47cf2a10ac2c7c799970f977f2ef9696e656143c",
+   "transcript": "Number one. Have you ever been to Okinawa, Mika? Yes, I have. I've been there twice. Really? What about your brother? He has been there three times. Question. How many times has Mika been to Okinawa? Number two. How long have you played the guitar, Ken? I've played it since I was ten. That's great. Does your sister play it, too? Yes. She has played it for two years. Question. How long has Ken played the guitar? Number three. Lisa, did Mr. Brown say anything about tomorrow's class? Yes. He told us to bring our dictionaries tomorrow. What about our textbooks and caps? He told us not to bring our textbooks. We don't need our caps tomorrow. Question. What did Mr. Brown tell the students to bring tomorrow? Number four. Ken, do you know what time Midori Library closes today? Yes, I do. It usually closes at six, but on Fridays it closes at eight. Oh, today is Friday! I'm glad to hear that. Question. What time does Midori Library close today? Number one. Have you ever been to Okinawa, Mika? Yes, I have. I've been there twice. Really? What about your brother? He has been there three times. Question. How many times has Mika been to Okinawa? Number two. How long have you played the guitar, Ken? I've played it since I was ten. That's great. Does your sister play it, too? Yes. She has played it for two years. Question. How long has Ken played the guitar? Number three. Lisa, did Mr. Brown say anything about tomorrow's class? Yes. He told us to bring our dictionaries tomorrow. What about our textbooks and caps? He told us not to bring our textbooks. We don't need our caps tomorrow. Question. What did Mr. Brown tell the students to bring tomorrow? Number four. Ken, do you know what time Midori Library closes today? Yes, I do. It usually closes at six, but on Fridays it closes at eight. Oh, today is Friday! I'm glad to hear that. Question. What time does Midori Library close today?"
+  },
+  {
+   "id": "r01-l2",
+   "file": "audio/r01-l2.mp3",
+   "kind": "listening",
+   "duration": 95.04,
+   "key": "8186faa1513773b70dd371afb89d84713026910901291535dc71a1ffbccb321d",
+   "transcript": "Hi, Daniel. Have you finished your English report yet? No, not yet. I've already finished my math homework, but it's hard for me to write a report in English. I've already finished my English report. My father let me use his computer last night. That's nice. Ms. Green asked us to write about a place in Japan, right? Yes. I wrote about Hokkaido. Have you ever been there? No, I've never been to Hokkaido. I don't know what I should write about. How about Kyoto? You went to Kyoto last spring. Good idea! Do you know when we have to give the report to Ms. Green? By Friday. We have three days. Can you help me find some information about Kyoto? Sure! Let's go to Midori Library now. I'll help you there. Hi, Daniel. Have you finished your English report yet? No, not yet. I've already finished my math homework, but it's hard for me to write a report in English. I've already finished my English report. My father let me use his computer last night. That's nice. Ms. Green asked us to write about a place in Japan, right? Yes. I wrote about Hokkaido. Have you ever been there? No, I've never been to Hokkaido. I don't know what I should write about. How about Kyoto? You went to Kyoto last spring. Good idea! Do you know when we have to give the report to Ms. Green? By Friday. We have three days. Can you help me find some information about Kyoto? Sure! Let's go to Midori Library now. I'll help you there."
+  },
+  {
+   "id": "r01-l3",
+   "file": "audio/r01-l3.mp3",
+   "kind": "listening",
+   "duration": 80.83,
+   "key": "bb550367630e84141cca25de8b70c9ea0ebdb139d57872629f59f5718543802c",
+   "transcript": "Good morning, everyone. Next Wednesday, ten students from a school in Australia are going to visit Midori Junior High School. They have studied Japanese for two years. Most of them have never been to Japan before, so they are very excited. At lunch, I want you to talk with them in English. Please tell them what you like about Midori City. If you don't know how to say something in English, please ask me or Ms. Green. I think you will enjoy meeting them. Question one. How long have the students from Australia studied Japanese? Question two. What does Mr. Brown want the students to do at lunch? Good morning, everyone. Next Wednesday, ten students from a school in Australia are going to visit Midori Junior High School. They have studied Japanese for two years. Most of them have never been to Japan before, so they are very excited. At lunch, I want you to talk with them in English. Please tell them what you like about Midori City. If you don't know how to say something in English, please ask me or Ms. Green. I think you will enjoy meeting them. Question one. How long have the students from Australia studied Japanese? Question two. What does Mr. Brown want the students to do at lunch?"
+  },
+  {
+   "id": "r01-r1",
+   "file": "audio/r01-r1.mp3",
+   "kind": "reading",
+   "duration": 40.58,
+   "key": "5d70ab4b06fd6ca84b84da9eed191b4cfa89d18e1f40b45e0d164bf781bb98f4",
+   "transcript": "I asked thirty students in our class about four places in Japan. Kyoto is the most popular place in our class. Twenty-one students have been to Kyoto, and many of them went there on a school trip last year. Nine students have been to Hokkaido, and four of them have been there more than once. Tom's grandparents have lived in Hokkaido for a long time, so he visits them every summer. I asked him what he likes about Hokkaido. He said it is fun to see the animals on a farm there. I have never been to Okinawa. I want to go there to swim in the sea someday. Do you know where I can eat good food in Okinawa?"
+  },
+  {
+   "id": "r01-r2",
+   "file": "audio/r01-r2.mp3",
+   "kind": "reading",
+   "duration": 67.37,
+   "key": "8b2b308208865a76fe262cb742bb32097529de16dec25ce34fa7299c55561195",
+   "transcript": "During spring vacation, Ken visited his grandfather in a small town near the sea. One evening, his grandfather showed Ken an old picture of a wooden bridge. He told Ken that he met Ken's grandmother on that bridge a long time ago. Ken asked him where the bridge was, but his grandfather did not know where it was now. The next morning, his grandfather let Ken use his old camera. He asked Ken to take a picture of the bridge. Ken walked near the river for thirty minutes and finally found the bridge. When Ken saw the bridge, he was very surprised. There was a new, large bridge next to the old one. The old bridge looked smaller than in the picture. Ken took a picture of the old bridge and walked back to his grandfather's house. After that, Ken showed the picture to his grandfather. His grandfather looked at it and smiled. He said he was very glad to see the old bridge again. Since that day, Ken has used the camera many times. Now he wants his grandfather to visit Midori City and see his pictures."
+  },
+  {
+   "id": "r01-s1",
+   "file": "audio/r01-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.29,
+   "key": "b3c0c706a13ba51f59142cc5455f9b09b5f3d8ba1d81655e5fe44cc21951b001",
+   "transcript": "One evening, his grandfather showed Ken an old picture of a wooden bridge. He told Ken that he met Ken's grandmother on that bridge a long time ago. Ken asked him where the bridge was, but his grandfather did not know where it was now. The next morning, his grandfather let Ken use his old camera. He asked Ken to take a picture of the bridge. Since that day, Ken has used the camera many times."
+  },
+  {
+   "id": "r01-s1-r",
+   "file": "audio/r01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 71.38,
+   "key": "fbccd1d6d8bb261931c2118589a665270675f753215790c696a9087019767229",
+   "transcript": "One evening, his grandfather showed Ken an old picture of a wooden bridge. He told Ken that he met Ken's grandmother on that bridge a long time ago. Ken asked him where the bridge was, but his grandfather did not know where it was now. The next morning, his grandfather let Ken use his old camera. He asked Ken to take a picture of the bridge. Since that day, Ken has used the camera many times."
+  },
   {
    "id": "u01-l1",
    "file": "audio/u01-l1.mp3",
@@ -274,6 +344,19 @@
  ],
  "spellingUnknown": [],
  "choiceKeyBalance": {
+  "source/units/r01.md": {
+   "items": 18,
+   "keys": {
+    "ア": 5,
+    "イ": 5,
+    "ウ": 3,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "エウエウアイイエイアイエウアイエアア"
+  },
   "source/units/u01.md": {
    "items": 31,
    "keys": {

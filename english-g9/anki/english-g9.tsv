@@ -3,6 +3,18 @@
 #guid column:1
 #tags column:9
 #columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-004	Mr. Brown has lived in Japan for five years.	ブラウン先生は5年間日本に住んでいます。	Lisa has lived in Midori City since she was six.	リサは6歳のときからみどり市に住んでいます。	M で始まる9語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-005	How long have you been waiting here?	ここでどのくらいずっと待っていますか。	I have been waiting for Tom since two o&#x27;clock.	私は2時からずっとトムを待っています。	H で始まる7語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-006	My mother wants me to wash the dishes.	母は私に皿を洗ってほしいと思っています。	Our teacher wants us to read this book.	私たちの先生は私たちにこの本を読んでほしいと思っています。	M で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-007	My father let me ride his bike.	父は私に自分の自転車に乗らせてくれました。	That funny story made everyone laugh.	そのおもしろい話はみんなを笑わせました。	M で始まる7語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-008	Do you know what time the movie starts?	映画が何時に始まるか知っていますか。	Do you know what time the store opens?	そのお店が何時に開くか知っていますか。	D で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-009	Could you tell me where the information center is?	案内所がどこにあるか教えていただけますか。	Can you tell me where Midori Park is?	みどり公園がどこにあるか教えてくれますか。	C で始まる9語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-010	Tom told me that he was busy.	トムは私に忙しいと言いました。	Lisa told us that the cake was delicious.	リサは私たちに、そのケーキはおいしいと言いました。	T で始まる7語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
+g9-r01-011	more than once	2回以上	I have visited that castle more than once.	私はあの城を2回以上訪れたことがあります。	m で始まる3語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::phrase
+g9-r01-012	a long time ago	ずっと昔に	My grandfather lived in Hokkaido a long time ago.	私の祖父は、ずっと昔に北海道に住んでいました。	a で始まる4語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::phrase
 g9-u01-001	have been to ~	〜へ行ったことがある	I have been to Osaka twice.	私は大阪へ2回行ったことがあります。	have ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
 g9-u01-002	has been to ~	〜へ行ったことがある（主語がhe/she/1人）	Yuki has been to Okinawa once.	ユキは沖縄へ1回行ったことがあります。	has ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
 g9-u01-003	have visited ~	〜を訪れたことがある	We have visited that museum before.	私たちは以前にその博物館を訪れたことがあります。	have ＋ visit の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase

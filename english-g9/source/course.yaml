@@ -9,9 +9,10 @@ anki:  # separate note type and deck: importing Grade 9 never touches the Grade 
   media_prefix: eg9
   note_prefix: g9-  # NoteID / TSV GUID column: keeps g9-u01-001 apart from the Grade 7 u01-001 and Grade 8 g8-u01-001
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder.
-  deck_offsets: [u01, u02, u03, u04]
+  deck_offsets: [u01, u02, u03, u04, r01]
 units:
   - {id: u01, group: 中3 第1部 1学期の文法}
   - {id: u02, group: 中3 第1部 1学期の文法}
   - {id: u03, group: 中3 第1部 1学期の文法}
   - {id: u04, group: 中3 第1部 1学期の文法}
+  - {id: r01, group: 中3 第1部 1学期の文法}
