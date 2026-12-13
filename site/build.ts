@@ -23,9 +23,9 @@ async function walk(dir: string) {
     if (item.isDirectory()) await walk(name); else files.push(name);
   }
 }
-// English courses in learning order, each with its own source, build and deck: the school room (Grade 7 then Grade 8)
+// English courses in learning order, each with its own source, build and deck: the school room (Grade 7, Grade 8, Grade 9)
 // and the separate adult room (english-adult, section 大人の英語).
-const englishCourses = ['english-g7', 'english-g8', 'english-adult'];
+const englishCourses = ['english-g7', 'english-g8', 'english-g9', 'english-adult'];
 await walk('social-studies'); await walk('000005'); for (const c of englishCourses) await walk(c);
 files.push('000001.csv', '000002.csv', '000003.csv', '000004.json', 'LICENSE', 'NOTICE');
 const markdown = files.filter(f => f.endsWith('.md'));
@@ -54,6 +54,7 @@ for (const config of [
   { id: 'science', name: '理科・小中学校', file: '000005/anki/science_tagged.tsv', delimiter: '\t' },
   { id: 'english-g7', name: '中1英語', file: 'english-g7/anki/english-g7.tsv', delimiter: '\t', columns: [1, 2] },
   { id: 'english-g8', name: '中2英語', file: 'english-g8/anki/english-g8.tsv', delimiter: '\t', columns: [1, 2] },
+  { id: 'english-g9', name: '中3英語', file: 'english-g9/anki/english-g9.tsv', delimiter: '\t', columns: [1, 2] },
   { id: 'english-adult', name: '大人の英語', file: 'english-adult/anki/english-adult.tsv', delimiter: '\t', columns: [1, 2] },
   { id: 'english', name: '英単語・対訳', file: '000001.csv', delimiter: ',' },
   { id: 'conversation', name: '初級英会話・語彙', file: '000002.csv', delimiter: ',' },

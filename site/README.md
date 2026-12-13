@@ -47,7 +47,7 @@ npm run test:browser
 
 理科の元データは`000005/data/science_cards_master.json`とCSVです。正規化処理はカード数・本文の基底文字列を検査し、関連するCSV・TSV・Markdownを更新します。旧`science_cards.xlsx`は2026年7月版の保存用ファイルとして保持し、公開配布から除外しています。現在の編集用配布形式は全項目CSVです。
 
-英語は学年ごとのコース（中1`english-g7/`、中2`english-g8/`）に分かれ、どちらも同じ英語の目次・サイドバーに順に並びます。各コースの`source/`を編集し、`english-tools/AUTHORING.md`に従って`python english-tools/build.py english-g7 --verify-asr --verify-anki`（中2は`english-g8`）で生成します。Ankiファイルはカードのあるコースだけに作られ、学年ごとに別のノートタイプ・デッキです。音声はKokoro（Apache-2.0）による合成で、生成後に音声認識で本文と照合します。音声ID・ノートIDを変更しないでください。
+英語は学年ごとのコース（中1`english-g7/`、中2`english-g8/`、中3`english-g9/`）に分かれ、どれも同じ英語の目次・サイドバーに順に並びます。各コースの`source/`を編集し、`english-tools/AUTHORING.md`に従って`python english-tools/build.py english-g7 --verify-asr --verify-anki`（中2は`english-g8`、中3は`english-g9`）で生成します。Ankiファイルはカードのあるコースだけに作られ、学年ごとに別のノートタイプ・デッキです。音声はKokoro（Apache-2.0）による合成で、生成後に音声認識で本文と照合します。音声ID・ノートIDを変更しないでください。
 
 ## 公開時の不変条件
 

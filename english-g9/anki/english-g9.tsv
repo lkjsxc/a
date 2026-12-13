@@ -1,0 +1,31 @@
+#separator:tab
+#html:true
+#guid column:1
+#tags column:9
+#columns:NoteID	English	Japanese	Example	ExampleJa	Hint	Note	Unit	Tags
+g9-u01-001	have been to ~	〜へ行ったことがある	I have been to Osaka twice.	私は大阪へ2回行ったことがあります。	have ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-002	has been to ~	〜へ行ったことがある（主語がhe/she/1人）	Yuki has been to Okinawa once.	ユキは沖縄へ1回行ったことがあります。	has ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-003	have visited ~	〜を訪れたことがある	We have visited that museum before.	私たちは以前にその博物館を訪れたことがあります。	have ＋ visit の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-004	have eaten ~	〜を食べたことがある	I have eaten Thai curry once.	私はタイカレーを1回食べたことがあります。	have ＋ eat の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-005	have seen ~	〜を見たことがある	Have you seen this picture before?	あなたは以前にこの絵を見たことがありますか。	have ＋ see の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-006	have met ~	〜に会ったことがある	I have met Mr. Brown&#x27;s sister before.	私は以前にブラウン先生の妹に会ったことがあります。	have ＋ meet の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-007	have read ~	〜を読んだことがある	We have read this story in class.	私たちは授業でこの物語を読んだことがあります。	have ＋ read の過去分詞（つづりは同じ）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-008	have never ~	一度も〜したことがない	I have never played the piano.	私は一度もピアノを弾いたことがありません。	have ＋「一度も〜ない」		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-009	Have you ever ~?	今までに〜したことがありますか	Have you ever cooked curry for your family?	今までに家族のためにカレーを作ったことがありますか。	Have you ＋「今までに」		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-010	How many times have you ~?	あなたは何回〜したことがありますか	How many times have you used this library?	あなたは何回この図書館を使ったことがありますか。	「何回」＋ have you		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-011	before	以前に	I have heard that song on the radio before.	私は以前にラジオでその歌を聞いたことがあります。	b で始まる6文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-012	once	1回	My sister has visited Australia once.	私の姉はオーストラリアを1回訪れたことがあります。	o で始まる4文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-013	twice	2回	Ken has watched this soccer game twice.	ケンはこのサッカーの試合を2回見たことがあります。	t で始まる5文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-014	three times	3回	I have taken this bus three times.	私はこのバスに3回乗ったことがあります。	3 ＋ 回（複数形）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-015	many times	何回も	She has made miso soup many times.	彼女はみそ汁を何回も作ったことがあります。	たくさんの ＋ 回（複数形）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
+g9-u01-016	ever	今までに（疑問文で使う）	Has Tom ever visited that lake?	トムは今までにその湖を訪れたことがありますか。	e で始まる4文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-017	been	be の過去分詞	My parents have been to Canada before.	私の両親は以前にカナダへ行ったことがあります。	be の過去分詞（b で始まる4文字）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-018	ridden	ride の過去分詞（乗った）	My little sister has never ridden a bike.	私の妹は一度も自転車に乗ったことがありません。	ride の過去分詞（r で始まる6文字）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-019	swum	swim の過去分詞（泳いだ）	I have swum in this pool many times.	私はこのプールで何回も泳いだことがあります。	swim の過去分詞（s で始まる4文字）		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-020	climb	登る	We want to climb that high mountain next fall.	私たちは次の秋にあの高い山に登りたいです。	c で始まる5文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-021	horse	馬	There was a brown horse at the farm.	その農場に茶色い馬が1頭いました。	h で始まる5文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-022	farm	農場	My grandfather worked on a farm ten years ago.	私の祖父は10年前に農場で働いていました。	f で始まる4文字		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::word
+g9-u01-023	I have been there twice.	私はそこへ2回行ったことがあります。	We have been there three times, and we love it.	私たちはそこへ3回行ったことがあり、大好きです。	there の前に to はつけない		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::sentence
+g9-u01-024	Have you ever ridden a horse?	今までに馬に乗ったことがありますか。	Has Lisa ever ridden a horse? — Yes, she has.	リサは今までに馬に乗ったことがありますか。—はい、あります。	Have you ever ＋ rideの過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::sentence
+g9-u01-025	No, I haven&#x27;t.	いいえ、ありません。	Have you ever been to Nara? — No, I haven&#x27;t.	今までに奈良へ行ったことがありますか。—いいえ、ありません。	Have you ～? への「いいえ」の答え		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::sentence
+g9-u01-026	I visited Nara last year.	私は去年奈良を訪れました。（過去形：last year があるので現在完了にしない）	We visited Midori Farm last spring.	私たちは去年の春にみどり農場を訪れました。	last year があるので過去形		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::sentence

@@ -1,4 +1,4 @@
-# Authoring guide (every English course: english-g7, english-g8, english-adult)
+# Authoring guide (every English course: english-g7, english-g8, english-g9, english-adult)
 
 Edit only `<course>/source/`; `python english-tools/build.py <course>` generates `<course>/*.md`, `units/*.md`, `audio/`,
 `anki/` (the deck files only when the course has cards). Check while writing:
@@ -15,9 +15,9 @@ reviewed phonemes and a medium.en recheck. Any change to the audio invalidates t
 
 ## Course file `source/course.yaml`
 
-`id` (the directory name), `title`, `label` (prefix of unit labels in titles: empty for Grade 7, `中2 ` for Grade 8, so the
+`id` (the directory name), `title`, `label` (prefix of unit labels in titles: empty for Grade 7, `中2 ` for Grade 8, `中3 ` for Grade 9, so the
 shared English sidebar never shows two plain S00), `units` with their sidebar `group`, and `anki`: note type `model_id` and
-`model_name`, parent `deck` name, `deck_base_id`, card `media_prefix`, `note_prefix` and `deck_offsets`. `note_prefix` (Grade 8: `g8-`, Grade 7: none)
+`model_name`, parent `deck` name, `deck_base_id`, card `media_prefix`, `note_prefix` and `deck_offsets`. `note_prefix` (Grade 8: `g8-`, Grade 9: `g9-`, Grade 7: none)
 starts the NoteID field, which is also the TSV GUID column: card ids restart at `u01-001` in each course, and without the prefix a
 Grade 8 TSV row replaced the Grade 7 TSV note with the same id on import (Anki 26.11). APKG GUIDs hash course id + card id. Each course has its own note type
 and deck, so importing one course never changes another course's notes or study records. Never change a published ID or

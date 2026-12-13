@@ -1,0 +1,122 @@
+{
+ "course": "中3英語（中2の続きから入試の準備まで）",
+ "units": [
+  {
+   "id": "u01",
+   "title": "現在完了①　経験　have ＋ 過去分詞・ever / never",
+   "group": "中3 第1部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
+  }
+ ],
+ "counts": {
+  "units": 1,
+  "cards": 26,
+  "ankiCards": 52,
+  "apkgMedia": 52,
+  "siteAudio": 6,
+  "siteAudioSeconds": 350.6,
+  "diagrams": 4,
+  "listening_tracks": 3,
+  "practice_basic": 15,
+  "practice_exam": 15,
+  "practice_items": 58,
+  "practice_standard": 12,
+  "reading_passages": 1,
+  "speaking_tracks": 2
+ },
+ "audio": [
+  {
+   "id": "u01-l1",
+   "file": "audio/u01-l1.mp3",
+   "kind": "listening",
+   "duration": 27.38,
+   "key": "12423974cb89777fee4504b79b9d8afd9131cec4a6c75222fd3023c181fe52f5",
+   "transcript": "Have you ever ridden a horse, Yuki? No, never. Have you? Yes, I have. I've ridden a horse twice. Really? Where did you ride one? The first time was in Canada with my family. That sounds fun! My cousin has been to Midori Farm, and she says it's fun. Can we ride horses there? Yes. Children can ride them on weekends. Great! Let's go there next Saturday. Good idea! I'm excited to try it."
+  },
+  {
+   "id": "u01-l2",
+   "file": "audio/u01-l2.mp3",
+   "kind": "listening",
+   "duration": 91.94,
+   "key": "ac84d08fd794cf1ab7bf83be8263c02459bf07d657f33c3cd1d2b86c89afd8a1",
+   "transcript": "Number one. Mika, have you seen this movie? Yes. I've seen it twice. My brother has seen it four times! Wow, he really likes it. Question. How many times has Mika seen the movie? Number two. Mom, have you ever been to Okinawa? Yes. I went there when I was a student. You've been there once with Grandma, right? Yes. But Dad has never been there. Question. Who has never been to Okinawa? Number three. Daniel, have you ever climbed Midori Mountain? Yes. I climbed it last month. It was my first time. How was it? It was hard, but the view was great. Question. When did Daniel climb Midori Mountain? Number one. Mika, have you seen this movie? Yes. I've seen it twice. My brother has seen it four times! Wow, he really likes it. Question. How many times has Mika seen the movie? Number two. Mom, have you ever been to Okinawa? Yes. I went there when I was a student. You've been there once with Grandma, right? Yes. But Dad has never been there. Question. Who has never been to Okinawa? Number three. Daniel, have you ever climbed Midori Mountain? Yes. I climbed it last month. It was my first time. How was it? It was hard, but the view was great. Question. When did Daniel climb Midori Mountain?"
+  },
+  {
+   "id": "u01-l3",
+   "file": "audio/u01-l3.mp3",
+   "kind": "listening",
+   "duration": 81.58,
+   "key": "774e67e883e5032b7ebf345a7e767990d4e63616f82e6daa475bff650c4565fe",
+   "transcript": "Hello, everyone. Today I want to tell you about my time in Japan. I came to Japan three years ago. I have been to many places in Japan. I have been to Hokkaido twice, and I saw a lot of snow there. I also love Japanese food. I have eaten ramen many times. My favorite is the ramen at a small shop near Midori Station. I have never been to Okinawa, so I want to go there this summer. Please tell me about your favorite places in Japan! Question one. How many times has Mr. Brown been to Hokkaido? Question two. What food has Mr. Brown eaten many times? Hello, everyone. Today I want to tell you about my time in Japan. I came to Japan three years ago. I have been to many places in Japan. I have been to Hokkaido twice, and I saw a lot of snow there. I also love Japanese food. I have eaten ramen many times. My favorite is the ramen at a small shop near Midori Station. I have never been to Okinawa, so I want to go there this summer. Please tell me about your favorite places in Japan! Question one. How many times has Mr. Brown been to Hokkaido? Question two. What food has Mr. Brown eaten many times?"
+  },
+  {
+   "id": "u01-r1",
+   "file": "audio/u01-r1.mp3",
+   "kind": "reading",
+   "duration": 57.94,
+   "key": "7c2e665c76bc2a542b911fc798c141fc1ce200e2ccea60ef6192be83f6a6127f",
+   "transcript": "Last week I asked my classmates four questions about their experiences. There are thirty students in my class, and everyone answered my questions. The results were very interesting. First, many students have climbed Midori Mountain because our school has a hiking day every May. I have climbed it three times, and I love the view from the top. Next, only five students have ridden a horse. I have never ridden one, so I want to ride one in the future. Daniel is one of the five students. He rode a horse in America when he was eight. Finally, I was surprised by the last question. Only eight students have read a book in English. Many students think English books are difficult. I have read one easy book from the English Book Corner at Midori Library, and it was fun. I hope more students will try it."
+  },
+  {
+   "id": "u01-s1",
+   "file": "audio/u01-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.63,
+   "key": "db49909dd6c25be7125c4fae07c6e50d2cf68ced9401fc3354e7ce89324f4d44",
+   "transcript": "Have you ever been to Canada, Ms. Green? Yes, I have. I've been there once. When did you go there? I went there ten years ago. I visited Emma's town! Really? What did you see there? I saw a lot of beautiful lakes. The mountains were wonderful, too. That sounds great. I have never been abroad, so I want to go to Canada someday. I hope you can go there someday!"
+  },
+  {
+   "id": "u01-s1-r",
+   "file": "audio/u01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 66.17,
+   "key": "5de4fe648f68f3b5f5744579e191973305111da281d37dc3fb8234ef4cda0804",
+   "transcript": "Have you ever been to Canada, Ms. Green? Yes, I have. I've been there once. When did you go there? I went there ten years ago. I visited Emma's town! Really? What did you see there? I saw a lot of beautiful lakes. The mountains were wonderful, too. That sounds great. I have never been abroad, so I want to go to Canada someday. I hope you can go there someday!"
+  }
+ ],
+ "spellingUnknown": [],
+ "choiceKeyBalance": {
+  "source/units/u01.md": {
+   "items": 31,
+   "keys": {
+    "ア": 8,
+    "イ": 9,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 1,
+   "sequence": "ウアエイエアイウアエウイエアウイエイウアイエウイウアイアウアイ"
+  }
+ },
+ "tts": {
+  "engine": "kokoro-onnx 0.6.1",
+  "model": "Kokoro-82M v1.0 (Apache-2.0)",
+  "files": {
+   "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+   "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "voices": [
+   "af_bella",
+   "af_heart",
+   "af_kore",
+   "af_nicole",
+   "af_sarah",
+   "am_adam",
+   "am_eric",
+   "am_fenrir",
+   "am_michael",
+   "am_puck"
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-// Independent checks of every published English course (english-g7, english-g8, english-adult): minutes, audio, transcripts, Anki files.
+// Independent checks of every published English course (english-g7, english-g8, english-g9, english-adult): minutes, audio, transcripts, Anki files.
 // It reads only committed files and _site/, never the Python generator, so a generator bug cannot hide itself.
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
@@ -54,7 +54,7 @@ function unzip(buf: Buffer): Map<string, Buffer> {
 
 const summary: Record<string, unknown>[] = [];
 // NoteID prefixes (course.yaml anki.note_prefix) keep TSV GUIDs unique across courses; Grade 7 has none.
-const notePrefix: Record<string, string> = { 'english-g7': '', 'english-g8': 'g8-', 'english-adult': 'ad-' };
+const notePrefix: Record<string, string> = { 'english-g7': '', 'english-g8': 'g8-', 'english-g9': 'g9-', 'english-adult': 'ad-' };
 for (const id of Object.keys(notePrefix)) await checkCourse(id);
 
 async function checkCourse(id: string) {

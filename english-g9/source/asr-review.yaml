@@ -1,0 +1,8 @@
+# Reviewed speech-recognition mismatches. Each entry is valid only while Whisper hears exactly `heard`;
+# any change to the audio invalidates it. Reasons cite the phonemes sent to Kokoro (eSpeak IPA).
+eg9-u01-016-w:
+  heard: Never
+  reason: Isolated word with no context. Synthesized as /ˈɛvɚ/ (phonemes reviewed, no initial nasal); small.en and medium.en (recheck 2026-12-13) both prefer the more frequent word "never" for a lone stressed /ɛvɚ/. The example-sentence clip (eg9-u01-016-s) is heard exactly.
+eg9-u01-017-w:
+  heard: Ben
+  reason: Isolated word with no context. Synthesized as American /bɪn/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both write the name "Ben", a near minimal pair. The example-sentence clip (eg9-u01-017-s) is heard exactly.

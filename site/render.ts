@@ -111,7 +111,7 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     details.after(printed);
   }
   const social = source.startsWith('social-studies/');
-  const english = source.match(/^english-(g[78]|adult)\//);
+  const english = source.match(/^english-(g[789]|adult)\//);
   if (english) {
     const lesson = /^english-[a-z0-9]+\/units\/[a-z]\d\d[a-z]?\.md$/.test(source); // u14a: a supplementary lesson after u14
     const adult = english[1] === 'adult';

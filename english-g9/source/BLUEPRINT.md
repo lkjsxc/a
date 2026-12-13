@@ -1,0 +1,101 @@
+# Course blueprint — 中3英語（中2の続きから入試の準備まで）
+
+Owner Posts 228387 and 233400 (2026-12-12): extend the school course from Grade 7 through junior-high completion and
+entrance-exam preparation; quality decides length; no fixed total and no score target. Post 232516: Gemini writes the
+learner-facing prose; Opus owns interface, editorial integration and educational QA. This file is the Grade 9 map for
+authoring; it is not published. Grade 8 is `english-g8/source/BLUEPRINT.md`; the junior-high gap map is
+`english-g7/source/CURRICULUM_MAP.md` (§ Grades 8–9 and the advanced stage).
+
+## Course identity (decided 2026-12-13, Opus)
+
+- Separate course `english-g9`, the same shape as `english-g8`: model 1733900000704 「英語中3（音声・つづり）」,
+  parent deck 「英語 中3」, subdeck IDs 1733900003000 + offset (Grade 7 800, Grade 8 1000, adult 2000), media prefix
+  `eg9`, NoteID prefix `g9-`, unit label `中3 `. Importing it never touches the Grade 7, Grade 8 or adult notes,
+  decks or review history.
+- One English room: Grade 7 → Grade 8 → Grade 9 in one sidebar and page order, so 中2 R03 turns to 中3 U01.
+- **No 中3 S00.** 中2 R03 is already a Grade 8 final with an error-analysis table that links every item to its unit;
+  a second entry check would repeat it. U01's preface sends a learner arriving from school to 中2 R03 as the check.
+
+## Sources checked on 2026-12-13
+
+| Source | Used for |
+|---|---|
+| MEXT 学習指導要領解説 外国語編 (see CURRICULUM_MAP) | Grade 9 grammar: 現在完了・現在完了進行形, 後置修飾 (分詞・関係代名詞・接触節), 間接疑問, SVO + to不定詞, SVO + 原形不定詞, 仮定法過去 |
+| 江戸川区内中学 令和8年度用 SUNSHINE 3 年間指導計画 ([PDF](https://edogawa.schoolweb.ne.jp/1320040/download/document/18281264)) | Apr P1 ask ～ to, It is ～ (for 人) to, 現在完了（経験）; May P2 現在完了（完了・継続）, 現在完了進行形; Jun P3 tell ＋ 人 ＋ that, call ＋ O ＋ C, make ＋ O ＋ 原形; Sep P4 分詞の後置修飾, 間接疑問; Oct P5 関係代名詞（主格）; Nov P6 関係代名詞（目的格）・省略; Dec P7 仮定法過去; Jan– review |
+| 岩内町立第一中 3年 年間指導計画 ([PDF](https://www.town.iwanai.hokkaido.jp/dai1chu/wp-content/uploads/2022/05/07英語科年間指導計画（３年）.pdf)); units Sports for Everyone / Haiku in English match NEW HORIZON 3 | U0 受け身（復習）; U1 現在完了（経験）; U2 現在完了（完了・継続）, 現在完了進行形; U3 It is ～ for ～ to, want ＋ 人 ＋ to; U4 間接疑問, SVOO（what 節）, 分詞の後置修飾; U5 関係代名詞, 名詞を修飾する文; U6 仮定法（I wish, If ＋ 主語 ＋ were） |
+| NEW CROWN 3, Here We Go! 3 | not confirmed this round; confirm before writing their columns |
+
+Both plans: present perfect in Term 1, then person + to / bare infinitive and indirect questions, participles and
+relative pronouns in Term 2, the subjunctive last (December), then cumulative review toward entrance exams.
+
+## What carries over from Grade 8
+
+| Grade 8 | Feeds Grade 9 |
+|---|---|
+| U10 passive, past participles (written, spoken, eaten, seen, taken, given, sung, built) | U01–U02 have ＋ 過去分詞; U05 participles after a noun (a picture taken by ～), was born |
+| U03 want to / U06 make ＋ O ＋ adj, give ＋ 人 ＋ 物 / U05 would like | U03 want / ask / tell ＋ 人 ＋ to, make / let / help ＋ 人 ＋ 原形 |
+| U02 I know that ～ / U07 how / what / where to ～ | U04 indirect questions (where he lives versus where to go), tell ＋ 人 ＋ that / what |
+| U04 to不定詞 after a noun (something to drink) | U05–U07 a noun explained from behind |
+| U02 if ＋ present / U05 would | U08 I wish / If I were ～, I would ～ |
+| U07 It is ～ (for ～) to ～ | recycled only (Grade 8 taught it; SUNSHINE repeats it in P1) |
+
+## Route
+
+| Id | Title (working) | Group | Main content | Builds on | Textbook placement |
+|---|---|---|---|---|---|
+| U01 | 現在完了①　経験　have ＋ 過去分詞・ever / never (63 min) | 中3 第1部 1学期の文法 | have / has ＋ 過去分詞 for experience, before / once / twice / ～ times / many times / never, Have you ever ～? — Yes, I have. / No, I haven't. (No, never.), How many times have you ～?, have been to ～ versus went to ～, the past (yesterday, last ～, When ～?) never with the perfect; new participles been, done, gone (only as told apart from been), met, ridden, swum, climbed | 中2 U10, Grade 7 U17 / U17A | SS P1 Apr; NH-type U1 Apr |
+| U02 | 現在完了②　完了・継続　already / yet / just・for / since・How long (63 min) | 中3 第1部 | have just / already ～, haven't ～ yet, Have you ～ yet?, have lived / known / been / wanted ～ for / since ～, How long have you ～?, have been ～ing (perfect progressive) for actions, have gone to (there now) | U01 | SS P2 May; NH-type U2 |
+| U03 | 人に〜してほしい　want / ask / tell ＋ 人 ＋ to ～・let / help / make ＋ 人 ＋ 原形 (63 min) | 中3 第1部 | want / would like ＋ 人 ＋ to ～ versus want to ～ (who acts), ask / tell ＋ 人 ＋ to ～ and not to ～, let / help / make ＋ 人 ＋ 原形 (meaning: allow / help / force), Let me ～. | 中2 U03, U05, U06 | SS P1/P3; NH-type U3 Jun |
+| U04 | 文の中の疑問文（間接疑問）・tell ＋ 人 ＋ that / what ～ (63 min) | 中3 第1部 | I know / don't know / Do you know ＋ what / where / when / who / why / how ＋ 主語 ＋ 動詞, do / does / did disappear, Do you know where ～ is?, tell / show / ask ＋ 人 ＋ where ～, tell ＋ 人 ＋ that ～, how to ～ versus how ＋ 主語 ＋ 動詞 | 中2 U02, U07 | SS P3–P4; NH-type U4 |
+| R01 | 中3 1学期のまとめテスト (85 min) | 中3 第1部 | cumulative U01–U04 plus Grade 8 recycling, the R01 / R02 / R03 shape (50 + 35 minutes) | U01–U04 | end of Term 1 |
+| U05 | 名詞を後ろから説明する①　分詞（〜している・〜された） (63 min) | 中3 第2部 2学期の文法 | a boy playing ～ / a picture taken by ～, -ing versus 過去分詞 by meaning, one participle before a noun (a sleeping cat), was born, passive with other prepositions (be interested in, be covered with, be known to) | 中2 U10, U04 | SS P4 Sep; NH-type U4 |
+| U06 | 関係代名詞①　who / which / that（主格） (63 min) | 中3 第2部 | person ＋ who ＋ 動詞, thing ＋ which / that ＋ 動詞, the verb agrees with the noun before who / which, long subjects (The girl who ～ is ～), choosing between participle and relative clause | U05 | SS P5 Oct; NH-type U5 |
+| U07 | 関係代名詞②　目的格 that / which・省略 (63 min) | 中3 第2部 | the book (that / which) I bought, the person (that) I met, the contact clause, no second object (the book which I read it ✗), subject or object relative | U06 | SS P6 Nov; NH-type U5 |
+| U08 | 仮定法　I wish ～・If I were ～, I would ～ (63 min) | 中3 第2部 | I wish I had / could / were ～, If I were / had ～, I would / could ～, real if (中2 U02) versus imagined if, were for every subject | 中2 U02, U05 | SS P7 Dec; NH-type U6 |
+| R02 | 中3 2学期のまとめテスト (85 min) | 中3 第2部 | cumulative U05–U08 plus U01–U04 and Grade 8 | all | end of Term 2 |
+
+Then **中3 第3部 入試に向けて** (designed after R02, outline only): E01 3年間の文法の総整理 (verb-form map: tense,
+modals, to不定詞・動名詞・分詞, relatives, word order), E02 入試のリスニング (charts, dialogues, talks, note-taking),
+E03 入試の長文読解 (dialogue, explanation, story; question types), E04 入試の英作文 (conditioned and free writing,
+25–50 words, rubric), then R03 入試形式の総合テスト in the standard tier first (CURRICULUM_MAP §4: upper tiers later).
+Kept out of junior high: present perfect passive, past perfect, relative what / whose, so ～ that.
+
+## Every Grade 9 unit
+
+- **Retrieval opener** (3–4 items, written fresh) from the Grade 8 forms in the carry-over table, keyed to 中2 R03's
+  error-analysis rows so a learner's R03 marks point at the opener that rebuilds them.
+- **Vocabulary**: 15–30 cards per grammar unit (subdeck per unit, deck_offsets appended).
+- **Skills strand**: two listening tracks (one exam style with `repeat: 2` and a written English answer), one reading
+  (table / data or story), writing with reasons (30–50 words, two models, 4-point rubric), a speak block.
+- **Before Gemini**: run the duplicate sweep on the design's own example sentences and grep the design for leaked
+  self-corrections (`Wait|— no|instead|? —`). **After editing**: the mechanical sweep of every 4+ word English
+  sentence against all g7 / g8 / g9 sources, then the blind solve by a fresh model on the page cut at 3. 採点と復習
+  (test pages) or with answers closed (units), listening as transcripts, cast names in every listening design.
+- **Release checks**: `--verify-asr` with 0 unresolved, `--verify-anki` plus an upgrade test that keeps earlier
+  Grade 9 reviews and the other decks, `npm run verify`, `npm run test:browser`; a change to shared build code
+  rebuilds every course's BUILD_REPORT in the same commit.
+
+## U01 present perfect ① experience (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-6jvx75xn, "4 Neon", Deeper analysis) from the editor's section-by-section design;
+Opus converted and edited it and placed the choice keys. Retrieval opener (fresh items) keyed to 中2 R03 / U10 (sung after be),
+中2 U05 (has to), U17A (went with last spring) and 中2 U01 (Yes, I will.), each note pointing at the same form in this unit. Three
+explanation sections: have / has ＋ 過去分詞 (subject decides have or has; same participle as the passive; past at a finished time
+versus experience up to now), before / once / twice / ～ times / never and have been to ～ / have been there, Have you ever ～? with
+its answers, How many times ～? and the past with a finished-time word. Teaching decisions: a present-perfect-versus-past choice is
+offered only when yesterday / last ～ / ～ ago / when I was ～ makes the past the one answer (American English also says I visited
+Kyoto twice); where the perfect is the answer the sentence already has have / has and the options are verb forms; never offered with
+never / ever / no / don't, never with not; answers to Have ～? use have / has; after have / has always been, gone never offered;
+translations that the past would also answer say （現在完了の文で）, otherwise ALT lists every fully correct form (ever or not, before /
+once at the end, older / big brother, in the ocean); I have ever eaten taught as wrong; he's / she's never written for has. New words:
+been, done, met, ridden, swum, climbed, ever, never, once, twice, time(s). Editor changes: the world made consistent (Yuki has never
+ridden a horse; her cousin, not Yuki, has been to Midori Farm; the listening distractor now contradicts the audio), the L1 task
+wording and L3 lead clarified, sentence cards whose example repeated the card replaced, a card example and a reading line rewritten
+for natural English and the dupscan (Has Tom ever visited that lake?; I want to ride one in the future). Blind solve (fresh Sonnet,
+answers closed): 33/33 keys; applied from its flags: correct items 3 and 4 accept the other fully correct fix (I went to Kyoto once;
+We have climbed Midori Mountain.) with a note. ASR: 56/58 exact; the two lone function-word cards ever (/ˈɛvɚ/, heard Never) and been
+(/bɪn/, heard Ben) are reviewed in asr-review.yaml (small.en and medium.en agree; their sentence clips are exact). A class survey
+table plus report reading and the first experience writing (4–6 sentences, two models). 26 cards start the 英語 中3 deck (own note
+type 英語中3, deck_offsets [u01]); importing it beside reviewed Grade 7, Grade 8 and adult decks changes none of their notes,
+scheduling or review logs. 中2 R03 now turns to 中3 U01.
+Next: U02, present perfect ② (already / yet / just, for / since, How long, have been ～ing).

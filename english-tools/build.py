@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build one English course (english-g7, english-g8, english-adult) from <course>/source/.
+"""Build one English course (english-g7, english-g8, english-g9, english-adult) from <course>/source/.
 
 Usage: python english-tools/build.py <course> [options]
 
@@ -93,7 +93,14 @@ CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she
                 ("can't", "cannot"), ("I'm not", "I am not"),
                 # will (english-g8 U01 on): no Grade 7 or S00 source contains these, so their pages do not change
                 ("I'll", "I will"), ("you'll", "you will"), ("he'll", "he will"), ("she'll", "she will"),
-                ("it'll", "it will"), ("we'll", "we will"), ("they'll", "they will"), ("won't", "will not")]
+                ("it'll", "it will"), ("we'll", "we will"), ("they'll", "they will"), ("won't", "will not"),
+                # present perfect (english-g9 U01 on): "have not" / "has not" occur only before a past participle in the courses
+                ("haven't", "have not"), ("hasn't", "has not")]
+# I've / you've / we've / they've stand for have only as a helping verb: "I have a dog" never becomes "I've a dog",
+# so the full form is shortened only before never / ever / been or a past participle (-ed or one listed here).
+PERFECT_SHORT = [("I've", "I have"), ("you've", "you have"), ("we've", "we have"), ("they've", "they have")]
+PARTICIPLE = re.compile(r"(?:never|ever|been|[a-z]{2,}ed|eaten|seen|taken|given|written|spoken|sung|swum|ridden|met|heard|"
+                        r"read|made|bought|found|taught|told|built|sent|left|lost|brought|caught|had|done|gone|known)(?![A-Za-z'])", re.I)
 
 
 class ContentError(Exception):
@@ -144,6 +151,15 @@ def variants(sentence: str) -> list[str]:
                         w = m.group(0)
                         return b[0].upper() + b[1:] if w[0].isupper() else (b if b.startswith("I") else b.lower())
                     found.add(pattern.sub(repl, s, count=1))
+    for short, full in PERFECT_SHORT:
+        for s in list(found):
+            m = re.search(r"(?<![A-Za-z'])" + re.escape(short) + r"(?![A-Za-z'])", s, re.I)
+            if m:
+                found.add(s[:m.start()] + (full[0].upper() + full[1:] if m.group(0)[0].isupper() else full) + s[m.end():])
+            m = re.search(r"(?<![A-Za-z'])(?<!and )" + re.escape(full) + r" (?=" + PARTICIPLE.pattern + ")", s, re.I)  # not "Ken and I've"
+            if m:
+                w = short[0].upper() + short[1:] if m.group(0)[0].isupper() else short
+                found.add(s[:m.start()] + w + " " + s[m.end():])
     return sorted(found - {sentence})
 
 
