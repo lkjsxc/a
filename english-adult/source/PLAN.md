@@ -85,6 +85,12 @@ must / Would you mind ~ing? / if (covering for a colleague, an e-mail thread, re
 shape plus the A2 additions (quick replies by ear, a longer listening read question-first, a real-format document, a
 40-70 word e-mail); and C03, the cumulative A2 check and skip check (28 receptive items in four parts tagged by
 E lesson, an unscripted role-play with a 15-second story turn, an e-mail). C02's pass row links E01; E06 leads on to C03.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06.
-The A2 stage is complete. Next: a B1 stage plan (map and first lessons), in the same shape. Lead decides publication
-scope.
+The A2 stage is complete. B1 (自立) is mapped in `BLUEPRINT.md` (F01-F06 + C04, finishing the grammar chain:
+infinitive and gerund, passive, relative clauses, conditionals) and its first increment is built: F01 telling a story in
+order (past perfect, when / while / before / after), F02 -ing and to after verbs and used to (classes and volunteering),
+F03 opinions with reasons and polite disagreement (I don't think, because / so / although), each in the A2 lesson shape
+plus the B1 additions (a one-speaker talk followed with a printed graphic, two linked documents, word-form items, a
+story turn and an opinion turn in the role-play, an 80-120 word paragraph). C03's pass and skip rows link F01.
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F03.
+Next: F04-F06 (passive and relaying notices, relative clauses, conditionals for negotiating), then C04. Lead decides
+publication scope.

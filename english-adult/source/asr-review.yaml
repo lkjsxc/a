@@ -120,3 +120,101 @@ e06-rp2:
 c03-l4:
   heard: Number 9. I'm at the station now. Where are you? A. I usually go there by bus. B. I'm standing near the ticket machines. C. Yes, I am. Number 10. What's the matter? You look tired. A. No, it doesn't matter. B. You should go to bed early. C. I have a headache. It started this morning. Number 11. Which is better for lunch, Blue Door Kitchen, or Lakeview Grill? A. Lakeview Grill, I think it's quieter. B. Yes, it's better. C. At 1230. Number 12. Have you ever eaten at Maple Street Cafe? A, it's next to Pine Hill Station. B, no, I haven't. Is it good? C, yes, I'm eating a sandwich. Number 13. Have you sent the report to Miss Reed yet? A, yes, it's a long report. B, yes, I'll send it tomorrow. C, no, not yet. I'll send it this afternoon. 14. What were you doing when Jordan called you? A. I was having lunch with Mia. B. I have lunch at 12 every day. C. He called at 1 o'clock.
   reason: 'Quick-reply track: small.en writes "Ms. Reed" as "Miss Reed" and drops "Number" before "fourteen" after the 4 s silence (as in e06-l3). medium.en without VAD hears "Ms. Reed" and "Number 14", and with VAD also "Number nine" and "Number ten"; every other word is exact (2026-12-13).'
+ead-f01-006-w:
+  heard: After that, we walk to the lake.
+  reason: 'Card example: small.en hears "walked to" as "walk to" (the -ed /t/ links into "to"). medium.en with and without
+    VAD hears "After that, we walked to the lake." exactly (2026-12-13).'
+ead-f02-010-s:
+  heard: Did you used to live in Northgate?
+  reason: 'Card example: "Did you use to" and "used to" sound the same (/juːstə/); small.en and medium.en both write "used".
+    The audio has no wrong word (2026-12-13).'
+f01-l2:
+  heard: Hey, Sam, how did the Riverside City Run go on Sunday? It was hard, but I finished the 10 kilometer race. That's
+    great. How long had you trained for it? I had trained for three months before the race. I ran three times a week. Nice.
+    Did everything go well on race day? Well, it didn't start well. When I got to the park, I didn't have my water bottle.
+    I had left it at home. Oh no, what did you do? First, I ran to a small shop near the start and bought some water. Good
+    idea, what happened during the race? The first half was great. Then, while I was running along the river, it started to
+    rain hard. that sounds tough. Yes, after that, my shoes got heavy, and I slowed down. How did you keep going? A man next
+    to me started talking to me, and that really helped. We ran together to the end. What a nice person. What was your time?
+    In the end, I finished in one hour and five minutes. I was so happy. Congratulations, Sam. Thanks. You should run with
+    me next year, Alex. Maybe I will. I'll start training in the spring. Hey, Sam, how did the Riverside City Run go on Sunday?
+    It was hard. But I finished the 10 kilometer race. That's great. How long had you trained for it? I had trained for three
+    months before the race. I ran three times a week nice did everything go well on race day well it didn't start well when
+    I got to the park I didn't have my water bottle I had left it at home oh no what did you do first I ran to a small shop
+    near the start and bought some water good idea what happened during the race. The first half was great. Then, while I
+    was running along the river, it started to rain hard. Really? That sounds tough. Yes, after that, my shoes got heavy,
+    and I slowed down. How did you keep going? A man next to me started talking to me, and that really helped. We ran together
+    to the end what a nice person what was your time in the end I finished in one hour and five minutes I was so happy congratulations
+    Sam thanks you should run with me next year Alex maybe I will I'll start training in the spring
+  reason: Dialogue played twice; small.en drops "Really?" once after "it started to rain hard." medium.en with and without
+    VAD hears "Really? That sounds tough." in both playings (2026-12-13).
+f01-l3:
+  heard: Number one. How did your presentation go? A. I went by bus. B. Not bad, but I was nervous at first. C. Yes, it did.
+    Number two. Why were you late this morning? A. The train had already left when I got to the station. B. At nine fifteen.
+    C. Yes, I was. Number three. Had you met Ms. Reed before the meeting? A. Yes, it was a big meeting. B. She's in the meeting
+    room. C. No, that was the first time. Number four. What time does the last train leave? A. It takes about an hour. B.
+    I'm not sure. Let's check the board. C. Two tickets, please. Number five. Did the movie start on time? A. I don't know.
+    It had already started when we got there. B. Yes, it's a good time. time. See at the theatre.
+  reason: 'Quick-reply track: small.en hears the reply letter "C." as "see" (letter noise, as in earlier l3 tracks) and spells
+    "theater" as "theatre"; every other word is exact (2026-12-13).'
+f01-l4:
+  heard: Good morning, everyone, and welcome to Riverside Museum. Before we start the tour, let me tell you a little about
+    this building. This building first opened as Riverside Station in 1902. Before that, there had been only a small wooden
+    station here. In 1965, a new station opened across the river, and this building closed. For about 20 years, the building
+    was empty. Then, in 1938, it opened again as a museum. Now please look at today's tour schedule. Our tour starts right
+    here in the old ticket hall. Unfortunately, the clock tower is closed today because workers are checking the stairs. So
+    after the ticket hall, we'll skip the clock tower. At 10.20, we'll go straight to the stop after it on the schedule. We'll
+    have extra time there. Then, at eleven, the tour ends in the museum cafe. In the old days, the cafe was the station's
+    waiting room. Everyone on the tour gets a free drink there, please follow me. Good morning, everyone, and welcome to Riverside
+    Museum. Before we start the tour, let me tell you a little about this building. This building first opened as Riverside
+    Station in 1902. Before that there had been only a small wooden station here. In 1965 a new station opened across the
+    river and this building closed. For about 20 years the building was empty. Then in 1938 it opened again as a museum. Now
+    please look at today's tour schedule. Our tour starts right here in the old ticket hall. Unfortunately the clock tower
+    is closed today because workers are checking the stairs. So after the ticket hall, we'll skip the clock tower. At 10.20,
+    we'll go straight to the stop after it on the schedule. We'll have extra time there. Then, at 11, the tour ends in the
+    museum cafe. In the old days, the cafe was the station's waiting room. Everyone on the tour gets a free drink there. Please
+    follow me.
+  reason: 'Talk played twice: the years are said "nineteen oh two", "nineteen sixty-five", "nineteen eighty-eight"; both models
+    write 1902 / 1965 / 1988, which canonicalize as cardinal numbers. medium.en with VAD hears every word exactly (2026-12-13).'
+f01-s1:
+  heard: Well, it didn't start well. I missed my train on Saturday morning. I was waiting for the bus to the station when
+    my sister called. By the time I got to Riverside Station, the train had already left. First, I went to the ticket office.
+    Then I had breakfast at a cafe while I was waiting for the next train. No, I used the same ticket. I had bought a flexible
+    ticket before the trip. It was beautiful, but it started to rain after I arrived. In In the end, my friends and I stayed
+    at the hotel and played cards.
+  reason: 'Repeat track: small.en adds a stray "in" in the pause after "after I arrived." medium.en with and without VAD hears
+    the whole track exactly (2026-12-13).'
+f02-l3:
+  heard: 1. What do you enjoy doing on weekends? A. Yes, I enjoy it very much. B. I usually go hiking with friends. C. Last
+    weekend was great. 2. Did you use to live in Northgate? A. Yes, for about five years. B. No, I didn't use it. C. I'm going
+    to Northgate tomorrow. 3. Why did you decide to take the class? A. Last Tuesday evening B. Yes, I decided yesterday C.
+    To meet new people 4. Do you want to join the guitar club? A. Yes, I joined a club last year B. It depends on the day
+    C. The guitar is very new 5. Is the photography class full? A. I'm not sure, let me ask at the front desk B. Yes, I'm
+    full, thanks See, it's on Saturday mornings.
+  reason: 'Quick-reply track: small.en hears the reply letter "C." as "see" (letter noise, as in earlier l3 tracks); every
+    other word is exact (2026-12-13).'
+f03-l2:
+  heard: Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes, she asked if we should move it online,
+    right? What do you think, Sam? In my opinion, online meetings are much better. Why do you think so? First, the Northgate
+    office team can join without traveling here. That saves them almost an hour every Monday. That's true, the train is always
+    crowded on Monday mornings. Also, people can join from home, on rainy days, or when they have a cold. I see your point,
+    but I don't think every meeting should be online. Really, what are you worried about? Well, although online meetings save
+    time, I think it's harder to share new ideas on a screen. Hum, I know what you mean. Also, we sometimes have internet
+    problems. For example, last month the internet stopped in the middle of an online meeting with the Northgate team, and
+    we lost 30 minutes. Oh, right. I remember that. Everyone had to call in by phone. Right, so what about a mix of both?
+    What do you mean? We could meet online most Mondays, and meet in the office once a month on the first Monday. That's a
+    great idea. We can share big ideas in person once a month and save travel time on the other weeks. Great, I'll send that
+    suggestion to Ms. Reed this afternoon. Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes, she
+    asked if we should move it online, right? What do you think, Sam? In my opinion, Online meetings are much better. Why
+    do you think so? First, the Northgate office team can join without traveling here. That saves them almost an hour every
+    Monday. That's true. The train is always crowded on Monday mornings. Also, people can join from home on rainy days or
+    when they have a cold. I see your point, but I don't think every meeting should be online. Really? What are you worried
+    about? Well, although online meetings save time, I think it's harder to share new ideas on a screen. Um, I know what you
+    mean. Also, we sometimes have internet problems. For example, last month the internet stopped in the middle of an online
+    meeting with the Northgate team, and we lost 30 minutes. Oh, right. I remember that. that everyone had to call in by phone
+    right so what about a mix of both what do you mean we could meet online most Mondays and meet in the office once a month
+    on the first Monday that's a great idea we can share big ideas in person once a month and save travel time on the other
+    weeks great I'll send that suggestion to Ms. Reid this afternoon.
+  reason: Dialogue played twice; "Hmm," is synthesized /həm/ and written "Hum"/"Um" (as in e03-l2), small.en adds "that" before
+    "everyone had to call in" and spells "Reed" as "Reid". medium.en with VAD hears "That's true", "Ms. Reed" and every other
+    word exactly apart from "Hum" (2026-12-13).

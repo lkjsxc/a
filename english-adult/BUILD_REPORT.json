@@ -367,22 +367,67 @@
     "check": 3
    },
    "total": 45
+  },
+  {
+   "id": "f01",
+   "title": "出来事を順序立てて話す（過去完了・when / while / before / after）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
+  },
+  {
+   "id": "f02",
+   "title": "好きなこと・始めたいことを話す（動名詞と不定詞・used to）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
+  },
+  {
+   "id": "f03",
+   "title": "意見を言う・ていねいに反対する（I think / I don't think・because / so / although）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
   }
  ],
  "counts": {
-  "units": 25,
-  "cards": 285,
-  "ankiCards": 570,
-  "apkgMedia": 570,
-  "siteAudio": 142,
-  "siteAudioSeconds": 8048.0,
-  "diagrams": 22,
-  "listening_tracks": 102,
-  "practice_basic": 219,
-  "practice_items": 778,
-  "practice_standard": 180,
-  "reading_passages": 28,
-  "speaking_tracks": 38
+  "units": 28,
+  "cards": 333,
+  "ankiCards": 666,
+  "apkgMedia": 666,
+  "siteAudio": 166,
+  "siteAudioSeconds": 10437.5,
+  "diagrams": 28,
+  "listening_tracks": 120,
+  "practice_basic": 264,
+  "practice_items": 922,
+  "practice_standard": 216,
+  "reading_passages": 31,
+  "speaking_tracks": 44
  },
  "audio": [
   {
@@ -1362,6 +1407,198 @@
    "transcript": "Sure. What's up? Not at all. What do I have to do? Okay. Where is the meeting? Sorry, could you say that again? Got it. Could you send me the schedule by noon? Thanks. I'll call you if I have any questions."
   },
   {
+   "id": "f01-l1",
+   "file": "audio/f01-l1.mp3",
+   "kind": "listening",
+   "duration": 64.78,
+   "key": "a887300ff0af3ba9ac8de9f876a8fc5907589b5fe5028355bd511bca81473709",
+   "transcript": "Good morning, Alex. How was your trip to Pine Lake? Well, it didn't start well. I missed my train on Saturday morning. Oh no. What happened? I was waiting for the bus to the station when my sister called. We talked for a long time, and the bus was late too. By the time I got to Riverside Station, the train had already left. That sounds stressful. What did you do? First, I went to the ticket office. Then I had breakfast at a cafe while I was waiting for the next train. Did they let you use the same ticket, or did you have to pay for a new one? Sorry, could you say that again? Did you buy a new ticket? No. I used the same ticket. I had bought a flexible ticket before the trip. Lucky you. And how was Pine Lake? It was beautiful, but it started to rain after I arrived. In the end, my friends and I stayed at the hotel and played cards. That sounds fun anyway."
+  },
+  {
+   "id": "f01-l2",
+   "file": "audio/f01-l2.mp3",
+   "kind": "listening",
+   "duration": 186.36,
+   "key": "41d314efa648868c7f38efd378484986788d20c4c314ebac11e615e153897ead",
+   "transcript": "Hey, Sam. How did the Riverside City Run go on Sunday? It was hard, but I finished the ten-kilometer race. That's great. How long had you trained for it? I had trained for three months before the race. I ran three times a week. Nice. Did everything go well on race day? Well, it didn't start well. When I got to the park, I didn't have my water bottle. I had left it at home. Oh no. What did you do? First, I ran to a small shop near the start and bought some water. Good idea. What happened during the race? The first half was great. Then, while I was running along the river, it started to rain hard. Really? That sounds tough. Yes. After that, my shoes got heavy, and I slowed down. How did you keep going? A man next to me started talking to me, and that really helped. We ran together to the end. What a nice person. What was your time? In the end, I finished in one hour and five minutes. I was so happy. Congratulations, Sam. Thanks. You should run with me next year, Alex. Maybe I will. I'll start training in the spring. Hey, Sam. How did the Riverside City Run go on Sunday? It was hard, but I finished the ten-kilometer race. That's great. How long had you trained for it? I had trained for three months before the race. I ran three times a week. Nice. Did everything go well on race day? Well, it didn't start well. When I got to the park, I didn't have my water bottle. I had left it at home. Oh no. What did you do? First, I ran to a small shop near the start and bought some water. Good idea. What happened during the race? The first half was great. Then, while I was running along the river, it started to rain hard. Really? That sounds tough. Yes. After that, my shoes got heavy, and I slowed down. How did you keep going? A man next to me started talking to me, and that really helped. We ran together to the end. What a nice person. What was your time? In the end, I finished in one hour and five minutes. I was so happy. Congratulations, Sam. Thanks. You should run with me next year, Alex. Maybe I will. I'll start training in the spring."
+  },
+  {
+   "id": "f01-l3",
+   "file": "audio/f01-l3.mp3",
+   "kind": "listening",
+   "duration": 78.31,
+   "key": "8cc9f67cd1e3d402047463274b5883490f701566af91710c8b36c28793426581",
+   "transcript": "Number one. How did your presentation go? A. I went by bus. B. Not bad, but I was nervous at first. C. Yes, it did. Number two. Why were you late this morning? A. The train had already left when I got to the station. B. At nine fifteen. C. Yes, I was. Number three. Had you met Ms. Reed before the meeting? A. Yes, it was a big meeting. B. She's in the meeting room. C. No, that was the first time. Number four. What time does the last train leave? A. It takes about an hour. B. I'm not sure. Let's check the board. C. Two tickets, please. Number five. Did the movie start on time? A. I don't know. It had already started when we got there. B. Yes, it's a good time. C. At the theater."
+  },
+  {
+   "id": "f01-l4",
+   "file": "audio/f01-l4.mp3",
+   "kind": "listening",
+   "duration": 130.82,
+   "key": "619dcf358981467691accbee155717d3f1e08c8020a24634f8629a589881e3aa",
+   "transcript": "Good morning, everyone, and welcome to Riverside Museum. Before we start the tour, let me tell you a little about this building. This building first opened as Riverside Station in nineteen oh two. Before that, there had been only a small wooden station here. In nineteen sixty-five, a new station opened across the river, and this building closed. For about twenty years, the building was empty. Then, in nineteen eighty-eight, it opened again as a museum. Now, please look at today's tour schedule. Our tour starts right here in the old ticket hall. Unfortunately, the clock tower is closed today, because workers are checking the stairs. So after the ticket hall, we'll skip the clock tower. At ten twenty, we'll go straight to the stop after it on the schedule. We'll have extra time there. Then, at eleven, the tour ends in the Museum Cafe. In the old days, the cafe was the station's waiting room. Everyone on the tour gets a free drink there. Please follow me. Good morning, everyone, and welcome to Riverside Museum. Before we start the tour, let me tell you a little about this building. This building first opened as Riverside Station in nineteen oh two. Before that, there had been only a small wooden station here. In nineteen sixty-five, a new station opened across the river, and this building closed. For about twenty years, the building was empty. Then, in nineteen eighty-eight, it opened again as a museum. Now, please look at today's tour schedule. Our tour starts right here in the old ticket hall. Unfortunately, the clock tower is closed today, because workers are checking the stairs. So after the ticket hall, we'll skip the clock tower. At ten twenty, we'll go straight to the stop after it on the schedule. We'll have extra time there. Then, at eleven, the tour ends in the Museum Cafe. In the old days, the cafe was the station's waiting room. Everyone on the tour gets a free drink there. Please follow me."
+  },
+  {
+   "id": "f01-rp",
+   "file": "audio/f01-rp.mp3",
+   "kind": "listening",
+   "duration": 76.9,
+   "key": "b956b20724e67dbc6f6d04d4bee11c8959ed18979203452519f4ba919d804160",
+   "transcript": "Hi. How was your weekend trip? Oh, really? Where did you go, and how did you get there? So what happened? Tell me the whole story. Wait, had you been there before, or was it your first time? Would you go there again? Why or why not? Sounds like quite a weekend. Anyway, the team meeting starts at ten. See you there?"
+  },
+  {
+   "id": "f01-rp2",
+   "file": "audio/f01-rp2.mp3",
+   "kind": "listening",
+   "duration": 111.62,
+   "key": "49dde7e2f79b35d684d7bae5af65ba1e3983200ba2008f2adae28fa4e10d02a4",
+   "transcript": "Hi. How was your weekend trip? Oh, really? Where did you go, and how did you get there? So what happened? Tell me the whole story. Wait, had you been there before, or was it your first time? Would you go there again? Why or why not? Sounds like quite a weekend. Anyway, the team meeting starts at ten. See you there?"
+  },
+  {
+   "id": "f01-s1",
+   "file": "audio/f01-s1.mp3",
+   "kind": "speaking",
+   "duration": 33.41,
+   "key": "aedf8f1169d6e4f3580d9b08378c7f5f67518cd26e19e3761183c09504b68234",
+   "transcript": "Well, it didn't start well. I missed my train on Saturday morning. I was waiting for the bus to the station when my sister called. By the time I got to Riverside Station, the train had already left. First, I went to the ticket office. Then I had breakfast at a cafe while I was waiting for the next train. No. I used the same ticket. I had bought a flexible ticket before the trip. It was beautiful, but it started to rain after I arrived. In the end, my friends and I stayed at the hotel and played cards."
+  },
+  {
+   "id": "f01-s1-r",
+   "file": "audio/f01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 89.71,
+   "key": "d0e6a9e1617ee446e8bd064564183267bdd759190309a3be994b48a7e6bd9377",
+   "transcript": "Well, it didn't start well. I missed my train on Saturday morning. I was waiting for the bus to the station when my sister called. By the time I got to Riverside Station, the train had already left. First, I went to the ticket office. Then I had breakfast at a cafe while I was waiting for the next train. No. I used the same ticket. I had bought a flexible ticket before the trip. It was beautiful, but it started to rain after I arrived. In the end, my friends and I stayed at the hotel and played cards."
+  },
+  {
+   "id": "f02-l1",
+   "file": "audio/f02-l1.mp3",
+   "kind": "listening",
+   "duration": 64.32,
+   "key": "ecc9c53da499bd2cea69a7ea184df96afca0107fff27d01d00f46a94ad39939c",
+   "transcript": "Hi. How can I help you? Hi. I'm interested in taking a cooking class. Are there any evening classes? Yes. Cooking Basics starts next Tuesday. Have you cooked much before? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I see. So why do you want to take the class now? I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. That's a great reason. What do you enjoy doing in your free time? I enjoy walking by the river, and I'm good at taking photos. Oh, then you might also enjoy our photography walk. It meets on Saturday mornings, and the group takes pictures around the old town. Sorry, could you say that again? We have a photo class on Saturday mornings. Thanks. I've decided to start with cooking, but I'll think about it. Sure. Could you fill out this form? You need to bring an apron to the first class. No problem. I'm looking forward to it."
+  },
+  {
+   "id": "f02-l2",
+   "file": "audio/f02-l2.mp3",
+   "kind": "listening",
+   "duration": 197.62,
+   "key": "9bde9540d5c584232e25a6543c7748724655622ea45999feb90058149c922426",
+   "transcript": "Hey, Sam. You look really happy today. Did you do something fun this morning? Thanks, Alex. I went swimming before work. Swimming? Really? I thought you played tennis. I used to play tennis every weekend, but I stopped playing last year. Oh, why did you stop? I hurt my knee during a match. My doctor said swimming was good for my knee, so I decided to try it. I'm sorry to hear that. Is your knee better now? Much better, thanks. At first I wasn't sure about swimming, but now I really enjoy it. How often do you go? Three times a week, on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. That sounds like a good plan. Do you want to come with me sometime? They have a lane for beginners. Well, I'm not very good at swimming, but I'd like to try. Great. How about this Saturday morning? Let's meet at the front desk at nine thirty. Saturday morning works for me. See you then. Hey, Sam. You look really happy today. Did you do something fun this morning? Thanks, Alex. I went swimming before work. Swimming? Really? I thought you played tennis. I used to play tennis every weekend, but I stopped playing last year. Oh, why did you stop? I hurt my knee during a match. My doctor said swimming was good for my knee, so I decided to try it. I'm sorry to hear that. Is your knee better now? Much better, thanks. At first I wasn't sure about swimming, but now I really enjoy it. How often do you go? Three times a week, on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. That sounds like a good plan. Do you want to come with me sometime? They have a lane for beginners. Well, I'm not very good at swimming, but I'd like to try. Great. How about this Saturday morning? Let's meet at the front desk at nine thirty. Saturday morning works for me. See you then."
+  },
+  {
+   "id": "f02-l3",
+   "file": "audio/f02-l3.mp3",
+   "kind": "listening",
+   "duration": 79.92,
+   "key": "b77979d453e8181d34f64f6d0d39bd48f6f848cbe3fad81c316bb7c4eca00470",
+   "transcript": "Number one. What do you enjoy doing on weekends? A. Yes, I enjoy it very much. B. I usually go hiking with friends. C. Last weekend was great. Number two. Did you use to live in Northgate? A. Yes, for about five years. B. No, I didn't use it. C. I'm going to Northgate tomorrow. Number three. Why did you decide to take the class? A. Last Tuesday evening. B. Yes, I decided yesterday. C. To meet new people. Number four. Do you want to join the guitar club? A. Yes, I joined a club last year. B. It depends on the day. C. The guitar is very new. Number five. Is the photography class full? A. I'm not sure. Let me ask at the front desk. B. Yes, I'm full, thanks. C. It's on Saturday mornings."
+  },
+  {
+   "id": "f02-l4",
+   "file": "audio/f02-l4.mp3",
+   "kind": "listening",
+   "duration": 120.72,
+   "key": "c02cb632d306ee0366d924d17669928a58c4ee1680adbad53cefcc4004d0aab2",
+   "transcript": "Hello, this is the Riverside Community Center. This message is for Alex. I'm calling about your Cooking Basics class. We have two changes. First, the teacher can't come on Tuesdays this spring, so we've decided to move the class to Wednesdays. The time is the same, from seven to nine in the evening. Second, our kitchen is closed for repairs from April seventh to April twentieth. So for the first two weeks, your class will use the photography group's room. The photography class only meets on Saturdays, so the room is free on Wednesday evenings. In those two weeks, the teacher will show you how to make easy dishes without fire. Please remember to bring an apron and a notebook to the first class. If Wednesday evenings don't work for you, please call us back by Friday. We'll give you a full refund. Our number is five five five, two oh one eight. Thank you, and we hope to see you soon. Hello, this is the Riverside Community Center. This message is for Alex. I'm calling about your Cooking Basics class. We have two changes. First, the teacher can't come on Tuesdays this spring, so we've decided to move the class to Wednesdays. The time is the same, from seven to nine in the evening. Second, our kitchen is closed for repairs from April seventh to April twentieth. So for the first two weeks, your class will use the photography group's room. The photography class only meets on Saturdays, so the room is free on Wednesday evenings. In those two weeks, the teacher will show you how to make easy dishes without fire. Please remember to bring an apron and a notebook to the first class. If Wednesday evenings don't work for you, please call us back by Friday. We'll give you a full refund. Our number is five five five, two oh one eight. Thank you, and we hope to see you soon."
+  },
+  {
+   "id": "f02-rp",
+   "file": "audio/f02-rp.mp3",
+   "kind": "listening",
+   "duration": 83.14,
+   "key": "07ec36ae550e308bfc0c4d41b069200a4b26f16eebc205ed1dc6292c3b8838de",
+   "transcript": "Thanks for coming in today. So, what do you enjoy doing in your free time? That sounds nice. How did you get interested in that? I see. Are you good at talking with people you don't know? Oh, one more thing. The festival is four days long. Volunteers need to work at least two days, and one of them has to be Sunday. Is that okay with you? Okay. And why do you want to join our team? Great. Do you have any questions for me?"
+  },
+  {
+   "id": "f02-rp2",
+   "file": "audio/f02-rp2.mp3",
+   "kind": "listening",
+   "duration": 118.82,
+   "key": "524a077cddfe26738d87c4c154dd2cbe0a9173850327eee0195532b703c121b2",
+   "transcript": "Thanks for coming in today. So, what do you enjoy doing in your free time? That sounds nice. How did you get interested in that? I see. Are you good at talking with people you don't know? Oh, one more thing. The festival is four days long. Volunteers need to work at least two days, and one of them has to be Sunday. Is that okay with you? Okay. And why do you want to join our team? Great. Do you have any questions for me?"
+  },
+  {
+   "id": "f02-s1",
+   "file": "audio/f02-s1.mp3",
+   "kind": "speaking",
+   "duration": 31.01,
+   "key": "279633aed060fe3fd9dd2f4d19e22bfe46001aea22eb8c8ae6a72fb14627301a",
+   "transcript": "Hi. I'm interested in taking a cooking class. Are there any evening classes? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. I enjoy walking by the river, and I'm good at taking photos. Thanks. I've decided to start with cooking, but I'll think about it. No problem. I'm looking forward to it."
+  },
+  {
+   "id": "f02-s1-r",
+   "file": "audio/f02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 83.78,
+   "key": "a938fdae9ed0608685e9dacb54f6907bf96c292ca95b4fcc94ac923a57b672f0",
+   "transcript": "Hi. I'm interested in taking a cooking class. Are there any evening classes? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. I enjoy walking by the river, and I'm good at taking photos. Thanks. I've decided to start with cooking, but I'll think about it. No problem. I'm looking forward to it."
+  },
+  {
+   "id": "f03-l1",
+   "file": "audio/f03-l1.mp3",
+   "kind": "listening",
+   "duration": 86.5,
+   "key": "fb3568a8e6478cd0ecc3b13df24b2448b40abddfbc81c3ec5f079b590626b201",
+   "transcript": "Alex, have you read Ms. Reed's notice about the year-end event? Yes. In my opinion, the dinner at Lakeview Grill is the best option. The food is great, and it's close to the office. I see your point, but I don't think a dinner is a good idea for everyone. It's the most expensive option, and some people can't stay out late because of their kids. That's true. What about the day trip to Pine Lake? Although the lake is beautiful, it's very cold in December. I think the cooking class is better. Why do you think so? Because everyone can do something together. For example, the Northgate team took a class last year, and they still talk about it. That sounds interesting. How does the class work? We could split into small groups, and each group could make one dish for a big shared dinner at the end. Sorry, could you say that again? Each group makes one dish. Then we eat together. Oh, I agree with you. That sounds fun, and it's cheaper, so more people can come. Great. Let's both vote for the cooking class."
+  },
+  {
+   "id": "f03-l2",
+   "file": "audio/f03-l2.mp3",
+   "kind": "listening",
+   "duration": 198.22,
+   "key": "3d35210e850ac762d46a26406428a80f95e5b2978c5783272e0a231d9591c6e9",
+   "transcript": "Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes. She asked if we should move it online, right? What do you think, Sam? In my opinion, online meetings are much better. Why do you think so? First, the Northgate office team can join without traveling here. That saves them almost an hour every Monday. That's true. The train is always crowded on Monday mornings. Also, people can join from home on rainy days or when they have a cold. I see your point, but I don't think every meeting should be online. Really? What are you worried about? Well, although online meetings save time, I think it's harder to share new ideas on a screen. Hmm, I know what you mean. Also, we sometimes have internet problems. For example, last month the internet stopped in the middle of an online meeting with the Northgate team, and we lost thirty minutes. Oh, right. I remember that. Everyone had to call in by phone. Right. So what about a mix of both? What do you mean? We could meet online most Mondays, and meet in the office once a month, on the first Monday. That's a great idea. We can share big ideas in person once a month and save travel time on the other weeks. Great. I'll send that suggestion to Ms. Reed this afternoon. Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes. She asked if we should move it online, right? What do you think, Sam? In my opinion, online meetings are much better. Why do you think so? First, the Northgate office team can join without traveling here. That saves them almost an hour every Monday. That's true. The train is always crowded on Monday mornings. Also, people can join from home on rainy days or when they have a cold. I see your point, but I don't think every meeting should be online. Really? What are you worried about? Well, although online meetings save time, I think it's harder to share new ideas on a screen. Hmm, I know what you mean. Also, we sometimes have internet problems. For example, last month the internet stopped in the middle of an online meeting with the Northgate team, and we lost thirty minutes. Oh, right. I remember that. Everyone had to call in by phone. Right. So what about a mix of both? What do you mean? We could meet online most Mondays, and meet in the office once a month, on the first Monday. That's a great idea. We can share big ideas in person once a month and save travel time on the other weeks. Great. I'll send that suggestion to Ms. Reed this afternoon."
+  },
+  {
+   "id": "f03-l3",
+   "file": "audio/f03-l3.mp3",
+   "kind": "listening",
+   "duration": 76.42,
+   "key": "ae1209fa4cc2ff4befa82936d616544dcb5c9dd93a91077a3fe209e2484e86b4",
+   "transcript": "Number one. What do you think of the new schedule? A. At ten o'clock. B. I think it's better than the old one. C. Yes, I think. Number two. Why don't we take a taxi? A. Good idea. It's raining. B. Because it's late. C. Yes, I took a taxi yesterday. Number three. Don't you think this room is too small? A. No, it's my room. B. It's on the second floor. C. Well, it's fine for six people. Number four. Should we move the meeting online? A. Yes, I moved last year. B. It depends on the client. C. The meeting was long. Number five. Do you agree with Sam's idea? A. Partly. I think the cost is a problem. B. Yes, she's from Northgate. C. No, I'm not Sam."
+  },
+  {
+   "id": "f03-l4",
+   "file": "audio/f03-l4.mp3",
+   "kind": "listening",
+   "duration": 141.19,
+   "key": "4047e1e7b2479a0525cb5e7df44fe6993371c998f059d520ecbdb2267b5945e0",
+   "transcript": "Good morning, everyone. Thank you all for sending your votes for the year-end event. As you can see on the list, the cooking class got twelve votes, the highest number. Many of you wrote that you liked it because families can join and it costs nothing. However, I have some bad news. The community center called yesterday. Their kitchen is closed on December twentieth for repairs, and they have no other free days before the end of the year. So, we're going to go with the option that came second in the vote. I know some people wanted a weekend event, so next spring we'll try the cooking class. I'll send all the details by e-mail this afternoon. And please tell me by Wednesday if you have any food you can't eat. Thank you, everyone. Good morning, everyone. Thank you all for sending your votes for the year-end event. As you can see on the list, the cooking class got twelve votes, the highest number. Many of you wrote that you liked it because families can join and it costs nothing. However, I have some bad news. The community center called yesterday. Their kitchen is closed on December twentieth for repairs, and they have no other free days before the end of the year. So, we're going to go with the option that came second in the vote. I know some people wanted a weekend event, so next spring we'll try the cooking class. I'll send all the details by e-mail this afternoon. And please tell me by Wednesday if you have any food you can't eat. Thank you, everyone."
+  },
+  {
+   "id": "f03-rp",
+   "file": "audio/f03-rp.mp3",
+   "kind": "listening",
+   "duration": 105.02,
+   "key": "26db7384bf8544868fe672861f67f30ad0cc54dd850ea19c869df27c09b21ef4",
+   "transcript": "Thanks for coming, everyone. As you know, we have three options for the year-end event, a dinner, a cooking class, or a day trip. Have you had a chance to read the notice? So, which option do you like best, and why? Is there anything you don't like about the other options? Some people say we shouldn't have the event on a weekend at all. What do you think about that? Okay. If we choose your option, is there anything we should think about before we book it? Thank you. Could you send me your vote by e-mail by Friday?"
+  },
+  {
+   "id": "f03-rp2",
+   "file": "audio/f03-rp2.mp3",
+   "kind": "listening",
+   "duration": 144.55,
+   "key": "a8a95918e15d13ef8b3b2dd79f151eae4cacae8fdaacc94378b047ce305edc24",
+   "transcript": "Thanks for coming, everyone. As you know, we have three options for the year-end event, a dinner, a cooking class, or a day trip. Have you had a chance to read the notice? So, which option do you like best, and why? Is there anything you don't like about the other options? Some people say we shouldn't have the event on a weekend at all. What do you think about that? Okay. If we choose your option, is there anything we should think about before we book it? Thank you. Could you send me your vote by e-mail by Friday?"
+  },
+  {
+   "id": "f03-s1",
+   "file": "audio/f03-s1.mp3",
+   "kind": "speaking",
+   "duration": 23.4,
+   "key": "1f5b543f64fe41b5f44f183a12bfca51e1bddf33fa1903d96608eb17c9ff7bd2",
+   "transcript": "Yes. In my opinion, the dinner at Lakeview Grill is the best option. The food is great, and it's close to the office. That's true. What about the day trip to Pine Lake? Why do you think so? That sounds interesting. How does the class work? Sorry, could you say that again? Oh, I agree with you. That sounds fun, and it's cheaper, so more people can come."
+  },
+  {
+   "id": "f03-s1-r",
+   "file": "audio/f03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.0,
+   "key": "9a33f8c8327b9413290db898b823f6d281c3ca89e8fd6298c514d49827105f2f",
+   "transcript": "Yes. In my opinion, the dinner at Lakeview Grill is the best option. The food is great, and it's close to the office. That's true. What about the day trip to Pine Lake? Why do you think so? That sounds interesting. How does the class work? Sorry, could you say that again? Oh, I agree with you. That sounds fun, and it's cheaper, so more people can come."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -1764,6 +2001,42 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアイウアイウアウアイウイアウイウアイイアウイアウア"
+  },
+  "source/units/f01.md": {
+   "items": 31,
+   "keys": {
+    "ア": 8,
+    "イ": 12,
+    "ウ": 11
+   },
+   "maxShare": 0.39,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウイアイウアイアイウウアウイウイアウイウイイアウイアイウ"
+  },
+  "source/units/f02.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 12,
+    "ウ": 10
+   },
+   "maxShare": 0.39,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアイイアウイウアイウイアイアウイウアウイイアウイアイウ"
+  },
+  "source/units/f03.md": {
+   "items": 31,
+   "keys": {
+    "ア": 10,
+    "イ": 11,
+    "ウ": 10
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイウアウイアウアイウイイウアアウイアイウアイアウイアウイ"
   },
   "source/units/p00.md": {
    "items": 11,

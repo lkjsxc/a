@@ -1,4 +1,4 @@
-# Course blueprint — 大人の英語 A2 実用（and the built A1+ stage）
+# Course blueprint — 大人の英語 B1 自立（and the built A2 and A1+ stages）
 
 Owner Post 233400 (2026-12-12): a separate adult path from zero toward everyday conversation and TOEIC L&R 800, quality
 deciding length, no score or duration promise. The stage table and prerequisite chains are in `PLAN.md`; this file is the
@@ -9,7 +9,7 @@ editorial integration and educational QA; lead decides publication.
 
 - Same course `english-adult`, same deck 大人の英語 and note type; a unit's subdeck is appended to `deck_offsets` when it
   first has cards, so no published ID moves. Unit id letters: S = A0 sounds, A = A1 scenes, D = A1+ daily life,
-  E = A2 practical, C = stage checks (C01 A1, C02 A1+, C03 A2).
+  E = A2 practical, F = B1 independent, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1).
 - Every unit keeps: a retrieval opener of 3 fresh items on the earlier lessons it builds on (named after the stage-check
   items that test them, so a miss points to that lesson); a model dialogue with a repair move; a short grammar section
   (`pattern` tables at most 2, a form table, one Japanese-speaker trap); 8 key expressions; connected speech;
@@ -23,7 +23,72 @@ editorial integration and educational QA; lead decides publication.
   check, `npm run verify`, `npm run test:browser`, a page-turn walkthrough with screenshots, a site diff showing only
   english-adult and the shared index files changed.
 
-## A2 実用 — route
+## B1 自立 — route
+
+PLAN: "Hold a conversation, tell a story, give opinions with reasons, read longer texts." A2 gave the learner the
+present continuous, should, comparison, the present perfect (experience; just / already / yet), the past continuous,
+have to / must, Would you mind ~ing? and if + present. B1 finishes the PLAN grammar chain (infinitive and gerund →
+passive → relative clauses → conditionals) and moves each skill to its B1 step: a story told in order, an opinion with a
+reason and an example, a short talk followed with a graphic, two linked documents, and a paragraph instead of a note.
+Settings shift from services to conversation, community and work: weekends and trips, classes and volunteering,
+meetings, building notices, introducing people, negotiating by phone.
+
+| Id | Title (working) | Main content | Builds on | Minutes |
+|---|---|---|---|---|
+| F01 | 出来事を順序立てて話す（過去完了・when / while / before / after） | telling a story in order: past simple for the events, past continuous for the background (E05), had + past participle for what happened earlier (The train had already left when I got there.); when / while / before / after / by the time; first / then / after that / in the end; How did it go? / What happened next? Scene: Monday at work, telling a colleague about a weekend trip that went wrong; reading: a rail company's delay notice and a passenger's refund e-mail (two linked documents); talk: a museum guide on the history of an old station building; writing: an 80–110 word e-mail telling a friend what happened on a trip | D02 (past), E05 (past continuous, already), E04 (have + past participle), C02 Q3/Q8/Q14/Q20/Q21, C03 Q4/Q13/Q14/Q16/Q25/Q26 and Q5/Q12/Q19/Q24 | 70 |
+| F02 | 好きなこと・始めたいことを話す（動名詞と不定詞・used to） | enjoy / finish / stop / keep ~ing; want / hope / decide / plan / need to ~; I'm interested in ~ing / good at ~ing (after a preposition, -ing); to for purpose (I joined the class to meet people.); used to ~ (I used to play the piano, but I don't now.); It's ~ to ~. Scene: applying for a community-center class or volunteer program and talking with the staff; reading: a program flyer and an FAQ; talk: a voicemail about a class change, with a class timetable as the graphic; writing: an application message (why, what you enjoy or are good at, one question) | D03 (want to, going to, I'd love to), E04 (experience), E06 (have to), C02 Q4/Q9/Q12/Q15/Q22, C03 Q5/Q12/Q19/Q24 and Q6/Q8/Q17/Q27/Q28 | 70 |
+| F03 | 意見を言う・ていねいに反対する（I think / I don't think・because / so / although） | I think (that) ~ / I don't think ~ (not *I think ~ not*); In my opinion, ~; because + clause / because of + noun; so; although (never with but); For example, ~; I agree. / I see your point, but ~. / I'm not sure that's a good idea. / What about ~? Scene: a team meeting choosing between two options for a team event; reading: two staff opinion posts and a survey notice; talk: a manager presenting survey results, with a result list as the graphic; writing: an opinion paragraph of 80–120 words (opinion, two reasons, one example, a closing sentence) | E03 (comparison), E02 (should), E06 (if), F02 (It's ~ to ~), C03 Q7/Q11/Q18/Q20/Q23, Q1/Q2/Q10/Q22, Q6/Q8/Q17/Q27/Q28 | 70 |
+| F04 | お知らせを読んで伝える（受け身・says that・asked us to） | is / are + past participle in notices and instructions (The elevator will be closed. Visitors are asked to ~. The room was booked by ~.); by + agent only when it matters; The notice says (that) ~. / The manager asked us to ~. / She told me to ~. Scene: telling a colleague who missed the meeting about a building maintenance notice; reading: a building notice and a follow-up e-mail; talk: an announcement about a schedule change; writing: an e-mail passing on a notice to a team | E06 (must, have to), F01 (past), C03 E06 items | 70 |
+| F05 | 人や物を説明する（関係詞 who / which / that / where） | the person who ~, the bag which / that ~, the office where ~; contact clauses (the book I bought); describing someone you are meeting or recommending; Do you know anyone who ~? Scene: introducing colleagues at a work event, then recommending someone for a job; reading: a job posting and an application e-mail; talk: a tour of a new office, with a floor plan as the graphic; writing: a message recommending a person or a place | E01 (describing people now), E03, E04, F02 (good at ~ing) | 70 |
+| F06 | 条件を出して交渉する（if：現実の条件と仮定・Would it be possible to ~?） | If we order ~, can you ~? (real condition, E06) and If I were you, I'd ~. / If we had more time, we could ~. (unreal condition); Would it be possible to ~? / Could we ~ instead? / That might work. / I'm afraid we can't ~. Scene: a phone call negotiating a delivery date and a price with a supplier; reading: a price quote and a reply e-mail; talk: a voicemail with a counter-offer; writing: an e-mail making a counter-proposal | E06 (if, Would you mind), E03 (comparison), F03 (although, I see your point), F04 | 70 |
+| C04 | B1のまとめチェック | cumulative F01–F06 in the C03 shape plus the B1 parts (a talk with a graphic, two linked documents read under time, word forms): about 30 receptive items tagged by unit (and by A2 lesson where it carries the item), an unscripted role-play with a story turn and an opinion turn, an opinion paragraph, routing; doubles as the skip check for the stage; no cards | all | 50 |
+
+First increment: this map + F01, F02, F03. Second: F04, F05, F06. Third: C04.
+
+## What B1 adds to the unit (one step along each PLAN chain)
+
+- **Talk with a graphic (説明を聞く, new section 11):** one track `<unit>-l4`, a single speaker (a guide, a voicemail,
+  a manager, an announcement) of about 70–90 seconds, `repeat: 2`. A small printed graphic (a schedule, a list of
+  results, a floor plan, a timetable) sits above the 3 questions, and one question can only be answered by combining
+  the talk with the graphic. The learner reads the questions and the graphic first (PLAN listening chain: following a
+  talk and predicting from the question first).
+- **Quick replies grow indirect:** still 5 items in `<unit>-l3`, but at least 2 keys answer indirectly (I'm not sure.
+  Let me ask Sam. / It depends on the weather.), the way real replies often do; the traps stay the A2 ones.
+- **Reading = two linked documents:** 150–220 words in all (a notice and an e-mail, a flyer and an FAQ, a posting and an
+  application), a target time of 5 minutes, 4 questions: one needs both documents, one finds a number or day in the
+  other document, one asks the meaning of a word in context. Chunk reading left to right stays (`chunks`).
+- **Word forms:** two of the 標準 choice items pick the right member of a word family (decide / decision, comfortable /
+  comfort, reserve / reservation) in a sentence from the lesson, so parts of speech grow before any test practice.
+- **Speaking:** the unscripted role-play keeps 6 turns but has **two long turns**: a story turn (`pause: 20`, 30 in the
+  retry) and an opinion or reason turn (`pause: 15`, 25 in the retry) that needs a reason and an example. 課題 2 asks for
+  the story in order with at least three events and the opinion with a reason. The retry frames give the order words
+  (First, ~. Then ~. In the end, ~.) and the opinion frame (I think ~ because ~. For example, ~.).
+- **Writing:** a paragraph or e-mail of 80–120 words with a stated purpose and 3 named points, scored with the same
+  4-criterion rubric; 構成 is judged inside 明瞭さ (an opening, the points in order, a closing).
+- **Section order:** 1 ふりかえり, 2 会話を聞く, 3 文法, 4 8つの表現, 5 自然な速さで聞こえる形, 6 声に出して繰り返す,
+  7 練習, 8 読む, 9 話してみる（台本なし, with もう一度）, 10 聞き取りの確認, 11 説明を聞く, 12 応答を選ぶ,
+  13 書いてみる, 14 確認, 15 次に進む, 16 表現のカード. Minutes: explain 10, practice 9, listening 15, reading 8,
+  writing 10, speaking 15, check 3 = 70. Tracks: l1, l2, l3, l4, rp, rp2, s1 (8 audio clips with the slow s1 copy).
+
+## How C03 routing feeds B1
+
+- C03's pass row and its skip row link F01 (B1 published) instead of the review plan. The other rows still send the
+  learner back into A2.
+- Openers name C03 items for A2 lessons (C03 item map: E01 Q3/9/15/21, E02 Q1/2/10/22, E03 Q7/11/18/20/23, E04
+  Q5/12/19/24, E05 Q4/13/14/16/25/26, E06 Q6/8/17/27/28), C02 items for A1+ lessons; for earlier B1 lessons the lesson
+  only, until C04 exists.
+- Traps: F01 *When I arrived, the train already left* (past perfect missing) and *While I was arrived* (while + an
+  action that has no length); F02 *I enjoy to cook* and *I'm interested in learn*, *I use to play* for the past
+  habit; F03 *I think it isn't a good idea* (Japanese order) and *Although it's cheap, but ~*.
+- Role-play long turns: F01 "So what happened? Tell me everything." (story, 20 s) and "Would you go there again? Why or
+  why not?" (reason, 15 s); F02 "How did you get interested in it?" (story with used to, 20 s) and "Why do you want to
+  join this program?" (reason and purpose with to, 15 s); F03 "What do you think we should do, and why?" (opinion with
+  a reason and an example, 20 s) and "Some people say it's too expensive. What do you think?" (polite disagreement or
+  agreement with although / I see your point, but, 15 s).
+- Vocabulary stays in the adult topics TOEIC uses (travel, classes, meetings, offices, notices, suppliers); no exam
+  names on the pages and no score promises.
+
+## A2 実用 — route（built）
 
 PLAN: "Handle services, appointments, travel problems, simple workplace talk and e-mails." A1+ gave the learner present,
 past, going to / will, phone requests and there is; A2 adds the tense and aspect, modals and comparison those service
