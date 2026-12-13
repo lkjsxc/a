@@ -193,3 +193,29 @@ note says why told does not fit 頼む. Declined: Can / Would you for 教えて�
 cooked for 作った, the bridge identity in 問3 (the story calls the pictured bridge the old bridge), the 1B numbering (the
 page numbers list items). 12 cards append the R01 subdeck (deck_offsets [u01, u02, u03, u04, r01]).
 Next: U05 participles after a noun (a boy playing ～ / a picture taken by ～).
+
+## U05 participles after a noun, was born, be interested in (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's design; a Sonnet agent converted it (correct option first),
+Opus edited it and placed the keys with the seeded script (ア9 イ8 ウ8 エ6, T1 F1). Retrieval opener: the present progressive
+(G7), the passive (G8 U10), to ～ after a noun (G8 U04), sung (U01). Three explanation sections: noun ＋ ～ing (two or more words
+after the noun, one word before it, the sentence keeps its own verb, which agrees with the first noun); noun ＋ past participle
+(a picture taken by Ken, made in Japan, broken before a noun; the noun acts → ～ing, the action is done to it → past participle;
+「ケンが撮った写真」 is taken, not took); was / were born, interested in / covered with / known to, interested against interesting.
+Teaching decisions: every ～ing / past-participle choice has a clue after the blank (an object, by ～, in ＋ language or place) and
+offers the other participle, the past form and the -s form; the blank never sits where a past verb would also make a sentence;
+covered never offers in / by, known never by / for; interested is pinned by in or a thing as subject; translate and write items
+name their start and list the relative-clause and contact-clause forms in ALT (fully correct, taught in U06–U07); no relative
+clause, sentence-initial participle, see ＋ O ＋ ～ing or with ＋ O ＋ 過去分詞 anywhere else. Editor changes: fill 1 ベッドの上で
+(sleep を使って), because by / near / beside all fit そばで; the correction item reads The two books written by him is popular.
+so that only is → are fixes it; the photo-contest notice drops until and shown (Last day: September 30; Midori Library will show
+the pictures chosen by our judges) and its key became The contest is for pictures taken in Midori City.; history → shodo,
+everything, minute, himself removed; a reading distractor that the text could not rule out replaced; ALTs widened (at the park,
+in the middle / center of the picture, drawn by Ken, A friend of hers took it). Blind solve (fresh Sonnet, answers closed):
+33/33 keys; applied from its flags: the fill names sleep, the かいた item names paint, the L3 task says Her friend means Ms.
+Green's friend, and "with my name written on it" (with ＋ O ＋ 過去分詞, not taught) became "My name is on it." in L2 and the
+speaking dialogue (now a small blue bag made in Japan). Mika's essay (R1, A Song Known to Everyone) closes with be interested in;
+the photo-contest notice (exam B) uses a picture taken in ～ and pictures chosen by ～. 26 cards append the U05 subdeck
+(deck_offsets [u01, u02, u03, u04, r01, u05]). ASR reviewed: eg9-u05-004-s ate → 8, u05-l3 last Narrator line clipped in the
+second play, u05-r1 town's school → town school.
+Next: U06 relative pronouns who / which / that as subject.

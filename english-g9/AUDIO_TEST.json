@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 263,
- "exact": 256,
+ "files": 321,
+ "exact": 311,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -38,6 +38,13 @@
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /ˈoʊn/ (phonemes reviewed, no initial consonant); small.en writes \"Bone.\", medium.en (recheck 2026-12-13, with and without VAD) hears \"own\" exactly. The example-sentence clip (eg9-u03-021-s) is heard exactly."
   },
+  "eg9-u05-004-s": {
+   "expected": "emma ate a cake made by mika",
+   "heard": "Emma 8 a cake made by Mika",
+   "errors": 1,
+   "words": 7,
+   "review": "Example sentence, 7 words. small.en writes the past form \"ate\" as the digit \"8\" (homophones /ˈeɪt/); every other word is exact (2026-12-13)."
+  },
   "u03-r1": {
    "expected": "i started playing the piano when i was six so i have played it for nine years at first i did not like practicing it was hard for me to play long songs i wanted to stop many times when i was ten i said to my teacher i want to stop she was very kind and did not make me practice more she let me choose my own songs she asked me to play one song for her every week and she helped me play it well little by little i started to enjoy the piano last month my teacher asked me to play at a small concert at midori children's center many children listened to my music the children's smiles made me very happy now i want to be a piano teacher in the future and i want many children to enjoy music",
    "heard": "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was 10, I said to my teacher, I want to stop. She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Well, little by little I started to enjoy the piano. Last month my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future and I want many children to enjoy music.",
@@ -52,6 +59,20 @@
    "words": 222,
    "note": "second decode (VAD segmentation)",
    "review": "In the second play only, small.en writes \"Ms. Green\" as \"Miss Green\" (Ms. is synthesized as /mˈɪz/, the PRONUNCIATION override used since Grade 7; phonemes reviewed); the first play of the same synthesized segment is heard as \"Ms. Green\", and every other word of both plays is exact (2026-12-13)."
+  },
+  "u05-l3": {
+   "expected": "emma you look happy today i went to the summer festival in midori city on saturday i am interested in japanese festivals me too here is a picture it was taken by my friend at the same festival last year the women wearing yukata are beautiful who is the woman standing by the tree that is me i was wearing a yukata for the first time wow you look great and the fireworks on saturday were so big and beautiful i love the fireworks here too let's go together next year i'd love to question one what is emma interested in question two who took the picture emma you look happy today i went to the summer festival in midori city on saturday i am interested in japanese festivals me too here is a picture it was taken by my friend at the same festival last year the women wearing yukata are beautiful who is the woman standing by the tree that is me i was wearing a yukata for the first time wow you look great and the fireworks on saturday were so big and beautiful i love the fireworks here too let's go together next year i'd love to question one what is emma interested in question two who took the picture",
+   "heard": "Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me. I was wearing a yukata for the first time. Wow, you look great. And the fireworks on Saturday were so big and beautiful. I love the fireworks here too. Let's go together next year. I'd love to. Question 1. What is Emma interested in? Question 2. Who took the picture? Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me. I was wearing a yukata for the first time. Wow, you look great. And the fireworks on Saturday were so big and beautiful. I love the fireworks here too. Let's go together next year. I'd love to. Question 1. What is Emma interested in? too, who took the picture.",
+   "errors": 2,
+   "words": 214,
+   "review": "Listening track played twice, 214 words. The first play is heard exactly; at the very end of the second play small.en drops \"Question two\" and writes \"too,\" before \"who took the picture\" (end-of-file truncation of the last Narrator line); every other word of both plays is exact (2026-12-13)."
+  },
+  "u05-r1": {
+   "expected": "my grandmother was born in a small town in the north of japan in winter the town is covered with snow last winter i visited the town with my family for the first time all the houses and trees were white one evening we went to a small concert at the town hall children wearing warm caps sang a song on the stage my grandmother sang with them and she looked very happy the song was written by a teacher at the town's school a long time ago it is known to everyone in the town after the concert an old man standing near the door said hello to my grandmother they were classmates at that school they talked and laughed for a long time now i am interested in old songs i want to learn the song and sing it with my grandmother next winter",
+   "heard": "My grandmother was born in a small town in the north of Japan. In winter, the town is covered with snow. Last winter, I visited the town with my family for the first time. All the houses and trees were white. One evening, we went to a small concert at the town hall. Children wearing warm caps sang a song on the stage. My grandmother sang with them, and she looked very happy. The song was written by a teacher at the town school a long time ago. It is known to everyone in the town. After the concert, an old man standing near the door said hello to my grandmother. They were classmates at that school. They talked and laughed for a long time. Now I am interested in old songs. I want to learn the song and sing it with my grandmother next winter.",
+   "errors": 1,
+   "words": 146,
+   "review": "Reading passage, 146 words. small.en writes \"the town's school\" as \"the town school\": the possessive /z/ merges into the following /s/ of \"school\"; every other word is exact (2026-12-13)."
   }
  },
  "unresolved": {},

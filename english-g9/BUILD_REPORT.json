@@ -74,23 +74,38 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "u05",
+   "title": "名詞を後ろから説明する①　分詞（〜している・〜された）",
+   "group": "中3 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 5,
-  "cards": 116,
-  "ankiCards": 232,
-  "apkgMedia": 232,
-  "siteAudio": 31,
-  "siteAudioSeconds": 1840.2,
-  "diagrams": 14,
-  "listening_tracks": 15,
-  "practice_basic": 60,
-  "practice_exam": 80,
-  "practice_items": 267,
-  "practice_standard": 48,
-  "reading_passages": 6,
-  "speaking_tracks": 10
+  "units": 6,
+  "cards": 142,
+  "ankiCards": 284,
+  "apkgMedia": 284,
+  "siteAudio": 37,
+  "siteAudioSeconds": 2175.1,
+  "diagrams": 17,
+  "listening_tracks": 18,
+  "practice_basic": 75,
+  "practice_exam": 95,
+  "practice_items": 325,
+  "practice_standard": 60,
+  "reading_passages": 7,
+  "speaking_tracks": 12
  },
  "audio": [
   {
@@ -340,6 +355,54 @@
    "duration": 53.69,
    "key": "bf279c1d528059137c9c188b04083bfdeb9c63ff04f81591e9a89c230c565781",
    "transcript": "Excuse me. Could you tell me where the birthday cards are? Sure. They're next to the notebooks. Thank you. I'm looking for a card for my brother. We have many nice cards. Do you know what time the shop closes today? It closes at seven. Do you need anything else? No, thank you. You're very kind."
+  },
+  {
+   "id": "u05-l1",
+   "file": "audio/u05-l1.mp3",
+   "kind": "listening",
+   "duration": 28.22,
+   "key": "c37cff439f7118388747f8148210dbdd23d996b8b92d782bb5c2f21bdc08d0fd",
+   "transcript": "Yuki, who is the girl playing the piano? That's Mika. She practiced a lot for today. She plays very well! And the boy standing in the middle is Ken, right? Yes. He looks nervous. What's the name of their song? I don't know, but it's a song written by their music teacher. Wow. It's a beautiful song. Yes, it is. Oh, their song is finished. They did a great job. Our class sings next. Let's go to the stage."
+  },
+  {
+   "id": "u05-l2",
+   "file": "audio/u05-l2.mp3",
+   "kind": "listening",
+   "duration": 96.14,
+   "key": "8becdfb9f68937367049c7dd3cc6dd8e9289ed570e73cfb5e5a409e1e8369ef8",
+   "transcript": "Number one. Ms. Green, is this your umbrella? I found it in the classroom. No, it isn't. Mine is a blue one. My name is on it. OK. I'll ask the other teachers. Question. What color is Ms. Green's umbrella? Number two. Mr. Brown, where were you born? I was born in a small town near the sea. My family moved to a big city when I was ten. So you can swim well! Question. Where was Mr. Brown born? Number three. What are you reading, Ken? It's a book written in easy English. My father bought it for me on Sunday. Is it interesting? Yes. I'm interested in English stories now. Question. Who bought the book for Ken? Number one. Ms. Green, is this your umbrella? I found it in the classroom. No, it isn't. Mine is a blue one. My name is on it. OK. I'll ask the other teachers. Question. What color is Ms. Green's umbrella? Number two. Mr. Brown, where were you born? I was born in a small town near the sea. My family moved to a big city when I was ten. So you can swim well! Question. Where was Mr. Brown born? Number three. What are you reading, Ken? It's a book written in easy English. My father bought it for me on Sunday. Is it interesting? Yes. I'm interested in English stories now. Question. Who bought the book for Ken?"
+  },
+  {
+   "id": "u05-l3",
+   "file": "audio/u05-l3.mp3",
+   "kind": "listening",
+   "duration": 85.08,
+   "key": "ecee1ebec9926688e552229e02adc90ce0ef9c383457cb6e711e6d452f5250fb",
+   "transcript": "Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me, too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me! I was wearing a yukata for the first time. Wow, you look great! And the fireworks on Saturday were so big and beautiful. I love the fireworks here, too. Let's go together next year. I'd love to! Question one. What is Emma interested in? Question two. Who took the picture? Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me, too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me! I was wearing a yukata for the first time. Wow, you look great! And the fireworks on Saturday were so big and beautiful. I love the fireworks here, too. Let's go together next year. I'd love to! Question one. What is Emma interested in? Question two. Who took the picture?"
+  },
+  {
+   "id": "u05-r1",
+   "file": "audio/u05-r1.mp3",
+   "kind": "reading",
+   "duration": 49.15,
+   "key": "b38775de3d749b93931e628cbc4aef6e60ef9729f6d1702386f7095cde00b09d",
+   "transcript": "My grandmother was born in a small town in the north of Japan. In winter, the town is covered with snow. Last winter, I visited the town with my family for the first time. All the houses and trees were white. One evening, we went to a small concert at the town hall. Children wearing warm caps sang a song on the stage. My grandmother sang with them, and she looked very happy. The song was written by a teacher at the town's school a long time ago. It is known to everyone in the town. After the concert, an old man standing near the door said hello to my grandmother. They were classmates at that school! They talked and laughed for a long time. Now I am interested in old songs. I want to learn the song and sing it with my grandmother next winter."
+  },
+  {
+   "id": "u05-s1",
+   "file": "audio/u05-s1.mp3",
+   "kind": "speaking",
+   "duration": 22.18,
+   "key": "a53dd41a3ca247f48001bcb6ba87c4856764bc3bcee92a39b00622799dccaba8",
+   "transcript": "Excuse me. I left my bag on the train this morning. What kind of bag is it? It's a small blue bag made in Japan. My name is on it. Let me see. Is this the bag? No. Mine is a little smaller. Let me look again. How about this one? Yes! That's mine. Thank you very much. You're welcome."
+  },
+  {
+   "id": "u05-s1-r",
+   "file": "audio/u05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 54.14,
+   "key": "b23b0fe5b81e7999a5cfb675eab8a784ce3bde04e9fbf36b58db8fbe2c8501b2",
+   "transcript": "Excuse me. I left my bag on the train this morning. What kind of bag is it? It's a small blue bag made in Japan. My name is on it. Let me see. Is this the bag? No. Mine is a little smaller. Let me look again. How about this one? Yes! That's mine. Thank you very much. You're welcome."
   }
  ],
  "spellingUnknown": [],
@@ -408,6 +471,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "イエアイウアエアウアウイエウエイアウイウイアエアウイウイウアア"
+  },
+  "source/units/u05.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアイイウエウエイエアエアイアイウアイアエウアウイエアウイウア"
   }
  },
  "tts": {

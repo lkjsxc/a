@@ -119,3 +119,29 @@ g9-u04-023	I don&#x27;t know where he lives.	私は彼がどこに住んでい�
 g9-u04-024	Could you tell me where the station is?	駅がどこか教えていただけますか。	Could you tell me how much this notebook is?	このノートはいくらか教えていただけますか。	C で始まる8語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
 g9-u04-025	He told me that he was tired.	彼は疲れていると私に言った。	Lisa told us that she was sleepy.	リサは私たちに、眠いと言った。	H で始まる7語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
 g9-u04-026	Please tell me what you want.	あなたが何をほしいのか教えてください。	Please tell me what you did yesterday.	あなたが昨日何をしたか教えてください。	P で始まる6語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
+g9-u05-001	the boy playing ~	〜をしている男の子	Who is the boy playing basketball?	バスケットボールをしている男の子はだれですか。	t で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-002	a picture taken by ~	〜が撮った写真	I like this picture taken by Mika.	私はミカが撮ったこの写真が好きです。	a で始まる4語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-003	the girl standing ~	〜に立っている女の子	Do you know the girl standing over there?	あそこに立っている女の子を知っていますか。	t で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-004	a cake made by ~	〜が作ったケーキ	Emma ate a cake made by Mika.	エマはミカが作ったケーキを食べました。	a で始まる4語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-005	a letter written in ~	〜語で書かれた手紙	I got a letter written in French.	私はフランス語で書かれた手紙をもらいました。	a で始まる4語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-006	a sleeping baby	眠っている赤ちゃん	Look at that sleeping baby.	あの眠っている赤ちゃんを見て。	a で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-007	a broken window	割れた窓	We saw a broken window at the gym.	私たちは体育館で割れた窓を見ました。	a で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-008	was born in ~	〜で生まれた	My mother was born in Kyoto.	私の母は京都で生まれました。	w で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-009	be interested in ~	〜に興味がある	Tom is interested in cooking.	トムは料理に興味があります。	b で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-010	be covered with ~	〜でおおわれている	The park was covered with white snow.	その公園は白い雪でおおわれていました。	b で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-011	be known to ~	〜に知られている	That bakery is known to many people here.	そのパン屋はここの多くの人に知られています。	b で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-012	born	生まれた	When were your sisters born?	あなたのお姉さんたちはいつ生まれましたか。	b で始まる4文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-013	interested	興味がある	Are you interested in tennis?	あなたはテニスに興味がありますか。	i で始まる10文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-014	covered	おおわれている	The table is covered with clean paper.	テーブルはきれいな紙でおおわれています。	c で始まる7文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-015	broken	割れた・こわれた	Be careful with that broken cup.	その割れたカップに気をつけて。	b で始まる6文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-016	snow	雪	We had a lot of snow last winter.	去年の冬はたくさんの雪が降りました。	s で始まる4文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-017	stand	立つ	Please stand by the door.	ドアのそばに立ってください。	s で始まる5文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-018	chorus contest	合唱コンクール	Our school has a chorus contest in September.	私たちの学校では9月に合唱コンクールがあります。	c で始まる2語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-019	town hall	町の公民館・ホール	There is a music event at the town hall today.	今日、町の公民館で音楽イベントがあります。	t で始まる2語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-020	lost and found	忘れ物取扱所	Tom went to the lost and found at the station.	トムは駅の忘れ物取扱所へ行きました。	l で始まる3語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::phrase
+g9-u05-021	judge	審査員	She was a judge at the photo contest.	彼女は写真コンテストの審査員でした。	j で始まる5文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-022	fireworks	花火	We watched the fireworks from the park.	私たちは公園から花火を見ました。	f で始まる9文字		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::word
+g9-u05-023	The boy talking with Ken is Tom.	ケンと話している男の子はトムです。	The man standing by the door is Mr. Brown.	ドアのそばに立っている男の人はブラウン先生です。	T で始まる7語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
+g9-u05-024	This is a picture taken in Kyoto.	これは京都で撮られた写真です。	Here is a photo taken at Midori Library.	これはみどり図書館で撮られた写真です。	T で始まる7語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
+g9-u05-025	Where were you born?	あなたはどこで生まれましたか。	Where was your mother born?	あなたのお母さんはどこで生まれましたか。	W で始まる4語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
+g9-u05-026	I&#x27;m interested in Japanese music.	私は日本の音楽に興味があります。	Yuki is interested in science.	ユキは理科に興味があります。	I で始まる5語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
