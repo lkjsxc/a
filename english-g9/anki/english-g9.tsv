@@ -81,3 +81,29 @@ g9-u03-023	Let me try.	私にやらせてください。	That game looks fun. Le
 g9-u03-024	I want you to come to my house.	私はあなたに私の家に来てほしい。	My mother wants you to stay for dinner tonight.	母があなたに今夜は夕食を食べていってほしいと言っています。	I で始まる8語		U03 人に〜してほしい・〜させる　want / ask / tell ＋ 人 ＋ to ～・let / make / help ＋ 人 ＋ 動詞の原形	english-g9::u03 english-g9::sentence
 g9-u03-025	My mother told me not to go out.	母は私に外出しないように言った。	Our teacher told us not to be late for class.	先生は私たちに授業に遅れないように言った。	M で始まる8語		U03 人に〜してほしい・〜させる　want / ask / tell ＋ 人 ＋ to ～・let / make / help ＋ 人 ＋ 動詞の原形	english-g9::u03 english-g9::sentence
 g9-u03-026	The story made me laugh.	その話を読んで私は笑った。	Her joke made everyone laugh at lunch.	彼女の冗談で、昼食のときにみんなが笑った。	T で始まる5語		U03 人に〜してほしい・〜させる　want / ask / tell ＋ 人 ＋ to ～・let / make / help ＋ 人 ＋ 動詞の原形	english-g9::u03 english-g9::sentence
+g9-u04-001	Do you know where ~?	〜がどこか知っていますか	Do you know where the park is?	公園がどこにあるか知っていますか。	D で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-002	I don&#x27;t know what ~	私は何〜か知らない	I don&#x27;t know what he wants to eat.	私は彼が何を食べたいのか知らない。	I で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-003	Can you tell me when ~?	いつ〜か教えてくれますか	Can you tell me when the library opens?	図書館がいつ開くか教えてくれますか。	C で始まる5語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-004	Could you tell me how to ~?	〜の仕方を教えていただけますか	Could you tell me how to use this phone?	この電話の使い方を教えていただけますか。	C で始まる6語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-005	Do you know who ~?	だれが〜か知っていますか	Do you know who made this soup?	だれがこのスープを作ったか知っていますか。	D で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-006	tell him that ~	彼に〜だと伝える	I&#x27;ll tell him that the bus is here.	バスが来たと彼に伝えます。	t で始まる3語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-007	I want to know why ~	私はなぜ〜か知りたい	I want to know why she looks so happy.	私は彼女がなぜそんなにうれしそうなのか知りたい。	I で始まる5語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-008	what time it is	今何時か	Please tell me what time it is.	今何時か教えてください。	w で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-009	how old she is	彼女が何歳か	I don&#x27;t know how old she is.	私は彼女が何歳か知らない。	h で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-010	where she is from	彼女がどこ出身か	Do you know where she is from?	彼女がどこ出身か知っていますか。	w で始まる4語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-011	address	住所	Please write your address on this paper.	この紙にあなたの住所を書いてください。	a で始まる7文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-012	remember	覚えている・思い出す	I remember that funny story.	私はそのおもしろい話を覚えている。	r で始まる8文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-013	elementary school	小学校	My brother goes to an elementary school near here.	兄は近くの小学校に通っている。	e で始まる2語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-014	secret	秘密	This plan is a secret, so please don&#x27;t tell Ken.	この計画は秘密だから、ケンには言わないでね。	s で始まる6文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-015	report	レポート	I finished my science report last night.	私は昨夜、理科のレポートを終えた。	r で始まる6文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-016	information center	案内所	There is an information center at the station.	駅に案内所がある。	i で始まる2語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-017	ticket	切符	I bought a train ticket at the station.	私は駅で電車の切符を買った。	t で始まる6文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-018	castle	城	We visited an old castle in that town.	私たちはその町の古い城を訪れた。	c で始まる6文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-019	mail	郵便	A postcard came in the mail today.	今日、はがきが郵便で届いた。	m で始まる4文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-020	find out	わかる・知る	I want to find out the answer soon.	私は早く答えを知りたい。	f で始まる2語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::phrase
+g9-u04-021	inside	中に・内側に	What is inside that blue box?	その青い箱の中には何が入っているの。	i で始まる6文字		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::word
+g9-u04-022	Do you know what this is?	これが何か知っていますか。	I don&#x27;t know what that animal is.	あの動物が何なのか私は知りません。	D で始まる6語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
+g9-u04-023	I don&#x27;t know where he lives.	私は彼がどこに住んでいるか知らない。	Ken doesn&#x27;t know where his bag is.	ケンは自分のかばんがどこにあるか知りません。	I で始まる6語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
+g9-u04-024	Could you tell me where the station is?	駅がどこか教えていただけますか。	Could you tell me how much this notebook is?	このノートはいくらか教えていただけますか。	C で始まる8語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
+g9-u04-025	He told me that he was tired.	彼は疲れていると私に言った。	Lisa told us that she was sleepy.	リサは私たちに、眠いと言った。	H で始まる7語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence
+g9-u04-026	Please tell me what you want.	あなたが何をほしいのか教えてください。	Please tell me what you did yesterday.	あなたが昨日何をしたか教えてください。	P で始まる6語		U04 文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～	english-g9::u04 english-g9::sentence

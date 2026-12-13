@@ -144,3 +144,27 @@ translations of make ＋ 人 ＋ 原形 follow each sentence. Mika's volunteer d
 setting; the piano-teacher reading (R1) closes with want ＋ 人 ＋ to ～. 26 cards append the U03 subdeck (deck_offsets [u01, u02, u03]).
 ASR: card "own" (small.en "Bone.") and the reading's doubled "well" reviewed after a medium.en recheck.
 Next: U04, indirect questions (I know where he lives.) and tell ＋ 人 ＋ that / what.
+
+## U04 indirect questions, tell ＋ 人 ＋ that ～ (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-ojagxjbp, "4 Neon", Deeper analysis) from the editor's design; a Sonnet agent
+converted it (correct option first), Opus edited it and placed the keys (ア9 イ8 ウ9 エ5, T1 F1). Retrieval
+opener: Where does ～? (G7), I think that ～ (G8 U02), how to ～ (G8 U07), tell ＋ 人 ＋ to ～ (U03). Three explanation sections:
+I know / I don't know ＋ 疑問詞 ＋ 主語 ＋ 動詞 (do / does / did disappear, -s and past move to the verb, be after the subject, final
+period); Do you know ～? / Can / Could / Will you tell me ～? (Yes, I do. answers, what time / how many / how old stay together, who
+as subject keeps its order, show / ask ＋ 人 ＋ 疑問詞); tell ＋ 人 ＋ that ～ (that may go, is / will may stay after told) against
+tell ＋ 人 ＋ to ～, and how to ～ against how ＋ 主語 ＋ 動詞. Teaching decisions: word-order items offer the ordinary order against
+the question order, the bare verb and a moved verb; a question-word choice is pinned by the reply or the grammar, never who against
+what before a verb that can take a person; the tense after a past outer verb is never tested in a choice item and both tenses sit
+in ALT; leaving out that is never wrong; Do you know ～? takes Yes, I do.; how / what / where to ～ never compete; Can / Could / Will
+you tell me never compete; rewrite and translate items name their first words where another form would do. Editor changes: exam
+mail (3) who replaced by where; the reading option on what Ken said names Midori Elementary School (the text never says it was
+Ken's school); one card example without keep ＋ O ＋ C; the L1 after note; a plain next-page line to R01. Blind solve (fresh Sonnet,
+answers closed): 33/33 keys; applied from its flags: L1 "next Tuesday" said on a Sunday became "on Tuesday next week"; the exam mail
+no longer asks for the birthday it then states ((1) is now how old he is); the end-check review map sends item 1 to section 2; the
+section 1 wording on does / did; "like best" in model 1; a line that is / will may stay after told. Declined: the written items it
+called open already list Can / Could / Will, that / no that, was / is and the transfer variants in ALT; 好きか pins likes.
+Mika's essay (R1, the card with no name) closes with want to know when ～; the zoo notice (exam B) uses how long an elephant sleeps.
+26 cards append the U04 subdeck (deck_offsets [u01, u02, u03, u04]). ASR: u04-l2 "Ms. Green" written "Miss Green" in the second
+play only, reviewed as in G7 / G8.
+Next: R01, the Term 1 test (U01–U04 plus Grade 8 recycling, 50 + 35 minutes in the english-g8 R01 shape).

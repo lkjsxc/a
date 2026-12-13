@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 174,
- "exact": 168,
+ "files": 232,
+ "exact": 225,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -44,6 +44,14 @@
    "errors": 1,
    "words": 145,
    "review": "Reading passage, 145 words. small.en repeats \"well\" (hallucinated \"Well,\" after \"play it well.\" at the sentence break /plˈeɪ ɪt wˈɛl. lˈɪɾəl baɪ lˈɪɾəl/, phonemes reviewed); every other word is exact, and medium.en (recheck 2026-12-13, with and without VAD) hears the whole passage exactly."
+  },
+  "u04-l2": {
+   "expected": "one ms green do you know where mr brown is i want to give him my report i think he is in the music room he is helping the chorus club now thank you i will go there question where is mr brown now two mika do you know why ken is absent today he has a cold his mother told our teacher that he will come back tomorrow i hope he gets well soon question why is ken absent today three yuki do you know who wrote this story in the school newspaper yes tom wrote it he likes writing stories it is very interesting question who wrote the story one ms green do you know where mr brown is i want to give him my report i think he is in the music room he is helping the chorus club now thank you i will go there question where is mr brown now two mika do you know why ken is absent today he has a cold his mother told our teacher that he will come back tomorrow i hope he gets well soon question why is ken absent today three yuki do you know who wrote this story in the school newspaper yes tom wrote it he likes writing stories it is very interesting question who wrote the story",
+   "heard": "Number one Ms. Green. Do you know where mr. Brown is? I want to give him my report I think he's in the music room. He's helping the chorus club now Thank you. I'll go there Question where is mr. Brown now? number two Mika, do you know why Ken is absent today? He has a cold his mother told our teacher that he will come back tomorrow. I hope he gets well soon Question why is Ken absent today? Number three Yuki, do you know who wrote this story in the school newspaper? Yes, Tom wrote it. He likes writing stories. It's very interesting question who wrote the story number one Miss green. Do you know where mr. Brown is? I want to give him my report. I think he's in the music room He's helping the chorus Club now Thank you. I'll go there Question where is mr. Brown now? 2. Mika, do you know why Ken is absent today? He has a cold. His mother told our teacher that he will come back tomorrow. I hope he gets well soon. Question, why is Ken absent today? 3. Yuki, do you know who wrote this story in the school newspaper? Yes, Tom wrote it. He likes writing stories. It's very interesting. Question, who wrote the story?",
+   "errors": 1,
+   "words": 222,
+   "note": "second decode (VAD segmentation)",
+   "review": "In the second play only, small.en writes \"Ms. Green\" as \"Miss Green\" (Ms. is synthesized as /mˈɪz/, the PRONUNCIATION override used since Grade 7; phonemes reviewed); the first play of the same synthesized segment is heard as \"Ms. Green\", and every other word of both plays is exact (2026-12-13)."
   }
  },
  "unresolved": {},

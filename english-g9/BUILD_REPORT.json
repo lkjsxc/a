@@ -45,23 +45,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u04",
+   "title": "文の中の疑問文（間接疑問）　I know where ～・tell ＋ 人 ＋ that ～",
+   "group": "中3 第1部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 3,
-  "cards": 78,
-  "ankiCards": 156,
-  "apkgMedia": 156,
-  "siteAudio": 18,
-  "siteAudioSeconds": 1006.4,
-  "diagrams": 11,
-  "listening_tracks": 9,
-  "practice_basic": 45,
-  "practice_exam": 45,
-  "practice_items": 174,
-  "practice_standard": 36,
-  "reading_passages": 3,
-  "speaking_tracks": 6
+  "units": 4,
+  "cards": 104,
+  "ankiCards": 208,
+  "apkgMedia": 208,
+  "siteAudio": 24,
+  "siteAudioSeconds": 1316.3,
+  "diagrams": 14,
+  "listening_tracks": 12,
+  "practice_basic": 60,
+  "practice_exam": 60,
+  "practice_items": 232,
+  "practice_standard": 48,
+  "reading_passages": 4,
+  "speaking_tracks": 8
  },
  "audio": [
   {
@@ -207,6 +222,54 @@
    "duration": 64.18,
    "key": "ad8712db00ac09408be31b47c084bb1a90343fc3446e2c615018b9ef1565d72a",
    "transcript": "Those books look heavy, Emma. Let me help you. Thanks, Ken. My mother asked me to return them today. Would you like me to carry some? Yes, please. My mother also told me not to be late for dinner, so I want to hurry. OK. I'll carry these three books. Don't worry. We can return them in five minutes. That's great. You are so kind, Ken. Thank you!"
+  },
+  {
+   "id": "u04-l1",
+   "file": "audio/u04-l1.mp3",
+   "kind": "listening",
+   "duration": 30.79,
+   "key": "6a7cd9de486d6df77b7727fe75e174b0ff66df334a4417d0d08883ed67a80c04",
+   "transcript": "Hi, Ken. Do you know when the math test is? Hi, Tom. It's on Tuesday next week. Oh, I didn't know that. Do you know what pages we have to study? Our math teacher told us that the test is from page twenty to page thirty-five. Thanks. Could you tell me how to answer question five on page thirty? It's difficult for me. Sure. Let's study together at Midori Library tomorrow afternoon. Great. See you tomorrow."
+  },
+  {
+   "id": "u04-l2",
+   "file": "audio/u04-l2.mp3",
+   "kind": "listening",
+   "duration": 87.43,
+   "key": "b9bf0d42ffe58b81a8be2ac81684c6be2aaf9636e1286fb9a570d9ea0596f84f",
+   "transcript": "Number one. Ms. Green, do you know where Mr. Brown is? I want to give him my report. I think he's in the music room. He's helping the chorus club now. Thank you. I'll go there. Question. Where is Mr. Brown now? Number two. Mika, do you know why Ken is absent today? He has a cold. His mother told our teacher that he will come back tomorrow. I hope he gets well soon. Question. Why is Ken absent today? Number three. Yuki, do you know who wrote this story in the school newspaper? Yes. Tom wrote it. He likes writing stories. It's very interesting. Question. Who wrote the story? Number one. Ms. Green, do you know where Mr. Brown is? I want to give him my report. I think he's in the music room. He's helping the chorus club now. Thank you. I'll go there. Question. Where is Mr. Brown now? Number two. Mika, do you know why Ken is absent today? He has a cold. His mother told our teacher that he will come back tomorrow. I hope he gets well soon. Question. Why is Ken absent today? Number three. Yuki, do you know who wrote this story in the school newspaper? Yes. Tom wrote it. He likes writing stories. It's very interesting. Question. Who wrote the story?"
+  },
+  {
+   "id": "u04-l3",
+   "file": "audio/u04-l3.mp3",
+   "kind": "listening",
+   "duration": 70.58,
+   "key": "087ed45a2b4042f060068290b23f223398bbbc717b67fbd1bc73573b952f9590",
+   "transcript": "Mr. Brown, could you tell me why you came to Japan? Sure. When I was a child, my grandfather often told me that Japan was a beautiful country. Did your grandfather live in Japan? Yes. He lived in Osaka for two years when he was young. Do you know what he did there? He taught English, like me! I wanted to see Japan, too, so I came here. That's wonderful. Thank you very much. Question one. What did Yuki ask Mr. Brown first? Question two. What did Mr. Brown's grandfather often tell him? Mr. Brown, could you tell me why you came to Japan? Sure. When I was a child, my grandfather often told me that Japan was a beautiful country. Did your grandfather live in Japan? Yes. He lived in Osaka for two years when he was young. Do you know what he did there? He taught English, like me! I wanted to see Japan, too, so I came here. That's wonderful. Thank you very much. Question one. What did Yuki ask Mr. Brown first? Question two. What did Mr. Brown's grandfather often tell him?"
+  },
+  {
+   "id": "u04-r1",
+   "file": "audio/u04-r1.mp3",
+   "kind": "reading",
+   "duration": 46.94,
+   "key": "3d507dd8f0699f698deede2a82b7b16a27ac2377bde97408e58dd01b05ef4cb6",
+   "transcript": "Last month, a card came to me in the mail. There was a picture of a big tree on it, but there was no name or address on it. Inside the card, it said, \"Do you know who I am? I remember your smile.\" I looked at the picture again and again. I didn't know who sent the card. I asked my mother, but she didn't know. Then I showed the card to Ken. He looked at the picture and told me that it was the big tree at Midori Elementary School. We went to the school together, and the big tree was there. Then I found out who sent it. It was my old friend. She moved to Hokkaido when we were ten. We often played under that tree. I wrote back to her by e-mail. She told me that her address was a secret. Now I want to know when she can come to Midori City."
+  },
+  {
+   "id": "u04-s1",
+   "file": "audio/u04-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.5,
+   "key": "146d0d7c83e37b188c87481cf98d6f5307b370b331fdbf2273e93d516841a758",
+   "transcript": "Excuse me. Could you tell me where the birthday cards are? Sure. They're next to the notebooks. Thank you. I'm looking for a card for my brother. We have many nice cards. Do you know what time the shop closes today? It closes at seven. Do you need anything else? No, thank you. You're very kind."
+  },
+  {
+   "id": "u04-s1-r",
+   "file": "audio/u04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 53.69,
+   "key": "bf279c1d528059137c9c188b04083bfdeb9c63ff04f81591e9a89c230c565781",
+   "transcript": "Excuse me. Could you tell me where the birthday cards are? Sure. They're next to the notebooks. Thank you. I'm looking for a card for my brother. We have many nice cards. Do you know what time the shop closes today? It closes at seven. Do you need anything else? No, thank you. You're very kind."
   }
  ],
  "spellingUnknown": [],
@@ -249,6 +312,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアエアアエアエアイウウイエエウイアイイウイウイアイイウアアウ"
+  },
+  "source/units/u04.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 8,
+    "ウ": 9,
+    "エ": 5
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イエアイウアエアウアウイエウエイアウイウイアエアウイウイウアア"
   }
  },
  "tts": {
