@@ -121,3 +121,26 @@ started it.; the audio rules it out). Ms. Green's timeline (Australia; Japan eig
 the school five years, shodo since last spring) plus her talk, the first long-time writing (4–6 sentences, two models), Tom's kendo
 e-mail (exam A) and speech (L3) share one timeline. 26 cards append the U02 subdeck (deck_offsets [u01, u02]).
 Next: U03, want / ask / tell ＋ 人 ＋ to ～ and let / help / make ＋ 人 ＋ 原形.
+
+## U03 want / ask / tell ＋ 人 ＋ to ～, let / make / help ＋ 人 ＋ 原形 (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-2n_eoevt, "4 Neon", Deeper analysis) from the editor's design; a Sonnet agent
+converted it, Opus edited it and placed the keys. Retrieval opener: want to ～ (G8 U03), make ＋ 人 ＋ 形容詞 and tell ＋ 人 ＋ how
+to ～ (G8 U06–U07), have known ～ since (U02). Three explanation sections: want / would like ＋ 人 ＋ to ～ (object pronouns) and Would you like me
+to ～?; ask / tell ＋ 人 ＋ to ～ and not to ～, with the said to ～, "Please ～." rewrite; let / make / help ＋ 人 ＋ 原形 and Let me ～.
+Teaching decisions: want to ～ never competes with want ＋ 人 ＋ to ～, nor want with would like, nor want / ask / tell with each
+other without Japanese (頼む → ask, 言う → tell decides fill and translate items); to ～ is never wrong after help; to not ～ is never
+a wrong option; one item never offers an adjective and a verb after make; Let's is never a wrong option for Let me; Would you like me
+to ～? takes Yes, please. / No, thank you. (Do you want me to ～? only outside choice items); translations list want / would like,
+help ＋ 原形 / to ～, mother / mom, bike / bicycle in ALT; rewrite items name the first words. New words: let, cry, worry, return,
+volunteer, welcome party, by six, shy, hallway, joke, hurry, own. Editor changes: keys spread (ア9 イ9 ウ8 エ5 T1 F1), the reading
+title moved to its lead line, the notice option made false by the afternoon time, wider translate ALT, the exam notice note names
+the option instead of its position, the speaking dialogue no longer drives to the library it stands in front of. A missing closing
+fence had silently dropped the 26 cards; build.py now stops on an unclosed block. Blind solve (fresh Sonnet, answers closed): 33/33
+keys; applied from its flags: the L3 instruction moved into the L3 task (her = Mika), the scene and transfer write items name
+their pattern (want / Let me / asked me to / want you to), the speaking dialogue reordered so Ken's offer follows Yes, please., the
+party mail's food line replaced. Declined: 言った pins told in fill items (kept, the Japanese decides); the 見て / 読んで / 聞いて
+translations of make ＋ 人 ＋ 原形 follow each sentence. Mika's volunteer day (L3) and the children's center notice (exam B) share a
+setting; the piano-teacher reading (R1) closes with want ＋ 人 ＋ to ～. 26 cards append the U03 subdeck (deck_offsets [u01, u02, u03]).
+ASR: card "own" (small.en "Bone.") and the reading's doubled "well" reviewed after a medium.en recheck.
+Next: U04, indirect questions (I know where he lives.) and tell ＋ 人 ＋ that / what.

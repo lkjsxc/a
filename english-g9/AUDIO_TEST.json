@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 116,
- "exact": 112,
+ "files": 174,
+ "exact": 168,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -30,6 +30,20 @@
    "errors": 2,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /nˈoʊn/ (phonemes reviewed); small.en prefixes a hallucinated \"It's\", medium.en (recheck 2026-12-13, with and without VAD) hears \"known\" exactly. The example-sentence clip (eg9-u02-020-s) is heard exactly."
+  },
+  "eg9-u03-021-w": {
+   "expected": "own",
+   "heard": "Bone.",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /ˈoʊn/ (phonemes reviewed, no initial consonant); small.en writes \"Bone.\", medium.en (recheck 2026-12-13, with and without VAD) hears \"own\" exactly. The example-sentence clip (eg9-u03-021-s) is heard exactly."
+  },
+  "u03-r1": {
+   "expected": "i started playing the piano when i was six so i have played it for nine years at first i did not like practicing it was hard for me to play long songs i wanted to stop many times when i was ten i said to my teacher i want to stop she was very kind and did not make me practice more she let me choose my own songs she asked me to play one song for her every week and she helped me play it well little by little i started to enjoy the piano last month my teacher asked me to play at a small concert at midori children's center many children listened to my music the children's smiles made me very happy now i want to be a piano teacher in the future and i want many children to enjoy music",
+   "heard": "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was 10, I said to my teacher, I want to stop. She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Well, little by little I started to enjoy the piano. Last month my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future and I want many children to enjoy music.",
+   "errors": 1,
+   "words": 145,
+   "review": "Reading passage, 145 words. small.en repeats \"well\" (hallucinated \"Well,\" after \"play it well.\" at the sentence break /plˈeɪ ɪt wˈɛl. lˈɪɾəl baɪ lˈɪɾəl/, phonemes reviewed); every other word is exact, and medium.en (recheck 2026-12-13, with and without VAD) hears the whole passage exactly."
   }
  },
  "unresolved": {},

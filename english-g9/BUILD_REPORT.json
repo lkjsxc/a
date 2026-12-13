@@ -30,23 +30,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u03",
+   "title": "人に〜してほしい・〜させる　want / ask / tell ＋ 人 ＋ to ～・let / make / help ＋ 人 ＋ 動詞の原形",
+   "group": "中3 第1部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 2,
-  "cards": 52,
-  "ankiCards": 104,
-  "apkgMedia": 104,
-  "siteAudio": 12,
-  "siteAudioSeconds": 680.9,
-  "diagrams": 8,
-  "listening_tracks": 6,
-  "practice_basic": 30,
-  "practice_exam": 30,
-  "practice_items": 116,
-  "practice_standard": 24,
-  "reading_passages": 2,
-  "speaking_tracks": 4
+  "units": 3,
+  "cards": 78,
+  "ankiCards": 156,
+  "apkgMedia": 156,
+  "siteAudio": 18,
+  "siteAudioSeconds": 1006.4,
+  "diagrams": 11,
+  "listening_tracks": 9,
+  "practice_basic": 45,
+  "practice_exam": 45,
+  "practice_items": 174,
+  "practice_standard": 36,
+  "reading_passages": 3,
+  "speaking_tracks": 6
  },
  "audio": [
   {
@@ -144,6 +159,54 @@
    "duration": 68.59,
    "key": "b66a0bf1c8c8e6d8732b4b018fb87c0ddd81b84a00201c07e48784ae87873000",
    "transcript": "Hi, Ken. Have you had lunch yet? Yes, I've just eaten. How about you? I ate an hour ago. By the way, how long have you played tennis? For three years. I started it in the sixth grade. That's great. I have been practicing tennis since April, and it is still hard for me. You're doing well, Daniel! Let's practice together after school today. Really? Thank you so much, Ken!"
+  },
+  {
+   "id": "u03-l1",
+   "file": "audio/u03-l1.mp3",
+   "kind": "listening",
+   "duration": 24.41,
+   "key": "b477a67dffbc418045709e51813c3ac49848db2838b3c1f8a5a8773c794ccaa9",
+   "transcript": "Mom, can I go to the concert in Midori Park with Emma this afternoon? Sure, you can go. Great! Thank you, Mom. But I want you to come home by six. OK. I will. And could you buy some milk at the supermarket on your way home? No problem. Don't forget your phone. I have it in my bag. See you later, Mom! Have fun!"
+  },
+  {
+   "id": "u03-l2",
+   "file": "audio/u03-l2.mp3",
+   "kind": "listening",
+   "duration": 92.09,
+   "key": "abca9ffc70d285d7ed010625a16c2043ca9243f3f6de63de9287498264bae22c",
+   "transcript": "Number one. Tom, I'd like you to carry these dictionaries to the library. Sure. Let me take them now. Thank you. Please put them on the table by the door. Question. What does Mr. Brown want Tom to do? Number two. My father bought a new camera last week. Really? Have you used it yet? Yes. He let me use it yesterday. I took pictures of flowers in the park. Question. What did Emma's father let her do? Number three. Your English is very good, Yuki. Thanks. My brother helps me study every night. He told me to read English books every day. Your brother is a good teacher. Question. What did Yuki's brother tell her to do? Number one. Tom, I'd like you to carry these dictionaries to the library. Sure. Let me take them now. Thank you. Please put them on the table by the door. Question. What does Mr. Brown want Tom to do? Number two. My father bought a new camera last week. Really? Have you used it yet? Yes. He let me use it yesterday. I took pictures of flowers in the park. Question. What did Emma's father let her do? Number three. Your English is very good, Yuki. Thanks. My brother helps me study every night. He told me to read English books every day. Your brother is a good teacher. Question. What did Yuki's brother tell her to do?"
+  },
+  {
+   "id": "u03-l3",
+   "file": "audio/u03-l3.mp3",
+   "kind": "listening",
+   "duration": 72.19,
+   "key": "329127c0f496af9df53176d22f7b240f8250bba42f752583b97afc9dc36fdd9a",
+   "transcript": "Last Saturday, I worked as a volunteer at Midori Children's Center. A woman at the center asked me to play games with the children. At first, some children were shy. So I helped them make paper planes. After that, the children wanted me to sing a song with them, so we sang together. At the end of the day, one boy asked me to come again. That day made me very happy, and I want to go there again next month. Question one. What did the woman at the center ask Mika to do? Question two. What did the children want Mika to do? Last Saturday, I worked as a volunteer at Midori Children's Center. A woman at the center asked me to play games with the children. At first, some children were shy. So I helped them make paper planes. After that, the children wanted me to sing a song with them, so we sang together. At the end of the day, one boy asked me to come again. That day made me very happy, and I want to go there again next month. Question one. What did the woman at the center ask Mika to do? Question two. What did the children want Mika to do?"
+  },
+  {
+   "id": "u03-r1",
+   "file": "audio/u03-r1.mp3",
+   "kind": "reading",
+   "duration": 47.18,
+   "key": "19f32e807e7615de8a3a36d093522cd05623f788b5a94cd763fae4b2a46fd83d",
+   "transcript": "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was ten, I said to my teacher, \"I want to stop.\" She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Little by little, I started to enjoy the piano. Last month, my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future, and I want many children to enjoy music."
+  },
+  {
+   "id": "u03-s1",
+   "file": "audio/u03-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.46,
+   "key": "7f53d3e4664c25fae1d9457219e7ad15c2cbdd5fdfd50ff1812a29e7192f8afd",
+   "transcript": "Those books look heavy, Emma. Let me help you. Thanks, Ken. My mother asked me to return them today. Would you like me to carry some? Yes, please. My mother also told me not to be late for dinner, so I want to hurry. OK. I'll carry these three books. Don't worry. We can return them in five minutes. That's great. You are so kind, Ken. Thank you!"
+  },
+  {
+   "id": "u03-s1-r",
+   "file": "audio/u03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 64.18,
+   "key": "ad8712db00ac09408be31b47c084bb1a90343fc3446e2c615018b9ef1565d72a",
+   "transcript": "Those books look heavy, Emma. Let me help you. Thanks, Ken. My mother asked me to return them today. Would you like me to carry some? Yes, please. My mother also told me not to be late for dinner, so I want to hurry. OK. I'll carry these three books. Don't worry. We can return them in five minutes. That's great. You are so kind, Ken. Thank you!"
   }
  ],
  "spellingUnknown": [],
@@ -173,6 +236,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアエイエイアウエエウアエエアウエウアイイウイウイアウイアイウ"
+  },
+  "source/units/u03.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 8,
+    "エ": 5
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエアアエアエアイウウイエエウイアイイウイウイアイイウアアウ"
   }
  },
  "tts": {

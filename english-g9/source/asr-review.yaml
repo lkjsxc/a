@@ -12,3 +12,9 @@ eg9-u02-020-w:
 eg9-u02-013-w:
   heard: ...a sense.
   reason: Isolated word with no context. Synthesized as /sˈɪns/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both hear "a sense" (/ɪ/ before a nasal is close to /ɛ/ in American speech). A held /sˈɪːns/ override was tried and rejected (small.en "The Saints", medium.en "a sense" on the built clip). The example-sentence clip (eg9-u02-013-s) is heard exactly.
+eg9-u03-021-w:
+  heard: "Bone."
+  reason: Isolated word with no context. Synthesized as /ˈoʊn/ (phonemes reviewed, no initial consonant); small.en writes "Bone.", medium.en (recheck 2026-12-13, with and without VAD) hears "own" exactly. The example-sentence clip (eg9-u03-021-s) is heard exactly.
+u03-r1:
+  heard: "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was 10, I said to my teacher, I want to stop. She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Well, little by little I started to enjoy the piano. Last month my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future and I want many children to enjoy music."
+  reason: Reading passage, 145 words. small.en repeats "well" (hallucinated "Well," after "play it well." at the sentence break /plˈeɪ ɪt wˈɛl. lˈɪɾəl baɪ lˈɪɾəl/, phonemes reviewed); every other word is exact, and medium.en (recheck 2026-12-13, with and without VAD) hears the whole passage exactly.

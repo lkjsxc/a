@@ -544,7 +544,13 @@ class Compiler:
         # letter (**前提：**U07), so prose bold is emitted as <strong>; where marked already succeeds the HTML is identical.
         parts = re.split(r"(^```[a-z]+\n.*?^```\s*$)", body, flags=re.S | re.M)
         body = "".join(x if i % 2 else re.sub(r"\*\*(?=\S)([^\n]+?)(?<=\S)\*\*", r"<strong>\1</strong>", x) for i, x in enumerate(parts))
-        return re.sub(r"^```(practice|listen|speak|reading|pattern|cards)\n(.*?)^```\s*$", block, body, flags=re.S | re.M)
+        out = re.sub(r"^```(practice|listen|speak|reading|pattern|cards)\n(.*?)^```\s*$", block, body, flags=re.S | re.M)
+        # A block whose closing fence is missing would otherwise render as a code listing and silently drop its
+        # cards or items (english-g9 U03 lost its 26 cards this way).
+        left = re.search(r"^```(practice|listen|speak|reading|pattern|cards)\s*$", out, flags=re.M)
+        if left:
+            raise ContentError(f"{src.relative_to(ROOT)}: ```{left.group(1)} block is never closed")
+        return out
 
 
 KEY_MIN_ITEMS, KEY_MARGIN, KEY_MAX_RUN = 8, 0.10, 3
