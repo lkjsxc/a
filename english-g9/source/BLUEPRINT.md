@@ -273,3 +273,32 @@ Tom's essay (R1, The Bento I Made for My Mother) closes with the note Tom wrote 
 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07]). ASR reviewed: use → used, Emma → Emmer, exchange → X-Change,
 omelet → Omelette (each rechecked with medium.en), Ms. → Miss in L2, a repeated omelet in R1.
 Next: U08 subjunctive I wish ～ / If I were ～, I would ～.
+
+## U08 the subjunctive: I wish ～, If I were ～, I would ～ (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's design; a Sonnet agent converted it (correct option first),
+Opus edited it and placed the keys with the seeded script (ア7 イ8 ウ9 エ7, T1 F1). Retrieval opener: the real if with the present
+(G8 U02), I hope ～ (G8 U02), I'd like to ～ (G8 U05), the past form had (G7). Three explanation sections: I wish ＋ 過去形 / were / could
+(the wish is about now; the past form shows it is not true); If ＋ 過去形 / were, ～ would / could ＋ 原形 (an imagined condition
+against the real if with the present and will); questions and answers (What would you do if ～? / If I were you, I would ～ as
+advice) and rewriting a fact sentence (I don't have a bike, so I can't ～ → If I had a bike, I could ～). The page names the
+grammar 仮定法 once and then calls it 想像の文. Teaching decisions: an option list never holds both would and could, and fill /
+translate items follow the Japanese (〜できるのに → could, 〜するのに → would); the be-verb is always were, never offered as was;
+a real-or-imagined choice is fixed by the other half (will / please / let's → present; would / could → past); no future or past
+time word inside an imagined sentence; wish-or-hope choices carry the Japanese meaning; never would after I wish; correct items
+never turn on would versus could; translate items name the start when You should ～ would also fit. Converter fixes: retrieval 2
+gained this weekend (I hope you had ～ was also correct), listening 1 rebuilt so Mika asks Ken (as designed), the speaking
+dialogue no longer has two Mika lines in a row, card hints give a letter and a count instead of the word, and examples with
+untaught words (join, school festival, wind has strong power) were replaced. Editor decisions on the converter's flags: fill 3
+names fast (quicker would also fit もっと速く), the exam mail's (4) became If you (have) time this weekend, I will call you (the
+draft's please made had defensible), ALTs widened for sunny / that teacher.
+Audio: Mika's opening Brr! was read as letters (small.en heard B.R.R. and then invented a closing sentence in the silence), so the
+line now starts Oh,; L1 then transcribes exactly. ASR reviewed: Ms. → Miss in the first play of L3.
+Blind solve (fresh Sonnet, answers closed): 33/33 keys; applied from its flags: fill 2 says 遊ぶことができるのに (would play
+was also correct against 遊べる), fill 3 says fast の形を変えて, the reading write item names its start (A bus で始めて), the
+writing condition no longer counts would / could sentences (both models had more), and R1 opens with Mr. Brown's question asked
+directly (What would you do if you were the mayor of our city?) instead of a backshifted indirect question the page never teaches.
+Reading R1 (Ken's speech, もし私がみどり市の市長だったら) ends on the one real if in the text (If I see an old person with heavy bags,
+I will help) and I wish I were the mayor, but I can start with small things today. 26 cards append the U08 subdeck
+(deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08]).
+Next: R02 Term 2 cumulative test over U05-U08.

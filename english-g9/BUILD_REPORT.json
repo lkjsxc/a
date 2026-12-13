@@ -119,23 +119,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u08",
+   "title": "もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.",
+   "group": "中3 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 8,
-  "cards": 194,
-  "ankiCards": 388,
-  "apkgMedia": 388,
-  "siteAudio": 49,
-  "siteAudioSeconds": 2833.2,
-  "diagrams": 23,
-  "listening_tracks": 24,
-  "practice_basic": 105,
-  "practice_exam": 125,
-  "practice_items": 441,
-  "practice_standard": 84,
-  "reading_passages": 9,
-  "speaking_tracks": 16
+  "units": 9,
+  "cards": 220,
+  "ankiCards": 440,
+  "apkgMedia": 440,
+  "siteAudio": 55,
+  "siteAudioSeconds": 3139.9,
+  "diagrams": 26,
+  "listening_tracks": 27,
+  "practice_basic": 120,
+  "practice_exam": 140,
+  "practice_items": 499,
+  "practice_standard": 96,
+  "reading_passages": 10,
+  "speaking_tracks": 18
  },
  "audio": [
   {
@@ -529,6 +544,54 @@
    "duration": 46.92,
    "key": "9c6c33fa7ef6acdcc4e4625c9d8dcb44db5ca76e4eaccbbb624c336971b5c975",
    "transcript": "Excuse me. These are the shoes I bought here yesterday. Is there a problem? They're a little small for me. Can I exchange them? Of course. Do you want a bigger size? Yes, please. How about these? They're just right. Thank you. You're welcome."
+  },
+  {
+   "id": "u08-l1",
+   "file": "audio/u08-l1.mp3",
+   "kind": "listening",
+   "duration": 29.69,
+   "key": "b9ec2e52d1eeeceed49e9909078d4729f390d43ebeedc7cfb4864f50c9d56b6d",
+   "transcript": "Oh, it's so cold today. I wish it were spring. Me, too. I wish I had my gloves. My hands are cold, too. Ken, what are you going to do this weekend? I have a lot of homework. Oh, that's too bad. Yes. If I didn't have homework, I would go to the movies with Daniel. If I were you, I would finish it on Saturday morning. Then you can go on Sunday. That's a good idea. I'll try! Good luck!"
+  },
+  {
+   "id": "u08-l2",
+   "file": "audio/u08-l2.mp3",
+   "kind": "listening",
+   "duration": 79.99,
+   "key": "302adbd7ea323f216239a897941b5f26c99cd2da63b60d52fb1508cc8db9a237",
+   "transcript": "Number one. Emma, you speak French very well. Thanks. My mother teaches me at home. I wish I could speak French like you. Question. What does Lisa want to do? Number two. Mr. Brown, I have a math test tomorrow. I'm very nervous. If I were you, I would go to bed early tonight. OK. I'll try. Question. What would Mr. Brown do if he were Tom? Number three. It's raining. If it were sunny, we could play tennis. Let's go to the library and read some books. OK. Let's go. Question. Where will Yuki and Daniel go today? Number one. Emma, you speak French very well. Thanks. My mother teaches me at home. I wish I could speak French like you. Question. What does Lisa want to do? Number two. Mr. Brown, I have a math test tomorrow. I'm very nervous. If I were you, I would go to bed early tonight. OK. I'll try. Question. What would Mr. Brown do if he were Tom? Number three. It's raining. If it were sunny, we could play tennis. Let's go to the library and read some books. OK. Let's go. Question. Where will Yuki and Daniel go today?"
+  },
+  {
+   "id": "u08-l3",
+   "file": "audio/u08-l3.mp3",
+   "kind": "listening",
+   "duration": 67.46,
+   "key": "3fe2c6e403e6aad3d2d2c020aeefd461e1ecfba889d78618c074c9b788a3ef66",
+   "transcript": "Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly, too. What would you do, Ms. Green? I would fly to the sea in Australia on hot days. That sounds great! Question one. What special power would Daniel choose? Question two. What would Daniel do every weekend if he could fly? Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly, too. What would you do, Ms. Green? I would fly to the sea in Australia on hot days. That sounds great! Question one. What special power would Daniel choose? Question two. What would Daniel do every weekend if he could fly?"
+  },
+  {
+   "id": "u08-r1",
+   "file": "audio/u08-r1.mp3",
+   "kind": "reading",
+   "duration": 55.22,
+   "key": "4f10ab75883b9e26c58779e1bc8a2b4e96716061dd556099b7dac7c312154924",
+   "transcript": "In English class last week, Mr. Brown asked us a question: What would you do if you were the mayor of our city? I thought about this question for a long time. If I were the mayor of Midori City, I would put more benches in Midori Park. Many old people walk there every morning, and they need a place to rest. I would also start a bus which goes around the city for old people. Then they could go to the hospital or the supermarket. I would also make Midori Library open on Mondays, because many students want to study there. But I am not the mayor, so I can't do these things now. Then I found something I can do. If I see an old person with heavy bags at the bus stop, I will help the person. I wish I were the mayor, but I can start with small things today."
+  },
+  {
+   "id": "u08-s1",
+   "file": "audio/u08-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.58,
+   "key": "5ccbdb003f8d29afa059453cb54516a1e64a182efdc94b2bcf1b9dead15b96c2",
+   "transcript": "Mika, I have a problem. I forgot my English notebook at home. Oh, no. Did you do your homework in it? Yes, I did. What should I do? Don't worry. If I were you, I would tell Ms. Green before class. Will she be angry? No, she is kind. You're right. I'll tell her now. Good luck!"
+  },
+  {
+   "id": "u08-s1-r",
+   "file": "audio/u08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 52.78,
+   "key": "b2a8669886b130ab7a70744a775ce04229a39c3144ecf4ef007aba909a4fda2b",
+   "transcript": "Mika, I have a problem. I forgot my English notebook at home. Oh, no. Did you do your homework in it? Yes, I did. What should I do? Don't worry. If I were you, I would tell Ms. Green before class. Will she be angry? No, she is kind. You're right. I'll tell her now. Good luck!"
   }
  ],
  "spellingUnknown": [],
@@ -636,6 +699,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウエアアイイウアウイエイアウエウエアイアエウイウアイウイイアウ"
+  },
+  "source/units/u08.md": {
+   "items": 31,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 9,
+    "エ": 7
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 3,
+   "sequence": "イウエアエウイウイアウイエエアウアイアイエエイエウアイアウウウ"
   }
  },
  "tts": {

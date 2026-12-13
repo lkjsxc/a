@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 437,
- "exact": 414,
+ "files": 495,
+ "exact": 471,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -165,6 +165,13 @@
    "errors": 1,
    "words": 155,
    "review": "Reading passage, 155 words. small.en repeats \"omelet\" once (\"an omelet omelet\"); medium.en (recheck 2026-12-14) has no repeat; every word is exact."
+  },
+  "u08-l3": {
+   "expected": "daniel if you could have a special power what would you choose that is a fun question i would choose to fly why my grandparents live in america if i could fly i would visit them every weekend that sounds wonderful i wish i could fly too what would you do ms green i would fly to the sea in australia on hot days that sounds great question one what special power would daniel choose question two what would daniel do every weekend if he could fly daniel if you could have a special power what would you choose that is a fun question i would choose to fly why my grandparents live in america if i could fly i would visit them every weekend that sounds wonderful i wish i could fly too what would you do ms green i would fly to the sea in australia on hot days that sounds great question one what special power would daniel choose question two what would daniel do every weekend if he could fly",
+   "heard": "Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly too. What would you do, Miss Green? I would fly to the sea in Australia on hot days. That sounds great. Question one. What special power would Daniel choose? Question 2. What would Daniel do every weekend if he could fly? Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly too. What would you do, Ms. Green? I would fly to the sea in Australia on hot days. That sounds great. Question 1. What special power would Daniel choose? Question 2. What would Daniel do every weekend if he could fly?",
+   "errors": 1,
+   "words": 174,
+   "review": "Listening track played twice, 174 words. small.en writes \"Miss Green\" for \"Ms. Green\" in the first play (as in u04-l2 and u07-l2); the second play has \"Ms. Green\" and every other word of both plays is exact (2026-12-14)."
   }
  },
  "unresolved": {},

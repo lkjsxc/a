@@ -197,3 +197,29 @@ g9-u07-023	The man I saw at the station was Mr. Brown.	私が駅で見かけた�
 g9-u07-024	This is the cap I bought in Osaka.	これは私が大阪で買ったぼうしです。	This is the umbrella I got in Kyoto.	これは私が京都で手に入れたかさです。	T で始まる8語		U07 名詞を後ろから説明する③　関係代名詞 that / which（目的格）・名詞 ＋ 主語 ＋ 動詞	english-g9::u07 english-g9::sentence
 g9-u07-025	Who is the singer you like?	あなたの好きな歌手はだれですか。	Who is the teacher you like?	あなたの好きな先生はだれですか。	W で始まる6語		U07 名詞を後ろから説明する③　関係代名詞 that / which（目的格）・名詞 ＋ 主語 ＋ 動詞	english-g9::u07 english-g9::sentence
 g9-u07-026	The cookies she made were delicious.	彼女が作ったクッキーはおいしかった。	The soup he made was delicious.	彼が作ったスープはおいしかった。	T で始まる6語		U07 名詞を後ろから説明する③　関係代名詞 that / which（目的格）・名詞 ＋ 主語 ＋ 動詞	english-g9::u07 english-g9::sentence
+g9-u08-001	I wish I had ~	〜を持っていればいいのに	I wish I had a bigger desk.	もっと大きな机を持っていればいいのに。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-002	I wish I could ~	〜できたらいいのに	I wish I could draw well.	上手に絵を描けたらいいのに。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-003	I wish I were ~	私が〜ならいいのに	I wish I were a good cook.	料理が上手だったらいいのに。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-004	I wish it were ~	それが〜ならいいのに	I wish it were warm today.	今日暖かかったらいいのに。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-005	If I were you, I would ~	もし私があなたなら、〜するのに	If I were you, I would drink warm tea.	もし私があなたなら、温かいお茶を飲むのに。	I で始まる6語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-006	If I had time, I would ~	もし時間があれば、〜するのに	If I had time, I would bake bread.	もし時間があれば、パンを焼くのに。	I で始まる6語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-007	If I had wings, I could ~	もしつばさがあれば、〜できるのに	If I had wings, I could see the mountain top.	もしつばさがあれば、山の頂上を見られるのに。	I で始まる6語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-008	If I could fly, I would ~	もし飛べたら、〜するのに	If I could fly, I would go to school in five minutes.	もし飛べたら、5分で学校へ行くのに。	I で始まる6語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-009	If I didn&#x27;t have homework, I would ~	もし宿題がなければ、〜するのに	If I didn&#x27;t have homework, I would play games.	もし宿題がなければ、ゲームをするのに。	I で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-010	What would you do if you were ~?	もしあなたが〜なら何をしますか	What would you do if you were a cook?	もしあなたが料理人なら何をしますか。	W で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-011	Where would you go if you could ~?	もし〜できたらどこへ行きますか	Where would you go if you could travel now?	もし今旅行できたらどこへ行きますか。	W で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-012	I hope you can ~	あなたが〜できるといいね	I hope you can come to my house.	私の家に来られるといいね。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-013	I&#x27;m sorry I can&#x27;t ~	〜できなくてごめんなさい	I&#x27;m sorry I can&#x27;t play tennis today.	今日はテニスができなくてごめんね。	I で始まる4語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-014	If it is sunny tomorrow, we will ~	もし明日晴れたら、私たちは〜します	If it is sunny tomorrow, we will walk to the lake.	もし明日晴れたら、湖まで歩きます。	I で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::phrase
+g9-u08-015	wish	〜であればいいのにと思う	I wish I lived near the station.	駅の近くに住んでいればいいのに。	w で始まる4文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-016	wing	つばさ	That bird has big white wings.	あの鳥は大きくて白いつばさを持っています。	w で始まる4文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-017	mayor	市長	The mayor visited our school last week.	市長が先週、私たちの学校を訪れました。	m で始まる5文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-018	power	力	The sun has a lot of power.	太陽にはたくさんの力があります。	p で始まる5文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-019	travel	旅行する	My aunt loves to travel by train.	おばは電車で旅行するのが大好きです。	t で始まる6文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-020	bench	ベンチ	Let&#x27;s sit on that bench and rest.	あのベンチに座って休もう。	b で始まる5文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-021	space	宇宙	Ken likes books about space.	ケンは宇宙についての本が好きです。	s で始まる5文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-022	astronaut	宇宙飛行士	My cousin wants to be an astronaut.	いとこは宇宙飛行士になりたがっています。	a で始まる9文字		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::word
+g9-u08-023	If I were you, I would call her now.	もし私があなたなら、今彼女に電話するのに。	If I were you, I would wear a hat today.	もし私があなたなら、今日はぼうしをかぶるのに。	I で始まる8語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
+g9-u08-024	I wish I had more free time.	もっと自由な時間があればいいのに。	I wish I had a bigger room.	もっと大きな部屋があればいいのに。	I で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
+g9-u08-025	What would you do if you could fly?	もし空を飛べたら何をしますか。	What would you do if you had a big garden?	もし大きな庭があったら何をしますか。	W で始まる8語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
+g9-u08-026	If my uncle were here, he would help us.	もしおじがここにいたら、私たちを手伝ってくれるのに。	If my aunt were here, she would cook for us.	もしおばがここにいたら、私たちに料理を作ってくれるのに。	I で始まる9語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
