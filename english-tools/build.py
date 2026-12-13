@@ -81,6 +81,8 @@ CAST = {  # speaker label -> Kokoro voice. All characters are original to this c
     # english-adult: role labels only (adult service situations, no school characters)
     "Barista": "af_sarah", "Customer": "am_michael", "Staff": "am_fenrir", "Visitor": "af_bella",
     "Woman": "af_nicole", "Man": "am_adam",
+    # english-adult B2: the third speaker in a three-person discussion, a voice distinct from Woman and Man
+    "Woman 2": "af_bella", "Man 2": "am_michael",
 }
 CARD_VOICE = "af_bella"
 LEVELS = {"基本": "basic", "標準": "standard", "入試": "exam"}
@@ -114,6 +116,8 @@ def esc(text) -> str:
 def inline(text) -> str:
     """Tiny, safe inline markup for YAML strings: **bold**, ___ blank, `code`."""
     out = esc(text)
+    # An English phrase quoted inside a Japanese question: <span lang="en">...</span> survives escaping.
+    out = re.sub(r"&lt;span lang=&quot;en&quot;&gt;(.+?)&lt;/span&gt;", r'<span lang="en">\1</span>', out)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     out = re.sub(r"`(.+?)`", r"<code>\1</code>", out)
     out = re.sub(r"[(（]___[)）]", "（　　　）", out)  # "(___)" in a question is one blank, not "(（　　　）)"
@@ -240,6 +244,28 @@ class Audio:
         self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
                           "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript}
         return f"audio/{aid}.mp3"
+
+
+def passage_html(paras: list[str]) -> str:
+    """Reading text as paragraphs. A run of lines containing " | " is a small table inside a document (a status table,
+    survey results); its first line is the header row."""
+    out, rows = [], []
+
+    def flush():
+        if rows:
+            head = "".join(f'<th scope="col">{esc(c.strip())}</th>' for c in rows[0].split(" | "))
+            body = "".join("<tr>" + "".join(f"<td>{esc(c.strip())}</td>" for c in r.split(" | ")) + "</tr>" for r in rows[1:])
+            out.append(f'<div class="table-scroll"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+            rows.clear()
+
+    for p in paras:
+        if " | " in p:
+            rows.append(p)
+        else:
+            flush()
+            out.append(f"<p>{esc(p)}</p>")
+    flush()
+    return "".join(out)
 
 
 def audio_tag(rel: str, label: str) -> str:
@@ -469,13 +495,15 @@ class Compiler:
         rid = block["id"]
         self.uid(rid, where)
         paras = block["text"]
+        if block.get("audio", True) and any(" | " in p for p in paras):
+            raise ContentError(f"{where}: table rows (' | ') in a reading need audio: false (the voice would read the bars)")
         out = [f'<div class="reading"><p class="audio-title">読解 {esc(rid.upper())}：{inline(block.get("title", ""))}</p>']
         if block.get("audio", True):
             voice = block.get("voice", "Narrator")
             segs = [(CAST[voice], p, 0.8) for p in paras]
             rel = self.rel(page, self.audio.add(rid, segs, " ".join(paras), "reading", float(block.get("speed", 0.9))))
             out.append(audio_tag(rel, "本文の音声"))
-        out.append('<div class="passage" lang="en">' + "".join(f"<p>{esc(p)}</p>" for p in paras) + "</div>")
+        out.append('<div class="passage" lang="en">' + passage_html(paras) + "</div>")
         for p in paras:
             self.english.append((where, p))
         if block.get("glossary"):
@@ -815,11 +843,12 @@ def asr_canon(text: str, digits: bool = False) -> list[str]:
     if digits:
         text = re.sub(r"(?<=\d)-(?=\d)", "", text)  # phone numbers: 555-218-047
     text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen" (before the $ rule)
+    text = re.sub(r"(?<=\d)\s?%", " percent", text)  # Whisper writes "eighty percent" as "80%"
     # A spoken price "seven fifty" is written $7.50 by Whisper; cents other than .00 are read as a second number.
     text = re.sub(r"\$(\d+)\.(?!00\b)(\d\d)\b", r"\1 \2", text)
     text = re.sub(r"\$(\d+)(\.00)?", r"\1 dollars", text)
     text = re.sub(r"\bNo\. (?=\d)", "number ", text).replace("o'clock", "")
-    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen"
     if digits:
         text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: m.group(1) + ("" if m.group(2) == "00" else m.group(2)), text)
     text = re.sub(r"(\d+)[:.](\d\d)\b", lambda m: f"{num2words(int(m.group(1)))} {'' if m.group(2) == '00' else num2words(int(m.group(2)))}", text)

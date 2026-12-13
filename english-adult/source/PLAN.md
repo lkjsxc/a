@@ -54,8 +54,9 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | A1+ Daily life | Describe routines and the past, make plans, short messages | A1 | U15–U17 grammar |
 | A2 Practical | Handle services, appointments, travel problems, simple workplace talk and e-mails | A1+ | none planned; new material |
 | B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |
-| TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B1 | none |
-| Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B1, running alongside TOEIC preparation | none |
+| B2 Work and public life | Follow three-person discussions and two-minute talks, read articles and three linked documents under time, speak for a minute and defend a view, write 150–200 word reports, complaints and proposals | B1 | none |
+| TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B2 | none |
+| Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B2, running alongside TOEIC preparation | none |
 
 ## First increment (pilot, built 2026-12-13: P00, A01, A01A, A01B)
 
@@ -98,6 +99,13 @@ A2 or A1+ lesson where it carries the item: two conversations, six quick replies
 two linked documents and a newsletter article read in 10 minutes, word forms; an unscripted role-play with a story turn,
 an unexpected message to pass on and an opinion turn; an 80-120 word opinion paragraph; routing back to the weak
 lessons, and a skip row for F01-F06). The B1 stage is complete.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06.
+B2 (仕事と社会で使う) is mapped in `BLUEPRINT.md` (G01-G06 + C05) and its first increment is built: G01 progress reports
+(have been ~ing, has been / is being + past participle), G02 complaints (must / might / can't have + past participle,
+should have, had to) and G03 proposals (I suggest that we ~, so that / in order to, however / whereas / as a result),
+each in the B1 lesson shape plus the B2 additions (80 minutes, a three-person discussion, a two-minute talk with a
+graphic, three linked documents or an article with sentence insertion, error correction items, a one-minute
+unscripted explanation with a challenge and an unexpected turn, a 150-200 word report, complaint or proposal). C04's
+pass and skip rows link G01; G03 points to G04 (in preparation).
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G03.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

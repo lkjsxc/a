@@ -472,22 +472,67 @@
     "check": 2
    },
    "total": 50
+  },
+  {
+   "id": "g01",
+   "title": "進み具合を報告する（現在完了進行形・has been / is being ＋過去分詞）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
+  },
+  {
+   "id": "g02",
+   "title": "苦情を伝え、解決を求める（must have / might have / can't have ＋過去分詞・should have）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
+  },
+  {
+   "id": "g03",
+   "title": "提案する（I suggest that we ~・so that / in order to・however / whereas / as a result）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
   }
  ],
  "counts": {
-  "units": 32,
-  "cards": 381,
-  "ankiCards": 762,
-  "apkgMedia": 762,
-  "siteAudio": 195,
-  "siteAudioSeconds": 13467.6,
-  "diagrams": 34,
-  "listening_tracks": 143,
-  "practice_basic": 309,
-  "practice_items": 1097,
-  "practice_standard": 252,
-  "reading_passages": 37,
-  "speaking_tracks": 50
+  "units": 35,
+  "cards": 429,
+  "ankiCards": 858,
+  "apkgMedia": 858,
+  "siteAudio": 219,
+  "siteAudioSeconds": 17406.0,
+  "diagrams": 40,
+  "listening_tracks": 161,
+  "practice_basic": 354,
+  "practice_items": 1253,
+  "practice_standard": 288,
+  "reading_passages": 40,
+  "speaking_tracks": 56
  },
  "audio": [
   {
@@ -1891,6 +1936,198 @@
    "transcript": "Hi, Dana. This is Alex from the Riverside Office. I'm calling about your quote for the brochures. Yes. Would it be possible to get them by May fifteenth? Our event starts on the sixteenth. That works. The price is a little high for us, though. If we order eight hundred, can you give us a discount? Thank you. If I were the only person deciding, I'd say yes now, but I have to check with my manager. I see. Could we use thinner paper instead to keep the price down? Great. I'll call you back tomorrow morning."
   },
   {
+   "id": "g01-l1",
+   "file": "audio/g01-l1.mp3",
+   "kind": "listening",
+   "duration": 94.87,
+   "key": "831f15587d3d566d48e140f7847c75a06d0a16ea4e610632d78382f84db38f8e",
+   "transcript": "Good morning, Alex. I'm meeting Ben Walsh this afternoon, so could you give me a quick update on the new customer system? Sure. We've been moving the customer records since the beginning of November, and more than eighty percent of them have been moved so far. That's good progress, but it's a little slower than we planned. What's been holding it up? The older files were saved in an old format, so Nora's team has been checking them one by one. I see. And what about the online booking page? Jordan's team has been testing it for two weeks. Two problems have been fixed, and the third one is being fixed right now. Good. What about the staff training? The sign-up sheet has been put at the front desk, and twenty people have signed up so far. I'd like the training to use real customer records, but there might be some practical issues with that. Sorry, could you give me an example? Well, if the records aren't ready by the training, people will have nothing to practice with. Just to make sure I understand, you'd like us to use test data if the real records aren't ready? Exactly. That's what I mean. That makes sense. We're a little behind schedule, but we're still on track to launch on December first. Great. Please keep me posted. I will. I'll send you a short report on Thursday."
+  },
+  {
+   "id": "g01-l2",
+   "file": "audio/g01-l2.mp3",
+   "kind": "listening",
+   "duration": 264.58,
+   "key": "7a1e8e4d51ee974a2e7fd021a7d69054823cf05ac931ce6ce4f6916dac180adb",
+   "transcript": "Thanks for meeting on short notice, both of you. Alex, you wanted to talk about the online booking page? Yes. Since the update last Friday, the booking page has been loading very slowly on phones. How slow are we talking about? About fifteen seconds just to open the first screen. On computers it works fine, though. I see. Actually, my team has been looking into it since yesterday afternoon. Have you found out what's causing it? I think so. The page has been loading very large images on phones by mistake. A fix is being tested right now. That's a relief, but the launch is on December first. That's only five days away. Are you worried we won't be ready in time? A little. If the page is still slow on Monday, phone users might just give up. Maybe we should move the launch to December eighth. I wouldn't go that far. Really? Why not? The cause is clear, and the fix is a small one. On one test phone, the page already opens in about two seconds. What if we keep the launch on December first, but add a short note on the booking page for phone users, just in case? What kind of note, Sam? Something like, if this page is slow on your phone, please try again later or use a computer. That's a good backup plan. And if my test tonight goes well, we may not need the note for long. Okay, I can live with that. When will we know if the fix works? I'll test it on several phones tonight and send you both the results by ten tomorrow morning. Great. I'll write the note this afternoon, so it's ready if we need it. And I'll call Ms. Reed and tell her about the plan. She's at the Northgate office this week. Sounds good. Thanks, Nora. No problem. I'll keep you posted. Thanks, both of you. Thanks for meeting on short notice, both of you. Alex, you wanted to talk about the online booking page? Yes. Since the update last Friday, the booking page has been loading very slowly on phones. How slow are we talking about? About fifteen seconds just to open the first screen. On computers it works fine, though. I see. Actually, my team has been looking into it since yesterday afternoon. Have you found out what's causing it? I think so. The page has been loading very large images on phones by mistake. A fix is being tested right now. That's a relief, but the launch is on December first. That's only five days away. Are you worried we won't be ready in time? A little. If the page is still slow on Monday, phone users might just give up. Maybe we should move the launch to December eighth. I wouldn't go that far. Really? Why not? The cause is clear, and the fix is a small one. On one test phone, the page already opens in about two seconds. What if we keep the launch on December first, but add a short note on the booking page for phone users, just in case? What kind of note, Sam? Something like, if this page is slow on your phone, please try again later or use a computer. That's a good backup plan. And if my test tonight goes well, we may not need the note for long. Okay, I can live with that. When will we know if the fix works? I'll test it on several phones tonight and send you both the results by ten tomorrow morning. Great. I'll write the note this afternoon, so it's ready if we need it. And I'll call Ms. Reed and tell her about the plan. She's at the Northgate office this week. Sounds good. Thanks, Nora. No problem. I'll keep you posted. Thanks, both of you."
+  },
+  {
+   "id": "g01-l3",
+   "file": "audio/g01-l3.mp3",
+   "kind": "listening",
+   "duration": 96.94,
+   "key": "a94fad635f1d178539763e0eff2938301e7d6be2834b9f969180d7b2d42bf8e6",
+   "transcript": "Number one. How long have you been working on the new website? A. For the new website. B. Since the end of August. C. Yes, I've been working. Number two. Has the contract been signed yet? A. The lawyers are still reading it. B. I signed in at the front desk. C. It's a two-year contract. Number three. The printer on our floor is being repaired. A. It was printed on Friday. B. Yes, it's repairing. C. Then I'll use the one downstairs. Number four. Why has the delivery been delayed? A. Since Monday. B. Ask Jordan. He's been talking to the supplier. C. Yes, it has been. Number five. We've been getting a lot of calls about the new prices. A. I'll call you back at four. B. They're printed in blue. C. Maybe we should explain them on the website. Number six. Who's going to lead the training? A. That hasn't been decided yet. B. In Room six. C. It's being trained."
+  },
+  {
+   "id": "g01-l4",
+   "file": "audio/g01-l4.mp3",
+   "kind": "listening",
+   "duration": 346.13,
+   "key": "658f223e17d030e297cc0a549ee7f81a141b0d4841806153c150cbcb8c346cb5",
+   "transcript": "Good morning, everyone. Thank you for making time for this quick update before the weekend. I'd like to tell you where we are with the new customer system, and then explain how to sign up for the staff training next week. First, some good news. All of our customer records have now been moved to the new system. Nora's team worked very hard on the older files for more than a week, and they finished this morning. Also, the online booking page has been tested for almost three weeks now. Two problems have already been fixed, and the last one is being fixed right now. That means we're still on track to launch on Monday, December first. Before the launch, everyone in the office needs to join one two-hour training session. In the training, you'll practice entering customer information and checking bookings. Please note that the sessions will use test data, not real customer records, so you don't need to worry about making mistakes. Now, please look at the sign-up sheet for next Monday and Tuesday. We're offering four sessions in total, three here in the office and one online. Please keep in mind that the session that starts first is already full. So if you haven't signed up yet, please choose one of the other three. The online session on Tuesday afternoon is mainly for people who work from home on Tuesdays. If you choose that one, you'll get a link by e-mail on Monday afternoon. Please write your name on the sheet at the front desk by Monday morning. If you can't join any of the four sessions, please e-mail me, and a recording of the training will be sent to you on Wednesday. After the training, everyone will also get a short guide to keep at their desk. If you have any questions, please let me know. Thanks very much, everyone, and have a good weekend. Good morning, everyone. Thank you for making time for this quick update before the weekend. I'd like to tell you where we are with the new customer system, and then explain how to sign up for the staff training next week. First, some good news. All of our customer records have now been moved to the new system. Nora's team worked very hard on the older files for more than a week, and they finished this morning. Also, the online booking page has been tested for almost three weeks now. Two problems have already been fixed, and the last one is being fixed right now. That means we're still on track to launch on Monday, December first. Before the launch, everyone in the office needs to join one two-hour training session. In the training, you'll practice entering customer information and checking bookings. Please note that the sessions will use test data, not real customer records, so you don't need to worry about making mistakes. Now, please look at the sign-up sheet for next Monday and Tuesday. We're offering four sessions in total, three here in the office and one online. Please keep in mind that the session that starts first is already full. So if you haven't signed up yet, please choose one of the other three. The online session on Tuesday afternoon is mainly for people who work from home on Tuesdays. If you choose that one, you'll get a link by e-mail on Monday afternoon. Please write your name on the sheet at the front desk by Monday morning. If you can't join any of the four sessions, please e-mail me, and a recording of the training will be sent to you on Wednesday. After the training, everyone will also get a short guide to keep at their desk. If you have any questions, please let me know. Thanks very much, everyone, and have a good weekend."
+  },
+  {
+   "id": "g01-rp",
+   "file": "audio/g01-rp.mp3",
+   "kind": "listening",
+   "duration": 143.57,
+   "key": "1fca19e8a1e19a8ca29fd76932bfccf96f811d9bee17e5031556704c50f319b8",
+   "transcript": "Good morning. Thanks for joining us. Which project are you going to tell us about today? Great. Could you give us a quick update? What's been done so far, what's happening now, and what's next? Take about a minute. Thanks. And how long have you been working on it? Some people feel this project is taking too much time. Wouldn't it be better to stop it and focus on something else? By the way, has anyone outside the team been told about it yet? Okay. When can we expect the next update?"
+  },
+  {
+   "id": "g01-rp2",
+   "file": "audio/g01-rp2.mp3",
+   "kind": "listening",
+   "duration": 204.26,
+   "key": "0fbe4f73022cbb8faeeefd6b66f81dec5b03768e0ede41e8cf7bcd65c793b4fb",
+   "transcript": "Good morning. Thanks for joining us. Which project are you going to tell us about today? Great. Could you give us a quick update? What's been done so far, what's happening now, and what's next? Take about a minute. Thanks. And how long have you been working on it? Some people feel this project is taking too much time. Wouldn't it be better to stop it and focus on something else? By the way, has anyone outside the team been told about it yet? Okay. When can we expect the next update?"
+  },
+  {
+   "id": "g01-s1",
+   "file": "audio/g01-s1.mp3",
+   "kind": "speaking",
+   "duration": 39.72,
+   "key": "9fa7996522417c96150fe0bcb6c40bc7c14abd67125bfc9d49d5913e5d703844",
+   "transcript": "Sure. We've been moving the customer records since the beginning of November, and more than eighty percent of them have been moved so far. The older files were saved in an old format, so Nora's team has been checking them one by one. Jordan's team has been testing it for two weeks. Two problems have been fixed, and the third one is being fixed right now. The sign-up sheet has been put at the front desk, and twenty people have signed up so far. Just to make sure I understand, you'd like us to use test data if the real records aren't ready? That makes sense. We're a little behind schedule, but we're still on track to launch on December first."
+  },
+  {
+   "id": "g01-s1-r",
+   "file": "audio/g01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 111.65,
+   "key": "e9bb83135e00d9533fa7855b099b483caed27a99a0be9f1331fa241fc94ae224",
+   "transcript": "Sure. We've been moving the customer records since the beginning of November, and more than eighty percent of them have been moved so far. The older files were saved in an old format, so Nora's team has been checking them one by one. Jordan's team has been testing it for two weeks. Two problems have been fixed, and the third one is being fixed right now. The sign-up sheet has been put at the front desk, and twenty people have signed up so far. Just to make sure I understand, you'd like us to use test data if the real records aren't ready? That makes sense. We're a little behind schedule, but we're still on track to launch on December first."
+  },
+  {
+   "id": "g02-l1",
+   "file": "audio/g02-l1.mp3",
+   "kind": "listening",
+   "duration": 116.38,
+   "key": "d00583654de6a578037ce02ef3c3e5a34a73fb789c518b3536a04be91fe5c67c",
+   "transcript": "Oakwood Office Supply, Customer Service. This is Leo Grant speaking. How can I help you? Hi, this is Sam from the Riverside Office in Elm Tower. I'm calling about the twelve chairs we ordered last week. I'm afraid there's a problem. I'm sorry to hear that. What happened? They arrived this morning, but two of them are damaged. One has a broken base, and the other has a torn seat. I'm very sorry about that. Were the boxes damaged too? Yes, one box was completely crushed. It must have been dropped. The driver must have noticed, too. He should have told us, but he just left the boxes at the front desk. You're right. He should have reported it. The chairs might have been damaged in our warehouse or in the truck. I'll check with both. Thank you. We need two good chairs by Monday, because two new staff members are starting that day. I understand. I can send replacements, or we can arrange a refund for the two damaged chairs. In either case, the delivery fee will be paid back. Just to make sure I understand, you'll send new chairs, and we don't have to pay the delivery fee? Not quite. You can choose a replacement or a refund, and the delivery fee will be paid back either way. I'll call you by Thursday with the options. Okay. I'd appreciate it if you could call me by Thursday afternoon. Of course. Again, I'm sorry about this. Thank you. I'll keep the damaged chairs until then."
+  },
+  {
+   "id": "g02-l2",
+   "file": "audio/g02-l2.mp3",
+   "kind": "listening",
+   "duration": 262.99,
+   "key": "69bc1407a7c3e5563d4b7f349837a825659706b4aec2c5562764860a0699f465",
+   "transcript": "Thanks for meeting, everyone. We need to figure out what happened with Pine Lake Hotel on Friday. Right. We were all online at three, and nobody from the hotel joined the video call. I waited until three twenty and even refreshed the page twice. Nothing. They must have had the wrong link. Maybe an old one from last month. That can't be it. I sent the link myself on Wednesday, and they replied to say thanks. Wait a minute. Didn't we change the meeting time on Thursday? Oh, yes. We moved it from two to three because Ms. Reed had another call. Then the hotel might have been looking at the old calendar invitation. That makes sense. Jordan, did you update the calendar invitation after we changed the time? No. I only sent them a quick e-mail about the new time. So they must have tried to join at two, and nobody was there. I should have sent a new invitation, not just an e-mail. That was my mistake. Let's not worry about whose fault it was. The important thing is to fix it quickly. Thanks, Alex. So what should we do first? I'll call the hotel this morning, apologize for the confusion, and suggest a new time. Good. When is everyone free this week? Wednesday morning at ten looks open for all of us. Wednesday at ten works for me. And right after your call, I'll send a new calendar invitation with the right time and link. Great. Could you also cancel the old invitation so there's no confusion? Good idea. I'll do that at the same time. And Sam, please let us know as soon as they confirm Wednesday. Will do. I'll call them as soon as I get back to my desk. Thanks, Sam. Sorry again, everyone. Don't worry about it. These things happen. Thanks for meeting, everyone. We need to figure out what happened with Pine Lake Hotel on Friday. Right. We were all online at three, and nobody from the hotel joined the video call. I waited until three twenty and even refreshed the page twice. Nothing. They must have had the wrong link. Maybe an old one from last month. That can't be it. I sent the link myself on Wednesday, and they replied to say thanks. Wait a minute. Didn't we change the meeting time on Thursday? Oh, yes. We moved it from two to three because Ms. Reed had another call. Then the hotel might have been looking at the old calendar invitation. That makes sense. Jordan, did you update the calendar invitation after we changed the time? No. I only sent them a quick e-mail about the new time. So they must have tried to join at two, and nobody was there. I should have sent a new invitation, not just an e-mail. That was my mistake. Let's not worry about whose fault it was. The important thing is to fix it quickly. Thanks, Alex. So what should we do first? I'll call the hotel this morning, apologize for the confusion, and suggest a new time. Good. When is everyone free this week? Wednesday morning at ten looks open for all of us. Wednesday at ten works for me. And right after your call, I'll send a new calendar invitation with the right time and link. Great. Could you also cancel the old invitation so there's no confusion? Good idea. I'll do that at the same time. And Sam, please let us know as soon as they confirm Wednesday. Will do. I'll call them as soon as I get back to my desk. Thanks, Sam. Sorry again, everyone. Don't worry about it. These things happen."
+  },
+  {
+   "id": "g02-l3",
+   "file": "audio/g02-l3.mp3",
+   "kind": "listening",
+   "duration": 101.66,
+   "key": "81dd9b5107c3aefa6790332719f1d21da376a78e7517db325e0143f234d941bb",
+   "transcript": "Number one. Why isn't Jordan here yet? A. He's been here since nine. B. He must have missed the early train. C. Yes, he's coming soon. Number two. The package was left outside in the rain. A. They should have rung the bell. B. It might rain tomorrow. C. I left the office at six. Number three. Should I have called the client first? A. Yes, I called you first. B. At the front desk. C. Don't worry. An e-mail was fine. Number four. I'm afraid we can't find your reservation. A. I'd like a quiet room, please. B. But I booked it a month ago. Could you check again? C. It's on the second floor. Number five. Where did the delivery form go? A. Yes, it went this morning. B. The uniform is in the closet. C. Nora might have taken it to her desk. Number six. Leo still hasn't replied to my message from Monday. A. He might not have seen it. Why don't you call him? B. I usually check my messages on Mondays. C. No, he didn't call me on Monday."
+  },
+  {
+   "id": "g02-l4",
+   "file": "audio/g02-l4.mp3",
+   "kind": "listening",
+   "duration": 252.91,
+   "key": "d65ea4f559dd2e6a7f792df5ba3bfcb548aedcae20a507e4577903ba15077810",
+   "transcript": "Hello, Sam. This is Leo Grant from Oakwood Office Supply. I'm calling on Thursday afternoon, December eleventh, about your order, number five one two seven. First, I want to apologize again for the two damaged chairs you received on Tuesday. As I promised, I checked with both our warehouse team and our delivery team. Our warehouse camera shows that all twelve boxes were in good condition when they were put on the truck on Tuesday morning. That means the chairs must have been damaged during delivery, inside the truck. The driver should have reported the crushed box to us and to your office right away. I've already spoken with our delivery manager, and the whole team has been reminded of our rules for damaged items. Now, about how we can fix this for you. I've just sent you an e-mail with a table of four options for the two damaged chairs. Before you choose, please note that the delivery fee of forty-five dollars will be paid back to your company, whichever option you pick. You can choose new chairs of the same model, a similar model that we have in stock right now, a refund for the two chairs, or a repair visit with a discount. You mentioned that two new staff members are starting on Monday. If your new staff need chairs before next week, the option with the earliest delivery is probably the best for you. That model normally costs twenty dollars more per chair, but we'll pay the difference, so there's no extra charge for you. Of course, if you'd prefer to wait for the same model, or if you'd rather take a refund or a repair, that's completely up to you. Please look at the table in my e-mail and let me know which option number you'd like. You can call me back at this number or simply reply to my e-mail. To deliver in time, we need your answer today, so could you let me know by six o'clock this evening? Thank you for your patience, Sam, and again, I'm very sorry for the trouble. Hello, Sam. This is Leo Grant from Oakwood Office Supply. I'm calling on Thursday afternoon, December eleventh, about your order, number five one two seven. First, I want to apologize again for the two damaged chairs you received on Tuesday. As I promised, I checked with both our warehouse team and our delivery team. Our warehouse camera shows that all twelve boxes were in good condition when they were put on the truck on Tuesday morning. That means the chairs must have been damaged during delivery, inside the truck. The driver should have reported the crushed box to us and to your office right away. I've already spoken with our delivery manager, and the whole team has been reminded of our rules for damaged items. Now, about how we can fix this for you. I've just sent you an e-mail with a table of four options for the two damaged chairs. Before you choose, please note that the delivery fee of forty-five dollars will be paid back to your company, whichever option you pick. You can choose new chairs of the same model, a similar model that we have in stock right now, a refund for the two chairs, or a repair visit with a discount. You mentioned that two new staff members are starting on Monday. If your new staff need chairs before next week, the option with the earliest delivery is probably the best for you. That model normally costs twenty dollars more per chair, but we'll pay the difference, so there's no extra charge for you. Of course, if you'd prefer to wait for the same model, or if you'd rather take a refund or a repair, that's completely up to you. Please look at the table in my e-mail and let me know which option number you'd like. You can call me back at this number or simply reply to my e-mail. To deliver in time, we need your answer today, so could you let me know by six o'clock this evening? Thank you for your patience, Sam, and again, I'm very sorry for the trouble."
+  },
+  {
+   "id": "g02-rp",
+   "file": "audio/g02-rp.mp3",
+   "kind": "listening",
+   "duration": 141.77,
+   "key": "948e42728311a7e7e4e1a1dbad2c9353830f8e1214e89cd715c4d959b9c624c5",
+   "transcript": "Customer Service. How can I help you today? I'm sorry to hear that. Could you tell me exactly what happened, from the beginning? Please take your time. I see. Have you contacted us about this before? I've checked our records, and everything looks normal on our side. Are you sure the problem wasn't on your side? Actually, our system says a refund was sent to you last week. Have you checked? So, what would you like us to do?"
+  },
+  {
+   "id": "g02-rp2",
+   "file": "audio/g02-rp2.mp3",
+   "kind": "listening",
+   "duration": 202.3,
+   "key": "f7127111dfd255494e912a3ee93a8bad3662e5cbb4be21ced2213934f86d7cd9",
+   "transcript": "Customer Service. How can I help you today? I'm sorry to hear that. Could you tell me exactly what happened, from the beginning? Please take your time. I see. Have you contacted us about this before? I've checked our records, and everything looks normal on our side. Are you sure the problem wasn't on your side? Actually, our system says a refund was sent to you last week. Have you checked? So, what would you like us to do?"
+  },
+  {
+   "id": "g02-s1",
+   "file": "audio/g02-s1.mp3",
+   "kind": "speaking",
+   "duration": 68.26,
+   "key": "fa273092e21456a672af8121f36cc22daf76e73a96329c9e8f2f2af16564f221",
+   "transcript": "Hi, this is Sam from the Riverside Office in Elm Tower. I'm calling about the twelve chairs we ordered last week. I'm afraid there's a problem. They arrived this morning, but two of them are damaged. One has a broken base, and the other has a torn seat. Yes, one box was completely crushed. It must have been dropped. The driver must have noticed, too. He should have told us, but he just left the boxes at the front desk. Thank you. We need two good chairs by Monday, because two new staff members are starting that day. Just to make sure I understand, you'll send new chairs, and we don't have to pay the delivery fee? Okay. I'd appreciate it if you could call me by Thursday afternoon."
+  },
+  {
+   "id": "g02-s1-r",
+   "file": "audio/g02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 144.6,
+   "key": "ff91b7457163fd431d2a9f89f9a444e7d0f769653338648a921d4f90aa396c89",
+   "transcript": "Hi, this is Sam from the Riverside Office in Elm Tower. I'm calling about the twelve chairs we ordered last week. I'm afraid there's a problem. They arrived this morning, but two of them are damaged. One has a broken base, and the other has a torn seat. Yes, one box was completely crushed. It must have been dropped. The driver must have noticed, too. He should have told us, but he just left the boxes at the front desk. Thank you. We need two good chairs by Monday, because two new staff members are starting that day. Just to make sure I understand, you'll send new chairs, and we don't have to pay the delivery fee? Okay. I'd appreciate it if you could call me by Thursday afternoon."
+  },
+  {
+   "id": "g03-l1",
+   "file": "audio/g03-l1.mp3",
+   "kind": "listening",
+   "duration": 84.77,
+   "key": "09c0c2a852458f2674dc2e565d4e998364abf124dd031a7c1231e1c025c050bf",
+   "transcript": "Do you have a few minutes? I'd like to propose two changes for our meeting rooms. Sure. People have been complaining about the rooms for months. Exactly. In our survey, sixty-eight percent of the staff said they often can't find a free room. However, most of our meetings only have two to four people. I see. So what do you have in mind? I suggest that we turn the storage room into two small meeting rooms. But why two small rooms? Why not one large one? A large room would cost about twenty-five thousand dollars, whereas two small rooms would cost about sixty-four hundred. That's a big difference. And the second change? I'd recommend using a booking app. If nobody checks in within ten minutes, the room is released so that other people can use it. I like the idea, but there may be some practical issues. Could you give me an example? Well, for example, where would we put all the boxes from the storage room? They could be moved to the basement. In order to keep the cost low, we could move them ourselves. Good idea. As a result, the rooms would be ready sooner, too. Could you write it all up for me? Of course. I'll send you a short proposal today."
+  },
+  {
+   "id": "g03-l2",
+   "file": "audio/g03-l2.mp3",
+   "kind": "listening",
+   "duration": 315.43,
+   "key": "ed62602dd96fed18a00babfdacb7e83d10966ceba107ebb89f6ce245743d630f",
+   "transcript": "Thanks for meeting, both of you. We need to finish our website proposal for Lakeview Hotel this week. Right. I checked their notes from last Friday. Their budget is fifteen thousand dollars. Fifteen thousand? A full new website with online booking would cost about twenty-two thousand dollars. Exactly. Their budget is fifteen thousand, whereas the full site is twenty-two. So we can't offer everything at once. What if we cut the photo gallery and the local guide pages? That wouldn't help much. The design and the booking system are the expensive parts. Then I suggest that we do it in two stages so that the hotel can spread the cost over two years. That makes sense. What would go in stage one? The new booking page and the phone version this year, and the rest of the site next year. I agree that the booking page should come first, in order to increase online bookings. However, I need to check the exact cost of stage one. Hmm. I'm not sure the hotel will go for that. Why do you say that, Alex? They want the whole site ready before the summer. Their manager told me that last week. That's a fair point. However, if they want everything before the summer, they'll need to add seven thousand dollars to their budget. And most of their guests book on their phones anyway. If the new booking page is working by the summer, they'll see results right away. Right. We can show them how many extra bookings the new page could bring. As a result, a two-stage plan will look much more practical. Okay, that might work, especially if stage one stays clearly under fifteen thousand. I can estimate the cost of stage one by Wednesday. Great. Once I have your numbers, I'll write the proposal by Thursday. And I'll find two booking pages we've built for other hotels, so that we can attach them as examples. Perfect. Let's meet again briefly on Wednesday afternoon, after Nora sends the estimate. Sounds good. I'll start on the numbers today. Thanks for meeting, both of you. We need to finish our website proposal for Lakeview Hotel this week. Right. I checked their notes from last Friday. Their budget is fifteen thousand dollars. Fifteen thousand? A full new website with online booking would cost about twenty-two thousand dollars. Exactly. Their budget is fifteen thousand, whereas the full site is twenty-two. So we can't offer everything at once. What if we cut the photo gallery and the local guide pages? That wouldn't help much. The design and the booking system are the expensive parts. Then I suggest that we do it in two stages so that the hotel can spread the cost over two years. That makes sense. What would go in stage one? The new booking page and the phone version this year, and the rest of the site next year. I agree that the booking page should come first, in order to increase online bookings. However, I need to check the exact cost of stage one. Hmm. I'm not sure the hotel will go for that. Why do you say that, Alex? They want the whole site ready before the summer. Their manager told me that last week. That's a fair point. However, if they want everything before the summer, they'll need to add seven thousand dollars to their budget. And most of their guests book on their phones anyway. If the new booking page is working by the summer, they'll see results right away. Right. We can show them how many extra bookings the new page could bring. As a result, a two-stage plan will look much more practical. Okay, that might work, especially if stage one stays clearly under fifteen thousand. I can estimate the cost of stage one by Wednesday. Great. Once I have your numbers, I'll write the proposal by Thursday. And I'll find two booking pages we've built for other hotels, so that we can attach them as examples. Perfect. Let's meet again briefly on Wednesday afternoon, after Nora sends the estimate. Sounds good. I'll start on the numbers today."
+  },
+  {
+   "id": "g03-l3",
+   "file": "audio/g03-l3.mp3",
+   "kind": "listening",
+   "duration": 107.86,
+   "key": "624a9541917987f5e4cd941a271c8d36ae2d1ae60513ff43e6de105c05a52908",
+   "transcript": "Number one. Why don't we move the team lunch to Friday? A. I had lunch at twelve. B. Good idea. More people are in the office then. C. Because it was moved. Number two. The client says our price is too high. A. What if we offered a smaller package? B. It's on the top floor. C. The client arrived at ten. Number three. Should we book the large room or two small ones? A. Yes, we should. B. The book is on the small table. C. It depends on how many people are coming. Number four. We need to cut our printing costs. A. The printer is next to the kitchen. B. I suggest that we print only the final versions. C. It cost about five dollars. Number five. Did Ms. Reed approve the storage room plan? A. It's on the fourth floor. B. She's our manager. C. She wants to see a short proposal first. Number six. We should finish the survey before Friday so that we can share the results on Monday. A. I'll send a reminder to the team this afternoon. B. Monday is my favorite day. C. No, I didn't finish it last Friday."
+  },
+  {
+   "id": "g03-l4",
+   "file": "audio/g03-l4.mp3",
+   "kind": "listening",
+   "duration": 332.14,
+   "key": "5194cd8b441ca5a8ce67136e76f42c69a94039f51d8921825504581698bdaa5c",
+   "transcript": "Good morning, everyone, and thank you for coming to this building meeting. I'm Ruth Diaz from the Elm Tower Building Office. Today I'd like to share a proposal for reducing our energy costs, and I'd like to hear your views. Over the past two years, electricity and heating costs in Elm Tower have risen by twenty percent. If we do nothing, rents will have to go up more sharply next year. In order to keep next year's rent increase small, we'd like to start with one energy-saving project this year. Please take a look at the four options on the handout in front of you. Each option has a different cost and a different saving per year. Solar panels on the roof would save the most money each year, whereas they cost far more than the other options. Window film has the lowest cost. However, the yearly saving is quite small, so it would take ten years to pay for itself. Smart heating controls are somewhere in the middle, and we may look at them again next year. For this year, we suggest that we begin with the option that pays for itself the fastest. It fits our current maintenance budget, and it starts saving money right away. I know some of you are worried about noise during working hours. That's why all the work would be done in the evenings and on weekends, so that your teams are not disturbed. As a result, the building could start saving money this year, without any effect on your daily work. Before we make a final decision, we want to hear from every office in the building. I'll send you a link to a short online survey this afternoon. Please answer it by Friday, February sixth, so that we can confirm the plan at next month's meeting. Thank you, and I'm happy to take any questions now. Good morning, everyone, and thank you for coming to this building meeting. I'm Ruth Diaz from the Elm Tower Building Office. Today I'd like to share a proposal for reducing our energy costs, and I'd like to hear your views. Over the past two years, electricity and heating costs in Elm Tower have risen by twenty percent. If we do nothing, rents will have to go up more sharply next year. In order to keep next year's rent increase small, we'd like to start with one energy-saving project this year. Please take a look at the four options on the handout in front of you. Each option has a different cost and a different saving per year. Solar panels on the roof would save the most money each year, whereas they cost far more than the other options. Window film has the lowest cost. However, the yearly saving is quite small, so it would take ten years to pay for itself. Smart heating controls are somewhere in the middle, and we may look at them again next year. For this year, we suggest that we begin with the option that pays for itself the fastest. It fits our current maintenance budget, and it starts saving money right away. I know some of you are worried about noise during working hours. That's why all the work would be done in the evenings and on weekends, so that your teams are not disturbed. As a result, the building could start saving money this year, without any effect on your daily work. Before we make a final decision, we want to hear from every office in the building. I'll send you a link to a short online survey this afternoon. Please answer it by Friday, February sixth, so that we can confirm the plan at next month's meeting. Thank you, and I'm happy to take any questions now."
+  },
+  {
+   "id": "g03-rp",
+   "file": "audio/g03-rp.mp3",
+   "kind": "listening",
+   "duration": 158.98,
+   "key": "ce617d2e8061f88c757fc5f6da0204a246a694d11605a588466f614d69166979",
+   "transcript": "Hi, thanks for coming in. So, what would you like to propose? Interesting. Could you explain your idea? What's the problem now, what exactly do you suggest, and how would it help? Take about a minute. And roughly how much would it cost? Honestly, I think people are used to the way things are now. Why should we change anything? If we only had half the money you need, what would you do? Okay. Could you send me a short written proposal? When could you have it ready?"
+  },
+  {
+   "id": "g03-rp2",
+   "file": "audio/g03-rp2.mp3",
+   "kind": "listening",
+   "duration": 221.28,
+   "key": "28376b79a94fdac5518b214097461fb6266d4b319c4a231a6425e69c606c1b0b",
+   "transcript": "Hi, thanks for coming in. So, what would you like to propose? Interesting. Could you explain your idea? What's the problem now, what exactly do you suggest, and how would it help? Take about a minute. And roughly how much would it cost? Honestly, I think people are used to the way things are now. Why should we change anything? If we only had half the money you need, what would you do? Okay. Could you send me a short written proposal? When could you have it ready?"
+  },
+  {
+   "id": "g03-s1",
+   "file": "audio/g03-s1.mp3",
+   "kind": "speaking",
+   "duration": 33.26,
+   "key": "0d1749f200da36a2c28a2a4216a65cbdb5b3c830df4339bef3a4a540b75d78d5",
+   "transcript": "Do you have a few minutes? I'd like to propose two changes for our meeting rooms. I suggest that we turn the storage room into two small meeting rooms. A large room would cost about twenty-five thousand dollars, whereas two small rooms would cost about sixty-four hundred. I'd recommend using a booking app. If nobody checks in within ten minutes, the room is released so that other people can use it. Could you give me an example? They could be moved to the basement. In order to keep the cost low, we could move them ourselves."
+  },
+  {
+   "id": "g03-s1-r",
+   "file": "audio/g03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 92.11,
+   "key": "b130d4a8e6f22581d26d3978b555be806235282c896e479c9988a9ec0e808d90",
+   "transcript": "Do you have a few minutes? I'd like to propose two changes for our meeting rooms. I suggest that we turn the storage room into two small meeting rooms. A large room would cost about twenty-five thousand dollars, whereas two small rooms would cost about sixty-four hundred. I'd recommend using a booking app. If nobody checks in within ten minutes, the room is released so that other people can use it. Could you give me an example? They could be moved to the basement. In order to keep the cost low, we could move them ourselves."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -2377,6 +2614,45 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イアウウアイウイアイウアイイウアイアウイアウアイイアウアイアウ"
+  },
+  "source/units/g01.md": {
+   "items": 35,
+   "keys": {
+    "ア": 12,
+    "イ": 12,
+    "ウ": 10,
+    "エ": 1
+   },
+   "maxShare": 0.34,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イウアアウイアウイウアイウアイイウエイアウアイウアアイイアウイウアイア"
+  },
+  "source/units/g02.md": {
+   "items": 35,
+   "keys": {
+    "ア": 10,
+    "イ": 12,
+    "ウ": 12,
+    "エ": 1
+   },
+   "maxShare": 0.34,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イアウウアウイアイイウイウイウエアアイアウイアウアイウイアウイウアイウ"
+  },
+  "source/units/g03.md": {
+   "items": 35,
+   "keys": {
+    "ア": 11,
+    "イ": 12,
+    "ウ": 10,
+    "エ": 2
+   },
+   "maxShare": 0.34,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イウアウアイウイアイウアウイアエエウアイウイアイウアイイアウイウアアイ"
   },
   "source/units/p00.md": {
    "items": 11,

@@ -1,4 +1,4 @@
-# Course blueprint — 大人の英語 B1 自立（and the built A2 and A1+ stages）
+# Course blueprint — 大人の英語 B2 仕事と社会で使う（and the built B1, A2 and A1+ stages）
 
 Owner Post 233400 (2026-12-12): a separate adult path from zero toward everyday conversation and TOEIC L&R 800, quality
 deciding length, no score or duration promise. The stage table and prerequisite chains are in `PLAN.md`; this file is the
@@ -9,7 +9,8 @@ editorial integration and educational QA; lead decides publication.
 
 - Same course `english-adult`, same deck 大人の英語 and note type; a unit's subdeck is appended to `deck_offsets` when it
   first has cards, so no published ID moves. Unit id letters: S = A0 sounds, A = A1 scenes, D = A1+ daily life,
-  E = A2 practical, F = B1 independent, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1).
+  E = A2 practical, F = B1 independent, G = B2 work and public life, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1,
+  C05 B2).
 - Every unit keeps: a retrieval opener of 3 fresh items on the earlier lessons it builds on (named after the stage-check
   items that test them, so a miss points to that lesson); a model dialogue with a repair move; a short grammar section
   (`pattern` tables at most 2, a form table, one Japanese-speaker trap); 8 key expressions; connected speech;
@@ -23,7 +24,72 @@ editorial integration and educational QA; lead decides publication.
   check, `npm run verify`, `npm run test:browser`, a page-turn walkthrough with screenshots, a site diff showing only
   english-adult and the shared index files changed.
 
-## B1 自立 — route
+## B2 仕事と社会で使う — route
+
+Owner Post 233400: the path aims at TOEIC L&R 800 and practical four skills. B2 builds the skills that goal rests on
+(longer listening, longer reading under time, extended speaking and writing) with original material only: no exam items,
+no exam names on the pages, no score claims. Timed exam-format practice is the separate stage after B2 (PLAN).
+PLAN chains at their B2 step: listening "following a talk and predicting from the question first" grows to three-person
+discussions and two-minute talks; reading reaches "several linked documents under time" (three documents) and articles;
+grammar moves from meaning to accuracy (error correction, word families, linking words); speaking reaches "giving and
+defending an opinion" as a one-minute explanation followed by questions and a challenge; writing reaches reports,
+complaints and proposals of 150-200 words. Settings: one office team (the Riverside Office in Elm Tower) through a
+project launch, a supplier problem, a proposal, a meeting summary, a report on data and a project review.
+
+| Id | Title (working) | Main content | Builds on | Minutes |
+|---|---|---|---|---|
+| G01 | 進み具合を報告する（現在完了進行形・has been / is being ＋過去分詞） | have / has been ~ing with for / since and How long have you been ~ing?, process vs counted result (We've moved 80% of the records.), state verbs without ~ing; the passive with has been and is being + past participle. Scene: a weekly project meeting before a system launch; reading: a status table, an IT manager's delay e-mail and the manager's plan update (three documents); discussion: a slow booking page; talk: training sessions with a sign-up sheet; writing: a progress report | E04/E05 (present perfect), F04 (passive), C03 Q4/13/14/16/25/26 and Q5/12/19/24, C04 Q6/10/14/17/27 | 80 |
+| G02 | 苦情を伝え、解決を求める（must have / might have / can't have ＋過去分詞・should have） | guessing about the past from evidence (must / might / may / could / can't have + past participle, with been for the passive), should / shouldn't have for the right action that did not happen, had to for a past duty; complaint moves (I'm afraid there's a problem with ~, I'd appreciate it if you could ~, Could you let me know by ~?). Scene: damaged office chairs, a call to the supplier; reading: a news article on delivery problems (sentence insertion, NOT true); discussion: why a client missed a video meeting; talk: the supplier's voicemail with a table of options; writing: a complaint e-mail | E02 (should), F04 (passive), G01, C03 Q1/2/10/22 | 80 |
+| G03 | 提案する（I suggest that we ~・so that / in order to・however / whereas / as a result） | I'd like to propose ~ / I suggest that we + base form / I'd recommend ~ing / What if we ~?; purpose with so that + subject + can and in order to; however (new sentence), whereas, as a result, therefore. Scene: proposing small meeting rooms and a booking app; reading: a survey, a proposal memo and the building office's reply (three documents); discussion: fitting a client's website proposal to its budget; talk: energy-saving options with a cost table; writing: a proposal with a budget | E03 (comparison), F06 (if), F03 (although / because), C03 Q7/11/18/20/23, C04 Q4/12/15/19/29 and Q9/13/16/22/26 | 80 |
+| G04 | 話し合いの内容をまとめて伝える（時制を一つ前にする伝え方：said that ~ would / asked if ~ / wanted to know whether） | reported statements, questions and requests with the tense moved back, and when it does not move; summarising a meeting for someone who missed it. Reading: an article; writing: a meeting summary | F04 (says that, asked us to), G01, G03 | 80 |
+| G05 | データを説明する（分詞の修飾・, which の補足・増減の言い方） | participles after nouns (products made in ~, people working from home), non-defining which / who, rose / fell by ~ percent, the number of ~. Reading: three documents with a chart; writing: a short report describing a chart | F05 (defining relative clauses), E03, G01 | 80 |
+| G06 | ふりかえって意見を述べる（if ＋ had ＋過去分詞, would have ~・I wish ~・While it is true that ~） | the third conditional and I wish for a project review; balanced opinions on a public issue (While it is true that ~, ~ / On the other hand, ~). Reading: an article; writing: an opinion essay with a counter-argument | F06 (unreal if), G02 (should have), F03 | 80 |
+| C05 | B2のまとめチェック | cumulative G01-G06 in the C04 shape at B2 length: three-person discussions, quick replies with statements, a two-minute talk with a graphic, three documents and an article read under time, error correction and word forms; about 36 receptive items tagged by unit (and by the B1 lesson where it carries the item); a one-minute explanation with a challenge; a 150-200 word proposal or report; routing; doubles as the skip check for the stage; no cards | all | 60 |
+
+First increment: this map + G01, G02, G03. Second: G04, G05, G06. Third: C05.
+Built 2026-12-13: G01–G03 (C04's pass and skip rows link G01; G03's last routing row waits for G04).
+
+## What B2 adds to the unit (one step along each PLAN chain)
+
+- **Minutes 80:** explain 10, practice 10, listening 18, reading 12, writing 12, speaking 15, check 3.
+- **Section order (same 16 sections as B1):** 1 ふりかえり, 2 会話を聞く, 3 文法, 4 8つの表現, 5 自然な速さで聞こえる形,
+  6 声に出して繰り返す, 7 練習, 8 読む, 9 話してみる（台本なし: 1分の説明と質問）, 10 聞き取りの確認（3人の話し合い）,
+  11 説明を聞く, 12 応答を選ぶ, 13 書いてみる, 14 確認, 15 次に進む, 16 表現のカード. Tracks: l1, l2, l3, l4, rp, rp2, s1.
+- **Dialogue repair grows:** 14-16 lines; the learner's speaker checks understanding in their own words or asks for an
+  example (Just to make sure I understand, ~? / Could you give me an example?) instead of asking for a repeat.
+- **Accuracy step in practice:** 24 items; 基本 6 choice + 6 fill; 標準 3 order (one with an extra word), 4 choice (two
+  word-form items), 2 `correct` items (one error of the lesson's kind), 3 translate.
+- **Discussion (section 10):** `<unit>-l2` is three people (Woman, Man, and Woman 2 or Man 2, two new role labels with
+  their own voices), 22-28 lines, about 2 minutes, `repeat: 2`, 5 questions read first, including one **intention item**
+  (what a speaker means by a quoted phrase, answered from context) and one about what happens next.
+- **Talk (section 11):** `<unit>-l4`, one speaker, 2-2.5 minutes (16-22 lines), `repeat: 2`, a graphic of 4-7 rows,
+  4 questions: purpose, detail, one that needs the graphic, and what listeners are asked to do.
+- **Quick replies (section 12):** 6 items; at least 2 prompts are statements or suggestions, at least 3 keys indirect.
+- **Reading (section 8):** target 8 minutes, 5 questions with four options. Odd lessons: three linked documents (280-360
+  words, one of them a table), with one question across two documents and one across the table and an e-mail. Even
+  lessons: one article (300-380 words) with a NOT-true item and a sentence-insertion item ([1]-[4]).
+- **Speaking (section 9):** notes before the track (decide, then about a minute of key words, no script); six turns: an
+  opener (8 s), a **one-minute explanation** (`pause: 60`), a follow-up (8 s), a **challenge** to defend with "I
+  understand ~, but ~ because ~" (`pause: 25`), an unexpected turn (8 s), a close (8 s). Retry `rp2`: speed 0.8, pauses
+  12 / 90 / 12 / 35 / 12 / 12, with a three-part outline frame for the explanation.
+- **Writing (section 13):** 150-200 words in paragraphs (report, complaint, proposal, summary, data report, essay), four
+  named points, facts from a given message or table; same 4-criterion rubric, structure judged under 明瞭さ.
+- **Cards:** 16 per unit (the 8 expressions and 8 collocations or word-family members).
+
+## How C04 routing feeds B2
+
+- C04's pass row and its skip row link G01 (B2 published) instead of saying the next stage is not out. The other rows
+  still send the learner back into B1.
+- Openers name C04 items for B1 lessons (C04 item map: F01 Q1/7/21/23/24, F02 Q2/3/8/25/30, F03 Q9/13/16/22/26, F04
+  Q6/10/14/17/27, F05 Q5/11/18/20/28, F06 Q4/12/15/19/29), C03 items for A2 lessons, and the lesson only for earlier
+  B2 lessons until C05 exists.
+- Level fences per lesson (learner lines): G01-G03 no third conditional / would have, no I wish, no tense-shifted reported
+  speech, no non-defining relative clauses, no participle clauses; G01 also no must / should have + past participle.
+- Traps: G01 *I work here since 2019* and *The report has been send*; G02 *He must forgot* and must have for a past duty;
+  G03 *I suggest you to ~* and *It's cheaper, however it takes longer*.
+- Vocabulary stays in work and public-life topics (projects, suppliers, deliveries, offices, budgets, energy, clients).
+
+## B1 自立 — route（built）
 
 PLAN: "Hold a conversation, tell a story, give opinions with reasons, read longer texts." A2 gave the learner the
 present continuous, should, comparison, the present perfect (experience; just / already / yet), the past continuous,
