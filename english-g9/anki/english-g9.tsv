@@ -15,6 +15,18 @@ g9-r01-009	Could you tell me where the information center is?	案内所がどこ
 g9-r01-010	Tom told me that he was busy.	トムは私に忙しいと言いました。	Lisa told us that the cake was delicious.	リサは私たちに、そのケーキはおいしいと言いました。	T で始まる7語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-011	more than once	2回以上	I have visited that castle more than once.	私はあの城を2回以上訪れたことがあります。	m で始まる3語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::phrase
 g9-r01-012	a long time ago	ずっと昔に	My grandfather lived in Hokkaido a long time ago.	私の祖父は、ずっと昔に北海道に住んでいました。	a で始まる4語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::phrase
+g9-r02-001	The man running in the park is my uncle.	公園を走っている男性は私のおじです。	The girl waiting at the bus stop is my cousin.	バス停で待っている女の子は私のいとこです。	T で始まる9語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-002	This is a song written by a junior high school student.	これは中学生が書いた歌です。	That is a house built by my grandfather.	あれは祖父が建てた家です。	T で始まる11語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-003	My grandfather was born in Osaka.	私の祖父は大阪で生まれました。	Ms. Green was born in Australia.	グリーン先生はオーストラリアで生まれました。	M で始まる6語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-004	I am interested in Japanese castles.	私は日本の城に興味があります。	Ken is interested in Japanese music.	ケンは日本の音楽に興味があります。	I で始まる6語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-005	I have a cousin who plays the guitar well.	私にはギターを上手にひくいとこがいます。	Mika knows a girl who speaks French.	ミカはフランス語を話す女の子を知っています。	I で始まる9語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-006	This is a train which goes to Osaka.	これは大阪へ行く電車です。	I have a dictionary which is very useful.	私はとても役に立つ辞書を持っています。	T で始まる8語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-007	The bag I bought at the store is very light.	その店で買ったかばんはとても軽いです。	The omelet my mother made was delicious.	母が作ったオムレツはおいしかった。	T で始まる10語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-008	The pictures we took in Kyoto are in this book.	私たちが京都で撮った写真はこの本の中にあります。	The boys playing soccer over there are my friends.	あそこでサッカーをしている男の子たちは私の友だちです。	T で始まる10語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-009	I wish I could travel abroad with my family.	家族と海外旅行に行けたらいいのになあ。	I wish I could swim as fast as Yuki.	ユキと同じくらい速く泳げたらいいのになあ。	I で始まる9語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-010	If I were you, I would talk to Ms. Green.	もし私があなたなら、グリーン先生に話すのに。	If I were you, I would rest at home today.	もし私があなたなら、今日は家で休むのに。	I で始まる10語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::sentence
+g9-r02-011	the one I like the best	私が一番好きなもの	Tom bought the one he liked the best.	トムは一番気に入ったものを買いました。	t で始まる6語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::phrase
+g9-r02-012	the country I want to visit	私が訪れたい国	Canada is the country I want to visit the most.	カナダは私が一番訪れたい国です。	t で始まる6語		R02 2学期のまとめテスト（50分・100点）	english-g9::r02 english-g9::phrase
 g9-u01-001	have been to ~	〜へ行ったことがある	I have been to Osaka twice.	私は大阪へ2回行ったことがあります。	have ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
 g9-u01-002	has been to ~	〜へ行ったことがある（主語がhe/she/1人）	Yuki has been to Okinawa once.	ユキは沖縄へ1回行ったことがあります。	has ＋ beの過去分詞 ＋ to		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase
 g9-u01-003	have visited ~	〜を訪れたことがある	We have visited that museum before.	私たちは以前にその博物館を訪れたことがあります。	have ＋ visit の過去分詞		U01 現在完了①　経験　have ＋ 過去分詞・ever / never	english-g9::u01 english-g9::phrase

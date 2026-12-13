@@ -302,3 +302,27 @@ Reading R1 (Ken's speech, もし私がみどり市の市長だったら) ends on
 I will help) and I wish I were the mayor, but I can start with small things today. 26 cards append the U08 subdeck
 (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08]).
 Next: R02 Term 2 cumulative test over U05-U08.
+
+## R02 Term 2 cumulative test (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's item-by-item design and the U05–U08 key rules; a Sonnet
+agent converted it in the Grade 9 R01 shape (correct option first), Opus edited it, placed the keys with the seeded script
+(seed 8: ア4 イ4 ウ5 エ5) and re-lettered the answer table. Shape and point split as R01 (50-minute test + 35 minutes of
+marking and review; listening 20, grammar 16, order 12, correction 8, table + text 12, story 16, writing 16). Every section
+mixes U05–U08 with U01–U04 and Grade 8 recycling (passive, comparison, It is ～ to ～, when / if / because). Low-rate exam
+formats: two listening answers written in English (the thing he misses the most → He misses ～; What would ～ do if ～? →
+He would ～, partial credit stated), a survey table plus a report with a subtraction question (10 − 3), a story order item
+with events lettered A–D, and an e-mail reply under conditions (a country and a reason, If I could / If I lived ～, I would ～,
+a noun explained from behind). Converter fixes: Hokkaido → Osaka (TTS), read → bring where the TTS may say red, science
+(not known) removed, the survey numbers changed so the 問2 answer no longer equals another row (11 / 10 / 5 / 4), the story
+問2 key says 「ユキのように泳ぎたい」 as the letter does, the error-analysis map corrected, card 012 no longer repeats R01.
+Editor changes: grammar A (1) became Look at the boy (___) with Ms. Green. (after Do you know the boy, talks / talked also
+made a sentence), correction (4) I wish I can fly ～ gained , but I can't. so I hope is no longer a one-word repair, and the
+story's last line says the ten-year-old Mika instead of the ten-year-old girl.
+Blind solve (fresh Sonnet, test cut at 3. 採点と復習): 18/18 keys; applied from its flags: order (1) uses my book (with a
+and the both given, A girl reading the book ～ used the same words), the doubled （1語不要） in order (4) removed (the build
+adds it from extra), and story 問2 asks なぜだと考えられますか (the reason is inferred from the next sentences). Already
+covered: that for who and from / at the library are in ALT; have been ～ing is taught in U02.
+Audio: small.en drops America at the start of America was third in R1; medium.en (word timings) hears it, reviewed.
+12 cards append the R02 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08, r02]).
+Next: Term 3 (U09 and the Grade 9 final test) and entrance-exam practice; route in the Grade 9 plan above.

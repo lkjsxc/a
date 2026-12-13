@@ -134,23 +134,37 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "r02",
+   "title": "2学期のまとめテスト（50分・100点）",
+   "group": "中3 第2部 2学期の文法",
+   "minutes": {
+    "listening": 14,
+    "practice": 21,
+    "reading": 22,
+    "writing": 15,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 9,
-  "cards": 220,
-  "ankiCards": 440,
-  "apkgMedia": 440,
-  "siteAudio": 55,
-  "siteAudioSeconds": 3139.9,
+  "units": 10,
+  "cards": 232,
+  "ankiCards": 464,
+  "apkgMedia": 464,
+  "siteAudio": 62,
+  "siteAudioSeconds": 3717.1,
   "diagrams": 26,
-  "listening_tracks": 27,
+  "listening_tracks": 30,
   "practice_basic": 120,
-  "practice_exam": 140,
-  "practice_items": 499,
+  "practice_exam": 160,
+  "practice_items": 534,
   "practice_standard": 96,
-  "reading_passages": 10,
-  "speaking_tracks": 18
+  "reading_passages": 12,
+  "speaking_tracks": 20
  },
  "audio": [
   {
@@ -208,6 +222,62 @@
    "duration": 71.38,
    "key": "fbccd1d6d8bb261931c2118589a665270675f753215790c696a9087019767229",
    "transcript": "One evening, his grandfather showed Ken an old picture of a wooden bridge. He told Ken that he met Ken's grandmother on that bridge a long time ago. Ken asked him where the bridge was, but his grandfather did not know where it was now. The next morning, his grandfather let Ken use his old camera. He asked Ken to take a picture of the bridge. Since that day, Ken has used the camera many times."
+  },
+  {
+   "id": "r02-l1",
+   "file": "audio/r02-l1.mp3",
+   "kind": "listening",
+   "duration": 151.58,
+   "key": "e6ceb2b15bd99fc35bc0db0c4e17f29dc5660766553d000677c2891a32d57d36",
+   "transcript": "Number one. Look at this picture of my family in Canada, Tom. The man standing by the window is my uncle, and the boy holding a cat is my brother. Oh, your brother looks very happy. Does your cousin live near your uncle? Yes, he does. Question. Who is the boy holding a cat? Number two. That's a nice new bag, Ken. Did your mother buy it? No. This is the bag my aunt bought for me in Osaka. My old bag is the one my father gave me. It looks very light. Question. Who bought Ken's new bag? Number three. Are you going to the Midori Park festival on Saturday, Daniel? I wish I could go, Mika, because I love festivals. But I have to practice for my tennis match that day. That's too bad. I'll take some pictures for you. Question. Why can't Daniel go to the festival? Number four. I'm so sorry I'm late, Yuki. My bus was ten minutes late. That's OK, Lisa. I've been waiting here at Midori Station for twenty minutes, but I had a good book. Let's go to the bookstore now. Question. How long has Yuki been waiting? Number one. Look at this picture of my family in Canada, Tom. The man standing by the window is my uncle, and the boy holding a cat is my brother. Oh, your brother looks very happy. Does your cousin live near your uncle? Yes, he does. Question. Who is the boy holding a cat? Number two. That's a nice new bag, Ken. Did your mother buy it? No. This is the bag my aunt bought for me in Osaka. My old bag is the one my father gave me. It looks very light. Question. Who bought Ken's new bag? Number three. Are you going to the Midori Park festival on Saturday, Daniel? I wish I could go, Mika, because I love festivals. But I have to practice for my tennis match that day. That's too bad. I'll take some pictures for you. Question. Why can't Daniel go to the festival? Number four. I'm so sorry I'm late, Yuki. My bus was ten minutes late. That's OK, Lisa. I've been waiting here at Midori Station for twenty minutes, but I had a good book. Let's go to the bookstore now. Question. How long has Yuki been waiting?"
+  },
+  {
+   "id": "r02-l2",
+   "file": "audio/r02-l2.mp3",
+   "kind": "listening",
+   "duration": 111.0,
+   "key": "1051f753ad9ba6380feae3111e0a6cc45c137ec82b043ad25595166dad064b61",
+   "transcript": "Winter vacation starts next week, Lisa. Do you have any plans? I'm going to Tokyo to visit my cousin who lives there. My brother is going to Osaka with my uncle. That sounds fun. Have you ever been to Tokyo before? Yes, I went there two years ago. How about you, Tom? I've never been to Tokyo. I'm going to stay home and help my family clean the house. Oh, I see. Is there any place you want to visit in Tokyo someday? Yes. The place I want to visit the most is the big museum there. I wish I could go to Tokyo with you. Then I'll go there and send you some pictures. I'll also bring a book written in easy English on the train. Thank you, Lisa. Let's go to Midori Library together after the vacation, and I'll tell you all about Tokyo. Sounds good. Have a great trip! Winter vacation starts next week, Lisa. Do you have any plans? I'm going to Tokyo to visit my cousin who lives there. My brother is going to Osaka with my uncle. That sounds fun. Have you ever been to Tokyo before? Yes, I went there two years ago. How about you, Tom? I've never been to Tokyo. I'm going to stay home and help my family clean the house. Oh, I see. Is there any place you want to visit in Tokyo someday? Yes. The place I want to visit the most is the big museum there. I wish I could go to Tokyo with you. Then I'll go there and send you some pictures. I'll also bring a book written in easy English on the train. Thank you, Lisa. Let's go to Midori Library together after the vacation, and I'll tell you all about Tokyo. Sounds good. Have a great trip!"
+  },
+  {
+   "id": "r02-l3",
+   "file": "audio/r02-l3.mp3",
+   "kind": "listening",
+   "duration": 89.4,
+   "key": "64ac22e0f9f1535394d085ad21dd166701409b18dbb849a160481adef97583c4",
+   "transcript": "Good morning, class. Winter vacation is coming soon. Today I want to tell you about winter in my town in America. It often snows there in December, and the parks are covered with white snow. The thing I miss the most in Japan is the apple pie my mother makes every winter. My little sister always helps her make it, and it is always delicious. I can't go home this year, so I'm a little sad. If I were in America now, I would make a big snowman with my sister. What will you do this winter vacation? Please tell me after class. Question one. What does Mr. Brown miss the most? Question two. What would Mr. Brown do if he were in America now? Good morning, class. Winter vacation is coming soon. Today I want to tell you about winter in my town in America. It often snows there in December, and the parks are covered with white snow. The thing I miss the most in Japan is the apple pie my mother makes every winter. My little sister always helps her make it, and it is always delicious. I can't go home this year, so I'm a little sad. If I were in America now, I would make a big snowman with my sister. What will you do this winter vacation? Please tell me after class. Question one. What does Mr. Brown miss the most? Question two. What would Mr. Brown do if he were in America now?"
+  },
+  {
+   "id": "r02-r1",
+   "file": "audio/r02-r1.mp3",
+   "kind": "reading",
+   "duration": 46.03,
+   "key": "d018ac5b5a612040840325d2972249e8a64da4783b87c4b39cd753c5393cfdb6",
+   "transcript": "I asked thirty students in our class which country they would visit if they could visit one country. Australia was the most popular country. Eleven students answered Australia, and many students who want to visit Australia love animals and want to see kangaroos. Canada was second. Three of the students who answered Canada want to see snow, and the others want to see its big lakes. English and French are languages spoken in Canada. America was third, and New Zealand was fourth. The country I want to show my friends is Canada, because it is my home country. If I could go home for a week, I would take my friends to my town and show them the beautiful lakes. What would you do there?"
+  },
+  {
+   "id": "r02-r2",
+   "file": "audio/r02-r2.mp3",
+   "kind": "reading",
+   "duration": 62.4,
+   "key": "3a25116e190f2d8351ba520d8b6bf43a6e29d8571ac292aab80698d2571783b5",
+   "transcript": "When Mika was ten, her teacher at Midori Elementary School asked the class to write a letter to open five years later. The teacher who gave the class this idea put all the letters in a big box and saved them at the school. In her letter, Mika wrote that she wanted to swim like her friend Yuki. Yuki was already a fast swimmer, and Mika wanted to be like her. Two years later, Mika became a member of the swimming team at Midori Junior High School. At first, it was hard for her to practice every day, but she did not stop. Last month, a letter came from her old teacher. It was the letter written by Mika five years ago. Mika opened the letter she wrote at ten and laughed. She has been on the swimming team for three years, and she can swim fast now. After that, she wrote a new letter to open at twenty and gave it to her mother. Now Mika is fifteen. She wishes she could tell the ten-year-old Mika that her dream came true."
+  },
+  {
+   "id": "r02-s1",
+   "file": "audio/r02-s1.mp3",
+   "kind": "speaking",
+   "duration": 31.8,
+   "key": "0dbd7ab476d889c4c12ff7a54d07aa7f421ce8696d95f6a7fb76ad3809946381",
+   "transcript": "When Mika was ten, her teacher at Midori Elementary School asked the class to write a letter to open five years later. The teacher who gave the class this idea put all the letters in a big box and saved them at the school. It was the letter written by Mika five years ago. Mika opened the letter she wrote at ten and laughed. She has been on the swimming team for three years, and she can swim fast now. She wishes she could tell the ten-year-old Mika that her dream came true."
+  },
+  {
+   "id": "r02-s1-r",
+   "file": "audio/r02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 84.94,
+   "key": "7f22af18f5bc2df3d734da6b27cf7e9243362f13dd9916fec94e7eb7ce54e0da",
+   "transcript": "When Mika was ten, her teacher at Midori Elementary School asked the class to write a letter to open five years later. The teacher who gave the class this idea put all the letters in a big box and saved them at the school. It was the letter written by Mika five years ago. Mika opened the letter she wrote at ten and laughed. She has been on the swimming team for three years, and she can swim fast now. She wishes she could tell the ten-year-old Mika that her dream came true."
   },
   {
    "id": "u01-l1",
@@ -608,6 +678,19 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "エウエウアイイエイアイエウアイエアア"
+  },
+  "source/units/r02.md": {
+   "items": 18,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 5,
+    "エ": 5
+   },
+   "maxShare": 0.28,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "イウエアエウイウイアウイエエアウアエ"
   },
   "source/units/u01.md": {
    "items": 31,

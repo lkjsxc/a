@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 495,
- "exact": 471,
+ "files": 526,
+ "exact": 501,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -100,6 +100,13 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. small.en and medium.en (recheck 2026-12-14) both write the British spelling \"Omelette\"; the word heard is the same (the card and the reading use the American spelling omelet)."
+  },
+  "r02-r1": {
+   "expected": "i asked thirty students in our class which country they would visit if they could visit one country australia was the most popular country eleven students answered australia and many students who want to visit australia love animals and want to see kangaroos canada was second three of the students who answered canada want to see snow and the others want to see its big lakes english and french are languages spoken in canada america was third and new zealand was fourth the country i want to show my friends is canada because it is my home country if i could go home for a week i would take my friends to my town and show them the beautiful lakes what would you do there",
+   "heard": "I asked thirty students in our class which country they would visit if they could visit one country. Australia was the most popular country. Eleven students answered Australia, and many students who want to visit Australia love animals and want to see kangaroos. Canada was second. Three of the students who answered Canada want to see snow, and the others want to see its big lakes. English and French are languages spoken in Canada. was third and New Zealand was fourth. The country I want to show my friends is Canada because it is my home country. If I could go home for a week, I would take my friends to my town and show them the beautiful lakes. What would you do there?",
+   "errors": 1,
+   "words": 125,
+   "review": "Reading passage (survey report), 125 words. small.en drops \"America\" at the start of \"America was third\" after a sentence end; medium.en (recheck 2026-12-14, word timings 29.24-29.64 s) hears \"America was third\" and every word is exact."
   },
   "u03-r1": {
    "expected": "i started playing the piano when i was six so i have played it for nine years at first i did not like practicing it was hard for me to play long songs i wanted to stop many times when i was ten i said to my teacher i want to stop she was very kind and did not make me practice more she let me choose my own songs she asked me to play one song for her every week and she helped me play it well little by little i started to enjoy the piano last month my teacher asked me to play at a small concert at midori children's center many children listened to my music the children's smiles made me very happy now i want to be a piano teacher in the future and i want many children to enjoy music",
