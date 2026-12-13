@@ -352,21 +352,36 @@
     "check": 3
    },
    "total": 60
+  },
+  {
+   "id": "c03",
+   "title": "A2のまとめチェック",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 3,
+    "listening": 12,
+    "reading": 8,
+    "practice": 3,
+    "speaking": 9,
+    "writing": 7,
+    "check": 3
+   },
+   "total": 45
   }
  ],
  "counts": {
-  "units": 24,
+  "units": 25,
   "cards": 285,
   "ankiCards": 570,
   "apkgMedia": 570,
-  "siteAudio": 137,
-  "siteAudioSeconds": 7604.3,
+  "siteAudio": 142,
+  "siteAudioSeconds": 8048.0,
   "diagrams": 22,
-  "listening_tracks": 97,
+  "listening_tracks": 102,
   "practice_basic": 219,
-  "practice_items": 749,
+  "practice_items": 778,
   "practice_standard": 180,
-  "reading_passages": 25,
+  "reading_passages": 28,
   "speaking_tracks": 38
  },
  "audio": [
@@ -729,6 +744,46 @@
    "duration": 59.4,
    "key": "d7e725cb83a9b8aea2159dda06e2545a6054814b452fbc2d59c22ad9e4e70dde",
    "transcript": "Good morning. How was your weekend? What did you do? That sounds nice. What time do you usually get home on weekdays? My wife and I are going to have a small barbecue in the park next Sunday. Would you like to come? Great. Oh, I don't have your phone number. What's your number? And could you spell your name for me? Thanks. Could you bring something, like drinks or fruit? Oh, here's my bus. See you on Sunday."
+  },
+  {
+   "id": "c03-l1",
+   "file": "audio/c03-l1.mp3",
+   "kind": "listening",
+   "duration": 78.5,
+   "key": "9fa173fd1fd7c4277fc5fe051f0e69005130bb1ed6a63930accd035852de661e",
+   "transcript": "Good afternoon. Are you Sam Baker? Your medicine is ready. Yes. I saw the doctor this morning. I have a sore throat and a fever, and it started on Sunday night. I'm sorry to hear that. Take two tablets twice a day, after meals. Sorry, two tablets three times a day? No, twice a day. Once after breakfast and once after dinner. I see. Should I go to work tomorrow? No, you shouldn't. You should stay home, rest, and drink a lot of water. Okay. Thank you very much. Good afternoon. Are you Sam Baker? Your medicine is ready. Yes. I saw the doctor this morning. I have a sore throat and a fever, and it started on Sunday night. I'm sorry to hear that. Take two tablets twice a day, after meals. Sorry, two tablets three times a day? No, twice a day. Once after breakfast and once after dinner. I see. Should I go to work tomorrow? No, you shouldn't. You should stay home, rest, and drink a lot of water. Okay. Thank you very much."
+  },
+  {
+   "id": "c03-l2",
+   "file": "audio/c03-l2.mp3",
+   "kind": "listening",
+   "duration": 64.56,
+   "key": "17cffd1a86b00bd8a73eabf3218a79f58ecd93f69e0efc3b05e68b3df80dcece",
+   "transcript": "Hello, this is Sam. Hi, Sam. It's Alex. I'm calling from Cedar Bay Airport. Hi, Alex. I'm driving to the airport now. Where are you? I'm waiting at the baggage desk. My suitcase hasn't arrived yet. Oh no. Has the airline found it? Not yet. They're checking now. Could you meet me at the exit in thirty minutes? Sure. What are you wearing? I'm wearing a gray jacket, and I'm carrying a black backpack. Hello, this is Sam. Hi, Sam. It's Alex. I'm calling from Cedar Bay Airport. Hi, Alex. I'm driving to the airport now. Where are you? I'm waiting at the baggage desk. My suitcase hasn't arrived yet. Oh no. Has the airline found it? Not yet. They're checking now. Could you meet me at the exit in thirty minutes? Sure. What are you wearing? I'm wearing a gray jacket, and I'm carrying a black backpack."
+  },
+  {
+   "id": "c03-l3",
+   "file": "audio/c03-l3.mp3",
+   "kind": "listening",
+   "duration": 101.5,
+   "key": "9ce77bec9f766a1fc31948cb4a88bcd93fa62983fee10491d540aa6507c20d06",
+   "transcript": "Hi, Alex. This is Jordan. I'm calling about next Tuesday. Ms. Reed from the Northgate office is visiting us that day. She's never been to Riverside before. But she's been to Pine Hill twice, so she knows the station. My e-mail said ten o'clock, but her train arrives later. So you have to meet her at Pine Hill Station at ten thirty, not ten. She doesn't have to bring her laptop, because we have one for her. After the meeting, please take her to lunch. Blue Door Kitchen is closer to the office, but it's very busy at lunch. Lakeview Grill is quieter, and it's better for a meeting, so let's go there. If it rains, you should take a taxi from the station, and the company will pay. Please call me back by Friday. Thanks, Alex. Talk to you soon. Hi, Alex. This is Jordan. I'm calling about next Tuesday. Ms. Reed from the Northgate office is visiting us that day. She's never been to Riverside before. But she's been to Pine Hill twice, so she knows the station. My e-mail said ten o'clock, but her train arrives later. So you have to meet her at Pine Hill Station at ten thirty, not ten. She doesn't have to bring her laptop, because we have one for her. After the meeting, please take her to lunch. Blue Door Kitchen is closer to the office, but it's very busy at lunch. Lakeview Grill is quieter, and it's better for a meeting, so let's go there. If it rains, you should take a taxi from the station, and the company will pay. Please call me back by Friday. Thanks, Alex. Talk to you soon."
+  },
+  {
+   "id": "c03-l4",
+   "file": "audio/c03-l4.mp3",
+   "kind": "listening",
+   "duration": 102.77,
+   "key": "e88bf9b747fc4adf374458e0438d93be2004884c16b510b0b92637d3c668b3ea",
+   "transcript": "Number nine. I'm at the station now. Where are you? A. I usually go there by bus. B. I'm standing near the ticket machines. C. Yes, I am. Number ten. What's the matter? You look tired. A. No, it doesn't matter. B. You should go to bed early. C. I have a headache. It started this morning. Number eleven. Which is better for lunch, Blue Door Kitchen or Lakeview Grill? A. Lakeview Grill, I think. It's quieter. B. Yes, it's better. C. At twelve thirty. Number twelve. Have you ever eaten at Maple Street Cafe? A. It's next to Pine Hill Station. B. No, I haven't. Is it good? C. Yes, I'm eating a sandwich. Number thirteen. Have you sent the report to Ms. Reed yet? A. Yes, it's a long report. B. Yes, I'll send it tomorrow. C. No, not yet. I'll send it this afternoon. Number fourteen. What were you doing when Jordan called you? A. I was having lunch with Mia. B. I have lunch at twelve every day. C. He called at one o'clock."
+  },
+  {
+   "id": "c03-rp",
+   "file": "audio/c03-rp.mp3",
+   "kind": "listening",
+   "duration": 96.34,
+   "key": "171bb10b260fad8bee6c682851e7e3e9fb5be0692038feafae3f6784293bae6b",
+   "transcript": "Good evening. Welcome to Harbor View Hotel. Do you have a reservation? Thank you. You're very late tonight. What happened on your trip? I'm sorry to hear that. Are you feeling okay? All right. If you need anything tonight, please call the front desk. Have you ever stayed with us before? Thank you. We have two rooms for you tonight. The room on the tenth floor is bigger and quieter than the room on the third floor, but it's thirty dollars more. Which one would you like? All right. Breakfast is from six thirty to ten. Would you mind showing me your ID?"
   },
   {
    "id": "d01-l1",
@@ -1565,6 +1620,18 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イアウアイウウアイウアイイウアアウイイアウイア"
+  },
+  "source/units/c03.md": {
+   "items": 27,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 9
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイアウイアウイウアイウアイアイウアウウアイイウアイ"
   },
   "source/units/d01.md": {
    "items": 22,

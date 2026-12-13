@@ -41,6 +41,7 @@ along the PLAN chains.
 | C03 | A2のまとめチェック | cumulative E01–E06 in the C02 shape plus the two new A2 parts (quick replies, a longer talk, linked documents): about 28 receptive items tagged by unit (and by A1+ lesson where it carries the item), an unscripted role-play with a 15 s story turn, an e-mail, routing; doubles as the skip check for the stage; no cards | all | 45 |
 
 First increment: this map + E01, E02, E03. Second: E04, E05, E06. Third: C03.
+Built 2026-12-13: c97da98 E01–E03, 7c155a6 E04–E06, then C03 (A2 stage complete).
 
 ## What A2 adds to the unit (one step along each PLAN chain)
 

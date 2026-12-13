@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 707,
- "exact": 670,
+ "files": 712,
+ "exact": 674,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -31,6 +31,14 @@
    "words": 170,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
    "review": "Track played twice. In the second play small.en hears \"Sure, it's\" as \"Sure if it's\" (1 error); the first play is exact, and medium.en hears every word of both plays apart from the same \"if\" (2026-12-13). The letters B-A-K-E-R and all digits match. Without \"It's\" (tried 2026-12-13) small.en heard \"Sure\" as \"Short\" and broke up the letters, so the natural line stays."
+  },
+  "c03-l4": {
+   "expected": "number nine i am at the station now where are you a i usually go there by bus b i am standing near the ticket machines c yes i am number ten what is the matter you look tired a no it does not matter b you should go to bed early c i have a headache it started this morning number eleven which is better for lunch blue door kitchen or lakeview grill a lakeview grill i think it is quieter b yes it is better c at twelve thirty number twelve have you ever eaten at maple street cafe a it is next to pine hill station b no i haven't is it good c yes i am eating a sandwich number thirteen have you sent the report to ms reed yet a yes it is a long report b yes i will send it tomorrow c no not yet i will send it this afternoon number fourteen what were you doing when jordan called you a i was having lunch with mia b i have lunch at twelve every day c he called at one",
+   "heard": "Number 9. I'm at the station now. Where are you? A. I usually go there by bus. B. I'm standing near the ticket machines. C. Yes, I am. Number 10. What's the matter? You look tired. A. No, it doesn't matter. B. You should go to bed early. C. I have a headache. It started this morning. Number 11. Which is better for lunch, Blue Door Kitchen, or Lakeview Grill? A. Lakeview Grill, I think it's quieter. B. Yes, it's better. C. At 1230. Number 12. Have you ever eaten at Maple Street Cafe? A, it's next to Pine Hill Station. B, no, I haven't. Is it good? C, yes, I'm eating a sandwich. Number 13. Have you sent the report to Miss Reed yet? A, yes, it's a long report. B, yes, I'll send it tomorrow. C, no, not yet. I'll send it this afternoon. 14. What were you doing when Jordan called you? A. I was having lunch with Mia. B. I have lunch at 12 every day. C. He called at 1 o'clock.",
+   "errors": 1,
+   "words": 188,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "Quick-reply track: small.en writes \"Ms. Reed\" as \"Miss Reed\" and drops \"Number\" before \"fourteen\" after the 4 s silence (as in e06-l3). medium.en without VAD hears \"Ms. Reed\" and \"Number 14\", and with VAD also \"Number nine\" and \"Number ten\"; every other word is exact (2026-12-13)."
   },
   "d01-rp2": {
    "expected": "hi there do you live near here nice what do you do i see what time do you usually get home how often do you come here oh my husband comes to the yoga class on thursdays does your family come here too nice talking to you see you around",

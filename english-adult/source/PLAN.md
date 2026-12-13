@@ -83,6 +83,8 @@ pharmacy), E03 comparison (choosing a plan), E04 the present perfect for experie
 E05 just / already / yet and the past continuous (lost baggage, a hotel booking problem, a delay notice), E06 have to /
 must / Would you mind ~ing? / if (covering for a colleague, an e-mail thread, rescheduling), each in the A1+ lesson
 shape plus the A2 additions (quick replies by ear, a longer listening read question-first, a real-format document, a
-40-70 word e-mail). C02's pass row links E01.
+40-70 word e-mail); and C03, the cumulative A2 check and skip check (28 receptive items in four parts tagged by
+E lesson, an unscripted role-play with a 15-second story turn, an e-mail). C02's pass row links E01; E06 leads on to C03.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06.
-Next: C03, the cumulative A2 check and skip check. Lead decides publication scope.
+The A2 stage is complete. Next: a B1 stage plan (map and first lessons), in the same shape. Lead decides publication
+scope.
