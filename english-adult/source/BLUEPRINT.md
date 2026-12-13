@@ -44,7 +44,7 @@ meetings, building notices, introducing people, negotiating by phone.
 | C04 | B1のまとめチェック | cumulative F01–F06 in the C03 shape plus the B1 parts (a talk with a graphic, two linked documents read under time, word forms): about 30 receptive items tagged by unit (and by A2 lesson where it carries the item), an unscripted role-play with a story turn and an opinion turn, an opinion paragraph, routing; doubles as the skip check for the stage; no cards | all | 50 |
 
 First increment: this map + F01, F02, F03. Second: F04, F05, F06. Third: C04.
-Built 2026-12-13: 5015275 F01–F03, then F04–F06 (F03's last routing row now links F04; F06 points to C04 when it exists).
+Built 2026-12-13: 5015275 F01–F03, 04093f6 F04–F06, then C04 (F03's last routing row links F04; F06's links C04).
 
 ## What B1 adds to the unit (one step along each PLAN chain)
 

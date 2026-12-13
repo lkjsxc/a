@@ -92,7 +92,12 @@ F03 opinions with reasons and polite disagreement (I don't think, because / so /
 F04 passing on notices (the passive, says that, asked us to), F05 describing people and places (who / which / that /
 where) and F06 negotiating with conditions (real and imagined if, Would it be possible to ~?); each in the A2 lesson shape
 plus the B1 additions (a one-speaker talk followed with a printed graphic, two linked documents, word-form items, a
-story turn and an opinion turn in the role-play, an 80-120 word paragraph). C03's pass and skip rows link F01.
+story turn and an opinion turn in the role-play, an 80-120 word paragraph). C03's pass and skip rows link F01; F06 leads
+on to C04, the cumulative B1 check and skip check (30 receptive items in five parts, 5 per F lesson and tagged by the
+A2 or A1+ lesson where it carries the item: two conversations, six quick replies by ear, a talk with a results table,
+two linked documents and a newsletter article read in 10 minutes, word forms; an unscripted role-play with a story turn,
+an unexpected message to pass on and an opinion turn; an 80-120 word opinion paragraph; routing back to the weak
+lessons, and a skip row for F01-F06). The B1 stage is complete.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06.
-Next: C04, the cumulative B1 check and skip check. Lead decides
+Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

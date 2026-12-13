@@ -313,3 +313,43 @@ f04-l4:
   reason: 'Talk played twice: small.en writes "e-mails" as "emails" and adds "o''clock" after "one", which the expected text
     drops; "Hall B" (renamed from Hall A, which both small.en and medium.en heard as "Hall") and every other word are heard
     (2026-12-13).'
+c04-l3:
+  heard: Number seven, had you stayed at the Lakeview Hotel before last week's conference? A, yes, I'm staying there next
+    Monday. B, no, it was my first time there. C, it's across from Pine Hill Station. Number eight, why did you decide to
+    join the cooking class? A, to meet new people. I don't know many people here. B, yes. I enjoy to cook on weekends. See
+    it starts at 7 30 on Tuesdays Number nine I Think we should hold the next team meeting at Maple Street cafe a sure I'll
+    hold the door for you be although it's noisy, but the coffee is good See I see your point, but it might be too noisy for
+    a meeting Number 10. Were we asked to bring our laptops to tomorrow's workshop? A. Let me check, Ms. Reed's email. B.
+    Yes. I bought this laptop last year. C. It was held in Room 5 last week. Number 11. Do you know anyone who can fix the
+    printer? A. Yes, the printer is on the second floor. B. I printed it before lunch. C. Ask Jordan. He's the person who
+    fixed it last time. Number 12. Would it be possible to leave 30 minutes early this Friday? 8. If I am you, I leave early.
+    B. I'm not sure. Let me check with Ms. Reed. See the train left 30 minutes late.
+  reason: 'Quick-reply track: small.en writes the spoken letters as "See", "be" and "8" (C, B, A) and the time as "7 30".
+    medium.en with and without VAD hears "A. If I am you"; small.en hears "Were we asked" and every other word exactly (2026-12-13).'
+c04-l4:
+  heard: Before we start, I have some news about our team event in June. First, thank you for answering the survey last week,
+    as you can see on the screen. Bowling night got the most votes, although bowling got the most votes. The bowling place
+    near Pine Hill Station will be closed for repairs in June. So we're going to choose the event that came second, in my
+    opinion. It's a good choice, because everyone can work together in small teams and talk a lot. For example, the new staff
+    can get to know the others. The event will be held on a Friday evening in the middle of June, everyone who wants to join
+    is asked to write their name on the list next to the kitchen by this Friday. If more than 20 people sign up, the price
+    will be lower. So I hope many of you will join. If you have any questions, please come and talk to me after the meeting.
+    Good morning, everyone. Before we start, I have some news about our team event in June. First, thank you for answering
+    the survey last week, as you can see on the screen. Bowling night got the most votes, although bowling got the most votes.
+    The bowling place near Pine Hill Station will be closed for repairs in June, so we're going to choose the event that came
+    second, in my opinion. It's a good choice because everyone can work together in small teams and talk a lot. For example,
+    the new staff can get to know the others. event will be held on a Friday evening in the middle of June. Everyone who wants
+    to join is asked to write their name on the list next to the kitchen by this Friday. If more than 20 people sign up, the
+    price will be lower. So I hope many of you will join. If you have any questions, Please come and talk to me after the
+    meeting.
+  reason: 'Talk played twice: small.en drops "Good morning, everyone." at the very start of the first play and "The" in the
+    second play; both are heard in the other play. medium.en without VAD hears the whole track exactly (2026-12-13).'
+c04-rp:
+  heard: Hi, you were in Northgate last week right? How was the conference? I heard you had a problem on the way there. What
+    happened? Do you enjoy going to events like that? Oh, before I forget, Ms. Reed asked me to tell you something. Tomorrow's
+    meeting will be held in Room 5, not Room 3. tell Jordan, too. He wasn't here this morning. We have to choose next year's
+    conference. One is a big conference in a city far away, And the other is a smaller one near here. Which do you think is
+    better, and why? That's interesting. If you could change one thing about our office, what would it be?
+  reason: 'Role-play prompts: small.en drops the first word of "Please tell Jordan too." after the room numbers. medium.en
+    with and without VAD hears "Please tell Jordan too" (2026-12-13). The line was "Could you tell Jordan too?" until medium.en
+    without VAD heard it as "Did you tell Jordan", so it was changed instead of waived.'
