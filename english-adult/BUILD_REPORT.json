@@ -217,22 +217,67 @@
     "check": 3
    },
    "total": 55
+  },
+  {
+   "id": "d04",
+   "title": "電話で予約・連絡をする",
+   "group": "A1+ 毎日の暮らし",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "d05",
+   "title": "困ったことを伝える",
+   "group": "A1+ 毎日の暮らし",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 8,
+    "reading": 5,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 55
+  },
+  {
+   "id": "c02",
+   "title": "A1+のまとめチェック",
+   "group": "A1+ まとめ",
+   "minutes": {
+    "explain": 3,
+    "listening": 9,
+    "reading": 6,
+    "practice": 3,
+    "speaking": 8,
+    "writing": 7,
+    "check": 4
+   },
+   "total": 40
   }
  ],
  "counts": {
-  "units": 15,
-  "cards": 157,
-  "ankiCards": 314,
-  "apkgMedia": 314,
-  "siteAudio": 78,
-  "siteAudioSeconds": 3617.9,
-  "diagrams": 6,
-  "listening_tracks": 54,
-  "practice_basic": 99,
-  "practice_items": 382,
-  "practice_standard": 84,
-  "reading_passages": 15,
-  "speaking_tracks": 22
+  "units": 18,
+  "cards": 189,
+  "ankiCards": 378,
+  "apkgMedia": 378,
+  "siteAudio": 95,
+  "siteAudioSeconds": 4713.6,
+  "diagrams": 10,
+  "listening_tracks": 67,
+  "practice_basic": 129,
+  "practice_items": 485,
+  "practice_standard": 108,
+  "reading_passages": 19,
+  "speaking_tracks": 26
  },
  "audio": [
   {
@@ -556,6 +601,46 @@
    "transcript": "Good morning. Are you checking out? What's your room number, please? Thank you. Your total is ninety-five dollars. How would you like to pay? I'm sorry, our card machine is not working right now. Is cash okay? Thank you. Here's your receipt. Is there anything else I can help you with? Central Station is close. Go straight on this street, and turn right at the park. The station is next to the post office. The next train to Lakeview is at eleven twenty, from platform three. Have a nice day."
   },
   {
+   "id": "c02-l1",
+   "file": "audio/c02-l1.mp3",
+   "kind": "listening",
+   "duration": 75.34,
+   "key": "561e03b79d507cb05c297538f2806d12275be4cdfaa25c1448a3b245ad5a3180",
+   "transcript": "Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at three. Can we move it to Thursday at two thirty instead? Let me check. Yes, Thursday at two thirty is open. Great. Thursday at two thirty works for me. Could you spell your last name, please? Sure. It's B, A, K, E, R. Thank you. And is your phone number five five five, oh one four eight? Yes, that's right. Thank you. Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at three. Can we move it to Thursday at two thirty instead? Let me check. Yes, Thursday at two thirty is open. Great. Thursday at two thirty works for me. Could you spell your last name, please? Sure. It's B, A, K, E, R. Thank you. And is your phone number five five five, oh one four eight? Yes, that's right. Thank you."
+  },
+  {
+   "id": "c02-l2",
+   "file": "audio/c02-l2.mp3",
+   "kind": "listening",
+   "duration": 65.9,
+   "key": "0dc127df17a24b3feafd65ef77dd0c955cb67bffb53852b63ba25053174a3993",
+   "transcript": "Morning, Mia. How was your weekend? It was great. On Saturday, I went to Lakeview Community Center and saw a photo show. That sounds fun. Did you go with Jordan? No, I didn't. I went alone, and then I had lunch at Maple Street Cafe. Nice. Are you going to do anything next weekend? Yes. I'm going to take the train from Pine Hill Station and visit my sister. Morning, Mia. How was your weekend? It was great. On Saturday, I went to Lakeview Community Center and saw a photo show. That sounds fun. Did you go with Jordan? No, I didn't. I went alone, and then I had lunch at Maple Street Cafe. Nice. Are you going to do anything next weekend? Yes. I'm going to take the train from Pine Hill Station and visit my sister."
+  },
+  {
+   "id": "c02-l3",
+   "file": "audio/c02-l3.mp3",
+   "kind": "listening",
+   "duration": 58.56,
+   "key": "9abcc46508600ba934b0623b5c81d7c4c2d509c6d51bc326649b18a2759fd280",
+   "transcript": "Hello. How can I help you today? Hi. I bought this desk lamp here last Wednesday, and it doesn't work. I'm sorry to hear that. What's the problem? I tried it at home, but the light doesn't turn on. I'd like to exchange it. Let me check. I'm sorry, there aren't any more lamps like this in the store today. Would you like a refund? Or we can send a new one to your home. Please send a new one. Of course. We'll send a new one on Friday. Hello. How can I help you today? Hi. I bought this desk lamp here last Wednesday, and it doesn't work. I'm sorry to hear that. What's the problem? I tried it at home, but the light doesn't turn on. I'd like to exchange it. Let me check. I'm sorry, there aren't any more lamps like this in the store today. Would you like a refund? Or we can send a new one to your home. Please send a new one. Of course. We'll send a new one on Friday."
+  },
+  {
+   "id": "c02-l4",
+   "file": "audio/c02-l4.mp3",
+   "kind": "listening",
+   "duration": 78.65,
+   "key": "cdf14d94d4a7a9770b3b21b8bc4e3f336ec7b28defa336ad879f2c378e44a66e",
+   "transcript": "Number seven. How often do you go to Oakwood Library? Number eight. Did you see Jordan at Maple Street Cafe yesterday? Number nine. There's a photo show at the community center on Saturday. Would you like to come? Number ten. Jordan is in a meeting right now. Would you like to leave a message? Number eleven. I bought this kettle yesterday, and it doesn't work. Number twelve. Are you free on Friday afternoon? Can we meet at two thirty? Number seven. How often do you go to Oakwood Library? Number eight. Did you see Jordan at Maple Street Cafe yesterday? Number nine. There's a photo show at the community center on Saturday. Would you like to come? Number ten. Jordan is in a meeting right now. Would you like to leave a message? Number eleven. I bought this kettle yesterday, and it doesn't work. Number twelve. Are you free on Friday afternoon? Can we meet at two thirty?"
+  },
+  {
+   "id": "c02-rp",
+   "file": "audio/c02-rp.mp3",
+   "kind": "listening",
+   "duration": 59.4,
+   "key": "d7e725cb83a9b8aea2159dda06e2545a6054814b452fbc2d59c22ad9e4e70dde",
+   "transcript": "Good morning. How was your weekend? What did you do? That sounds nice. What time do you usually get home on weekdays? My wife and I are going to have a small barbecue in the park next Sunday. Would you like to come? Great. Oh, I don't have your phone number. What's your number? And could you spell your name for me? Thanks. Could you bring something, like drinks or fruit? Oh, here's my bus. See you on Sunday."
+  },
+  {
    "id": "d01-l1",
    "file": "audio/d01-l1.mp3",
    "kind": "listening",
@@ -698,6 +783,102 @@
    "duration": 52.66,
    "key": "9e4e24c1741beca0c1a227e9ad249219a26099548dd67d64f28fd45e8e5e414b",
    "transcript": "I'm going to visit my parents in the morning, but I'm free after twelve. I'd love to. How about one o'clock? Okay. Where is it? Sorry, could you say that again? Thanks. Are you going to invite Jordan? Oh, that's too bad. Okay, see you on Saturday."
+  },
+  {
+   "id": "d04-l1",
+   "file": "audio/d04-l1.mp3",
+   "kind": "listening",
+   "duration": 60.89,
+   "key": "c0996bfb366d491350cc6f780d21fc414f1888345c65f473f045d39770774f60",
+   "transcript": "Lakeview Dental Clinic. How can I help you? Hello, this is Sam Lowell. I'd like to make an appointment for a checkup. Sure. We have an opening on Thursday at ten thirty, or Friday at three. Sorry, could you say that again? Of course. Thursday at ten thirty. Or Friday at three o'clock. I have to work on Friday. Can I come on Thursday at ten thirty? Yes, of course. Could you spell your last name, please? Sure. L, O, W, E, L, L. Thank you. And can I have your phone number? My number is five five five, oh one eight two. Five five five, oh one eight three? No, it's oh one eight two. Sorry. Oh one eight two. Okay, Thursday at ten thirty. Please come ten minutes early. Okay. I'll be there at ten twenty. Thank you. Goodbye."
+  },
+  {
+   "id": "d04-l2",
+   "file": "audio/d04-l2.mp3",
+   "kind": "listening",
+   "duration": 119.95,
+   "key": "66d7ad91797317cbf2d0c3d3b3062aa255ebc35bed4be764e8265fc3dcd73620",
+   "transcript": "Riverside Office, this is Mia speaking. Hello, this is Sam from Lakeview Community Center. Can I speak to Jordan, please? I'm sorry, he's out for lunch right now. He'll be back at two. Would you like to leave a message? Yes, please. It's about his cooking class. The class on Wednesday is canceled. The teacher is sick. Oh, okay. Is there a class next week? Yes. The next class is next Wednesday at the same time, seven in the evening. Could you ask him to call me back? Sure. Can I have your phone number? It's five five five, two oh four one. Five five five, two four oh one? No, it's two oh four one. Two oh four one. Okay. I'll give him the message. Thank you. Goodbye. Riverside Office, this is Mia speaking. Hello, this is Sam from Lakeview Community Center. Can I speak to Jordan, please? I'm sorry, he's out for lunch right now. He'll be back at two. Would you like to leave a message? Yes, please. It's about his cooking class. The class on Wednesday is canceled. The teacher is sick. Oh, okay. Is there a class next week? Yes. The next class is next Wednesday at the same time, seven in the evening. Could you ask him to call me back? Sure. Can I have your phone number? It's five five five, two oh four one. Five five five, two four oh one? No, it's two oh four one. Two oh four one. Okay. I'll give him the message. Thank you. Goodbye."
+  },
+  {
+   "id": "d04-rp",
+   "file": "audio/d04-rp.mp3",
+   "kind": "listening",
+   "duration": 53.09,
+   "key": "80a04aa88de8d9ebb84ac7f7657e123766f691f84bf707a51bcb2a45d78adfbc",
+   "transcript": "Good afternoon, Blue Door Kitchen. How can I help you? Sure. For what day and time? And for how many people? I'm sorry, we're full at that time. We have a table at six or at eight thirty. Is that okay? Can I have your name, please? Could you spell it? Thank you. And can I have your phone number, please?"
+  },
+  {
+   "id": "d04-rp2",
+   "file": "audio/d04-rp2.mp3",
+   "kind": "listening",
+   "duration": 74.11,
+   "key": "3a09b31a51e5e483c9d1db115e70a0a503d24324c28479dff4f76e8c74689495",
+   "transcript": "Good afternoon, Blue Door Kitchen. How can I help you? Sure. For what day and time? And for how many people? I'm sorry, we're full at that time. We have a table at six or at eight thirty. Is that okay? Can I have your name, please? Could you spell it? Thank you. And can I have your phone number, please?"
+  },
+  {
+   "id": "d04-s1",
+   "file": "audio/d04-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.43,
+   "key": "d95875d60a52fffcfe766664f3b7fb9743a17c4eae41dda815fbc1f813913d65",
+   "transcript": "Hello, this is Sam Lowell. I'd like to make an appointment for a checkup. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at ten thirty? My number is five five five, oh one eight two. No, it's oh one eight two. Okay. I'll be there at ten twenty. Thank you. Goodbye."
+  },
+  {
+   "id": "d04-s1-r",
+   "file": "audio/d04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.96,
+   "key": "594f3572b2e80e2471f14bb947e41dde7ce30960a16bb8ca6823a91946f9e900",
+   "transcript": "Hello, this is Sam Lowell. I'd like to make an appointment for a checkup. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at ten thirty? My number is five five five, oh one eight two. No, it's oh one eight two. Okay. I'll be there at ten twenty. Thank you. Goodbye."
+  },
+  {
+   "id": "d05-l1",
+   "file": "audio/d05-l1.mp3",
+   "kind": "listening",
+   "duration": 43.51,
+   "key": "17dd08d0ce537dfe738b204b3f07f917851344e6af48681fc3d1a03538af4867",
+   "transcript": "Front desk. How can I help you? Hi, this is Alex in Room five-one-two. The air conditioner doesn't work. I'm sorry to hear that. Is the power on? Yes, it is. I tried, but it's still hot. I see. Someone is going to check the air conditioner in ten minutes. Thank you. Also, there are no towels in the bathroom. I'm very sorry. I'll send someone with towels right away. Thanks. Could you also bring some water? Of course. We'll bring some water with the towels. And if the repair takes a long time, we can give you a different room. Sorry, could you say that again? Sure. Maybe we can give you a new room. Is that okay? Yes, that's okay. Thank you."
+  },
+  {
+   "id": "d05-l2",
+   "file": "audio/d05-l2.mp3",
+   "kind": "listening",
+   "duration": 113.3,
+   "key": "dd2dfd982e30637bbb5711740b97583455d380fdba4c1ea091e800b547c63abd",
+   "transcript": "Hillside Pizza. How can I help you? Hi, this is Sam. I have a problem with my delivery. I'm sorry to hear that. Can I have your order number? Yes, it's four-one-seven. I ordered a large vegetable pizza and two salads. Okay, let me check. What did you get? There's a small cheese pizza in the box, and there's only one salad. I'm very sorry about that. We'll send the large vegetable pizza and the other salad right away. Thank you. How long will it take? About twenty-five minutes. And you don't have to give back the cheese pizza. Oh, thank you. And for next time, would you like a free drink, or ten dollars off your next order? I'd like the ten dollars off, please. Thank you. Hillside Pizza. How can I help you? Hi, this is Sam. I have a problem with my delivery. I'm sorry to hear that. Can I have your order number? Yes, it's four-one-seven. I ordered a large vegetable pizza and two salads. Okay, let me check. What did you get? There's a small cheese pizza in the box, and there's only one salad. I'm very sorry about that. We'll send the large vegetable pizza and the other salad right away. Thank you. How long will it take? About twenty-five minutes. And you don't have to give back the cheese pizza. Oh, thank you. And for next time, would you like a free drink, or ten dollars off your next order? I'd like the ten dollars off, please. Thank you."
+  },
+  {
+   "id": "d05-rp",
+   "file": "audio/d05-rp.mp3",
+   "kind": "listening",
+   "duration": 54.24,
+   "key": "b1b155f7ed23510a211abe39db18db097afc31c4f9c4837f037512c179d05a40",
+   "transcript": "Hi. How can I help you? Oh, I'm sorry to hear that. When did you buy it? Do you have the receipt? I'm sorry, we don't have this kettle right now. Would you like a different one, or your money back? Okay. Could you write your name and phone number here? Thank you. Everything is ready. Is there anything else I can help you with?"
+  },
+  {
+   "id": "d05-rp2",
+   "file": "audio/d05-rp2.mp3",
+   "kind": "listening",
+   "duration": 75.19,
+   "key": "8717cce41a741f9083f8ccdd3e7b304d936168759bad9728dbb3b9630cddeeee",
+   "transcript": "Hi. How can I help you? Oh, I'm sorry to hear that. When did you buy it? Do you have the receipt? I'm sorry, we don't have this kettle right now. Would you like a different one, or your money back? Okay. Could you write your name and phone number here? Thank you. Everything is ready. Is there anything else I can help you with?"
+  },
+  {
+   "id": "d05-s1",
+   "file": "audio/d05-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.39,
+   "key": "5e3b0b857471d62156a682a3907f4339130ab391e96dff746dc4a0a2f9855a8f",
+   "transcript": "Hi, this is Alex in Room five-one-two. The air conditioner doesn't work. Yes, it is. I tried, but it's still hot. Thank you. Also, there are no towels in the bathroom. Thanks. Could you also bring some water? Sorry, could you say that again? Yes, that's okay. Thank you."
+  },
+  {
+   "id": "d05-s1-r",
+   "file": "audio/d05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 49.75,
+   "key": "301633ffc4f3367007c4d7ad906ea3ba2ce628cf3840cdae3539691dab1d9c3c",
+   "transcript": "Hi, this is Alex in Room five-one-two. The air conditioner doesn't work. Yes, it is. I tried, but it's still hot. Thank you. Also, there are no towels in the bathroom. Thanks. Could you also bring some water? Sorry, could you say that again? Yes, that's okay. Thank you."
   },
   {
    "id": "p00-l1",
@@ -947,6 +1128,18 @@
    "longestRun": 2,
    "sequence": "アイイウアウウアアウアウイアイイウイウアイ"
   },
+  "source/units/c02.md": {
+   "items": 23,
+   "keys": {
+    "ア": 8,
+    "イ": 8,
+    "ウ": 7
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウアイウウアイウアイイウアアウイイアウイア"
+  },
   "source/units/d01.md": {
    "items": 22,
    "keys": {
@@ -982,6 +1175,30 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアイウアイウアイウアイウイアイイウアウア"
+  },
+  "source/units/d04.md": {
+   "items": 22,
+   "keys": {
+    "ア": 8,
+    "イ": 7,
+    "ウ": 7
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 1,
+   "sequence": "イウアウアイアウイアウイアイウアウアウイアイ"
+  },
+  "source/units/d05.md": {
+   "items": 22,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 7
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 1,
+   "sequence": "イウアウアイウアイウイアイアイウアウイアウイ"
   },
   "source/units/p00.md": {
    "items": 11,

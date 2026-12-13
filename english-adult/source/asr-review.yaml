@@ -51,3 +51,27 @@ ead-a01e-013-w:
 d01-rp2:
   heard: "Hi there, do you live near here? Nice, what do you do? I see. What time do you usually get home? Do you come here? My husband comes to the yoga class on Thursdays. Does your family come here too? He's talking to you. See you around."
   reason: 'Easier-retry track at speed 0.8 with 9-second pauses. After the long silences small.en''s VAD second decode drops the start of three lines: "How often" /hˌaʊ ˈɔfən/, "Oh," /ˈoʊ/ and "Nice" /nˈaɪs/ ("Nice talking to you." heard as "He''s talking to you."); phonemes reviewed. medium.en without VAD hears every word of the track exactly (2026-12-13), and the same lines at normal speed in d01-rp pass.'
+d04-rp2:
+  heard: "Good afternoon, Blue Door Kitchen. How can I help you? Sure, for what day and time? And for how many peoples? I'm sorry we're full at that time. We have a table at 6 or at 8.30. Is that okay? Can I have your name please, could you spell it? Thank you and can I have your phone number please?"
+  reason: "Easier-retry track at speed 0.8 with 9-second pauses. \"And for how many people?\" is synthesized /ænd fɔːɹ hˌaʊ mˈɛni pˈiːpəl/ (phonemes reviewed, no final s); small.en and medium.en write \"peoples\" before the long pause (2026-12-13). The same line at normal speed in d04-rp passes, and every other word is exact."
+d04-s1:
+  heard: "Hello, this is Sam Lowell. I'd like to make an appointment for a check-up. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at 10.30? My number is 555-0182. No, it's 0182. Okay, I'll be there at 10.20. Thank you. Goodbye."
+  reason: "small.en writes \"checkup\" (synthesized /tʃˈɛkʌp/, phonemes reviewed) as \"check-up\", which the word comparison counts as 2 errors; medium.en hears \"checkup\" with and without VAD (2026-12-13). Digits match as digit strings; every other word is exact."
+d04-s1-r:
+  heard: "Hello, this is Sam Lowell. I'd like to make an appointment for a checkup. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at 10.30? It's 5.55. 0182. It's 0182. I'll be there at 10.20. Thank you. Goodbye."
+  reason: "Slower repeat track: small.en drops \"My number is\" and \"Okay\" after the pauses; medium.en without VAD hears every word, with the numbers as digit strings (2026-12-13). The same lines at normal speed in d04-s1 are exact apart from the checkup spelling."
+ead-d04-003-s:
+  heard: "I'd like to make an appointment for a check-up."
+  reason: "\"checkup\" is synthesized /tʃˈɛkʌp/ (phonemes reviewed); small.en and medium.en both write the standard American word as \"check-up\" (2026-12-13), which the word comparison counts as 2 errors. Every word is heard."
+ead-d04-016-w:
+  heard: "Check up!"
+  reason: "Card clip \"checkup\" is synthesized /tʃˈɛkʌp/ (phonemes reviewed); small.en writes \"Check up!\", medium.en \"Checkup\" with and without VAD (2026-12-13)."
+ead-d05-013-w:
+  heard: "X-Change"
+  reason: "Card clip \"exchange\" is synthesized /ɛkstʃˈeɪndʒ/ (phonemes reviewed); small.en writes \"X-Change\", medium.en \"Exchange\" with and without VAD (2026-12-13)."
+ead-d05-015-w:
+  heard: "Lord Earth"
+  reason: "Card clip \"order\" is synthesized /ˈɔːɹdɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into \"Lord Earth\" (2026-12-13), as with \"corner\". The sentence clip and the d05 tracks with \"order\" pass."
+c02-l1:
+  heard: "Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at 3. Can we move it to Thursday at 2.30 instead? Let me check. Yes, Thursday at 2.30 is open. Great. Thursday at 2.30 works for me. Could you spell your last name, please? Sure, it's B-A-K-E-R. Thank you, and is your phone number 555-0148. Yes, that's right. Thank you. Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at 3. Can we move it to Thursday at 2.30 instead? Let me check. Yes, Thursday at 2.30 is open. Great. Thursday. At two thirty works for me. Could you spell your last name, please? Sure if it's B. A.K.E.R. Thank you, and is your phone number 555-0148? Yes, that's right. Thank you."
+  reason: "Track played twice. In the second play small.en hears \"Sure, it's\" as \"Sure if it's\" (1 error); the first play is exact, and medium.en hears every word of both plays apart from the same \"if\" (2026-12-13). The letters B-A-K-E-R and all digits match. Without \"It's\" (tried 2026-12-13) small.en heard \"Sure\" as \"Short\" and broke up the letters, so the natural line stays."

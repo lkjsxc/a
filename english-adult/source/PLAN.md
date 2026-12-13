@@ -75,11 +75,12 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 Gemini drafts learner prose from public or original inputs. Opus owns the interface, integration and the
 educational check before anything is published. Lead decides sequencing and publication scope.
 
-Status (2026-12-13): published on main (737864c): P00 placement, A0 stage S01-S03, A1 service scenes A01, A01A (easier
-retry), A01B-A01F (each with an in-page easier retry), and C01, the cumulative A1 check (24 receptive items tagged by lesson,
-an unscripted role-play and a written message on the 4-criterion rubric). Branch work/a-english-adult-20261213 starts the
-A1+ stage planned in `BLUEPRINT.md`: D01 routines (present simple, he / she + -s, How often), D02 the weekend (past simple,
-16 irregular verbs, was / were), D03 plans and invitations (be going to, will for offers), each in the A1 lesson shape plus a
-short grammar section and a retrieval opener tied to C01's items; C01's pass row now continues into D01. Deck 大人の英語:
-subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01, D02, D03. Next: D04 phone calls, D05 problems and complaints,
-and C02, the A1+ check. Lead decides publication scope.
+Status (2026-12-13): published on main: P00 placement, A0 stage S01-S03, A1 service scenes A01, A01A (easier retry),
+A01B-A01F (each with an in-page easier retry), C01, the cumulative A1 check, and the A1+ stage planned in `BLUEPRINT.md`:
+D01 routines (present simple), D02 the weekend (past simple), D03 plans and invitations (be going to, will for offers),
+D04 phone calls (This is ~, Can I ~? / Could you ~?, spelling and numbers, messages), D05 problems and requests
+(there is / there are, It doesn't work, I ordered ~, but ~), each in the A1 lesson shape plus a short grammar section and
+a retrieval opener; and C02, the cumulative A1+ check (24 receptive items tagged by D lesson with an A1 column, a role-play
+mixing past, present and plans, a written message), which doubles as the skip check for D01-D05. Deck 大人の英語:
+subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05. C02's pass row says A2 is not published yet.
+Next: an A2 stage plan in the BLUEPRINT shape. Lead decides publication scope.

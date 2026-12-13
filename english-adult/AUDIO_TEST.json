@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 392,
- "exact": 377,
+ "files": 473,
+ "exact": 450,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -24,6 +24,14 @@
    "words": 172,
    "review": "Dialogue played twice; \"cafe\" is synthesized /kæfˈeɪ/ (phonemes reviewed) and small.en writes one of its four occurrences as \"caf\". medium.en hears \"cafe\" in every occurrence with and without VAD (2026-12-13). Every other word is exact."
   },
+  "c02-l1": {
+   "expected": "good morning greenfield hair salon how can i help you hello this is sam baker i have an appointment on tuesday at three can we move it to thursday at two thirty instead let me check yes thursday at two thirty is open great thursday at two thirty works for me could you spell your last name please sure it is b a k e r thank you and is your phone five five five oh one four eight yes that is right thank you good morning greenfield hair salon how can i help you hello this is sam baker i have an appointment on tuesday at three can we move it to thursday at two thirty instead let me check yes thursday at two thirty is open great thursday at two thirty works for me could you spell your last name please sure it is b a k e r thank you and is your phone five five five oh one four eight yes that is right thank you",
+   "heard": "Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at 3. Can we move it to Thursday at 2.30 instead? Let me check. Yes, Thursday at 2.30 is open. Great. Thursday at 2.30 works for me. Could you spell your last name, please? Sure, it's B-A-K-E-R. Thank you, and is your phone number 555-0148. Yes, that's right. Thank you. Good morning, Greenfield Hair Salon. How can I help you? Hello, this is Sam Baker. I have an appointment on Tuesday at 3. Can we move it to Thursday at 2.30 instead? Let me check. Yes, Thursday at 2.30 is open. Great. Thursday. At two thirty works for me. Could you spell your last name, please? Sure if it's B. A.K.E.R. Thank you, and is your phone number 555-0148? Yes, that's right. Thank you.",
+   "errors": 1,
+   "words": 170,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "Track played twice. In the second play small.en hears \"Sure, it's\" as \"Sure if it's\" (1 error); the first play is exact, and medium.en hears every word of both plays apart from the same \"if\" (2026-12-13). The letters B-A-K-E-R and all digits match. Without \"It's\" (tried 2026-12-13) small.en heard \"Sure\" as \"Short\" and broke up the letters, so the natural line stays."
+  },
   "d01-rp2": {
    "expected": "hi there do you live near here nice what do you do i see what time do you usually get home how often do you come here oh my husband comes to the yoga class on thursdays does your family come here too nice talking to you see you around",
    "heard": "Hi there, do you live near here? Nice, what do you do? I see. What time do you usually get home? Do you come here? My husband comes to the yoga class on Thursdays. Does your family come here too? He's talking to you. See you around.",
@@ -31,6 +39,29 @@
    "words": 50,
    "note": "second decode (VAD segmentation)",
    "review": "Easier-retry track at speed 0.8 with 9-second pauses. After the long silences small.en's VAD second decode drops the start of three lines: \"How often\" /hˌaʊ ˈɔfən/, \"Oh,\" /ˈoʊ/ and \"Nice\" /nˈaɪs/ (\"Nice talking to you.\" heard as \"He's talking to you.\"); phonemes reviewed. medium.en without VAD hears every word of the track exactly (2026-12-13), and the same lines at normal speed in d01-rp pass."
+  },
+  "d04-rp2": {
+   "expected": "good afternoon blue door kitchen how can i help you sure for what day and time and for how many people i am sorry we are full at that time we have a table at six or at eight thirty is that okay can i have your name please could you spell it thank you and can i have your phone number please",
+   "heard": "Good afternoon, Blue Door Kitchen. How can I help you? Sure, for what day and time? And for how many peoples? I'm sorry we're full at that time. We have a table at 6 or at 8.30. Is that okay? Can I have your name please, could you spell it? Thank you and can I have your phone number please?",
+   "errors": 1,
+   "words": 63,
+   "review": "Easier-retry track at speed 0.8 with 9-second pauses. \"And for how many people?\" is synthesized /ænd fɔːɹ hˌaʊ mˈɛni pˈiːpəl/ (phonemes reviewed, no final s); small.en and medium.en write \"peoples\" before the long pause (2026-12-13). The same line at normal speed in d04-rp passes, and every other word is exact."
+  },
+  "d04-s1": {
+   "expected": "hello this is sam lowell i'd like to make an appointment for a checkup sorry could you say that again i have to work on friday can i come on thursday at ten thirty my number is five five five oh one eight two no it is oh one eight two okay i will be there at ten twenty thank you goodbye",
+   "heard": "Hello, this is Sam Lowell. I'd like to make an appointment for a check-up. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at 10.30? My number is 555-0182. No, it's 0182. Okay, I'll be there at 10.20. Thank you. Goodbye.",
+   "errors": 2,
+   "words": 62,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "small.en writes \"checkup\" (synthesized /tʃˈɛkʌp/, phonemes reviewed) as \"check-up\", which the word comparison counts as 2 errors; medium.en hears \"checkup\" with and without VAD (2026-12-13). Digits match as digit strings; every other word is exact."
+  },
+  "d04-s1-r": {
+   "expected": "hello this is sam lowell i'd like to make an appointment for a checkup sorry could you say that again i have to work on friday can i come on thursday at ten thirty my number is five five five oh one eight two no it is oh one eight two okay i will be there at ten twenty thank you goodbye",
+   "heard": "Hello, this is Sam Lowell. I'd like to make an appointment for a checkup. Sorry, could you say that again? I have to work on Friday. Can I come on Thursday at 10.30? It's 5.55. 0182. It's 0182. I'll be there at 10.20. Thank you. Goodbye.",
+   "errors": 4,
+   "words": 62,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "Slower repeat track: small.en drops \"My number is\" and \"Okay\" after the pauses; medium.en without VAD hears every word, with the numbers as digit strings (2026-12-13). The same lines at normal speed in d04-s1 are exact apart from the checkup spelling."
   },
   "ead-a01-005-s": {
    "expected": "sure for here or to go",
@@ -45,6 +76,34 @@
    "errors": 2,
    "words": 1,
    "review": "Card clip \"corner\" is synthesized /kˈɔːɹnɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into \"Corn earth\" (2026-12-13). The sentence clip \"Turn right at the second corner.\" and the a01e tracks with corner pass."
+  },
+  "ead-d04-003-s": {
+   "expected": "i'd like to make an appointment for a checkup",
+   "heard": "I'd like to make an appointment for a check-up.",
+   "errors": 2,
+   "words": 9,
+   "review": "\"checkup\" is synthesized /tʃˈɛkʌp/ (phonemes reviewed); small.en and medium.en both write the standard American word as \"check-up\" (2026-12-13), which the word comparison counts as 2 errors. Every word is heard."
+  },
+  "ead-d04-016-w": {
+   "expected": "checkup",
+   "heard": "Check up!",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"checkup\" is synthesized /tʃˈɛkʌp/ (phonemes reviewed); small.en writes \"Check up!\", medium.en \"Checkup\" with and without VAD (2026-12-13)."
+  },
+  "ead-d05-013-w": {
+   "expected": "exchange",
+   "heard": "X-Change",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"exchange\" is synthesized /ɛkstʃˈeɪndʒ/ (phonemes reviewed); small.en writes \"X-Change\", medium.en \"Exchange\" with and without VAD (2026-12-13)."
+  },
+  "ead-d05-015-w": {
+   "expected": "order",
+   "heard": "Lord Earth",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"order\" is synthesized /ˈɔːɹdɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into \"Lord Earth\" (2026-12-13), as with \"corner\". The sentence clip and the d05 tracks with \"order\" pass."
   },
   "ead-s01-002-w": {
    "expected": "r as in room",

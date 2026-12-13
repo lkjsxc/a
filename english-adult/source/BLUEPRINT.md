@@ -33,7 +33,7 @@ Gemini Neon drafts learner prose; Opus owns interface, editorial integration and
 | D05 | 困ったことを伝える | It doesn't work. / There's no ~ in my room. / I ordered ~, but this is ~. / I bought this yesterday, and it broke. / Could you ~? / I'm sorry to hear that. Hotel room, delivery, shop return; a polite written complaint | A01C (exchange), D01 (doesn't), D02 (past), D04 | 55 |
 | C02 | A1+のまとめチェック | cumulative D01–D05 in the C01 shape: 24 receptive items tagged by unit (and by A1 lesson where an A1 phrase carries the item), an unscripted role-play mixing past, present and plans, a written message, routing; doubles as the skip check for the stage; no cards | all | 40 |
 
-First increment (this branch): BLUEPRINT + D01, D02, D03. Second: D04, D05, C02.
+First increment (555aac0): BLUEPRINT + D01, D02, D03. Second: D04, D05, C02.
 
 ## How C01 routing feeds A1+
 
