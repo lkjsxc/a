@@ -520,6 +520,10 @@
    "errors": 41,
    "words": 52,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    17,
+    24
+   ],
    "review": "Letter-by-letter spelling: phonemes verified as letter names (e.g. P, E, N = /pˈiː ˈiː ˈɛn/); Whisper cannot transcribe spelled letters."
   },
   "u02-s1": {
@@ -657,6 +661,10 @@
    "heard": "Number one, excuse me. How much is this pink skirt? It's $50.00. Oh, that's expensive. How about these socks? They are $15.00 Question how much are the socks? number two Daniel are those your glasses on the desk? No, they aren't my glasses are black. Those are brown. Oh Maybe they're mr. Browns Question what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question, which clothes are red? Number one. Excuse me. How much is this pink skirt? It's $50. Oh, that's expensive. How about these socks? They are fifteen dollars. Question, how much are the socks? Number two. Daniel, are those your glasses on the desk? No, they aren't. My glasses are black. Those are brown. Oh, maybe they are Mr. Brown's. Question, what color are Daniel's glasses? Number three. Look at those red jackets, Lisa. They're very cool. Yes, they are. And this blue dress is very pretty. Really? I like the red jackets. Question, which clothes are red?",
    "errors": 1,
    "words": 190,
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Only difference is the apostrophe: Whisper wrote \"mr. Browns\" for the first play; the second play is heard as \"Mr. Brown's\". Synthesized /mˈɪstɚ bɹˈaʊnz/."
   },
   "u15-r1": {
@@ -671,6 +679,10 @@
    "heard": "1. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how often does Mika practice the piano? 2. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question, when does Mr. Brown usually go to the library? 3. Can do you drink coffee? No, Mom, I never drink coffee, but I sometimes drink green tea. Question, how often does Ken drink coffee? Number one. Mika, how often do you practice the piano? Twice a week, on Tuesdays and Thursdays. I have a lesson once a month. Question, how often does Mika practice the piano? Number two. Does Mr. Brown go to the library on Saturdays? No, he doesn't. He usually goes there on Sundays. Question. When does Mr. Brown usually go to the library? Number three. Ken, do you drink coffee? No, Mom. I never drink coffee. But I sometimes drink green tea. Question. How often does Ken drink coffee?",
    "errors": 1,
    "words": 172,
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Proper name Ken: Whisper wrote \"Can\" in the first play only; the identical second play is heard as \"Ken\". The rest of the track matches. Phonemes reviewed."
   },
   "u15a-r1": {
@@ -685,6 +697,10 @@
    "heard": "Last Sunday I got up at seven and drank some coffee First I rode my bike to the morning market near the river. I bought some fish and two apples there Then I met miss green at the market. We sat on a bench and talked about Japanese food After that I went home and cooked the fish for dinner. I felt very happy because the fish tasted great Question one. What did mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy? Last Sunday, I got up at seven and drank some coffee. First, I rode my bike to the morning market near the river. I bought some fish and two apples there. Then I met Ms. Green at the market. We sat on a bench and talked about Japanese food. After that, I went home and cooked the fish for dinner. I felt very happy because the fish tasted great. Question 1. What did Mr. Brown buy at the market? Question 2. Why did Mr. Brown feel happy?",
    "errors": 1,
    "words": 174,
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Ms. is synthesized as /mˈɪz/ (PRONUNCIATION override); Whisper spells the spoken word as Miss."
   }
  },

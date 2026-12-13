@@ -9,7 +9,12 @@ A release build is `python english-tools/build.py <course> --verify-asr --verify
 Speech check (`--verify-asr`): faster-whisper small.en transcribes every track and card clip; script and transcript are compared as
 canonical words (`asr_canon`: contractions, spelling variants in `ASR_SPELLING`, numbers spelled out). When that leaves errors, a
 second pass compares numbers as digit strings (`digit_runs`), because Whisper writes spoken digits as numerals that cannot be spelled
-back ("five five five two one eight" → 555-218, "ten forty" → 10:40); a wrong digit still counts as an error. Anything left must be
+back ("five five five two one eight" → 555-218, "ten forty" → 10:40); a wrong digit still counts as an error. A track with
+`repeat: 2` is counted per playing: each copy of the script is compared with its own part of the transcript, split where the
+two parts match best, and `AUDIO_TEST.json` gives `errorsByPass` (one diff over the doubled script can slide across the repeat
+after a skipped line and report hundreds of errors for a few slips). This changes only the count, not which decode is kept, so
+review entries stay valid. A word missed in one playing and heard in the other is usually a recognizer slip; still recheck it
+with medium.en before listing it. Anything left must be
 fixed in the text or listed in `source/asr-review.yaml` with `heard` exactly equal to small.en's transcript and a `reason` that cites the
 reviewed phonemes and a medium.en recheck. Any change to the audio invalidates the entry.
 

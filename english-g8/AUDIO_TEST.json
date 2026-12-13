@@ -246,6 +246,10 @@
    "heard": "Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea in the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question 1. Why are the students going to go to Midori Park next Friday? Question 2. What will the students do if it rains? Good morning, everyone. I want to tell you about our school event next Friday. Next Friday, we are going to go to Midori Park to pick up trash. We will meet at the school gate at 8, 30 in the morning. Please bring something to drink and a cap because it will be hot. If it rains, we will watch a movie about the sea and the gym. I think that cleaning the park is important for our town. I'm excited to work with you next week. Question one, why are the students going to go to Midori Park next Friday? Question two, what will the students do if it rains?",
    "errors": 1,
    "words": 224,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "In the second play only, Whisper heard \"about the sea in the gym\" as \"about the sea and the gym\"; the first play of the same synthesized segment is heard exactly, and the second play is otherwise word-for-word (\"8, 30\" is the clock time 8:30)."
   },
   "r01-r1": {
@@ -260,6 +264,10 @@
    "heard": "Number one, Ken tomorrow is Saturday, so you don't have to get up early great. I'm going to sleep late That's fine, but you have to clean your room before lunch. I'll go to the supermarket in the morning Okay, mom. I will Question what does Ken have to do tomorrow? number two Miss green you have a lot of books shall I carry some of them for you Yes, please. These books are from the library. Can you take them to the teacher's room? Sure. After that, I'm going to go to my classroom. Question. Where will Tom take the books? Number three. Can I help you? Yes, I want a new cap. Which is better, the blue one or the white one? The blue one is cheaper than the white one, but the white one is more popular. I like white better. I'll take the white one. Question. Which cap will Lisa buy? Number four. Daniel, I want to go to Midori Library. Could you tell me how to get there? Sure, go straight and don't turn at the first corner. Turn left at the second corner. The library is near the station. It's on your right. Thank you, Daniel. Question, where should Emma turn left? Number one. Ken, tomorrow is Saturday, so you don't have to get up early. Great, I'm going to sleep late. That's fine, but you have to clean your room before lunch. I'll go to the supermarket in the morning. Okay, Mom, I will. Question. What does Ken have to do tomorrow? Number two. Ms. Green, you have a lot of books. Shall I carry some of them for you? Yes, please. These books are from the library. Can you take them to the teacher's room? Sure. After that, I'm going to go to my classroom. Question. Where will Tom take the books? Number three. Can I help you? Yes, I want a new cap. Which is better, the blue one or the white one? The blue one is cheaper than the white one, but the white one is more popular. I like white better, I'll take the white one. Question, which cap will Lisa buy? Number four. Daniel, I want to go to Midori Library. Could you tell me how to get there? Sure, go straight and don't turn at the first corner. turn left at the second corner. The library is near the station. It's on your right. Thank you, Daniel. Question, where should Emma turn left?",
    "errors": 3,
    "words": 424,
+   "errorsByPass": [
+    2,
+    1
+   ],
    "review": "In the first play only, Whisper wrote \"Ms. Green\" as \"Miss Green\"; the second play of the same synthesized segment is heard as \"Ms. Green\". In both plays it wrote \"teachers' room\" as \"teacher's room\", a spelling of the same sounds (/tˈiːtʃɚz ɹˈuːm/, phonemes reviewed); the transcript and options keep the plural teachers' room used in 中2 U05. The rest of both plays is word-for-word."
   },
   "r02-r1": {
@@ -296,6 +304,10 @@
    "errors": 1,
    "words": 240,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "Whisper doubled one word (\"I I see\") in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word."
   },
   "u03-l3": {
@@ -303,6 +315,10 @@
    "heard": "Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club on Weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds in Japan I want to learn Japanese cooking. I hope to make Japanese food for my family someday Thank you Question one. What does Daniel enjoy doing on weekends? Question two, what does Daniel want to learn in Japan? Hello, everyone. My name is Daniel and I'm from America. I'm a new member of this cooking club. On weekends, I enjoy riding my bike near the river. My hobby is taking pictures of birds. In Japan, I want to learn Japanese cooking. I hope to make Japanese food for my family someday. Thank you. Question 1. What does Daniel enjoy doing on weekends? And two, what does Daniel want to learn in Japan?",
    "errors": 1,
    "words": 152,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "In the second play only, Whisper heard \"Question two\" as \"And two\"; the first play of the same synthesized segments is heard exactly, and the second play is otherwise word-for-word."
   },
   "u04-r1": {
@@ -324,6 +340,10 @@
    "heard": "Hello, everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? Question 2. What must Yuki's family not do at dinner? Hello everyone, today I'm going to talk about the rules in my house. Every day I have to walk my dog before school. My brother has to wash the dishes after dinner. I don't have to cook dinner because my father always cooks for us. On Sundays I don't have to get up early so I'm very happy. We also have one big rule, we must not use our phones at dinner. I think these rules are good because we can talk a lot at dinner, thank you. Question 1. What does Yuki have to do every day before school? 2. What must Yuki's family not do at dinner?",
    "errors": 1,
    "words": 228,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "In the second play only, Whisper dropped \"Question\" before \"two\"; the first play of the same synthesized segments is heard exactly, as with \"Question two\" in u03-l3, and the second play is otherwise word-for-word."
   },
   "u06-s1-r": {
@@ -345,6 +365,10 @@
    "heard": "1. Which is longer, the Shinano River or the Tone River? The Shinano River is. It's the longest river in Japan. I see I want to see it someday. Question. Which river is the longest in Japan? 2. Which is cheaper, the blue t-shirt or the yellow one? The yellow one is, but the blue one is larger. I want a large one for my brother. I'll take the blue one. Question. Why will Mika buy the blue t-shirt? Number three. Is your cat older than your dog, Daniel? No, my cat isn't as old as my dog. My dog is ten and my cat is five. Question. Which is older, Daniel's cat or his dog? Number one. Which is longer, the Shinano River or the Ton River? The Shinano River is. It's the longest river in Japan. I see I want to see it someday question which river is the longest in Japan number two which is cheaper the blue t-shirt or the yellow one the yellow one is but the blue one is larger I want a large one for my brother I'll take the blue one question why will Mika buy the blue t-shirt number three is your cat older than your dog Daniel no my cat isn't as old as my dog my dog is ten and my cat is five question which is older Daniel's cat or his dog",
    "errors": 1,
    "words": 240,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "Whisper heard \"Ton River\" in the second play of the repeated track only; the first play of the same synthesized segments is heard exactly (\"the Tone River\", /ðə tˈoʊn ɹˈɪvɚ/, phonemes reviewed), and the second play is otherwise word-for-word."
   },
   "u09-l2": {
@@ -353,6 +377,10 @@
    "errors": 2,
    "words": 230,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    2
+   ],
    "review": "In the second play of the repeated track only, Whisper wrote \"Mika's\" as \"Mica's\" and dropped \"Emma\" from \"What subject do you like the best, Emma?\"; the first play of the same synthesized segments is heard exactly (/mˈiːkəz/ and /ˈɛmə/, phonemes reviewed), the previous build heard both plays of these unchanged segments exactly, and the second play is otherwise word-for-word."
   },
   "u10-l3": {
@@ -360,6 +388,10 @@
    "heard": "Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago It is made of wood and it is very big. It was made in Midori City Now it is used by my family every day. I like it because I can hear its beautiful sound every morning Question one. What is the clock made of question two? When was the clock bought? Please look at this picture. This is an old clock in my living room. It was bought by my grandfather 50 years ago. It is made of wood and it is very big. It was made in Midori City. Now it is used by my family every day. I like it because I can hear its beautiful sound every Question 1. What is the clock made of? Question 2. When was the clock bought?",
    "errors": 1,
    "words": 150,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "In the second play of the repeated track only, Whisper dropped \"morning\" from \"every morning\" before the pause; the first play of the same synthesized segment is heard exactly (/ˈɛvɹi mˈɔːɹnɪŋ./, phonemes reviewed), medium.en hears both plays word-for-word, and the rest of the second play is word-for-word (the numbers are written as digits, which the canonicaliser accepts)."
   }
  },

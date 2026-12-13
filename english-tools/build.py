@@ -231,7 +231,8 @@ class Audio:
     def __init__(self):
         self.jobs: dict[str, dict] = {}
 
-    def add(self, aid: str, segments: list[tuple[str, str, float]], transcript: str, kind: str, speed: float, display: str = "") -> str:
+    def add(self, aid: str, segments: list[tuple[str, str, float]], transcript: str, kind: str, speed: float, display: str = "",
+            passes: int = 1) -> str:
         if not re.fullmatch(r"[a-z0-9-]+", aid):
             raise ContentError(f"bad audio id {aid}")
         if aid in self.jobs:
@@ -242,7 +243,7 @@ class Audio:
         segments = [(v, pronounce(aid, t), p) for v, t, p in segments]
         key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES], ensure_ascii=False).encode()).hexdigest()
         self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
-                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript}
+                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript, "passes": passes}
         return f"audio/{aid}.mp3"
 
 
@@ -442,7 +443,7 @@ class Compiler:
             segs[-1] = (segs[-1][0], segs[-1][1], 0.3)
         for line in lines:
             self.english.append((where, line["en"]))
-        rel = self.rel(page, self.audio.add(aid, segs, " ".join(words), "listening", speed))
+        rel = self.rel(page, self.audio.add(aid, segs, " ".join(words), "listening", speed, passes=repeat))
         title = block.get("title", "")
         out = [f'<div class="listening"><p class="audio-title">音声 {esc(aid.upper())}：{inline(title)}'
                + ("（2回流れます）" if repeat == 2 else "") + "</p>", audio_tag(rel, "音声ファイル")]
@@ -903,6 +904,29 @@ def asr_verify(jobs: dict) -> dict:
             sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
             return sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal")
 
+        passes = job.get("passes", 1)
+
+        def scored(a: list[str], b: list[str]) -> tuple[int, list[int]]:
+            """A track played twice is the script twice. One diff over the doubled text can align words of the first
+            playing with the second (after a skipped line, Whisper's text slides), which multiplies the count. Score
+            each playing against its own part of what was heard instead, at the best split point."""
+            whole = diff(a, b)
+            if passes != 2 or not whole or len(a) % 2 or a[:len(a) // 2] != a[len(a) // 2:]:
+                return whole, []
+            p, m = a[:len(a) // 2], len(a) // 2
+            sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+            mapped = next((j + (m - i) for i, j, n in sm.get_matching_blocks() if i <= m < i + n), len(b) // 2)
+            cands = {k for k in range(len(b) + 1) if b[k:k + 2] == p[:2] or abs(k - mapped) <= 30 or abs(k - len(b) // 2) <= 30}
+            best = None
+            for k in sorted(cands):
+                first = diff(p, b[:k])
+                if best and first >= best[0]:
+                    continue
+                total = first + diff(p, b[k:])
+                if best is None or total < best[0]:
+                    best = (total, [first, total - first])
+            return best
+
         def score(text: str) -> int:
             return diff(expected, asr_canon(text))
 
@@ -919,11 +943,18 @@ def asr_verify(jobs: dict) -> dict:
                 heard = asr_canon(heard_text)
         # Spoken digits (phone and room numbers, "ten forty", "eight seventy-five") come back as numerals; compare
         # both sides as digit strings. This only removes number-format differences: a wrong digit still counts.
+        digits = False
         if errors and (digit_errors := diff(expected_digits, asr_canon(heard_text, digits=True))) < errors:
-            errors, note = digit_errors, "numbers compared as digit strings (Whisper writes spoken digits as numerals)"
+            errors, note, digits = digit_errors, "numbers compared as digit strings (Whisper writes spoken digits as numerals)", True
+        # A twice-played track is counted per playing (see scored). This changes only the reported count, never which
+        # decode is kept, so a reviewed clip stays pinned to the same heard text.
+        by_pass: list[int] = []
+        if errors and passes == 2:
+            errors, by_pass = scored(expected_digits, asr_canon(heard_text, digits=True)) if digits else scored(expected, heard)
         if errors and job["kind"] == "card" and heard[:1] in (["a"], ["the"]) and heard[1:] == expected:
             errors, note = 0, "single-word clip: Whisper prepends an article (observed for every voice and both small.en/medium.en)"
-        results[aid] = {"expected": " ".join(expected), "heard": heard_text, "errors": errors, "words": len(expected), **({"note": note} if note else {})}
+        results[aid] = {"expected": " ".join(expected), "heard": heard_text, "errors": errors, "words": len(expected), **({"note": note} if note else {}),
+                        **({"errorsByPass": by_pass} if errors and by_pass else {})}
         print(f"asr {aid}: {errors} / {len(expected)}", flush=True)
     return results
 

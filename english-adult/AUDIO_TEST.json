@@ -22,6 +22,10 @@
    "heard": "Excuse me, where is the city library? Go straight on Pine Street. And turn left at the second corner. The library is on your right. Across from the cafe. Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then it's on your right. Sorry, turn left and it's on my right. across from the cafe That's right How far is it? It's about eight minutes on foot Thank you very much You're welcome Excuse me, where is the city library go straight on Pine Street and Turn left at the second corner The library is on your right across from the cafe Okay, go straight and turn right at the second corner. No, turn left at the second corner. Then, it's on your right. Sorry, turn left and it's on my right, across from the café. That's right. How far is it? It's about eight minutes on foot. Thank you very much. You're welcome.",
    "errors": 1,
    "words": 172,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "Dialogue played twice; \"cafe\" is synthesized /kæfˈeɪ/ (phonemes reviewed) and small.en writes one of its four occurrences as \"caf\". medium.en hears \"cafe\" in every occurrence with and without VAD (2026-12-13). Every other word is exact."
   },
   "c02-l1": {
@@ -30,6 +34,10 @@
    "errors": 1,
    "words": 170,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "Track played twice. In the second play small.en hears \"Sure, it's\" as \"Sure if it's\" (1 error); the first play is exact, and medium.en hears every word of both plays apart from the same \"if\" (2026-12-13). The letters B-A-K-E-R and all digits match. Without \"It's\" (tried 2026-12-13) small.en heard \"Sure\" as \"Short\" and broke up the letters, so the natural line stays."
   },
   "c03-l4": {
@@ -52,6 +60,10 @@
    "heard": "Before we start, I have some news about our team event in June. First, thank you for answering the survey last week, as you can see on the screen. Bowling night got the most votes, although bowling got the most votes. The bowling place near Pine Hill Station will be closed for repairs in June. So we're going to choose the event that came second, in my opinion. It's a good choice, because everyone can work together in small teams and talk a lot. For example, the new staff can get to know the others. The event will be held on a Friday evening in the middle of June, everyone who wants to join is asked to write their name on the list next to the kitchen by this Friday. If more than 20 people sign up, the price will be lower. So I hope many of you will join. If you have any questions, please come and talk to me after the meeting. Good morning, everyone. Before we start, I have some news about our team event in June. First, thank you for answering the survey last week, as you can see on the screen. Bowling night got the most votes, although bowling got the most votes. The bowling place near Pine Hill Station will be closed for repairs in June, so we're going to choose the event that came second, in my opinion. It's a good choice because everyone can work together in small teams and talk a lot. For example, the new staff can get to know the others. event will be held on a Friday evening in the middle of June. Everyone who wants to join is asked to write their name on the list next to the kitchen by this Friday. If more than 20 people sign up, the price will be lower. So I hope many of you will join. If you have any questions, Please come and talk to me after the meeting.",
    "errors": 4,
    "words": 338,
+   "errorsByPass": [
+    3,
+    1
+   ],
    "review": "Talk played twice: small.en drops \"Good morning, everyone.\" at the very start of the first play and \"The\" in the second play; both are heard in the other play. medium.en without VAD hears the whole track exactly (2026-12-13)."
   },
   "c04-rp": {
@@ -66,6 +78,10 @@
    "heard": "Good morning. The Lakeview Hotel booking page has been running for ten days now. How is it going? Pretty well. Bookings have been coming in steadily. We've had about a hundred and forty so far. But there's one problem. Some guests haven't been getting their confirmation emails. Oh, no. How did we find out? Carol West called me this morning. She said that six guests had phoned the hotel because they hadn't received a confirmation. She asked whether we could fix the problem by this Friday, May 15th. Hum, the emails must have gone to the guest spam folders. They can't all have gone to spam. Two of those six guests are hotel staff, and they use the hotel's own email system. Our messages have never gone to spam there. I think the update we put in last Tuesday might have changed the email settings. That would explain it. Carol said the complaint started on Wednesday, May 6th, the day after the update. You may be right. I'll check the email settings this morning. Thanks. And what about the six guests? They still need their booking details. Don't worry. They've already been sent their confirmations by hand. Good. So the settings will be checked this morning and the six guests already have their confirmations. I'll call Carol back after lunch and tell her where things stand. Great. Let's meet again at four and see what you have found. Sounds good. I should know more by then. Good morning. The Lakeview Hotel booking page has been running for 10 days now. How is it going? Pretty well. Bookings have been coming in steadily. We've had about 140 so far. But there's one problem. Some guests haven't been getting their confirmation emails. Oh no, how did we find out? Carol West called me this morning. She said that six guests had phoned the hotel because they hadn't received a confirmation. She asked whether we could fix the problem by this Friday, May 15th. Hum, the emails must have gone to the guest spam folders. They can't all have gone to spam. Two of those six guests are hotel staff, and they use the hotel's own email system. Our messages have never gone to spam there. I think the update we put in last Tuesday might have changed the email settings. That would explain it. Carol said the complaint started on Wednesday, May 6th, the day after the update. You may be right. I'll check the email settings this morning. Thanks, and what about the six guests? They still need their booking details. Don't worry, they've already been sent their confirmations by hand. Good, so the settings will be checked this morning and the six guests already have their confirmations. I'll call Carol back after lunch and tell her where things stand. Great, let's meet again at four and see what you have found. Sounds good. I should know more by then.",
    "errors": 15,
    "words": 504,
+   "errorsByPass": [
+    7,
+    8
+   ],
    "review": "format only (e-mails/emails, Hmm/hum, a hundred/one hundred) plus small.en dropping plural -s on guests' and complaints; medium.en hears guests' and complaints exactly in both passes with and without VAD (work14/recheck14.txt); the you've line was rewritten as you have and is now heard exactly"
   },
   "c05-l4": {
@@ -73,6 +89,10 @@
    "heard": "Good morning, everyone, and thank you for coming to our monthly staff meeting. Before we look at the summer schedule, I'd like to talk about how our customers have been contacting us. Please look at the table on your handout. It compares April and May. As you know, the booking pages our team built, which went live this spring, have changed the way customers contact us. In May, contacts through the online booking pages rose by 40%, whereas phone calls fell by a quarter. Email also went up a little. However, most of our support staff still work on the channel that fell the most. In other words, our people are not where most of our customers are. At the same time, we have been testing a chat window with a small group of customers since Monday, May 18. It is being used more every week, and most customers say they like getting quick answers. So I suggest that two of the four people on that channel move to online support from Monday, June 15th. That way, customers who write to us will get answers faster. Nobody will lose any working hours because of this change. We will review the change at the end of July and decide whether to keep it. Finally, Nora Hayes asked me to remind you about the training on the new chat tool. The training will be held on Wednesday, June 10th, in the large meeting room. Nora said that it would take about two hours, and that everyone on the support team was welcome. If you'd like to join, please sign up with her by Friday, June 5th. If you have any questions about the change, please come and talk to me after the meeting. Good morning everyone, and thank you for coming to our monthly staff meeting. Before we look at the summer schedule, I'd like to talk about how our customers have been contacting us. Please look at the table on your handout. It compares April and May. As you know, the booking pages our team built, which went live this spring, have changed the way customers contact us. In May, contacts through the online booking pages rose by 40%, whereas phone calls fell by a quarter. Email also went up a little. However, most of our support staff still work on the channel that fell the most. In other words, our people are not where most of our customers are. At the same time, we have been testing a chat window with a small group of customers since Monday, May 18. It is being used more every week, and most customers say they like getting quick answers. So I suggest that two of the four people on that channel move to online support from Monday, June 15. That way, customers who write to us will get answers faster. Nobody will lose any working hours because of this change. We will review the change at the end of July and decide whether to keep it. Finally, Nora Hayes asked me to remind you about the training on the new chat tool. The training will be held on Wednesday, June 10, in the large meeting room. Nora said that it would take about two hours, and that everyone on the support team was welcome. If you'd like to join, please sign up with her by Friday, June 5th. If you have any questions about the change, please come and talk to me after the meeting.",
    "errors": 4,
    "words": 584,
+   "errorsByPass": [
+    1,
+    3
+   ],
    "review": "small.en drops the ordinal ending on spoken dates (eighteenth/fifteenth/tenth heard as eighteen/fifteen/ten); medium.en hears the clip exactly without VAD (work14/recheck14.txt)"
   },
   "c05-rp": {
@@ -128,6 +148,10 @@
    "errors": 2,
    "words": 352,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    2
+   ],
    "review": "Dialogue played twice; small.en's VAD second decode drops \"Hi, Alex.\" at the start of the second playing, after the pause. medium.en without VAD hears both playings exactly, including \"Hi, Alex.\" twice (2026-12-13)."
   },
   "e02-l3": {
@@ -158,6 +182,10 @@
    "heard": "Alex, we need a restaurant for the team lunch on Friday. Okay, there are eight of us, right? Yes, eight people. I found three places. Great. What are they? First, Blue Door Kitchen. It's the closest. It's only a five-minute walk from the office. That's convenient. How's the food? The food is good. But the restaurant is small. And it's very noisy at lunchtime. Hum, it's too noisy for a team lunch. What about the second place? Riverside Cafe. It's the cheapest. Lunch is about ten dollars. Ten dollars is great. Is it big enough for eight people? Not really. It only has small tables for two or four people. Then it's too small for our team. What's the third place? Lakeview Grill. It's 15 minutes by bus, and it's more expensive. Lunch is about $18. $18 is okay. Why do you like it? It has a quiet room for groups, and it has the best reviews. It's quiet enough to talk there. Then Lakeview Grill is the best choice. I'll call them this afternoon and book the room. Alex, we need a restaurant for the team lunch on Friday. Okay, there are eight of us, right? Yes, eight people. I found three places. Great, what are they? First, Blue Door Kitchen. It's the closest. It's only a five-minute walk from the office. That's convenient. How's the food? The food is good. But the restaurant is small. And it's very noisy at lunchtime. Hum, it's too noisy for a team lunch. What about the second place? Riverside Cafe. It's the cheapest. Lunch is about ten dollars. Ten dollars is great. Is it big enough for eight people? Not really. It only has small tables for two or four people. Then it's too small for our team. What's the third place? Lakeview Grill. It's fifteen minutes by bus, and it's more expensive. Lunch is about eighteen dollars. Eighteen dollars is okay. Why do you like it? It has a quiet room for groups, and it has the best reviews. It's quiet enough to talk there. Then Lakeview Grill is the best choice. I'll call them this afternoon and book the room.",
    "errors": 2,
    "words": 390,
+   "errorsByPass": [
+    1,
+    1
+   ],
    "review": "Dialogue played twice; \"Hmm,\" is synthesized /həm/ (phonemes reviewed) and both models write it \"Hum\" in both playings (the only 2 errors). medium.en without VAD hears every other word exactly (2026-12-13)."
   },
   "e03-l3": {
@@ -196,6 +224,10 @@
    "errors": 2,
    "words": 428,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    1,
+    1
+   ],
    "review": "Dialogue played twice; small.en drops both \"Hmm,\" (/həm/, as in e03-l2) and writes the spoken room number \"three one four\" as 314, which canonicalizes to \"three hundred and fourteen\"; the digits are said one by one in the audio, as hotel room numbers are. Every other word is exact (2026-12-13)."
   },
   "e05-rp": {
@@ -353,6 +385,10 @@
    "errors": 1,
    "words": 410,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Dialogue played twice; small.en drops \"Really?\" once after \"it started to rain hard.\" medium.en with and without VAD hears \"Really? That sounds tough.\" in both playings (2026-12-13)."
   },
   "f01-l3": {
@@ -369,6 +405,10 @@
    "errors": 2,
    "words": 346,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    1,
+    1
+   ],
    "review": "Talk played twice: the years are said \"nineteen oh two\", \"nineteen sixty-five\", \"nineteen eighty-eight\"; both models write 1902 / 1965 / 1988, which canonicalize as cardinal numbers. medium.en with VAD hears every word exactly (2026-12-13)."
   },
   "f01-s1": {
@@ -391,6 +431,10 @@
    "heard": "Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes, she asked if we should move it online, right? What do you think, Sam? In my opinion, online meetings are much better. Why do you think so? First, the Northgate office team can join without traveling here. That saves them almost an hour every Monday. That's true, the train is always crowded on Monday mornings. Also, people can join from home, on rainy days, or when they have a cold. I see your point, but I don't think every meeting should be online. Really, what are you worried about? Well, although online meetings save time, I think it's harder to share new ideas on a screen. Hum, I know what you mean. Also, we sometimes have internet problems. For example, last month the internet stopped in the middle of an online meeting with the Northgate team, and we lost 30 minutes. Oh, right. I remember that. Everyone had to call in by phone. Right, so what about a mix of both? What do you mean? We could meet online most Mondays, and meet in the office once a month on the first Monday. That's a great idea. We can share big ideas in person once a month and save travel time on the other weeks. Great, I'll send that suggestion to Ms. Reed this afternoon. Alex, did you see Ms. Reed's question about our weekly Monday meeting? Yes, she asked if we should move it online, right? What do you think, Sam? In my opinion, Online meetings are much better. Why do you think so? First, the Northgate office team can join without traveling here. That saves them almost an hour every Monday. That's true. The train is always crowded on Monday mornings. Also, people can join from home on rainy days or when they have a cold. I see your point, but I don't think every meeting should be online. Really? What are you worried about? Well, although online meetings save time, I think it's harder to share new ideas on a screen. Um, I know what you mean. Also, we sometimes have internet problems. For example, last month the internet stopped in the middle of an online meeting with the Northgate team, and we lost 30 minutes. Oh, right. I remember that. that everyone had to call in by phone right so what about a mix of both what do you mean we could meet online most Mondays and meet in the office once a month on the first Monday that's a great idea we can share big ideas in person once a month and save travel time on the other weeks great I'll send that suggestion to Ms. Reid this afternoon.",
    "errors": 4,
    "words": 466,
+   "errorsByPass": [
+    1,
+    3
+   ],
    "review": "Dialogue played twice; \"Hmm,\" is synthesized /həm/ and written \"Hum\"/\"Um\" (as in e03-l2), small.en adds \"that\" before \"everyone had to call in\" and spells \"Reed\" as \"Reid\". medium.en with VAD hears \"That's true\", \"Ms. Reed\" and every other word exactly apart from \"Hum\" (2026-12-13)."
   },
   "f04-l2": {
@@ -399,6 +443,10 @@
    "errors": 1,
    "words": 384,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Conversation played twice: small.en drops \"Oh,\" before \"really\" in the first play and writes contractions (I'll, we're) and \"8:30\" as digits. medium.en with and without VAD hears \"Oh, really\" in both plays; no wrong word (2026-12-13)."
   },
   "f04-l3": {
@@ -414,6 +462,10 @@
    "heard": "Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear emails will start first, at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding and enjoy the afternoon. Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear emails will start first, at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding, and enjoy the afternoon.",
    "errors": 4,
    "words": 296,
+   "errorsByPass": [
+    2,
+    2
+   ],
    "review": "Talk played twice: small.en writes \"e-mails\" as \"emails\" and adds \"o'clock\" after \"one\", which the expected text drops; \"Hall B\" (renamed from Hall A, which both small.en and medium.en heard as \"Hall\") and every other word are heard (2026-12-13)."
   },
   "f05-l3": {
@@ -436,6 +488,10 @@
    "errors": 1,
    "words": 304,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Voicemail played twice: small.en writes numbers as digits (60, 30, 12, 555-0142) and \"one dollar\" as \"$1\"; the word aligner then mismatches the second play. medium.en hears both plays with the same digit forms; no wrong word (2026-12-13)."
   },
   "f06-rp": {
@@ -458,6 +514,10 @@
    "heard": "Thanks for meeting on short notice both of you Alex you wanted to talk about the online booking page Yes, since the update last Friday the booking page has been loading very slowly on phones How slow are we talking about? About 15 seconds just to open the first screen on computers. It works fine though. I see Actually, my team has been looking into it since yesterday afternoon Have you found out what's causing it? I think so The page has been loading very large images on phones by mistake. A fix is being tested right now That's a relief. But the launch is on December 1st. That's only five days away Are you worried? We won't be ready in time a little if the page is still slow on Monday Phone users might just give up. Maybe we should move the launch to December 8th I wouldn't go that far. Really, why not? The cause is clear, and the fix is a small one. On one test phone, the page already opens in about two seconds. What if we keep the launch on December 1st, but add a short note on the booking page for phone users? Just in case. What kind of note, Sam? Something like, if this page is slow on your phone, please try again later, or use a computer. That's a good backup plan, and if my test tonight goes well, we may not need the note for long. Okay, I can live with that. When will we know if the fix works? I'll test it on several phones tonight, and send you both the results by 10 tomorrow morning. Great. I'll write the note this afternoon. So it's ready if we need it. And I'll call Ms. Reed and tell her about the plan. She's at the Northgate office this week. Sounds good. Thanks, Nora. No problem. I'll keep you posted. Thanks both of you. Thanks for meeting on short notice. Both of you. Alex, you wanted to talk about the online booking page. Yes, since the update last Friday, the booking page has been loading very slowly on phones. How slow are we talking about? About 15 seconds just to open the first screen. On computers, it works fine though. I see. Actually, my team has been looking into it since yesterday afternoon. Have you found out what's causing it? I think so. The page has been loading very large images on phones by mistake. A fix is being tested right now. That's a relief, but the launch is on December 1st. That's only five days away. Are you worried? We won't be ready in time. A little. If the page is still slow on Monday, phone users might just give up. Maybe we should move the launch to December 8th. I wouldn't go that far. Really, why not? The cause is clear, and the fix is a small one. On one test phone, the page already opens in about two seconds. What if we keep the launch on December 1st, but add a short note on the booking page for phone users? Just in case. What kind of note, Sam? something like if this page is slow on your phone please try again later or use a computer that's a good backup plan and if my test tonight goes well we may not need the note for long okay I can live with that when will we know if the fix works I'll test it on several phones tonight and and send you both the results by 10 tomorrow morning. Great. I'll write the note this afternoon, so it's ready if we need it. And I'll call Ms. Reed and tell her about the plan. She's at the Northgate office this week. Sounds good. Thanks, Nora. No problem. I'll keep you posted. Thanks both of you.",
    "errors": 1,
    "words": 666,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "small.en repeats one word (\"and and send\"); no word is missing or changed. medium.en instead repeats \"afternoon\"; neither repeat is in the audio script and all names, days and times are exact (2026-12-13)."
   },
   "g01-l3": {
@@ -472,6 +532,10 @@
    "heard": "Thank you for making time for this quick update before the weekend. I'd like to tell you where we are with the new customer system and then explain how to sign up for the staff training next week. First, some good news. All of our customer records have now been moved to the new system, Nora's team worked very hard on the older files for more than a week, and they finished this morning. Also the online booking page has been tested for almost three weeks now, two problems have already been fixed, and the last one is being fixed right now. That means we're still on track to launch on Monday, December 1st, before the launch. Everyone in the office needs to join one two-hour training session. In the training, you'll practice entering customer information and checking bookings. Please note that the sessions will use test data, not real customer records, so you don't need to worry about making mistakes. Now, please look at the sign-up sheet for next Monday and Tuesday. We're offering four sessions in total. Three here in the office and one online. Please keep in mind that the session that starts first is already full, so if you haven't signed up yet, please choose one of the other three. The online session on Tuesday afternoon is mainly for people who work from home on Tuesdays. If you choose that one, you'll get a link by email on Monday afternoon. Please write your name on the sheet at the front desk by Monday morning. If you can't join any of the four sessions, please email me and a recording of the training will be sent to you on Wednesday after the training. Everyone will also get a short guide to keep at their desk. If you have any questions, please let me know. Thanks very much, everyone, and have a good weekend. Good morning, everyone. Thank you for making time for this quick update before the weekend. I'd like to tell you where we are with the new customer system. And then, explain how to sign up for the staff training next week. First, some good news. All of our customer records have now been moved to the new system. Nora's team worked very hard on the older files for more than a week, and they finished this morning. Also, the online booking page has been tested for almost three weeks now. Two problems have already been fixed, and the last one is being fixed right now. That means we're still on track to launch on Monday, December 1st, before the launch. Everyone in the office needs to join one two-hour training session. In the training, you'll practice entering customer information and checking bookings. Please note that the sessions will use test data, not real customer records, so you don't need to worry about making mistakes. Now, please look at the sign-up sheet for next Monday and Tuesday. We're offering four sessions in total, three here in the office and one online. Please keep in mind that the session that starts first is already full, so if you haven't signed up yet, please choose one of the other three. The online session on Tuesday afternoon is mainly for people who work from home on Tuesdays. If you choose that one, you'll get a link by email on Monday afternoon. Please write your name on the sheet at the front desk by Monday morning. If you can't join any of the four sessions, please email me, and a recording of the training will be sent to you on Wednesday after the training. will also get a short guide to keep at their desk. If you have any questions, please let me know. Thanks very much, everyone, and have a good weekend.",
    "errors": 4,
    "words": 654,
+   "errorsByPass": [
+    3,
+    1
+   ],
    "review": "small.en drops the opening greeting \"Good morning, everyone\" and one later \"everyone\" (clip start / repeat after pause). medium.en hears the greeting without VAD; its 3 differences are a dropped \"all\" and two doubled small words, at different places. Facts (days, times, numbers) match in both (2026-12-13)."
   },
   "g02-l1": {
@@ -487,6 +551,10 @@
    "heard": "Thanks for meeting. Everyone. We need to figure out what happened with Pine Lake Hotel on Friday. Right. We were all online at 3, and nobody from the hotel joined the video call. I waited until 3.20 and even refreshed the page twice. Nothing. They must have had the wrong link. Maybe an old one from last month. That can't be it. I sent the link myself on Wednesday and they replied to say thanks. Wait a minute. Didn't we change the meeting time on Thursday? Oh, yes. We moved it from two to three because Ms. Reed had another call. Then the hotel might have been looking at the old calendar invitation. That makes sense. Jordan, did you update the calendar invitation after we changed the time? No, I only sent them a quick email about the new time. So they must have tried to join it, too. And nobody was there. I should have sent a new invitation, not just an email. That was my mistake. Let's not worry about whose fault it was. The important thing is to fix it quickly. Thanks, Alex. So what should we do first? I'll call the hotel this morning. apologize for the confusion and suggest a new time. Good. When is everyone free this week? Wednesday morning. At ten looks open for all of us. Wednesday at ten works for me. And right after your call, I'll send a new calendar invitation with the right time and link. Great. Could you also cancel the old invitation so there's no confusion? idea. I'll do that at the same time. And Sam, please let us know as soon as they confirm Wednesday. We'll do. I'll call them as soon as I get back to my desk. Thanks, Sam. Sorry again, everyone. Don't worry about it. These things happen. Thanks for meeting. Everyone. We need to figure out what happened with Pine Lake hotel on Friday. Right, we were all online at 3 and nobody from the hotel joined the video call. I waited until 3.20 and even refreshed the page twice. Nothing. They must have had the wrong link, maybe an old one from last month. That can't be it. I sent the link myself on Wednesday and they replied to say thanks. Wait a minute. Didn't we change the meeting time on Thursday. Oh, yes, we moved it from two to three because Ms. Reed had another call. Then the hotel might have been looking at the old calendar invitation. That makes sense. Jordan, did you update the calendar invitation after we changed the time? No, I only sent them a quick email about the new time. So they must have tried to join it too, and nobody was there. I should have sent a new invitation, not just an email. That was my mistake. Let's not worry about whose fault it was. The important thing is to fix it quickly. Thanks, Alex. So what should we do first? I'll call the hotel this morning, Apologize for the confusion and suggest a new time. Good, when is everyone free this week? Wednesday morning. At ten looks open for all of us. Wednesday at ten works for me, and right after your call, I'll send a new calendar invitation with the right time and link. Great. Could you also cancel the old invitation so there's no confusion? idea I'll do that at the same time and Sam please let us know as soon as they confirm Wednesday will do I'll call them as soon as I get back to my desk thanks Sam sorry again everyone don't worry about it these things happen",
    "errors": 7,
    "words": 624,
+   "errorsByPass": [
+    4,
+    3
+   ],
    "review": "small.en hears \"join at two\" as \"join it too\" and drops one \"Good\" (\"Good idea\"); it also hears \"we will\" for \"will\". medium.en hears \"join at two\" correctly; without VAD its only difference is \"three twenty\" written as 320, with VAD only the dropped \"Good\" (2026-12-13)."
   },
   "g02-l3": {
@@ -502,6 +570,10 @@
    "errors": 3,
    "words": 706,
    "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    3,
+    0
+   ],
    "review": "The order number \"five one two seven\" is read digit by digit and written as 5127 (canonicalized as five thousand one hundred twenty-seven). small.en without VAD also printed the voicemail twice (decoder loop); the second decode and medium.en (with VAD) have only the order-number difference (2026-12-13)."
   },
   "g02-s1-r": {
@@ -525,6 +597,10 @@
    "errors": 8,
    "words": 710,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    6,
+    2
+   ],
    "review": "Amounts are said without \"dollars\" after the first mention (\"fifteen thousand\", \"twenty-two\" meaning $22,000) and Whisper writes them as $15,000 / $22,000, adding \"dollars\"; the interjection \"Hmm\" is written \"him\". small.en also drops \"that is\" and \"as a\" in the second play. medium.en has the same number and \"Hmm\" differences; with VAD it skips part of the second play (a decoder skip; the first play of the same lines is exact). All amounts match (2026-12-13). Since the canon fix the VAD decode is the closer one; it has the same differences (amounts with \"dollars\" added, \"Hmm\" as \"him\", \"that is\" and \"as\" dropped once)."
   },
   "g03-l3": {
@@ -540,6 +616,10 @@
    "errors": 7,
    "words": 640,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    2,
+    5
+   ],
    "review": "The name Diaz is spelled \"Dias\" (both plays); small.en also drops \"Good morning\" at the start of the second play and the words \"electricity\" and \"window\" once each. medium.en hears \"electricity\" and \"window film\" and differs only in the spelling of Diaz (\"Dyas\") plus one dropped \"good\" (VAD) or two doubled words (no VAD). 20% and February 6 match (2026-12-13)."
   },
   "g03-rp": {
@@ -580,8 +660,12 @@
   "g04-l2": {
    "expected": "morning jordan how did your meeting with ruth diaz go yesterday afternoon good morning both of you it went smoothly ruth said that the floor plan you sent alex was fine that is a relief so we do not need to change the layout no not at all she said that the work would start on monday march second just as planned great did she say when we need to clear out the storage room yes she asked whether we could empty it by friday february twenty seventh that gives us almost a month we already planned to move the boxes down to the basement ourselves right right did ruth mention any rules about the freight elevator she did she told us not to use the freight elevator before ten on weekdays and she said that the elevator has to be booked two days ahead good to know so if we move the boxes on a weekday it has to be after ten actually why do not we do it on saturday afternoon february twenty first the building is quieter then and it gives us a few extra days before the twenty seventh that is a smart idea wait did ruth say when the rooms will be ready she said the fire safety check would be on wednesday march twenty fifth and if everything passes we can start using the rooms on friday march twenty seventh wonderful in that case maybe we can start booking the new rooms for client meetings in april let's not get ahead of ourselves the rooms have not passed the fire safety check yet and construction sometimes runs a few days late jordan's right let's wait until after the safety check before we promise them to clients fair enough so what should we do first for the move on february twenty first well someone needs to book the freight elevator and we should check with ms reed about working on a saturday i can book the freight elevator for saturday february twenty first today and i will ask ms reed if the team can work that saturday afternoon great i will send everyone a short summary of my meeting with ruth this afternoon with all the dates and rules thanks jordan that will keep us all on the same page morning jordan how did your meeting with ruth diaz go yesterday afternoon good morning both of you it went smoothly ruth said that the floor plan you sent alex was fine that is a relief so we do not need to change the layout no not at all she said that the work would start on monday march second just as planned great did she say when we need to clear out the storage room yes she asked whether we could empty it by friday february twenty seventh that gives us almost a month we already planned to move the boxes down to the basement ourselves right right did ruth mention any rules about the freight elevator she did she told us not to use the freight elevator before ten on weekdays and she said that the elevator has to be booked two days ahead good to know so if we move the boxes on a weekday it has to be after ten actually why do not we do it on saturday afternoon february twenty first the building is quieter then and it gives us a few extra days before the twenty seventh that is a smart idea wait did ruth say when the rooms will be ready she said the fire safety check would be on wednesday march twenty fifth and if everything passes we can start using the rooms on friday march twenty seventh wonderful in that case maybe we can start booking the new rooms for client meetings in april let's not get ahead of ourselves the rooms have not passed the fire safety check yet and construction sometimes runs a few days late jordan's right let's wait until after the safety check before we promise them to clients fair enough so what should we do first for the move on february twenty first well someone needs to book the freight elevator and we should check with ms reed about working on a saturday i can book the freight elevator for saturday february twenty first today and i will ask ms reed if the team can work that saturday afternoon great i will send everyone a short summary of my meeting with ruth this afternoon with all the dates and rules thanks jordan that will keep us all on the same page",
    "heard": "Morning, Jordan. How did your meeting with Ruth Dias go yesterday afternoon? Good morning, both of you. It went smoothly. Ruth said that the floor plan you sent Alex was fine. That's a relief, so we don't need to change the layout. No, not at all. She said that the work would start on Monday, March 2nd, just as planned. Great. Did she say when we need to clear out the storage room? Yes, she asked whether we could empty it by Friday, February 27th. That gives us almost a month. We already plan to move the boxes down to the basement ourselves, right? Right. Did Ruth mention any rules about the freight elevator? She did. She told us not to use the freight elevator before ten on weekdays, and she She said that the elevator has to be booked two days ahead. Good to know, so if we move the boxes on a weekday, it has to be after ten. Actually, why don't we do it on Saturday afternoon, February 21st? The building is quieter then, and it gives us a few extra days before the 27th. That's a smart idea. Wait, did Ruth say when the rooms will be ready. She said the fire safety check would be on Wednesday, March 25th. And if everything passes, we can start using the rooms on Friday, March 27th. Wonderful. In that case, maybe we can start booking the new rooms for client meetings in April. Let's not get ahead of ourselves. The rooms haven't passed the fire safety check yet, and construction sometimes runs a few days late. Jordan's right. Let's wait until after the safety check before we promise them to clients. Fair enough. So what should we do first for the move, on February 21st? Well, someone needs to book the freight elevator, and we should check with Ms. Reed about working on a Saturday. I can book the freight elevator for Saturday, February 21st, today. And I'll ask Ms. Reed if the team can work that Saturday afternoon. Great. I'll send everyone a short summary of my meeting with Ruth this afternoon, with all the dates and rules. Thanks, Jordan. That will keep us all on the same page. Morning, Jordan. How did your meeting with Ruth Dias go yesterday afternoon? Good morning, both of you. It went smoothly. Ruth said that the floor plan you sent Alex was fine. That's a relief, so we don't need to change the layout. No, not at all. She said that the work would start on Monday, March 2nd, just as planned. Great. Did she say when we need to clear out the storage room? Yes, she asked whether we could empty it by Friday, February 27th. That gives us almost a month. We already plan to move the boxes down to the basement ourselves, right? Right. Did Ruth mention any rules about the freight elevator? She did. She told us not to use the freight elevator before 10 on weekdays, and she said that the elevator has to be booked two days ahead. Good to know. So if we move the boxes on a weekday, it has to be after ten. Actually, why don't we do it on Saturday afternoon? February 21st. The building is quieter then, and it gives us a few extra days before the 27th. That's a smart idea. Wait, did Ruth say when the rooms will be ready. She said the fire safety check would be on Wednesday, March 25th, and if everything passes, we can start using the rooms on Friday, March 27th. Wonderful. In that case, maybe we can start booking the new rooms for client meetings in April. Let's not get ahead of ourselves. The rooms haven't passed the fire safety check yet and construction sometimes runs a few days late. Jordan's right. Let's wait until after the safety check before we promise them to clients. Fair enough. So what should we do first for the move on February 21st? Well, someone needs to book the freight elevator and we should check with Ms. Reed about working on a Saturday. I can book the freight elevator for Saturday, February 21st, today. And I'll ask Ms. Reed if the team can work that Saturday afternoon. Great. I'll send everyone a short summary of my meeting with Ruth this afternoon, with all the dates and rules. Thanks, Jordan. That will keep us all on the same page.",
-   "errors": 772,
+   "errors": 5,
    "words": 770,
+   "errorsByPass": [
+    3,
+    2
+   ],
    "review": "repeat: 2 track. The error count (772) is an alignment artifact of the doubled script; a word diff of the two passes shows only Diaz → \"Dias\" (name spelling), planned → \"plan\" before \"to\" (the -ed merges with the following t) and one repeated \"she\" (2026-12-14)."
   },
   "g04-l3": {
@@ -595,9 +679,13 @@
   "g04-l4": {
    "expected": "good morning everyone thanks for coming in on time today i'd like to pass on what was decided at last week's management meeting with ben walsh the main topic was a new office days trial for the whole fourth floor ben said that every team would work in the office on two fixed days a week and from home on the other three days he said that the trial would start on monday march second and last eight weeks until friday april twenty fourth as for the reason he said that the fourth floor is too crowded on some days and almost empty on others if the teams are spread across the week everyone should have enough desk space and quieter meeting areas several managers asked whether teams could choose their own office days ben said that we would follow this fixed schedule first and that any requests for changes would be considered after the trial now as you can see on the handout our team is not listed in the table however ben said that our team would come in on the same days as the largest team on the floor that way we can work closely with them on the customer system without waiting for email replies someone also asked if people could still come into the office on their home days when they needed to ben said that they could but only if they used the shared area by the windows so that other teams can keep their regular desks one more rule ben told managers not to book client meetings on their team's home days i know this is a big change and you may have questions about how it affects your schedule please look over the table and send me your questions by wednesday february fourth so that i can pass them on to ben before the final notice goes out thanks everyone now let's move on to this week's project updates good morning everyone thanks for coming in on time today i'd like to pass on what was decided at last week's management meeting with ben walsh the main topic was a new office days trial for the whole fourth floor ben said that every team would work in the office on two fixed days a week and from home on the other three days he said that the trial would start on monday march second and last eight weeks until friday april twenty fourth as for the reason he said that the fourth floor is too crowded on some days and almost empty on others if the teams are spread across the week everyone should have enough desk space and quieter meeting areas several managers asked whether teams could choose their own office days ben said that we would follow this fixed schedule first and that any requests for changes would be considered after the trial now as you can see on the handout our team is not listed in the table however ben said that our team would come in on the same days as the largest team on the floor that way we can work closely with them on the customer system without waiting for email replies someone also asked if people could still come into the office on their home days when they needed to ben said that they could but only if they used the shared area by the windows so that other teams can keep their regular desks one more rule ben told managers not to book client meetings on their team's home days i know this is a big change and you may have questions about how it affects your schedule please look over the table and send me your questions by wednesday february fourth so that i can pass them on to ben before the final notice goes out thanks everyone now let's move on to this week's project updates",
    "heard": "Good morning, everyone. Thanks for coming in on time. Today, I'd like to pass on what was decided at last week's management. Meeting with Ben Walsh, the main topic, was a new office day's trial. For the whole fourth floor, Ben said that every team would work in the office on two fixed days a week. And from home, on the other three days, he said that the trial would start on Monday, March 2nd, and last eight weeks, until Friday, April 24th. As for the reason, he said that the fourth floor is too crowded on some days, almost empty on others if the teams are spread across the week. Everyone should have enough desk space, and quieter meeting areas. Several managers asked whether teams could choose their own office days. Ben said that we would follow this fixed schedule first, and that any requests for changes would be considered after the trial. Now, as you can see on the handout, our team isn't listed in the table. However, Ben said that our team would come in on the same days as the largest team on the floor. That way, we can work closely with them on the customer system. Without waiting for email replies, someone also asked if people could still come into the office on their home days. When they needed to, Ben said that they could. But only if they used the shared area by the windows, so that other teams can keep their regular desks. One more rule told managers not to book client meetings on their team's home days. I know this is a big change, and you may have questions about how it affects your schedule. Please look over the table and send me your questions by Wednesday, February 4th, so that I can pass them on to Ben before the final notice goes out. Thanks, everyone. Now, let's move on to this week's project updates. Good morning, everyone. Thanks for coming in on time. Today, I'd like to pass on what was decided at last week's management. Meeting was a new Office Days trial for the whole fourth floor. Ben said that every team would work in the office on two fixed days a week. And from home, on the other three days, he said that the trial would start on Monday, March 2nd, and last eight weeks until Friday. April 24th. As for the reason, he said that the fourth floor is too crowded on some days and almost empty on others. If the teams are spread across the week, everyone should have enough desk space and quieter meeting areas. Several managers asked whether teams could choose their own office days. Ben said that we would follow this fixed schedule first, and that any requests for changes would be considered after the trial. Now, as you can see on the handout, our team isn't listed in the table. However, Ben said that our team would come in on the same days as the largest team on the floor. That way, we can work closely with them on the customer system. Without waiting for email replies, someone also asked if people could still come into the office on their home days. When they needed to, Ben said that they could. But only if they used the shared area by the windows, so that other teams can keep their regular desks. One more rule told managers not to book client meetings on their team's home days. I know this is a big change. and you may have questions about how it affects your schedule. Please look over the table and send me your questions by Wednesday, February 4th, so that I can pass them on to Ben before the final notice goes out. Thanks, everyone. Now, let's move on to this week's project updates.",
-   "errors": 647,
+   "errors": 10,
    "words": 654,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    3,
+    7
+   ],
    "review": "repeat: 2 talk: the error count (647) is an alignment artifact of the doubled script. medium.en without VAD differs only by days → \"day's\" (\"new office days trial\", twice); small.en dropped \"Ben\" and \"and\" once each (2026-12-14)."
   },
   "g04-rp": {
@@ -634,6 +722,10 @@
    "heard": "Thanks for meeting. Both of you. We need to get the booking numbers ready for tomorrow's management meeting. I brought last year's January figures, which Ben wanted to see. Great. What was the total last January? Total bookings were 650 last January, compared with 720 this January. So compared with last January, the increase is about 11%, not 20%. Right. Still, 11% is good news. Especially because last January, we didn't have the online booking page. True, but there's one figure I'm worried about. Which one? The number of cancellations made on the page. It rose from 20 in December to 45 in January. That's quite a jump. Why do you think that happened? Customers using the page might not like it, or maybe they're booking by mistake. That's one way of looking at it. Actually, I checked those 45 cancellations this morning. And what did you find? Twenty-six of the 45 customers who canceled online booked a new time within a day, which means they were changing their bookings, not leaving. That makes sense. Before the new page, people had to call the front desk to change a time. Okay, that's a relief. Still, nineteen people didn't book again right away. Good point. We shouldn't hide that. So how should we show the numbers tomorrow? I think we should show both comparisons on the chart. November to January, and last January to this January. I agree. That gives the full picture. Yes, and we should explain the cancellations clearly, so that nobody misunderstands them. I'll send you a chart of last year's figures by nine tomorrow morning, Sam. Thanks, Nora. I'll add a short note about the cancellations before I send the file to Ben. And I'll check how many of the other nineteen customers booked again later. Thanks for meeting, both of you. We need to get the booking numbers ready for tomorrow's management meeting. I brought last year's January figures, which Ben wanted to see. Great. What was the total last January? Total bookings were 650 last January, compared with 720 this January. So compared with last January, the increase is about 11%, not 20%. Right, still. 11% is good news. Especially because last January, we didn't have the online booking page. True, but there's one figure I'm worried about. Which one? The number of cancellations made on the page. It rose from 20 in December to 45 in January. That's quite a jump. Why do you think that happened? Customers using the page might not like it, or maybe they're booking by mistake. That's one way of looking at it. Actually, I checked those 45 cancellations this morning. And what did you find? Twenty-six of the 45 customers who canceled online booked a new time within a day, which means they were changing their bookings, not leaving. That makes sense. Before the new page, people had to call the front desk to change a time. Okay, that's a relief. Still, nineteen people didn't book again right away. Good point. We shouldn't hide that. So how should we show the numbers tomorrow? I think we should show both comparisons on the chart. November to January, and last January to this January. I agree. That gives the full picture. Yes, and we should explain the cancellations clearly, so that nobody misunderstands them. I'll send you a chart of last year's figures by nine tomorrow morning, Sam. Thanks, Nora. I'll add a short note about the cancellations before I send the file to Ben. And I'll check how many of the other nineteen customers booked again later. later.",
    "errors": 1,
    "words": 640,
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "repeat: 2 track: small.en writes \"later later\"; medium.en with VAD only drops the vocative \"Sam\" in one of the two passes (2026-12-14)."
   },
   "g05-l3": {
@@ -649,6 +741,10 @@
    "heard": "Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40 percent as customers got used to the new page. Even better, calls about changing a booking fell by half because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this from Monday, March 2, Nora's team who built the help pages will add a new step by step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27th, so that we can use your ideas in our March review. Thank you. Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40 percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this from Monday, March 2nd, Nora's team who built the help pages will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27, so that we can use your ideas in our March review. Thank you.",
    "errors": 3,
    "words": 578,
+   "errorsByPass": [
+    2,
+    1
+   ],
    "review": "repeat: 2 talk: \"February twenty-seventh\" is written as 27 (canonical \"twenty seven\") in both passes by medium.en; small.en also wrote March 2 and one repeated word. No content word differs (2026-12-14)."
   },
   "g05-rp": {
@@ -694,6 +790,10 @@
    "errors": 8,
    "words": 836,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    2,
+    6
+   ],
    "review": "repeat: 2 track: Diaz → \"Dias\" (name spelling, twice), \"hmm\" → \"hum\" (twice), \"sixty-four hundred\" written $6,400 (canonical \"six thousand four hundred\", once), and Whisper's $ adds \"dollars\" after \"six thousand one hundred\" and \"the extra five hundred\"; no content word differs (2026-12-14)."
   },
   "g06-l3": {
@@ -709,6 +809,10 @@
    "errors": 1,
    "words": 700,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "repeat: 2 talk: \"Under our plan, delivery trucks\" is heard exactly in one pass by every decode, and misheard in the other (small.en \"three trucks\", medium.en \"every trucks\"); the misses fall on different passes, so the clip says delivery. Other differences are one repeated word and fourteenth written as 14 (2026-12-14)."
   },
   "g06-rp": {

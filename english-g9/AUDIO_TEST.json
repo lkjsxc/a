@@ -121,6 +121,10 @@
    "errors": 1,
    "words": 222,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    1
+   ],
    "review": "In the second play only, small.en writes \"Ms. Green\" as \"Miss Green\" (Ms. is synthesized as /mˈɪz/, the PRONUNCIATION override used since Grade 7; phonemes reviewed); the first play of the same synthesized segment is heard as \"Ms. Green\", and every other word of both plays is exact (2026-12-13)."
   },
   "u05-l3": {
@@ -128,6 +132,10 @@
    "heard": "Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me. I was wearing a yukata for the first time. Wow, you look great. And the fireworks on Saturday were so big and beautiful. I love the fireworks here too. Let's go together next year. I'd love to. Question 1. What is Emma interested in? Question 2. Who took the picture? Emma, you look happy today. I went to the summer festival in Midori City on Saturday. I'm interested in Japanese festivals. Me too. Here is a picture. It was taken by my friend at the same festival last year. The women wearing yukata are beautiful. Who is the woman standing by the tree? That's me. I was wearing a yukata for the first time. Wow, you look great. And the fireworks on Saturday were so big and beautiful. I love the fireworks here too. Let's go together next year. I'd love to. Question 1. What is Emma interested in? too, who took the picture.",
    "errors": 2,
    "words": 214,
+   "errorsByPass": [
+    0,
+    2
+   ],
    "review": "Listening track played twice, 214 words. The first play is heard exactly; at the very end of the second play small.en drops \"Question two\" and writes \"too,\" before \"who took the picture\" (end-of-file truncation of the last Narrator line); every other word of both plays is exact (2026-12-13)."
   },
   "u05-r1": {
@@ -164,6 +172,10 @@
    "errors": 2,
    "words": 254,
    "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    2,
+    0
+   ],
    "review": "Listening track played twice, 254 words. small.en writes \"Miss Green\" for \"Ms. Green\" once (as in u04-l2) and doubles \"I\" before \"love it\"; every other word of both plays is exact (2026-12-14)."
   },
   "u07-r1": {
@@ -178,6 +190,10 @@
    "heard": "Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly too. What would you do, Miss Green? I would fly to the sea in Australia on hot days. That sounds great. Question one. What special power would Daniel choose? Question 2. What would Daniel do every weekend if he could fly? Daniel, if you could have a special power, what would you choose? That's a fun question. I would choose to fly. Why? My grandparents live in America. If I could fly, I would visit them every weekend. That sounds wonderful. I wish I could fly too. What would you do, Ms. Green? I would fly to the sea in Australia on hot days. That sounds great. Question 1. What special power would Daniel choose? Question 2. What would Daniel do every weekend if he could fly?",
    "errors": 1,
    "words": 174,
+   "errorsByPass": [
+    1,
+    0
+   ],
    "review": "Listening track played twice, 174 words. small.en writes \"Miss Green\" for \"Ms. Green\" in the first play (as in u04-l2 and u07-l2); the second play has \"Ms. Green\" and every other word of both plays is exact (2026-12-14)."
   }
  },
