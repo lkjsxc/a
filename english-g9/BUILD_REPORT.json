@@ -89,23 +89,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u06",
+   "title": "名詞を後ろから説明する②　関係代名詞 who / which / that（主格）",
+   "group": "中3 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 6,
-  "cards": 142,
-  "ankiCards": 284,
-  "apkgMedia": 284,
-  "siteAudio": 37,
-  "siteAudioSeconds": 2175.1,
-  "diagrams": 17,
-  "listening_tracks": 18,
-  "practice_basic": 75,
-  "practice_exam": 95,
-  "practice_items": 325,
-  "practice_standard": 60,
-  "reading_passages": 7,
-  "speaking_tracks": 12
+  "units": 7,
+  "cards": 168,
+  "ankiCards": 336,
+  "apkgMedia": 336,
+  "siteAudio": 43,
+  "siteAudioSeconds": 2517.0,
+  "diagrams": 20,
+  "listening_tracks": 21,
+  "practice_basic": 90,
+  "practice_exam": 110,
+  "practice_items": 383,
+  "practice_standard": 72,
+  "reading_passages": 8,
+  "speaking_tracks": 14
  },
  "audio": [
   {
@@ -403,6 +418,54 @@
    "duration": 54.14,
    "key": "b23b0fe5b81e7999a5cfb675eab8a784ce3bde04e9fbf36b58db8fbe2c8501b2",
    "transcript": "Excuse me. I left my bag on the train this morning. What kind of bag is it? It's a small blue bag made in Japan. My name is on it. Let me see. Is this the bag? No. Mine is a little smaller. Let me look again. How about this one? Yes! That's mine. Thank you very much. You're welcome."
+  },
+  {
+   "id": "u06-l1",
+   "file": "audio/u06-l1.mp3",
+   "kind": "listening",
+   "duration": 36.48,
+   "key": "daf7c50cf26fb5b1a5a962bc4fae9cbb216691e697fa51015a61c59ab980094b",
+   "transcript": "Ken, look at this picture. Do you know the girl who is running in front? Yes. That's Yuki. She's a girl who runs very fast. Cool! And this man is taking pictures. Do you know him? That's Mr. Brown. He's a teacher who loves taking pictures. Oh, I see. He always has his camera. Yes, he took many great photos on sports day. Look at the students who are eating lunch under the tree. They're the students in Class 3-B. Mika is in that class. They look really happy. Let's look at the next picture. Sure."
+  },
+  {
+   "id": "u06-l2",
+   "file": "audio/u06-l2.mp3",
+   "kind": "listening",
+   "duration": 100.03,
+   "key": "a3a5d350b81fd206de3bca36673a0dcb42bcf5160158101c400bb41f5076937c",
+   "transcript": "Number one. Excuse me, Mr. Brown. Is there a bus which goes to Midori Hospital? Yes. Take the number three bus. The number five bus goes to the station. Thank you. I'm going to see my aunt. She works there. Question. Which bus goes to Midori Hospital? Number two. Tom, what's that? It's my new robot. It's a robot which cleans my room every day. Wow! I want a robot that can do my homework. It can't do that, Emma. Question. What does Tom's robot do? Number three. Ms. Green, who is the man in this picture? He's my brother. He works at a zoo in Australia. He likes kangaroos very much. That's a cool job. Question. Where does Ms. Green's brother work? Number one. Excuse me, Mr. Brown. Is there a bus which goes to Midori Hospital? Yes. Take the number three bus. The number five bus goes to the station. Thank you. I'm going to see my aunt. She works there. Question. Which bus goes to Midori Hospital? Number two. Tom, what's that? It's my new robot. It's a robot which cleans my room every day. Wow! I want a robot that can do my homework. It can't do that, Emma. Question. What does Tom's robot do? Number three. Ms. Green, who is the man in this picture? He's my brother. He works at a zoo in Australia. He likes kangaroos very much. That's a cool job. Question. Where does Ms. Green's brother work?"
+  },
+  {
+   "id": "u06-l3",
+   "file": "audio/u06-l3.mp3",
+   "kind": "listening",
+   "duration": 77.26,
+   "key": "1f12275ba52139cc0118cd59d8b5973466e34f3d4506c501d495ac2c0e27e464",
+   "transcript": "Ken, a new student is coming to our class next week. She's from China. Really? Can she speak Japanese? Only a little. Ms. Green wants a student who can speak Chinese. She wants that student to help the new girl. I know a girl who can speak Chinese. It's Mika. She has studied Chinese for three years. That's great! Let's tell Ms. Green after lunch. OK. Mika will be happy, too. I hope the new girl will like our class. Question one. What kind of student does Ms. Green want? Question two. Who can speak Chinese? Ken, a new student is coming to our class next week. She's from China. Really? Can she speak Japanese? Only a little. Ms. Green wants a student who can speak Chinese. She wants that student to help the new girl. I know a girl who can speak Chinese. It's Mika. She has studied Chinese for three years. That's great! Let's tell Ms. Green after lunch. OK. Mika will be happy, too. I hope the new girl will like our class. Question one. What kind of student does Ms. Green want? Question two. Who can speak Chinese?"
+  },
+  {
+   "id": "u06-r1",
+   "file": "audio/u06-r1.mp3",
+   "kind": "reading",
+   "duration": 54.96,
+   "key": "e86413ce5ee09716f78ae833a45dd0283aa82e012e86a883e36d21709e0555c3",
+   "transcript": "Today I want to talk about my neighbor. The old man who lives next to my house is a farmer who grows vegetables in a big garden. He has lived in Midori City for a long time, and many people know him. Every Saturday, children who live near his house visit his garden. He teaches them how to grow vegetables. The children and the old man grow the vegetables together, and they are always delicious. Last summer, I helped him for the first time. It was hard work in the hot sun, and I got very tired. I learned that farmers are people who work very hard every day. Before that summer, I didn't like tomatoes. Now I eat all the vegetables on my plate. In the future, I want to be a person who helps other people like my neighbor. Thank you."
+  },
+  {
+   "id": "u06-s1",
+   "file": "audio/u06-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.21,
+   "key": "80562830563ad9068c934b0e9a084f8001cf912be25b0e6e51da7dc380fdfc82",
+   "transcript": "Excuse me. I'm looking for running shoes. What kind of shoes do you want? I want shoes which are light. How about these? Many runners like them. They're nice, but do you have shoes which are a little cheaper? How about these? These are cheaper, and they're light, too. Great. I'll take them."
+  },
+  {
+   "id": "u06-s1-r",
+   "file": "audio/u06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 52.94,
+   "key": "751155b9617420698c9808d502d883f44eb54989a69a690e1cea99c8768a1b34",
+   "transcript": "Excuse me. I'm looking for running shoes. What kind of shoes do you want? I want shoes which are light. How about these? Many runners like them. They're nice, but do you have shoes which are a little cheaper? How about these? These are cheaper, and they're light, too. Great. I'll take them."
   }
  ],
  "spellingUnknown": [],
@@ -484,6 +547,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "ウアイイウエウエイエアエアイアイウアイアエウアウイエアウイウア"
+  },
+  "source/units/u06.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 8,
+    "エ": 5
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "アウアウエイアウイエアウエエイウアイイアエアイウイウイアイアウ"
   }
  },
  "tts": {

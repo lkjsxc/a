@@ -145,3 +145,29 @@ g9-u05-023	The boy talking with Ken is Tom.	ケンと話している男の子は
 g9-u05-024	This is a picture taken in Kyoto.	これは京都で撮られた写真です。	Here is a photo taken at Midori Library.	これはみどり図書館で撮られた写真です。	T で始まる7語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
 g9-u05-025	Where were you born?	あなたはどこで生まれましたか。	Where was your mother born?	あなたのお母さんはどこで生まれましたか。	W で始まる4語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
 g9-u05-026	I&#x27;m interested in Japanese music.	私は日本の音楽に興味があります。	Yuki is interested in science.	ユキは理科に興味があります。	I で始まる5語		U05 名詞を後ろから説明する①　分詞（〜している・〜された）	english-g9::u05 english-g9::sentence
+g9-u06-001	a friend who lives in ~	〜に住んでいる友だち	Tom has a friend who lives in Hokkaido.	トムには北海道に住んでいる友だちがいます。	a で始まる5語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-002	a teacher who can speak ~	〜を話せる先生	Ms. Green is a teacher who can speak Japanese.	グリーン先生は日本語を話せる先生です。	a で始まる5語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-003	the girl who is talking with ~	〜と話している女の子	Do you know the girl who is talking with Yuki?	ユキと話している女の子を知っていますか。	t で始まる6語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-004	people who live in ~	〜に住んでいる人たち	People who live in this town are very kind.	この町に住んでいる人たちはとても親切です。	p で始まる4語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-005	a bus which goes to ~	〜へ行くバス	Is there a bus which goes to the park?	公園へ行くバスはありますか。	a で始まる5語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-006	a book which has ~	〜がのっている本	Emma wants a book which has many pictures of cats.	エマはネコの絵がたくさんのっている本をほしがっています。	a で始まる4語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-007	a shop which sells ~	〜を売っている店	My mother knows a shop which sells good bread.	母はおいしいパンを売っている店を知っています。	a で始まる4語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-008	an animal which lives in ~	〜にすむ動物	Koalas are animals which live in Australia.	コアラはオーストラリアにすむ動物です。	a で始まる5語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-009	a robot that can ~	〜できるロボット	Someday I want to build a robot that can help old people.	いつかお年寄りを助けることができるロボットを作りたい。	a で始まる4語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::phrase
+g9-u06-010	robot	ロボット	My uncle made a small robot for me.	おじは私に小さなロボットを作ってくれました。	r で始まる5文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-011	pocket	ポケット	I always put my eraser in my pocket.	私はいつも消しゴムをポケットに入れます。	p で始まる6文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-012	light	軽い	This new bag is very light and easy to carry.	この新しいかばんはとても軽くて持ち運びやすい。	l で始まる5文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-013	sell	売る	They sell delicious rice balls at that small store.	あの小さな店でおいしいおにぎりを売っています。	s で始まる4文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-014	grow	育てる	My grandfather grows tomatoes every summer.	私の祖父は毎年夏にトマトを育てています。	g で始まる4文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-015	farmer	農家の人	My aunt is a farmer in Hokkaido.	私のおばは北海道の農家の人です。	f で始まる6文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-016	scientist	科学者	My older sister wants to become a scientist in the future.	姉は将来科学者になりたいと思っています。	s で始まる9文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-017	invent	発明する	The scientist invented a small robot two years ago.	その科学者は2年前に小さなロボットを発明しました。	i で始まる6文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-018	kangaroo	カンガルー	We saw three kangaroos at the zoo last Sunday.	先週の日曜日、動物園で3頭のカンガルーを見ました。	k で始まる8文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-019	nose	鼻	Our dog has a small black nose.	うちの犬は小さくて黒い鼻をしています。	n で始まる4文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-020	neck	首	I saw a giraffe with a very long neck at the zoo.	私は動物園で、とても長い首をしたキリンを見ました。	n で始まる4文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-021	vegetable	野菜	Eating many vegetables is good for you.	野菜をたくさん食べることは体にいいです。	v で始まる9文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-022	Chinese	中国語	My uncle can speak a little Chinese.	私のおじは中国語を少し話せます。	C で始まる7文字		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::word
+g9-u06-023	I know a girl who can play the piano well.	私はピアノを上手にひける女の子を知っています。	Tom knows a man who can cook French food.	トムはフランス料理を作れる男の人を知っています。	I で始まる10語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::sentence
+g9-u06-024	It&#x27;s a restaurant which opens at seven.	それは7時に開くレストランです。	I know a store which opens at six.	私は6時に開く店を知っています。	I で始まる6語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::sentence
+g9-u06-025	The man who is standing over there is my uncle.	あそこに立っている男の人は私のおじです。	The woman who is sitting by the window is Ms. Green.	窓のそばにすわっている女の人はグリーン先生です。	T で始まる10語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::sentence
+g9-u06-026	It&#x27;s an animal which has a long nose.	それは長い鼻を持つ動物です。	It&#x27;s an animal which lives in the sea.	それは海にすむ動物です。	I で始まる8語		U06 名詞を後ろから説明する②　関係代名詞 who / which / that（主格）	english-g9::u06 english-g9::sentence

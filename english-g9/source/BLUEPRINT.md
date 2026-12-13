@@ -219,3 +219,28 @@ the photo-contest notice (exam B) uses a picture taken in ～ and pictures chose
 (deck_offsets [u01, u02, u03, u04, r01, u05]). ASR reviewed: eg9-u05-004-s ate → 8, u05-l3 last Narrator line clipped in the
 second play, u05-r1 town's school → town school.
 Next: U06 relative pronouns who / which / that as subject.
+
+## U06 relative pronouns who / which / that as subject (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's design; a Sonnet agent converted it (correct option first),
+Opus edited it and placed the keys with the seeded script (ア9 イ9 ウ8 エ5, T1 F1). Retrieval opener: ～ing and the past
+participle after a noun (U05), third-person -s (G7), the passive (G8 U10). Three explanation sections: person ＋ who ＋ verb (who
+takes the place of he / she, the verb agrees with the noun before who, any tense, can or the present perfect inside); thing or
+animal ＋ which ＋ verb, that for both, which was ＋ 過去分詞 = U05's participle; long subjects (the sentence's own verb agrees
+with the first noun), participle or relative (is ～ing / was ＋ 過去分詞 can be either; can, has, a habit or a past action need
+who / which / that), joining two sentences. Teaching decisions: a who-or-which item never offers that and never has a group,
+place or time word before the blank; the verb after who offers -s / base / ～ing / to ～, never the past form or is ～ing; fill
+blanks never ask for the pronoun; correct items have one fix that is never who → which / that; translate and write items list
+the that version, the participle version (is ～ing, was ＋ 過去分詞, lives in) and with ＋ noun where fully correct; no object
+relative, contact clause, whose, where / when after a noun or comma clause anywhere. Editor changes: ALTs widened (who swims well
+/ who is good at swimming for 上手に泳げる, who speaks three languages, a student who speaks Chinese, a bus going to Midori Zoo);
+the bus translate moved from Kyoto to Midori Zoo so it no longer repeats the order item; "Mika does." dropped as an answer to
+Who can speak Chinese?; the exam mail's "join with her" became "do it with her"; the writing self-check says that fits both.
+Kept by design: exam B5 a book about animals (___) has ～ (only which agrees with has and book).
+Blind solve (fresh Sonnet, answers closed): 33/33 keys; applied from its flags: the intro's example of what a participle cannot
+say became 昨日学校に来た女の子 (a friend living in Canada is fine English), and the exam mail's friend goes to the library every
+Saturday, the day of the program. Declined: "who を使って" in the prompts (the ALTs already accept that and the participle). Ken's
+speech (R1, My Neighbor, the Vegetable Teacher) closes with a person who helps other people. 26 cards append the U06 subdeck
+(deck_offsets [u01, u02, u03, u04, r01, u05, u06]). ASR reviewed (small.en, each rechecked with medium.en): Osaka → Asaka,
+sell / nose / neck as lone words, Class 3-B as 3B, Last summer → This summer, these? Many → these mini.
+Next: U07 relative pronouns which / that as object and the contact clause.

@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 321,
- "exact": 311,
+ "files": 379,
+ "exact": 362,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -45,6 +45,34 @@
    "words": 7,
    "review": "Example sentence, 7 words. small.en writes the past form \"ate\" as the digit \"8\" (homophones /ˈeɪt/); every other word is exact (2026-12-13)."
   },
+  "eg9-u06-005-w": {
+   "expected": "a bus which goes to osaka",
+   "heard": "a bus which goes to Asaka.",
+   "errors": 1,
+   "words": 6,
+   "review": "Card phrase, 6 words. Synthesized \"Osaka\" as /ɑːsˈɑːkə/ (phonemes reviewed); small.en spells the place name Asaka, medium.en (recheck 2026-12-14) hears \"A bus which goes to Osaka.\" exactly."
+  },
+  "eg9-u06-013-w": {
+   "expected": "sell",
+   "heard": "Sal",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /sˈɛl/ (phonemes reviewed); small.en writes \"Sal\", medium.en \"So.\" (recheck 2026-12-14), as for the lone /s/-vowel words in Grade 7 (eg7-u17-008-w). The example-sentence clip (eg9-u06-013-s) is heard exactly."
+  },
+  "eg9-u06-019-w": {
+   "expected": "nose",
+   "heard": "No's",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /nˈoʊz/ (phonemes reviewed); small.en writes the homophone \"No's\", medium.en hears \"nose\" (recheck 2026-12-14)."
+  },
+  "eg9-u06-020-w": {
+   "expected": "neck",
+   "heard": "Knack",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /nˈɛk/ (phonemes reviewed); small.en writes \"Knack\", medium.en hears \"neck\" (recheck 2026-12-14)."
+  },
   "u03-r1": {
    "expected": "i started playing the piano when i was six so i have played it for nine years at first i did not like practicing it was hard for me to play long songs i wanted to stop many times when i was ten i said to my teacher i want to stop she was very kind and did not make me practice more she let me choose my own songs she asked me to play one song for her every week and she helped me play it well little by little i started to enjoy the piano last month my teacher asked me to play at a small concert at midori children's center many children listened to my music the children's smiles made me very happy now i want to be a piano teacher in the future and i want many children to enjoy music",
    "heard": "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was 10, I said to my teacher, I want to stop. She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Well, little by little I started to enjoy the piano. Last month my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future and I want many children to enjoy music.",
@@ -73,6 +101,27 @@
    "errors": 1,
    "words": 146,
    "review": "Reading passage, 146 words. small.en writes \"the town's school\" as \"the town school\": the possessive /z/ merges into the following /s/ of \"school\"; every other word is exact (2026-12-13)."
+  },
+  "u06-l1": {
+   "expected": "ken look at this picture do you know the girl who is running in front yes that is yuki she is a girl who runs very fast cool and this man is taking pictures do you know him that is mr brown he is a teacher who loves taking pictures oh i see he always has his camera yes he took many great photos on sports day look at the students who are eating lunch under the tree they are the students in class three b mika is in that class they look really happy let's look at the next picture sure",
+   "heard": "Ken look at this picture. Do you know the girl who is running in front? Yes, that's Yuki. She's a girl who runs very fast Cool, and this man is taking pictures. Do you know him? That's mr. Brown. He's a teacher who loves taking pictures Oh, I see he always has his camera Yes, he took many great photos on sports day. Look at the students who are eating lunch under the tree They are the students in class 3B. Mika is in that class. They look really happy. Let's look at the next picture. Sure.",
+   "errors": 2,
+   "words": 102,
+   "review": "Listening track, 102 words. The only difference is the class name \"Class 3-B\", read as \"three B\" and written by small.en as \"3B\" (2 tokens against 1); every word is exact (2026-12-14)."
+  },
+  "u06-r1": {
+   "expected": "today i want to talk about my neighbor the old man who lives next to my house is a farmer who grows vegetables in a big garden he has lived in midori city for a long time and many people know him every saturday children who live near his house visit his garden he teaches them how to grow vegetables the children and the old man grow the vegetables together and they are always delicious last summer i helped him for the first time it was hard work in the hot sun and i got very tired i learned that farmers are people who work very hard every day before that summer i didn't like tomatoes now i eat all the vegetables on my plate in the future i want to be a person who helps other people like my neighbor thank you",
+   "heard": "Today, I want to talk about my neighbor. The old man who lives next to my house is a farmer who grows vegetables in a big garden. He has lived in Midori City for a long time, and many people know him. Every Saturday, children who live near his house visit his garden. He teaches them how to grow vegetables. The children and the old man grow the vegetables together, and they are always delicious. This summer, I helped him for the first time. It was hard work in the hot sun, and I got very tired. I learned that farmers are people who work very hard every day. Before that summer, I didn't like tomatoes. Now I eat all the vegetables on my plate. In the future, I want to be a person who helps other people like my neighbor. Thank you.",
+   "errors": 1,
+   "words": 143,
+   "review": "Reading passage, 143 words. small.en writes \"This summer\" for \"Last summer\"; medium.en (recheck 2026-12-14) hears \"Last summer, I helped him for the first time.\" exactly; every other word is exact."
+  },
+  "u06-s1": {
+   "expected": "excuse me i am looking for running shoes what kind of shoes do you want i want shoes which are light how about these many runners like them they are nice but do you have shoes which are a little cheaper how about these these are cheaper and they are light too great i will take them",
+   "heard": "Excuse me, I'm looking for running shoes. What kind of shoes do you want? I want shoes which are light. How about these mini runners like them? They're nice, but do you have shoes which are a little cheaper? How about these? These are cheaper and they're light too. Great, I'll take them.",
+   "errors": 1,
+   "words": 57,
+   "review": "Speaking track, 57 words. small.en writes \"these mini runners\" for \"these? Many runners\" (/mˈɛni/, phonemes reviewed); medium.en (recheck 2026-12-14) hears \"How about these? Many runners like them.\" exactly."
   }
  },
  "unresolved": {},
