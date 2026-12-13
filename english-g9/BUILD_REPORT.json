@@ -104,23 +104,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u07",
+   "title": "名詞を後ろから説明する③　関係代名詞 that / which（目的格）・名詞 ＋ 主語 ＋ 動詞",
+   "group": "中3 第2部 2学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 7,
-  "cards": 168,
-  "ankiCards": 336,
-  "apkgMedia": 336,
-  "siteAudio": 43,
-  "siteAudioSeconds": 2517.0,
-  "diagrams": 20,
-  "listening_tracks": 21,
-  "practice_basic": 90,
-  "practice_exam": 110,
-  "practice_items": 383,
-  "practice_standard": 72,
-  "reading_passages": 8,
-  "speaking_tracks": 14
+  "units": 8,
+  "cards": 194,
+  "ankiCards": 388,
+  "apkgMedia": 388,
+  "siteAudio": 49,
+  "siteAudioSeconds": 2833.2,
+  "diagrams": 23,
+  "listening_tracks": 24,
+  "practice_basic": 105,
+  "practice_exam": 125,
+  "practice_items": 441,
+  "practice_standard": 84,
+  "reading_passages": 9,
+  "speaking_tracks": 16
  },
  "audio": [
   {
@@ -466,6 +481,54 @@
    "duration": 52.94,
    "key": "751155b9617420698c9808d502d883f44eb54989a69a690e1cea99c8768a1b34",
    "transcript": "Excuse me. I'm looking for running shoes. What kind of shoes do you want? I want shoes which are light. How about these? Many runners like them. They're nice, but do you have shoes which are a little cheaper? How about these? These are cheaper, and they're light, too. Great. I'll take them."
+  },
+  {
+   "id": "u07-l1",
+   "file": "audio/u07-l1.mp3",
+   "kind": "listening",
+   "duration": 31.61,
+   "key": "8f4fedfb2a4a9c395be87f10ddfcc68289771474ed3ecf066d34e8da180a3b56",
+   "transcript": "Yuki, your room is nice. What's this doll? It's the doll my grandmother gave me when I was five. It's my treasure. It's really cute. I love its red dress. Thank you. I always put it on my desk. Who painted the picture on the wall? My brother did. It's a picture he painted in high school. Wow, he is good at painting! And this bag is nice, too. Thanks. It's a bag I made at school last year. You made it? That's wonderful! Let's have some juice and cookies now."
+  },
+  {
+   "id": "u07-l2",
+   "file": "audio/u07-l2.mp3",
+   "kind": "listening",
+   "duration": 97.73,
+   "key": "ee2b5faf9f779e0f181d6c96b8023ed640ce32dec427c1433358a58b2c47e1ad",
+   "transcript": "Number one. Mika, have you seen my pen? It's the pen my father gave me. What color is it? It's green. Oh, I saw a green pen on Mr. Brown's desk this morning. Question. Where did Mika see a green pen? Number two. Ms. Green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I love it, too! Question. What is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes. It's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question. Who gave Tom the book? Number one. Mika, have you seen my pen? It's the pen my father gave me. What color is it? It's green. Oh, I saw a green pen on Mr. Brown's desk this morning. Question. Where did Mika see a green pen? Number two. Ms. Green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I love it, too! Question. What is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes. It's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question. Who gave Tom the book?"
+  },
+  {
+   "id": "u07-l3",
+   "file": "audio/u07-l3.mp3",
+   "kind": "listening",
+   "duration": 72.94,
+   "key": "2de02f6f286acd91f76885caebe1edfaeeff263c73c83a740bb2c94df6ceee56",
+   "transcript": "Mr. Brown, winter vacation is coming soon. What do you want to do? I want to go to Kyoto. I want to see the old temples I saw in a book. That sounds nice. I also want to send a present to my mother in America. What will you send her? A Japanese fan. It's the one I bought at a shop near Midori Station. She likes Japanese things. She'll love it! I hope so. Question one. Where does Mr. Brown want to go this winter vacation? Question two. What will Mr. Brown send to his mother? Mr. Brown, winter vacation is coming soon. What do you want to do? I want to go to Kyoto. I want to see the old temples I saw in a book. That sounds nice. I also want to send a present to my mother in America. What will you send her? A Japanese fan. It's the one I bought at a shop near Midori Station. She likes Japanese things. She'll love it! I hope so. Question one. Where does Mr. Brown want to go this winter vacation? Question two. What will Mr. Brown send to his mother?"
+  },
+  {
+   "id": "u07-r1",
+   "file": "audio/u07-r1.mp3",
+   "kind": "reading",
+   "duration": 47.54,
+   "key": "52bf4e2d7c5f468bc159fa4ce29d5dbf6bab95b48555058cee0f74afee0f8162",
+   "transcript": "My mother is a nurse who works at Midori Hospital. She is very busy and often comes home late. But every morning, she gets up early and makes the bento I take to school. Her bento is always delicious, and I am always glad to eat it. Last Sunday, my mother had to work, so I made a bento for her for the first time. I used a recipe I found on the Internet. I cooked rice and vegetables, and I also made an omelet. The omelet I made was not pretty, but I put it in the box. I also wrote a short thank-you note and put it in the box with the food. That evening, my mother came home and said the bento was the best lunch of the week. The note I wrote is now on the kitchen wall. I want to learn more recipes and cook for my family again."
+  },
+  {
+   "id": "u07-s1",
+   "file": "audio/u07-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.46,
+   "key": "bb442375ab89ccc3ad1da7d2ef3ac1e1209b5b3b63e8fd1aaf8528a75a201c76",
+   "transcript": "Excuse me. These are the shoes I bought here yesterday. Is there a problem? They're a little small for me. Can I exchange them? Of course. Do you want a bigger size? Yes, please. How about these? They're just right. Thank you. You're welcome."
+  },
+  {
+   "id": "u07-s1-r",
+   "file": "audio/u07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 46.92,
+   "key": "9c6c33fa7ef6acdcc4e4625c9d8dcb44db5ca76e4eaccbbb624c336971b5c975",
+   "transcript": "Excuse me. These are the shoes I bought here yesterday. Is there a problem? They're a little small for me. Can I exchange them? Of course. Do you want a bigger size? Yes, please. How about these? They're just right. Thank you. You're welcome."
   }
  ],
  "spellingUnknown": [],
@@ -560,6 +623,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "アウアウエイアウイエアウエエイウアイイアエアイウイウイアイアウ"
+  },
+  "source/units/u07.md": {
+   "items": 31,
+   "keys": {
+    "ア": 8,
+    "イ": 9,
+    "ウ": 9,
+    "エ": 5
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウエアアイイウアウイエイアウエウエアイアエウイウアイウイイアウ"
   }
  },
  "tts": {

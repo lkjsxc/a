@@ -51,3 +51,21 @@ u06-r1:
 u06-s1:
   heard: Excuse me, I'm looking for running shoes. What kind of shoes do you want? I want shoes which are light. How about these mini runners like them? They're nice, but do you have shoes which are a little cheaper? How about these? These are cheaper and they're light too. Great, I'll take them.
   reason: Speaking track, 57 words. small.en writes "these mini runners" for "these? Many runners" (/mˈɛni/, phonemes reviewed); medium.en (recheck 2026-12-14) hears "How about these? Many runners like them." exactly.
+eg9-u07-002-s:
+  heard: I always used the pen my father gave me.
+  reason: Example sentence, 9 words. small.en writes "used" for "use" (the following /ð/ of "the" heard as /d/); medium.en (recheck 2026-12-14) hears the sentence exactly.
+eg9-u07-010-s:
+  heard: The letter Emmer wrote made me happy.
+  reason: Example sentence, 7 words. small.en spells the name Emma as "Emmer" before /ɹ/ of "wrote"; medium.en (recheck 2026-12-14) hears the sentence exactly.
+eg9-u07-017-w:
+  heard: X-Change
+  reason: Isolated word with no context. Synthesized as one word; small.en splits it into "X-Change", medium.en (recheck 2026-12-14) hears "exchange".
+eg9-u07-019-w:
+  heard: Omelette
+  reason: Isolated word with no context. small.en and medium.en (recheck 2026-12-14) both write the British spelling "Omelette"; the word heard is the same (the card and the reading use the American spelling omelet).
+u07-l2:
+  heard: Number one Mika. Have you seen my pen? It's the pen my father gave me What color is it? It's green. Oh I saw a green pen on mr. Brown's desk this morning Question where did Mika see a green pen? number two Miss green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I I love it, too. Question, what is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes, it's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question, who gave Tom the book? Number one. Mika, have you seen my pen? It's the pen my father gave me. What color is it? It's green. Oh, I saw a green pen on Mr. Brown's desk this morning. Question, where did Mika see a green pen? Number two. Ms. Green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I love it too. Question, what is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes, it's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question, who gave Tom the book?
+  reason: Listening track played twice, 254 words. small.en writes "Miss Green" for "Ms. Green" once (as in u04-l2) and doubles "I" before "love it"; every other word of both plays is exact (2026-12-14).
+u07-r1:
+  heard: My mother is a nurse who works at Midori Hospital. She is very busy and often comes home late. But every morning, she gets up early and makes the bento I take to school. Her bento is always delicious, and I am always glad to eat it. Last Sunday, my mother had to work, so I made a bento for her for the first time. I used a recipe I found on the internet. I cooked rice and vegetables, and I also made an omelet. omelet. The omelet I made was not pretty but I put it in the box. I also wrote a short thank-you note and put it in the box with the food. That evening my mother came home and said the bento was the best lunch of the week. The note I wrote is now on the kitchen wall. I want to learn more recipes and cook for my family again.
+  reason: Reading passage, 155 words. small.en repeats "omelet" once ("an omelet omelet"); medium.en (recheck 2026-12-14) has no repeat; every word is exact.

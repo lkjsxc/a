@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 379,
- "exact": 362,
+ "files": 437,
+ "exact": 414,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -73,6 +73,34 @@
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /nˈɛk/ (phonemes reviewed); small.en writes \"Knack\", medium.en hears \"neck\" (recheck 2026-12-14)."
   },
+  "eg9-u07-002-s": {
+   "expected": "i always use the pen my father gave me",
+   "heard": "I always used the pen my father gave me.",
+   "errors": 1,
+   "words": 9,
+   "review": "Example sentence, 9 words. small.en writes \"used\" for \"use\" (the following /ð/ of \"the\" heard as /d/); medium.en (recheck 2026-12-14) hears the sentence exactly."
+  },
+  "eg9-u07-010-s": {
+   "expected": "the letter emma wrote made me happy",
+   "heard": "The letter Emmer wrote made me happy.",
+   "errors": 1,
+   "words": 7,
+   "review": "Example sentence, 7 words. small.en spells the name Emma as \"Emmer\" before /ɹ/ of \"wrote\"; medium.en (recheck 2026-12-14) hears the sentence exactly."
+  },
+  "eg9-u07-017-w": {
+   "expected": "exchange",
+   "heard": "X-Change",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as one word; small.en splits it into \"X-Change\", medium.en (recheck 2026-12-14) hears \"exchange\"."
+  },
+  "eg9-u07-019-w": {
+   "expected": "omelet",
+   "heard": "Omelette",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. small.en and medium.en (recheck 2026-12-14) both write the British spelling \"Omelette\"; the word heard is the same (the card and the reading use the American spelling omelet)."
+  },
   "u03-r1": {
    "expected": "i started playing the piano when i was six so i have played it for nine years at first i did not like practicing it was hard for me to play long songs i wanted to stop many times when i was ten i said to my teacher i want to stop she was very kind and did not make me practice more she let me choose my own songs she asked me to play one song for her every week and she helped me play it well little by little i started to enjoy the piano last month my teacher asked me to play at a small concert at midori children's center many children listened to my music the children's smiles made me very happy now i want to be a piano teacher in the future and i want many children to enjoy music",
    "heard": "I started playing the piano when I was six, so I have played it for nine years. At first, I did not like practicing. It was hard for me to play long songs. I wanted to stop many times. When I was 10, I said to my teacher, I want to stop. She was very kind and did not make me practice more. She let me choose my own songs. She asked me to play one song for her every week, and she helped me play it well. Well, little by little I started to enjoy the piano. Last month my teacher asked me to play at a small concert at Midori Children's Center. Many children listened to my music. The children's smiles made me very happy. Now I want to be a piano teacher in the future and I want many children to enjoy music.",
@@ -122,6 +150,21 @@
    "errors": 1,
    "words": 57,
    "review": "Speaking track, 57 words. small.en writes \"these mini runners\" for \"these? Many runners\" (/mˈɛni/, phonemes reviewed); medium.en (recheck 2026-12-14) hears \"How about these? Many runners like them.\" exactly."
+  },
+  "u07-l2": {
+   "expected": "one mika have you seen my pen it is the pen my father gave me what color is it it is green oh i saw a green pen on mr brown's desk this morning question where did mika see a green pen two ms green what is the japanese food you like the best well i like sushi but the food i like the best is tempura my friend made it for me last week i love it too question what is the japanese food ms green likes the best three tom are you reading the book i gave you yes it is the book you gave me for my birthday it is really interesting i am glad you like it question who gave tom the book one mika have you seen my pen it is the pen my father gave me what color is it it is green oh i saw a green pen on mr brown's desk this morning question where did mika see a green pen two ms green what is the japanese food you like the best well i like sushi but the food i like the best is tempura my friend made it for me last week i love it too question what is the japanese food ms green likes the best three tom are you reading the book i gave you yes it is the book you gave me for my birthday it is really interesting i am glad you like it question who gave tom the book",
+   "heard": "Number one Mika. Have you seen my pen? It's the pen my father gave me What color is it? It's green. Oh I saw a green pen on mr. Brown's desk this morning Question where did Mika see a green pen? number two Miss green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I I love it, too. Question, what is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes, it's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question, who gave Tom the book? Number one. Mika, have you seen my pen? It's the pen my father gave me. What color is it? It's green. Oh, I saw a green pen on Mr. Brown's desk this morning. Question, where did Mika see a green pen? Number two. Ms. Green, what is the Japanese food you like the best? Well, I like sushi, but the food I like the best is tempura. My friend made it for me last week. I love it too. Question, what is the Japanese food Ms. Green likes the best? Number three. Tom, are you reading the book I gave you? Yes, it's the book you gave me for my birthday. It's really interesting. I'm glad you like it. Question, who gave Tom the book?",
+   "errors": 2,
+   "words": 254,
+   "note": "second decode (VAD segmentation)",
+   "review": "Listening track played twice, 254 words. small.en writes \"Miss Green\" for \"Ms. Green\" once (as in u04-l2) and doubles \"I\" before \"love it\"; every other word of both plays is exact (2026-12-14)."
+  },
+  "u07-r1": {
+   "expected": "my mother is a nurse who works at midori hospital she is very busy and often comes home late but every morning she gets up early and makes the bento i take to school her bento is always delicious and i am always glad to eat it last sunday my mother had to work so i made a bento for her for the first time i used a recipe i found on the internet i cooked rice and vegetables and i also made an omelet the omelet i made was not pretty but i put it in the box i also wrote a short thank you note and put it in the box with the food that evening my mother came home and said the bento was the best lunch of the week the note i wrote is now on the kitchen wall i want to learn more recipes and cook for my family again",
+   "heard": "My mother is a nurse who works at Midori Hospital. She is very busy and often comes home late. But every morning, she gets up early and makes the bento I take to school. Her bento is always delicious, and I am always glad to eat it. Last Sunday, my mother had to work, so I made a bento for her for the first time. I used a recipe I found on the internet. I cooked rice and vegetables, and I also made an omelet. omelet. The omelet I made was not pretty but I put it in the box. I also wrote a short thank-you note and put it in the box with the food. That evening my mother came home and said the bento was the best lunch of the week. The note I wrote is now on the kitchen wall. I want to learn more recipes and cook for my family again.",
+   "errors": 1,
+   "words": 155,
+   "review": "Reading passage, 155 words. small.en repeats \"omelet\" once (\"an omelet omelet\"); medium.en (recheck 2026-12-14) has no repeat; every word is exact."
   }
  },
  "unresolved": {},

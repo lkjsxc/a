@@ -244,3 +244,32 @@ speech (R1, My Neighbor, the Vegetable Teacher) closes with a person who helps o
 (deck_offsets [u01, u02, u03, u04, r01, u05, u06]). ASR reviewed (small.en, each rechecked with medium.en): Osaka → Asaka,
 sell / nose / neck as lone words, Class 3-B as 3B, Last summer → This summer, these? Many → these mini.
 Next: U07 relative pronouns which / that as object and the contact clause.
+
+## U07 relative pronouns which / that as object, the contact clause (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's design; a Sonnet agent converted it (correct option first),
+Opus edited it and placed the keys with the seeded script (ア8 イ9 ウ9 エ5, T1 F1). Retrieval opener: who as subject and the verb
+after who (U06), give ＋ 人 ＋ もの (G8 U06), the past participle after a noun (U05). Three explanation sections: thing ＋ which /
+that ＋ 主語 ＋ 動詞 (which / that takes the place of it, so it is not written again; the verb inside agrees with its own subject;
+that for a person; a verb right after which → subject kind, a subject right after it → object kind); the object which / that
+left out (a noun followed directly by 主語 ＋ 動詞; the subject kind can never be left out); long subjects (the sentence's own verb
+agrees with the first noun), three ways of saying one thing (a letter written by Emma / which was written by Emma / Emma wrote),
+joining two sentences by taking out it / him / her / them. Teaching decisions: a which-or-nothing item never offers that and never
+has a person, place or time word before the blank; a person as object is never a choice of word (who, that and nothing all
+fit); long-subject items have an inside subject that differs in number from the first noun; inside-verb items never offer the past
+form; fill blanks never ask for which / that / mother / father; translate and write items list which / that / nothing for things,
+that / who / whom / nothing for people, and the participle and which was ＋ 過去分詞 versions where the meaning is the same; no
+whose, where / when after a noun, comma clause or clause ending in a preposition anywhere. Converter fixes: drums / violin →
+piano / tennis, the exam mail's songs the girl sings (inside subject singular against The songs), a reading distractor that was
+true (A nurse at the hospital → A doctor), the end-check review map. Editor changes: like the most / like most and most want to
+visit added to ALT, fill 2 names best, the L3 task wording and a to see old temples answer, two card examples whose adverb could
+attach to the inside verb (gave me every day, wrote twice) rewritten.
+Audio: the TTS (eSpeak G2P) reads furoshiki as /fjˈʊɹɹəʃˌɪki/, okonomiyaki as /ˌɑːkənˌɑːmɪjˈæki/ and Hokkaido as /həkˈeɪdoʊ/
+(both small.en and medium.en miss them), so Mr. Brown's present became a Japanese fan, Ms. Green's favorite food tempura, and one
+card example says Kyoto; no shared pronunciation override was added.
+Blind solve (fresh Sonnet, answers closed): 33/33 keys; applied from its flags: fill 4 names give (made me / bought me also fit
+くれた), the correction item accepts gave me as well as gave to me, and the interview question accepts What was the book ～.
+Tom's essay (R1, The Bento I Made for My Mother) closes with the note Tom wrote on the kitchen wall. 26 cards append the U07
+subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07]). ASR reviewed: use → used, Emma → Emmer, exchange → X-Change,
+omelet → Omelette (each rechecked with medium.en), Ms. → Miss in L2, a repeated omelet in R1.
+Next: U08 subjunctive I wish ～ / If I were ～, I would ～.
