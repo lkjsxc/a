@@ -262,22 +262,67 @@
     "check": 4
    },
    "total": 40
+  },
+  {
+   "id": "e01",
+   "title": "いま起きていることを伝える（現在進行形）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
+  },
+  {
+   "id": "e02",
+   "title": "体調を伝える・病院と薬局で（should）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
+  },
+  {
+   "id": "e03",
+   "title": "比べて選ぶ（比較）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 18,
-  "cards": 189,
-  "ankiCards": 378,
-  "apkgMedia": 378,
-  "siteAudio": 95,
-  "siteAudioSeconds": 4713.6,
-  "diagrams": 10,
-  "listening_tracks": 67,
-  "practice_basic": 129,
-  "practice_items": 485,
-  "practice_standard": 108,
-  "reading_passages": 19,
-  "speaking_tracks": 26
+  "units": 21,
+  "cards": 237,
+  "ankiCards": 474,
+  "apkgMedia": 474,
+  "siteAudio": 116,
+  "siteAudioSeconds": 6170.3,
+  "diagrams": 16,
+  "listening_tracks": 82,
+  "practice_basic": 174,
+  "practice_items": 617,
+  "practice_standard": 144,
+  "reading_passages": 22,
+  "speaking_tracks": 32
  },
  "audio": [
   {
@@ -881,6 +926,174 @@
    "transcript": "Hi, this is Alex in Room five-one-two. The air conditioner doesn't work. Yes, it is. I tried, but it's still hot. Thank you. Also, there are no towels in the bathroom. Thanks. Could you also bring some water? Sorry, could you say that again? Yes, that's okay. Thank you."
   },
   {
+   "id": "e01-l1",
+   "file": "audio/e01-l1.mp3",
+   "kind": "listening",
+   "duration": 53.62,
+   "key": "206b3460ea624614f6ab2a7db1756da2faa817b1d7687e6b094f0cec902f372c",
+   "transcript": "Hi, Alex? This is Mia from the head office. I'm at Riverside Station now. Hi, Mia. I'm on my way. I'm walking to the station now. Great. I'm standing near the north exit, next to the flower shop. Sorry, could you say that again? The north exit. Next to the flower shop. Okay. What are you wearing? I'm wearing a long gray coat, and I'm carrying a red bag. I usually wear a suit, but today I'm wearing a dark blue jacket. Okay. I'm looking for a dark blue jacket. I can see the flower shop now. Are you talking on the phone near the door? Yes, I am. Now I'm waving. I can see you. Nice to meet you, Mia."
+  },
+  {
+   "id": "e01-l2",
+   "file": "audio/e01-l2.mp3",
+   "kind": "listening",
+   "duration": 122.71,
+   "key": "bfc7afa667b24eabd4021ed4e20613d4d3cd0fed12e1cfdd82d5f201637b97f1",
+   "transcript": "Hello, Riverside Office. This is Alex. Hi, Alex. This is Sam. I'm calling about the ten o'clock meeting. Oh, hi, Sam. Where are you now? I'm sitting on the train, but it isn't moving. Oh no. What's happening? They're checking the signals. I think I'll be about thirty minutes late. I'm sorry to hear that. Don't worry. Jordan is setting up the meeting room right now. Good. And what about the handouts? Mia is printing them at the moment. Thanks. Could you start the meeting without me? Sure. No problem. I'll join by phone from the train. Okay. Are you coming to the office after the meeting? Yes, I am. But I can't stay long. I'm meeting a client at two. Got it. Talk to you at ten, then. Thanks, Alex. See you later. Hello, Riverside Office. This is Alex. Hi, Alex. This is Sam. I'm calling about the ten o'clock meeting. Oh, hi, Sam. Where are you now? I'm sitting on the train, but it isn't moving. Oh no. What's happening? They're checking the signals. I think I'll be about thirty minutes late. I'm sorry to hear that. Don't worry. Jordan is setting up the meeting room right now. Good. And what about the handouts? Mia is printing them at the moment. Thanks. Could you start the meeting without me? Sure. No problem. I'll join by phone from the train. Okay. Are you coming to the office after the meeting? Yes, I am. But I can't stay long. I'm meeting a client at two. Got it. Talk to you at ten, then. Thanks, Alex. See you later."
+  },
+  {
+   "id": "e01-l3",
+   "file": "audio/e01-l3.mp3",
+   "kind": "listening",
+   "duration": 72.79,
+   "key": "959f777998f493ecaec7d9610deb4fcd784a5348ca3a62e434c1c3da353b45ff",
+   "transcript": "Number one. Where are you going? A. Yes, I am. B. To the post office. C. At three o'clock. Number two. Are you using this chair? A. No, go ahead. B. It's a black chair. C. I usually sit near the door. Number three. What are you doing this weekend? A. I went to the park. B. Yes, I'm doing it. C. I'm visiting my parents. Number four. Is Jordan in the office today? A. Yes, the office is on the third floor. B. No, he's working from home today. C. Yes, I'm in the office. Number five. How do you usually get to work? A. I usually take the train. B. Today I'm taking a taxi. C. At eight thirty."
+  },
+  {
+   "id": "e01-rp",
+   "file": "audio/e01-rp.mp3",
+   "kind": "listening",
+   "duration": 56.59,
+   "key": "56579022b9e7f52ff3830a1d530ba7214e0cff0865f826889066f893d46ff0e7",
+   "transcript": "Hello, this is Jordan from Lakeview Hotel. I'm here to pick you up. Where are you now? Okay. Are you waiting inside the station or outside? I'm sorry, I can't see you. What are you wearing? Thanks. Are you traveling alone today? Great. And what are you doing in Northgate this week? I think I can see you now. I'm wearing a blue cap, and I'm waving. Can you see me?"
+  },
+  {
+   "id": "e01-rp2",
+   "file": "audio/e01-rp2.mp3",
+   "kind": "listening",
+   "duration": 77.78,
+   "key": "1cfbf93ef0382ffa79b881b22339deb5328d0dbe3b3d57ff53bca23906e39e53",
+   "transcript": "Hello, this is Jordan from Lakeview Hotel. I'm here to pick you up. Where are you now? Okay. Are you waiting inside the station or outside? I'm sorry, I can't see you. What are you wearing? Thanks. Are you traveling alone today? Great. And what are you doing in Northgate this week? I think I can see you now. I'm wearing a blue cap, and I'm waving. Can you see me?"
+  },
+  {
+   "id": "e01-s1",
+   "file": "audio/e01-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.0,
+   "key": "2ca396263c37658835bff7a93e8fad2cd48c3e39e09a29e0304899255350855e",
+   "transcript": "Hi, Mia. I'm on my way. I'm walking to the station now. Sorry, could you say that again? Okay. What are you wearing? I usually wear a suit, but today I'm wearing a dark blue jacket. I can see the flower shop now. Are you talking on the phone near the door? I can see you. Nice to meet you, Mia."
+  },
+  {
+   "id": "e01-s1-r",
+   "file": "audio/e01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 53.98,
+   "key": "eecb195ac1f727e48681e66a8555f71f98a67cef61337e91c69547211d9a7a09",
+   "transcript": "Hi, Mia. I'm on my way. I'm walking to the station now. Sorry, could you say that again? Okay. What are you wearing? I usually wear a suit, but today I'm wearing a dark blue jacket. I can see the flower shop now. Are you talking on the phone near the door? I can see you. Nice to meet you, Mia."
+  },
+  {
+   "id": "e02-l1",
+   "file": "audio/e02-l1.mp3",
+   "kind": "listening",
+   "duration": 42.1,
+   "key": "826493755bb793642739ebb2b6d324e302630f74e07a7355cccb40bbb3a02c97",
+   "transcript": "Hello, I'm Dr. Hale. What's the matter? I have a sore throat and a fever. When did it start? It started on Monday night. Do you have a cough? Yes, a little. And my head hurts. I see. It's a bad cold. You should rest at home for two days, and you should drink a lot of water. Sorry, could you say that again? Sure. Rest at home for two days. And drink a lot of water. Should I go to work tomorrow? No, you shouldn't. Stay home and rest. And take this medicine. Take one tablet three times a day, after meals. Okay. Thank you, Dr. Hale."
+  },
+  {
+   "id": "e02-l2",
+   "file": "audio/e02-l2.mp3",
+   "kind": "listening",
+   "duration": 146.98,
+   "key": "8fb8be39b35083dfdbdefe773d7acd2152d6b9058f40cd57e04e96cbe053600f",
+   "transcript": "Hi, Alex. Are you okay? What's the matter? Oh, hi, Sam. My back hurts. I'm sorry to hear that. When did it start? On Saturday. I moved to a new apartment, and I carried a lot of heavy boxes. Oh, that's why. Are you taking any medicine? No, I'm not. And I sit at my desk all day, so it feels worse. You shouldn't sit for a long time. You should stand up and walk a little every hour. Every hour? Okay, that's a good idea. And you should sit up straight. You shouldn't carry heavy bags this week. Thanks, Sam. Should I see a doctor? Yes, you should. My doctor at Lakeview Medical Clinic is very good. Okay. I'll call the clinic and make an appointment. Ten minutes later. So, did you call the clinic? Yes. They're closed on Wednesday, so I got an appointment for Thursday. Good. What time? At four thirty. I'll leave the office at four. Good. I hope your back feels better soon. Hi, Alex. Are you okay? What's the matter? Oh, hi, Sam. My back hurts. I'm sorry to hear that. When did it start? On Saturday. I moved to a new apartment, and I carried a lot of heavy boxes. Oh, that's why. Are you taking any medicine? No, I'm not. And I sit at my desk all day, so it feels worse. You shouldn't sit for a long time. You should stand up and walk a little every hour. Every hour? Okay, that's a good idea. And you should sit up straight. You shouldn't carry heavy bags this week. Thanks, Sam. Should I see a doctor? Yes, you should. My doctor at Lakeview Medical Clinic is very good. Okay. I'll call the clinic and make an appointment. Ten minutes later. So, did you call the clinic? Yes. They're closed on Wednesday, so I got an appointment for Thursday. Good. What time? At four thirty. I'll leave the office at four. Good. I hope your back feels better soon."
+  },
+  {
+   "id": "e02-l3",
+   "file": "audio/e02-l3.mp3",
+   "kind": "listening",
+   "duration": 68.5,
+   "key": "0e4b409f47d304527defa62eb8815dc75ef42691ba2b05f31256eff8ca98de8b",
+   "transcript": "Number one. What's the matter? A. Yes, it's the matter. B. At nine thirty. C. My stomach hurts. Number two. How often should I take this medicine? A. Twice a day, after meals. B. Two tablets. C. Yes, you should. Number three. When did the pain start? A. In my back. B. Yesterday morning. C. Yes, it did. Number four. Should I bring anything to the clinic? A. Near the north exit. B. I went there last week. C. Just your insurance card. Number five. Are you feeling better today? A. Yes, much better, thanks. B. You should rest today. C. Take one tablet."
+  },
+  {
+   "id": "e02-rp",
+   "file": "audio/e02-rp.mp3",
+   "kind": "listening",
+   "duration": 70.7,
+   "key": "ad27826a5558030b680fb705d691b55a1c10af11d1295b1c7b8cc5a5019182ee",
+   "transcript": "Hi. How can I help you? I see. When did it start? Do you have a fever? Are you taking any other medicine now? Okay. This one is good for colds and headaches. Take two tablets three times a day, after meals. You shouldn't drive after you take it. Do you have any questions? Okay. The instructions are also on the box. And you should get some rest. I hope you feel better soon."
+  },
+  {
+   "id": "e02-rp2",
+   "file": "audio/e02-rp2.mp3",
+   "kind": "listening",
+   "duration": 94.39,
+   "key": "92a5eaf21ad221a2358fa89cb5c7f6d1c448413b3b3e3dfcf3226256fef64e09",
+   "transcript": "Hi. How can I help you? I see. When did it start? Do you have a fever? Are you taking any other medicine now? Okay. This one is good for colds and headaches. Take two tablets three times a day, after meals. You shouldn't drive after you take it. Do you have any questions? Okay. The instructions are also on the box. And you should get some rest. I hope you feel better soon."
+  },
+  {
+   "id": "e02-s1",
+   "file": "audio/e02-s1.mp3",
+   "kind": "speaking",
+   "duration": 18.77,
+   "key": "e9b7f856bae899f7a1c259e48fc57aeb7fb33320654beb5c4679da06bdf1cd5c",
+   "transcript": "I have a sore throat and a fever. It started on Monday night. Yes, a little. And my head hurts. Sorry, could you say that again? Should I go to work tomorrow? Okay. Thank you, Dr. Hale."
+  },
+  {
+   "id": "e02-s1-r",
+   "file": "audio/e02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 39.77,
+   "key": "f7572f09f78ef6c448fc11f58f1bd88dbc68e730159d39d8460b5448e3b77052",
+   "transcript": "I have a sore throat and a fever. It started on Monday night. Yes, a little. And my head hurts. Sorry, could you say that again? Should I go to work tomorrow? Okay. Thank you, Dr. Hale."
+  },
+  {
+   "id": "e03-l1",
+   "file": "audio/e03-l1.mp3",
+   "kind": "listening",
+   "duration": 50.95,
+   "key": "ef0acea94e0acddfb2af7003d126afb8bfb433e7ba9c0979442d15f0484827fb",
+   "transcript": "Hi. Are you looking for a new phone plan? Yes. My plan is too expensive. Which plan is cheaper, Basic or Plus? Basic is cheaper. It's twenty dollars a month. Plus is thirty-five dollars, but it's faster, and you get more data. Sorry, could you say that again? Sure. Basic is twenty dollars. Plus is thirty-five, but it's faster. Which plan is the most popular? Plus is the most popular. Max is the fastest, but it's the most expensive. It's fifty dollars. I watch videos on the train every day. Is Basic fast enough for videos? Not really. It's fine for e-mail, but it's too slow for videos. Then Plus is better for me. It's not as cheap as Basic, but it's fast enough. I'll take Plus. Great choice. Plus is a good plan for videos."
+  },
+  {
+   "id": "e03-l2",
+   "file": "audio/e03-l2.mp3",
+   "kind": "listening",
+   "duration": 178.92,
+   "key": "6bc00798c08a6253c2c4b715714516084f0999cd25518a6ccb065a78582fc053",
+   "transcript": "Alex, we need a restaurant for the team lunch on Friday. Okay. There are eight of us, right? Yes, eight people. I found three places. Great. What are they? First, Blue Door Kitchen. It's the closest. It's only a five-minute walk from the office. That's convenient. How's the food? The food is good, but the restaurant is small, and it's very noisy at lunchtime. Hmm. It's too noisy for a team lunch. What about the second place? Riverside Cafe. It's the cheapest. Lunch is about ten dollars. Ten dollars is great. Is it big enough for eight people? Not really. It only has small tables for two or four people. Then it's too small for our team. What's the third place? Lakeview Grill. It's fifteen minutes by bus, and it's more expensive. Lunch is about eighteen dollars. Eighteen dollars is okay. Why do you like it? It has a quiet room for groups, and it has the best reviews. It's quiet enough to talk there. Then Lakeview Grill is the best choice. I'll call them this afternoon and book the room. Alex, we need a restaurant for the team lunch on Friday. Okay. There are eight of us, right? Yes, eight people. I found three places. Great. What are they? First, Blue Door Kitchen. It's the closest. It's only a five-minute walk from the office. That's convenient. How's the food? The food is good, but the restaurant is small, and it's very noisy at lunchtime. Hmm. It's too noisy for a team lunch. What about the second place? Riverside Cafe. It's the cheapest. Lunch is about ten dollars. Ten dollars is great. Is it big enough for eight people? Not really. It only has small tables for two or four people. Then it's too small for our team. What's the third place? Lakeview Grill. It's fifteen minutes by bus, and it's more expensive. Lunch is about eighteen dollars. Eighteen dollars is okay. Why do you like it? It has a quiet room for groups, and it has the best reviews. It's quiet enough to talk there. Then Lakeview Grill is the best choice. I'll call them this afternoon and book the room."
+  },
+  {
+   "id": "e03-l3",
+   "file": "audio/e03-l3.mp3",
+   "kind": "listening",
+   "duration": 70.01,
+   "key": "0da5c5cc9067bec78624e5ebba9af82ac4b2ce0df2dd0d9cb3264927f05eca5e",
+   "transcript": "Number one. Which is faster, the bus or the train? A. Yes, it's fast. B. The train, I think. C. At eight fifteen. Number two. Is this bag big enough? A. Yes, it's a big store. B. It's twenty dollars. C. No, it's too small. Number three. Which hotel is the cheapest? A. The Lakeview Hotel. B. Yes, it's cheap. C. Last night. Number four. How was the new restaurant? A. Near the station. B. Better than the old one. C. Yes, it was new. Number five. Do you want the larger size? A. It's on the second floor. B. I'll call you later. C. No, this one is fine."
+  },
+  {
+   "id": "e03-rp",
+   "file": "audio/e03-rp.mp3",
+   "kind": "listening",
+   "duration": 58.87,
+   "key": "bf1729568ef2470c361956ce6ffb358eb5ca8831e8e29340210d78e16aa66ced",
+   "transcript": "Hi. Are you looking for a laptop? Okay. What do you usually use a laptop for? We have two good ones. Model A is lighter and smaller. Model B is bigger and faster. Which is better for you? I see. Model A is cheaper, but it's slower. Which is more important for you, the price or the speed? Here, you can try them. Is Model A light enough for you? So, which one would you like?"
+  },
+  {
+   "id": "e03-rp2",
+   "file": "audio/e03-rp2.mp3",
+   "kind": "listening",
+   "duration": 80.33,
+   "key": "0f8030b289cf720cb7380be4c5ad0a31826aca01b9a5756192a5487bc7bf1412",
+   "transcript": "Hi. Are you looking for a laptop? Okay. What do you usually use a laptop for? We have two good ones. Model A is lighter and smaller. Model B is bigger and faster. Which is better for you? I see. Model A is cheaper, but it's slower. Which is more important for you, the price or the speed? Here, you can try them. Is Model A light enough for you? So, which one would you like?"
+  },
+  {
+   "id": "e03-s1",
+   "file": "audio/e03-s1.mp3",
+   "kind": "speaking",
+   "duration": 22.22,
+   "key": "38d571a257d6ea35fe9179ecd27b364edad5d9c0b7375bab80ed4450539c55be",
+   "transcript": "Yes. My plan is too expensive. Which plan is cheaper, Basic or Plus? Sorry, could you say that again? Which plan is the most popular? I watch videos on the train every day. Is Basic fast enough for videos? Then Plus is better for me. It's not as cheap as Basic, but it's fast enough. I'll take Plus."
+  },
+  {
+   "id": "e03-s1-r",
+   "file": "audio/e03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 55.78,
+   "key": "686cd42534f9d8465cd7563b2cf4101108795ef739d3a9f571d0fe05dc24061f",
+   "transcript": "Yes. My plan is too expensive. Which plan is cheaper, Basic or Plus? Sorry, could you say that again? Which plan is the most popular? I watch videos on the train every day. Is Basic fast enough for videos? Then Plus is better for me. It's not as cheap as Basic, but it's fast enough. I'll take Plus."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -1199,6 +1412,42 @@
    "limit": 0.43,
    "longestRun": 1,
    "sequence": "イウアウアイウアイウイアイアイウアウイアウイ"
+  },
+  "source/units/e01.md": {
+   "items": 27,
+   "keys": {
+    "ア": 9,
+    "イ": 10,
+    "ウ": 8
+   },
+   "maxShare": 0.37,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウアイウアイウアイアアイイウアイウイアウイアウイ"
+  },
+  "source/units/e02.md": {
+   "items": 27,
+   "keys": {
+    "ア": 10,
+    "イ": 8,
+    "ウ": 9
+   },
+   "maxShare": 0.37,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウアイアウイイアウアイアウイアイウウアイウアウア"
+  },
+  "source/units/e03.md": {
+   "items": 27,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 9
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアウイアウイウアイウイウアアイウアイウアイウアイ"
   },
   "source/units/p00.md": {
    "items": 11,

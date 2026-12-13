@@ -156,6 +156,54 @@ ad-d05-013	exchange	交換する	Can I exchange this for a medium?	これをMサ
 ad-d05-014	air conditioner	エアコン	The air conditioner in my room doesn&#x27;t work.	部屋のエアコンが動きません。	The ＿＿＿ in my room doesn&#x27;t work.	カタカナの「エアコン」は英語では air conditioner と言います。	D05 困ったことを伝える	english-adult::d05 english-adult::phrase
 ad-d05-015	order	注文、注文する	I ordered a large pizza. My order number is four-one-seven.	Lサイズのピザを注文しました。注文番号は417です。	I ordered a large pizza. My o＿＿＿＿ number is four-one-seven.	「注文する」という動詞にも、「注文」という名詞にも使います。	D05 困ったことを伝える	english-adult::d05 english-adult::word
 ad-d05-016	problem	問題、困りごと	I have a problem with my delivery.	配達してもらった注文に問題があります。	I have a p＿＿＿＿＿＿ with my delivery.	困りごとは I have a problem with ~. で切り出します。	D05 困ったことを伝える	english-adult::d05 english-adult::word
+ad-e01-001	Where are you now?	今どこにいますか。	Hi, Mia. Where are you now?	もしもし、Mia さん。今どこにいますか。	Hi, Mia. ＿＿＿	待ち合わせで相手の場所を尋ねる定番の一言です。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::sentence
+ad-e01-002	I&#x27;m on my way.	今向かっているところです。	Sorry, I&#x27;m late. I&#x27;m on my way.	遅れてすみません。今向かっています。	Sorry, I&#x27;m late. ＿＿＿	行き先を言うなら I&#x27;m on my way to the station. とします。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::sentence
+ad-e01-003	I&#x27;m standing near ~.	〜の近くに立っています。	I&#x27;m standing near the flower shop.	花屋の近くに立っています。		相手にもわかる目印を続けて、自分の位置を伝えます。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-004	I&#x27;m wearing ~.	〜を着ています。／〜を身につけています。	I&#x27;m wearing a dark blue jacket.	紺色のジャケットを着ています。		服だけでなく、帽子やメガネにも使えます。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-005	What are you doing? — I&#x27;m ~ing.	今何をしていますか。— 〜しています。	What are you doing? I&#x27;m waiting for the train.	今何をしていますか。電車を待っています。		今の様子を尋ね、ing 形で答えます。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::sentence
+ad-e01-006	I usually ~, but today I&#x27;m ~ing.	ふだんは〜しますが、今日は〜しています。	I usually drive, but today I&#x27;m taking the train.	ふだんは車で行きますが、今日は電車に乗っています。		前半は現在形、後半は現在進行形です。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-007	I&#x27;m calling about ~.	〜の件でお電話しています。	Hello, I&#x27;m calling about the ten o&#x27;clock meeting.	もしもし、10時の会議の件でお電話しています。		名乗ったあと、すぐに用件を伝える言い方です。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-008	I&#x27;m meeting ~ at ~.	〜時に〜と会うことになっています。	I&#x27;m meeting a client at three tomorrow.	明日の3時にお客さんと会うことになっています。		約束して日時が決まっている予定に使います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-009	right now	ちょうど今	I&#x27;m sitting on the train right now.	ちょうど今、電車に乗っています。	I&#x27;m sitting on the train ＿＿＿.	now よりも「まさに今」を強く言うときに使います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-010	wear	（服などを）着ている、身につけている	I usually wear a suit to work.	ふだんは仕事にスーツを着ていきます。	I usually w＿＿＿ a suit to work.	今身につけているものは I&#x27;m wearing ~ と言います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::word
+ad-e01-011	carry	（バッグなどを）持っている、運ぶ	I&#x27;m carrying a red bag.	赤いバッグを持っています。		手に持つバッグや荷物には、wear ではなく carry を使います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::word
+ad-e01-012	wait for ~	〜を待つ	I&#x27;m waiting for my coworker near the exit.	出口の近くで同僚を待っています。		待つ相手やものを言うときは for をつけます。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-013	exit	出口	Let&#x27;s meet at the south exit.	南口で会いましょう。	Let&#x27;s meet at the south e＿＿＿.	駅の「北口」は the north exit と言います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::word
+ad-e01-014	this week	今週	We are repairing Elevator B this week.	今週はエレベーターBを修理しています。	We are repairing Elevator B ＿＿＿.	今の時期だけのことを現在進行形で言うときによく使います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-015	work from home	在宅勤務をする	She&#x27;s working from home today.	彼女は今日、在宅勤務をしています。		自宅で仕事をすることを表す決まった言い方です。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::phrase
+ad-e01-016	wave	手を振る	Look, I&#x27;m waving near the door.	見て、ドアの近くで手を振っています。		待ち合わせで自分の位置を知らせるときに使います。	E01 いま起きていることを伝える（現在進行形）	english-adult::e01 english-adult::word
+ad-e02-001	What&#x27;s the matter?	どうしましたか。	You look tired. What&#x27;s the matter?	疲れているようですね。どうしたんですか。	You look tired. ＿＿＿	体調が悪そうな人や困っている人に声をかけるときの言い方です。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::sentence
+ad-e02-002	I have a ~.	〜があります。（症状）	I have a sore throat and a cough.	のどが痛くて、せきが出ます。		headache、fever、cough などの症状を入れます。a を忘れないようにします。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-003	My ~ hurts.	〜が痛いです。	My back hurts today.	今日は腰が痛いです。		head、back、stomach など体の部分を入れます。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-004	It started ~.	〜に始まりました。〜からです。	It started on Monday night.	月曜日の夜からです。		過去の時を続けます。from は使いません。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-005	You should ~.	〜したほうがいいですよ。	You should drink a lot of water.	水をたくさん飲んだほうがいいですよ。		あとには動詞のもとの形を置きます。to は入れません。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-006	You shouldn&#x27;t ~.	〜しないほうがいいですよ。	You shouldn&#x27;t drive after you take this medicine.	この薬を飲んだあとは、運転しないほうがいいですよ。		控えたほうがいいことを伝えます。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-007	Should I ~?	〜したほうがいいでしょうか。	Should I go to work tomorrow?	明日は仕事に行ったほうがいいでしょうか。		答えは Yes	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-008	Take ~ tablet(s) ~ times a day.	1日〜回、〜錠飲んでください。	Take two tablets three times a day, after meals.	1日3回、食後に2錠飲んでください。		薬を「飲む」は take です。1日2回は twice a day と言います。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::sentence
+ad-e02-009	headache	頭痛	I have a bad headache.	ひどい頭痛がします。	I have a bad h＿＿＿＿＿＿＿.	have a headache の形で使います。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-010	fever	熱	Do you have a fever?	熱はありますか。	Do you have a f＿＿＿＿?	have a fever の形で使います。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-011	cough	せき	I have a little cough.	少しせきが出ます。	I have a little c＿＿＿＿.	gh は f の音で、「コフ」のように言います。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-012	sore throat	のどの痛み	I have a sore throat today.	今日はのどが痛いです。	I have a ＿＿＿ today.	sore は「ひりひり痛い」という意味です。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e02-013	medicine	薬	Take this medicine after meals.	この薬は食後に飲んでください。	Take this m＿＿＿＿＿＿＿ after meals.	薬を飲むときは drink ではなく take を使います。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-014	tablet	錠剤	Take two tablets before bed.	寝る前に2錠飲んでください。		2錠以上なら tablets です。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-015	rest	休む	You should rest at home for two days.	2日間、家で休んだほうがいいですよ。	You should r＿＿＿ at home for two days.	「休む」という動詞として、そのまま should のあとに置けます。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::word
+ad-e02-016	after meals	食後に	Take one tablet after meals.	食後に1錠飲んでください。	Take one tablet ＿＿＿.	「食前に」は before meals、「寝る前に」は before bed です。	E02 体調を伝える・病院と薬局で（should）	english-adult::e02 english-adult::phrase
+ad-e03-001	Which is cheaper, ~ or ~?	〜と〜では、どちらが安いですか。	Which is cheaper, the bus or the train?	バスと電車では、どちらが安いですか。		cheaper を faster や better に替えて使えます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-002	~ is ~er than ~.	〜は〜より〜です。	My new phone is faster than my old one.	新しい携帯電話は前のものより速いです。		短い言葉で2つを比べる形です。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-003	It&#x27;s more ~ than ~.	それは〜より〜です。	The train is more convenient than the bus.	電車のほうがバスより便利です。		長い言葉で比べるときは more を前に置きます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-004	~ is the most popular.	〜がいちばん人気があります。	Plus is the most popular plan here.	ここでは Plus がいちばん人気のあるプランです。		3つ以上の中から1つを言うときは the をつけます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-005	~ is the best for me.	私には〜がいちばんいいです。	The morning class is the best for me.	私には朝のクラスがいちばんいいです。		good の「いちばん」は the best です。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-006	It&#x27;s not as ~ as ~.	それは〜ほど〜ではありません。	It&#x27;s not as expensive as Max.	Max ほど高くはありません。		as と as の間にはもとの形を入れます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-007	It&#x27;s too ~.	それは〜すぎます。	It&#x27;s too noisy in here.	ここはうるさすぎます。		too は性質を表す言葉の前に置きます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-008	Is it ~ enough?	それは十分に〜ですか。	Is it light enough for your trip?	旅行に持っていくのに十分軽いですか。		enough は性質を表す言葉の後ろに置きます。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::phrase
+ad-e03-009	expensive	高い、高価な	That hotel is too expensive for me.	あのホテルは私には高すぎます。	That hotel is too e＿＿＿＿＿＿＿＿ for me.	長い言葉なので、more expensive / the most expensive になります。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-010	convenient	便利な、都合がよい	This station is more convenient for me.	私にはこの駅のほうが便利です。	This station is more c＿＿＿＿＿＿＿＿＿ for me.	長い言葉なので、more convenient / the most convenient になります。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-011	popular	人気がある	This cafe is popular on weekends.	このカフェは週末に人気があります。	This cafe is p＿＿＿＿＿＿ on weekends.	長い言葉なので、more popular / the most popular になります。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-012	light	軽い	This laptop is light enough to carry every day.	このノートパソコンは、毎日持ち歩けるくらい軽いです。	This laptop is l＿＿＿＿ enough to carry every day.	重さの「軽い」です。比べる形は lighter、いちばんは the lightest です。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-013	heavy	重い	My bag is too heavy today.	今日はかばんが重すぎます。	My bag is too h＿＿＿＿ today.	y を i に変えて heavier / the heaviest になります。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-014	fast	速い	The express train is faster than the local train.	急行は各駅停車より速いです。		比べる形は faster、いちばんは the fastest です。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-015	data	データ（通信量）	This plan gives you more data every month.	このプランなら、毎月もっと多くのデータが使えます。	This plan gives you more d＿＿＿ every month.	携帯電話のプランでは、使える通信量のことです。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
+ad-e03-016	plan	プラン、計画	I&#x27;m looking for a cheaper phone plan.	もっと安い携帯電話のプランを探しています。	I&#x27;m looking for a cheaper phone p＿＿＿.	料金のプランのほかに、予定や計画の意味でも使います。	E03 比べて選ぶ（比較）	english-adult::e03 english-adult::word
 ad-s01-001	V as in van	van の V（つづりを伝えるとき）	Was that V, as in van?	van の V でしたか。		上の前歯を下唇に軽く当て、声を出しながら息をこすります。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-002	R as in room	room の R（つづりを伝えるとき）	Was that R, as in room?	room の R でしたか。		舌先をどこにも触れさせず、少し後ろに引きます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase
 ad-s01-003	L as in lamp	lamp の L（つづりを伝えるとき）	Was that L, as in lamp?	lamp の L でしたか。		舌先を上の前歯の裏の付け根にしっかり当てます。	S01 文字の名前と数字	english-adult::s01 english-adult::phrase

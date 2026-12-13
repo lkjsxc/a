@@ -76,11 +76,10 @@ Gemini drafts learner prose from public or original inputs. Opus owns the interf
 educational check before anything is published. Lead decides sequencing and publication scope.
 
 Status (2026-12-13): published on main: P00 placement, A0 stage S01-S03, A1 service scenes A01, A01A (easier retry),
-A01B-A01F (each with an in-page easier retry), C01, the cumulative A1 check, and the A1+ stage planned in `BLUEPRINT.md`:
-D01 routines (present simple), D02 the weekend (past simple), D03 plans and invitations (be going to, will for offers),
-D04 phone calls (This is ~, Can I ~? / Could you ~?, spelling and numbers, messages), D05 problems and requests
-(there is / there are, It doesn't work, I ordered ~, but ~), each in the A1 lesson shape plus a short grammar section and
-a retrieval opener; and C02, the cumulative A1+ check (24 receptive items tagged by D lesson with an A1 column, a role-play
-mixing past, present and plans, a written message), which doubles as the skip check for D01-D05. Deck 大人の英語:
-subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05. C02's pass row says A2 is not published yet.
-Next: an A2 stage plan in the BLUEPRINT shape. Lead decides publication scope.
+A01B-A01F (each with an in-page easier retry), C01, the cumulative A1 check; the A1+ stage D01-D05 (present, past,
+plans, phone calls, problems) and C02, the cumulative A1+ check and skip check; and the first A2 increment mapped in
+`BLUEPRINT.md`: E01 the present continuous (finding someone, what is happening now), E02 health and should (clinic and
+pharmacy), E03 comparison (choosing a plan), each in the A1+ lesson shape plus the A2 additions (quick replies by ear,
+a longer listening read question-first, a real-format document, a 40-70 word e-mail). C02's pass row links E01.
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E03.
+Next: E04-E06 (experience, travel problems, workplace requests and e-mail), then C03. Lead decides publication scope.
