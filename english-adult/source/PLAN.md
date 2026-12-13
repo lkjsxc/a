@@ -108,7 +108,11 @@ reviews and balanced opinions (the third conditional, I wish, While it is true t
 each in the B1 lesson shape plus the B2 additions (80 minutes, a three-person discussion, a two-minute talk with a
 graphic, three linked documents or an article with sentence insertion, error correction items, a one-minute
 unscripted explanation with a challenge and an unexpected turn, a 150-200 word piece of writing). C04's pass and skip
-rows link G01; G06 points to C05 (in preparation).
+rows link G01; G06 leads on to C05, the cumulative B2 check and skip check (36 receptive items in five parts, 6 per G
+lesson and some tagged by the B1 or A2 lesson they also lean on: three-person discussions, quick replies by ear with
+statements among the prompts, a talk with a table, three linked documents and an article read in 15 minutes, error
+correction and word forms; an unscripted one-minute explanation with a challenge; a 150-200 word report with a
+proposal; routing back to the weak lessons, and a skip row for G01-G06). The B2 stage is complete.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

@@ -47,8 +47,8 @@ project launch, a supplier problem, a proposal, a meeting summary, a report on d
 | C05 | B2のまとめチェック | cumulative G01-G06 in the C04 shape at B2 length: three-person discussions, quick replies with statements, a two-minute talk with a graphic, three documents and an article read under time, error correction and word forms; about 36 receptive items tagged by unit (and by the B1 lesson where it carries the item); a one-minute explanation with a challenge; a 150-200 word proposal or report; routing; doubles as the skip check for the stage; no cards | all | 60 |
 
 First increment: this map + G01, G02, G03. Second: G04, G05, G06. Third: C05.
-Built 2026-12-13: 92303cc G01–G03 (C04's pass and skip rows link G01), then G04–G06 (G03's last routing row links G04;
-G06's last routing row waits for C05).
+Built 2026-12-13: 92303cc G01–G03 (C04's pass and skip rows link G01), dfba830 G04–G06 (G03's last routing row links G04), then
+C05 (G06's last routing row links C05).
 
 ## What B2 adds to the unit (one step along each PLAN chain)
 
