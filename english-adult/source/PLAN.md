@@ -99,13 +99,16 @@ A2 or A1+ lesson where it carries the item: two conversations, six quick replies
 two linked documents and a newsletter article read in 10 minutes, word forms; an unscripted role-play with a story turn,
 an unexpected message to pass on and an opinion turn; an 80-120 word opinion paragraph; routing back to the weak
 lessons, and a skip row for F01-F06). The B1 stage is complete.
-B2 (仕事と社会で使う) is mapped in `BLUEPRINT.md` (G01-G06 + C05) and its first increment is built: G01 progress reports
+B2 (仕事と社会で使う) is mapped in `BLUEPRINT.md` (G01-G06 + C05) and its six lessons are built: G01 progress reports
 (have been ~ing, has been / is being + past participle), G02 complaints (must / might / can't have + past participle,
-should have, had to) and G03 proposals (I suggest that we ~, so that / in order to, however / whereas / as a result),
+should have, had to), G03 proposals (I suggest that we ~, so that / in order to, however / whereas / as a result), G04
+meeting summaries (reported statements, questions and requests with the tense moved back), G05 describing data
+(participles after nouns, non-defining which / who, rose / fell by ~ percent; a short report on a chart) and G06
+reviews and balanced opinions (the third conditional, I wish, While it is true that ~; an opinion essay),
 each in the B1 lesson shape plus the B2 additions (80 minutes, a three-person discussion, a two-minute talk with a
 graphic, three linked documents or an article with sentence insertion, error correction items, a one-minute
-unscripted explanation with a challenge and an unexpected turn, a 150-200 word report, complaint or proposal). C04's
-pass and skip rows link G01; G03 points to G04 (in preparation).
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G03.
+unscripted explanation with a challenge and an unexpected turn, a 150-200 word piece of writing). C04's pass and skip
+rows link G01; G06 points to C05 (in preparation).
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

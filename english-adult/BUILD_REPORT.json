@@ -517,22 +517,67 @@
     "check": 3
    },
    "total": 80
+  },
+  {
+   "id": "g04",
+   "title": "話し合いの内容をまとめて伝える（時制を一つ前にする伝え方：said that ~ would / asked if ~ / wanted to know whether）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
+  },
+  {
+   "id": "g05",
+   "title": "データを説明する（分詞の修飾・, which の補足・増減の言い方）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
+  },
+  {
+   "id": "g06",
+   "title": "ふりかえって意見を述べる（if ＋ had ＋過去分詞, would have ~・I wish ~・While it is true that ~）",
+   "group": "B2 仕事と社会で使う",
+   "minutes": {
+    "explain": 10,
+    "practice": 10,
+    "listening": 18,
+    "reading": 12,
+    "writing": 12,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 80
   }
  ],
  "counts": {
-  "units": 35,
-  "cards": 429,
-  "ankiCards": 858,
-  "apkgMedia": 858,
-  "siteAudio": 219,
-  "siteAudioSeconds": 17406.0,
-  "diagrams": 40,
-  "listening_tracks": 161,
-  "practice_basic": 354,
-  "practice_items": 1253,
-  "practice_standard": 288,
-  "reading_passages": 40,
-  "speaking_tracks": 56
+  "units": 38,
+  "cards": 477,
+  "ankiCards": 954,
+  "apkgMedia": 954,
+  "siteAudio": 243,
+  "siteAudioSeconds": 21535.5,
+  "diagrams": 46,
+  "listening_tracks": 179,
+  "practice_basic": 399,
+  "practice_items": 1409,
+  "practice_standard": 324,
+  "reading_passages": 43,
+  "speaking_tracks": 62
  },
  "audio": [
   {
@@ -2128,6 +2173,198 @@
    "transcript": "Do you have a few minutes? I'd like to propose two changes for our meeting rooms. I suggest that we turn the storage room into two small meeting rooms. A large room would cost about twenty-five thousand dollars, whereas two small rooms would cost about sixty-four hundred. I'd recommend using a booking app. If nobody checks in within ten minutes, the room is released so that other people can use it. Could you give me an example? They could be moved to the basement. In order to keep the cost low, we could move them ourselves."
   },
   {
+   "id": "g04-l1",
+   "file": "audio/g04-l1.mp3",
+   "kind": "listening",
+   "duration": 95.28,
+   "key": "a90a159197cffe783736f661c97e2da319d2a0dd6bc356dd477ed3ef253cfc22",
+   "transcript": "Hi, Alex. Sorry I missed yesterday's meeting with Lakeview Hotel. How did it go? Pretty well. Carol West said that the hotel liked our two-stage plan. That's good news. Did they agree to the price? Not yet. She said that their board would make a decision next Wednesday. Did she have any questions? Yes. She asked if we could finish the booking page by May first, and she wanted to know whether the phone version was included in stage one. And what did you tell her? Nora told her that it was included, and that May first was possible. Great. Ben also said he wanted the hotel to feel more involved this time. Just to make sure I understand, do you mean that we should send them an update every week? Not quite. He means we should ask for their opinion before each big decision, not after. I see. Carol actually asked us to send a timeline by Friday, so we can add those checkpoints to it. She also told us not to change the hotel's logo. Perfect. Did she say anything about stage two? She asked how much it would cost. I told her that it costs about ninety-two hundred dollars, and that the price won't change this year. Good. Could you put all of this in a short e-mail for Ben? Sure. I'll send him a summary this afternoon."
+  },
+  {
+   "id": "g04-l2",
+   "file": "audio/g04-l2.mp3",
+   "kind": "listening",
+   "duration": 324.65,
+   "key": "327a7ac7bea412f1e000cd4f1feb5bcb88978d708e814d564d82ebd37e29df5e",
+   "transcript": "Morning, Jordan. How did your meeting with Ruth Diaz go yesterday afternoon? Good morning, both of you. It went smoothly. Ruth said that the floor plan you sent, Alex, was fine. That's a relief. So we don't need to change the layout? No, not at all. She said that the work would start on Monday, March second, just as planned. Great. Did she say when we need to clear out the storage room? Yes. She asked whether we could empty it by Friday, February twenty-seventh. That gives us almost a month. We already planned to move the boxes down to the basement ourselves, right? Right. Did Ruth mention any rules about the freight elevator? She did. She told us not to use the freight elevator before ten on weekdays. And she said that the elevator has to be booked two days ahead. Good to know. So if we move the boxes on a weekday, it has to be after ten. Actually, why don't we do it on Saturday afternoon, February twenty-first? The building is quieter then, and it gives us a few extra days before the twenty-seventh. That's a smart idea. Wait, did Ruth say when the rooms will be ready? She said the fire safety check would be on Wednesday, March twenty-fifth, and if everything passes, we can start using the rooms on Friday, March twenty-seventh. Wonderful. In that case, maybe we can start booking the new rooms for client meetings in April. Let's not get ahead of ourselves. The rooms haven't passed the fire safety check yet, and construction sometimes runs a few days late. Jordan's right. Let's wait until after the safety check before we promise them to clients. Fair enough. So what should we do first for the move on February twenty-first? Well, someone needs to book the freight elevator, and we should check with Ms. Reed about working on a Saturday. I can book the freight elevator for Saturday, February twenty-first, today. And I'll ask Ms. Reed if the team can work that Saturday afternoon. Great. I'll send everyone a short summary of my meeting with Ruth this afternoon, with all the dates and rules. Thanks, Jordan. That will keep us all on the same page. Morning, Jordan. How did your meeting with Ruth Diaz go yesterday afternoon? Good morning, both of you. It went smoothly. Ruth said that the floor plan you sent, Alex, was fine. That's a relief. So we don't need to change the layout? No, not at all. She said that the work would start on Monday, March second, just as planned. Great. Did she say when we need to clear out the storage room? Yes. She asked whether we could empty it by Friday, February twenty-seventh. That gives us almost a month. We already planned to move the boxes down to the basement ourselves, right? Right. Did Ruth mention any rules about the freight elevator? She did. She told us not to use the freight elevator before ten on weekdays. And she said that the elevator has to be booked two days ahead. Good to know. So if we move the boxes on a weekday, it has to be after ten. Actually, why don't we do it on Saturday afternoon, February twenty-first? The building is quieter then, and it gives us a few extra days before the twenty-seventh. That's a smart idea. Wait, did Ruth say when the rooms will be ready? She said the fire safety check would be on Wednesday, March twenty-fifth, and if everything passes, we can start using the rooms on Friday, March twenty-seventh. Wonderful. In that case, maybe we can start booking the new rooms for client meetings in April. Let's not get ahead of ourselves. The rooms haven't passed the fire safety check yet, and construction sometimes runs a few days late. Jordan's right. Let's wait until after the safety check before we promise them to clients. Fair enough. So what should we do first for the move on February twenty-first? Well, someone needs to book the freight elevator, and we should check with Ms. Reed about working on a Saturday. I can book the freight elevator for Saturday, February twenty-first, today. And I'll ask Ms. Reed if the team can work that Saturday afternoon. Great. I'll send everyone a short summary of my meeting with Ruth this afternoon, with all the dates and rules. Thanks, Jordan. That will keep us all on the same page."
+  },
+  {
+   "id": "g04-l3",
+   "file": "audio/g04-l3.mp3",
+   "kind": "listening",
+   "duration": 102.31,
+   "key": "905fc5b3be333e061e9589395723995cb3f4d6d437c074c6b5cf66e0d0947983",
+   "transcript": "Number one. What did Ms. Reed say about the budget? A. She said it twice. B. Only that she'd tell us on Friday. C. Yes, she did. Number two. Jordan asked if we could move the meeting to Thursday. A. Thursday's fine with me. B. He moved here last month. C. I asked him on Thursday. Number three. Did the client say when they'd decide? A. They decided to come by car. B. Yes, they said hello. C. Just that it would be sometime next week. Number four. Nora told us not to install anything until Monday. A. She installed it last Monday. B. Okay, then I'll wait until Monday. C. It's not until ten. Number five. Who wanted to know whether the training is required? A. Yes, it's required. B. On the second floor. C. I think it was someone from Sales. Number six. Carol asked us to send the first design by Friday. A. Then we should check the layout with Nora today. B. Yes, she sent it on Friday. C. She designed it last week."
+  },
+  {
+   "id": "g04-l4",
+   "file": "audio/g04-l4.mp3",
+   "kind": "listening",
+   "duration": 349.56,
+   "key": "80aa90ece9753d7a3cb888c5ed3e3ec3b35871e8bd76b26d804183b40dbb7baf",
+   "transcript": "Good morning, everyone. Thanks for coming in on time. Today I'd like to pass on what was decided at last week's management meeting with Ben Walsh. The main topic was a new office days trial for the whole fourth floor. Ben said that every team would work in the office on two fixed days a week and from home on the other three days. He said that the trial would start on Monday, March second, and last eight weeks, until Friday, April twenty-fourth. As for the reason, he said that the fourth floor is too crowded on some days and almost empty on others. If the teams are spread across the week, everyone should have enough desk space and quieter meeting areas. Several managers asked whether teams could choose their own office days. Ben said that we would follow this fixed schedule first, and that any requests for changes would be considered after the trial. Now, as you can see on the handout, our team isn't listed in the table. However, Ben said that our team would come in on the same days as the largest team on the floor. That way, we can work closely with them on the customer system without waiting for e-mail replies. Someone also asked if people could still come into the office on their home days when they needed to. Ben said that they could, but only if they used the shared area by the windows, so that other teams can keep their regular desks. One more rule: Ben told managers not to book client meetings on their team's home days. I know this is a big change, and you may have questions about how it affects your schedule. Please look over the table and send me your questions by Wednesday, February fourth, so that I can pass them on to Ben before the final notice goes out. Thanks, everyone. Now let's move on to this week's project updates. Good morning, everyone. Thanks for coming in on time. Today I'd like to pass on what was decided at last week's management meeting with Ben Walsh. The main topic was a new office days trial for the whole fourth floor. Ben said that every team would work in the office on two fixed days a week and from home on the other three days. He said that the trial would start on Monday, March second, and last eight weeks, until Friday, April twenty-fourth. As for the reason, he said that the fourth floor is too crowded on some days and almost empty on others. If the teams are spread across the week, everyone should have enough desk space and quieter meeting areas. Several managers asked whether teams could choose their own office days. Ben said that we would follow this fixed schedule first, and that any requests for changes would be considered after the trial. Now, as you can see on the handout, our team isn't listed in the table. However, Ben said that our team would come in on the same days as the largest team on the floor. That way, we can work closely with them on the customer system without waiting for e-mail replies. Someone also asked if people could still come into the office on their home days when they needed to. Ben said that they could, but only if they used the shared area by the windows, so that other teams can keep their regular desks. One more rule: Ben told managers not to book client meetings on their team's home days. I know this is a big change, and you may have questions about how it affects your schedule. Please look over the table and send me your questions by Wednesday, February fourth, so that I can pass them on to Ben before the final notice goes out. Thanks, everyone. Now let's move on to this week's project updates."
+  },
+  {
+   "id": "g04-rp",
+   "file": "audio/g04-rp.mp3",
+   "kind": "listening",
+   "duration": 145.8,
+   "key": "81875e2cd595d6ca8b107b48074668ca26cc5caa29fc9dc5c9ef04568cdc2071",
+   "transcript": "Hi. I'm sorry I couldn't make it. Which meeting was it, and when was it? Could you give me a quick summary? What was said or decided, what questions came up, and what do we need to do next? Take about a minute. Did anyone say when the next meeting will be? To be honest, a lot of meetings like that could be replaced by a short e-mail. Do we really need to meet in person for this? By the way, did anyone mention me or my part of the work? Thanks. Could you send me the main points in writing too? When can I have them?"
+  },
+  {
+   "id": "g04-rp2",
+   "file": "audio/g04-rp2.mp3",
+   "kind": "listening",
+   "duration": 206.69,
+   "key": "e80855b5aea54d2ecb32fa76068b60e9bb8709237109525bc7e8a8116c6f5876",
+   "transcript": "Hi. I'm sorry I couldn't make it. Which meeting was it, and when was it? Could you give me a quick summary? What was said or decided, what questions came up, and what do we need to do next? Take about a minute. Did anyone say when the next meeting will be? To be honest, a lot of meetings like that could be replaced by a short e-mail. Do we really need to meet in person for this? By the way, did anyone mention me or my part of the work? Thanks. Could you send me the main points in writing too? When can I have them?"
+  },
+  {
+   "id": "g04-s1",
+   "file": "audio/g04-s1.mp3",
+   "kind": "speaking",
+   "duration": 41.9,
+   "key": "04b549663fae4a1932159c621989005c20471fb29612cfd4f984bd8c3af56799",
+   "transcript": "Pretty well. Carol West said that the hotel liked our two-stage plan. Not yet. She said that their board would make a decision next Wednesday. Yes. She asked if we could finish the booking page by May first, and she wanted to know whether the phone version was included in stage one. Just to make sure I understand, do you mean that we should send them an update every week? I see. Carol actually asked us to send a timeline by Friday, so we can add those checkpoints to it. She also told us not to change the hotel's logo. She asked how much it would cost. I told her that it costs about ninety-two hundred dollars, and that the price won't change this year."
+  },
+  {
+   "id": "g04-s1-r",
+   "file": "audio/g04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 115.06,
+   "key": "4bd82c84cf672b2459550e1423dc4d3f53440229f2a8b3da21c9f1e358707af3",
+   "transcript": "Pretty well. Carol West said that the hotel liked our two-stage plan. Not yet. She said that their board would make a decision next Wednesday. Yes. She asked if we could finish the booking page by May first, and she wanted to know whether the phone version was included in stage one. Just to make sure I understand, do you mean that we should send them an update every week? I see. Carol actually asked us to send a timeline by Friday, so we can add those checkpoints to it. She also told us not to change the hotel's logo. She asked how much it would cost. I told her that it costs about ninety-two hundred dollars, and that the price won't change this year."
+  },
+  {
+   "id": "g05-l1",
+   "file": "audio/g05-l1.mp3",
+   "kind": "listening",
+   "duration": 98.47,
+   "key": "0759d8cb3b70e3003aed2832f19575f85c1c507767c4d9ff3ae57ea8770ad6ef",
+   "transcript": "Hi, Sam. Do you have the January numbers for the new booking page? Yes. This chart shows bookings made through the new page, compared with bookings made by phone. How are online bookings doing? Very well. The number of online bookings rose from a hundred and twenty in November to three hundred and sixty in January. They've tripled. And phone bookings? They fell by twenty-five percent, which means our front desk staff spend less time on the phone. So total bookings went up? Yes. They rose by twenty percent, to seven hundred and twenty. Impressive. But I'm afraid these numbers might be a little misleading. Could you give me an example? Well, January is always busier than November, so part of the increase might be seasonal. Just to make sure I understand, you mean that some of the increase isn't because of the new page? Exactly. That's fair. Nora, who manages the system, can send us last year's January figures, so we can compare the same month. Good idea. I'd like to see them before Thursday's meeting. No problem. I'll add them to the chart and send it to you before the meeting."
+  },
+  {
+   "id": "g05-l2",
+   "file": "audio/g05-l2.mp3",
+   "kind": "listening",
+   "duration": 288.5,
+   "key": "9c405c17c0d8c06017e02db3f5e26b34824dced27d323a8b14e8ef354481579f",
+   "transcript": "Thanks for meeting, both of you. We need to get the booking numbers ready for tomorrow's management meeting. I brought last year's January figures, which Ben wanted to see. Great. What was the total last January? Total bookings were six hundred and fifty last January, compared with seven hundred and twenty this January. So compared with last January, the increase is about eleven percent, not twenty percent. Right. Still, eleven percent is good news, especially because last January we didn't have the online booking page. True, but there's one figure I'm worried about. Which one? The number of cancellations made on the page. It rose from twenty in December to forty-five in January. That's quite a jump. Why do you think that happened? Customers using the page might not like it, or maybe they're booking by mistake. That's one way of looking at it. Actually, I checked those forty-five cancellations this morning. And what did you find? Twenty-six of the forty-five customers who cancelled online booked a new time within a day, which means they were changing their bookings, not leaving. That makes sense. Before the new page, people had to call the front desk to change a time. Okay, that's a relief. Still, nineteen people didn't book again right away. Good point. We shouldn't hide that. So how should we show the numbers tomorrow? I think we should show both comparisons on the chart, November to January, and last January to this January. I agree. That gives the full picture. Yes, and we should explain the cancellations clearly, so that nobody misunderstands them. I'll send you a chart of last year's figures by nine tomorrow morning, Sam. Thanks, Nora. I'll add a short note about the cancellations before I send the file to Ben. And I'll check how many of the other nineteen customers booked again later. Thanks for meeting, both of you. We need to get the booking numbers ready for tomorrow's management meeting. I brought last year's January figures, which Ben wanted to see. Great. What was the total last January? Total bookings were six hundred and fifty last January, compared with seven hundred and twenty this January. So compared with last January, the increase is about eleven percent, not twenty percent. Right. Still, eleven percent is good news, especially because last January we didn't have the online booking page. True, but there's one figure I'm worried about. Which one? The number of cancellations made on the page. It rose from twenty in December to forty-five in January. That's quite a jump. Why do you think that happened? Customers using the page might not like it, or maybe they're booking by mistake. That's one way of looking at it. Actually, I checked those forty-five cancellations this morning. And what did you find? Twenty-six of the forty-five customers who cancelled online booked a new time within a day, which means they were changing their bookings, not leaving. That makes sense. Before the new page, people had to call the front desk to change a time. Okay, that's a relief. Still, nineteen people didn't book again right away. Good point. We shouldn't hide that. So how should we show the numbers tomorrow? I think we should show both comparisons on the chart, November to January, and last January to this January. I agree. That gives the full picture. Yes, and we should explain the cancellations clearly, so that nobody misunderstands them. I'll send you a chart of last year's figures by nine tomorrow morning, Sam. Thanks, Nora. I'll add a short note about the cancellations before I send the file to Ben. And I'll check how many of the other nineteen customers booked again later."
+  },
+  {
+   "id": "g05-l3",
+   "file": "audio/g05-l3.mp3",
+   "kind": "listening",
+   "duration": 101.35,
+   "key": "cd236a3eb819c13797ee8806c861913f2bc3ede7714e0181cc86667d8a6cef6f",
+   "transcript": "Number one. How did the sales figures look this month? A. Better than we expected, actually. B. They looked at the chart. C. By ten percent. Number two. The number of visitors to our website has doubled. A. We visited them twice. B. That must be because of the new photos. C. Every Monday, I think. Number three. By how much did our costs rise last year? A. They rose early in the morning. B. Yes, they did. C. About six percent, I think. Number four. The report written by Jordan is on your desk. A. He wrote to me yesterday. B. Thanks. I'll read it after lunch. C. The desk was moved last week. Number five. Who's Carol West? A. She works for Lakeview Hotel, which is one of our clients. B. She's fine, thanks. C. Yes, she is. Number six. Our energy use stayed the same this winter, which is a relief. A. I'll use the same one, then. B. It stayed in the same room. C. Good. I was worried that it might go up."
+  },
+  {
+   "id": "g05-l4",
+   "file": "audio/g05-l4.mp3",
+   "kind": "listening",
+   "duration": 208.22,
+   "key": "315e05745a20dc4a58716cb275069ce67e0d3021caab7939f6b089668738e4cf",
+   "transcript": "Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December first. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show, and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by forty percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March second, Nora's team, who built the help pages, will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February twenty-seventh, so that we can use your ideas in our March review. Thank you. Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December first. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show, and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by forty percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March second, Nora's team, who built the help pages, will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February twenty-seventh, so that we can use your ideas in our March review. Thank you."
+  },
+  {
+   "id": "g05-rp",
+   "file": "audio/g05-rp.mp3",
+   "kind": "listening",
+   "duration": 159.41,
+   "key": "3d5ca9ff248b252b8578aaedb6455fc76e663e58c9c96bade8f4779a4b252a6a",
+   "transcript": "Hi, thanks for coming. So, what numbers are you going to show us today? Okay. Could you walk us through them? What do the numbers show, what was the biggest change, and what do you think it means? Take about a minute. Where do these numbers come from? Honestly, I'm not sure we can trust these numbers. Couldn't the change just be a one-time thing? By the way, what do you expect the numbers to look like a year from now? Thanks. Could you send me the numbers in writing? When can I have them?"
+  },
+  {
+   "id": "g05-rp2",
+   "file": "audio/g05-rp2.mp3",
+   "kind": "listening",
+   "duration": 222.1,
+   "key": "1fa44b13e8daaae2b4418f87bdd528a0a084af56ca76327dd6f3b8e535142e23",
+   "transcript": "Hi, thanks for coming. So, what numbers are you going to show us today? Okay. Could you walk us through them? What do the numbers show, what was the biggest change, and what do you think it means? Take about a minute. Where do these numbers come from? Honestly, I'm not sure we can trust these numbers. Couldn't the change just be a one-time thing? By the way, what do you expect the numbers to look like a year from now? Thanks. Could you send me the numbers in writing? When can I have them?"
+  },
+  {
+   "id": "g05-s1",
+   "file": "audio/g05-s1.mp3",
+   "kind": "speaking",
+   "duration": 62.62,
+   "key": "2f39683da77bb0323251b5311b2cf0911aa7abdb5c3a0880c6d6ced71b5dbcc3",
+   "transcript": "Yes. This chart shows bookings made through the new page, compared with bookings made by phone. Very well. The number of online bookings rose from a hundred and twenty in November to three hundred and sixty in January. They've tripled. They fell by twenty-five percent, which means our front desk staff spend less time on the phone. Yes. They rose by twenty percent, to seven hundred and twenty. Just to make sure I understand, you mean that some of the increase isn't because of the new page? That's fair. Nora, who manages the system, can send us last year's January figures, so we can compare the same month."
+  },
+  {
+   "id": "g05-s1-r",
+   "file": "audio/g05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 130.49,
+   "key": "1266af0e63529f78407a5bd21a2efa23946dfc98db7199aeb757f6908062f511",
+   "transcript": "Yes. This chart shows bookings made through the new page, compared with bookings made by phone. Very well. The number of online bookings rose from a hundred and twenty in November to three hundred and sixty in January. They've tripled. They fell by twenty-five percent, which means our front desk staff spend less time on the phone. Yes. They rose by twenty percent, to seven hundred and twenty. Just to make sure I understand, you mean that some of the increase isn't because of the new page? That's fair. Nora, who manages the system, can send us last year's January figures, so we can compare the same month."
+  },
+  {
+   "id": "g06-l1",
+   "file": "audio/g06-l1.mp3",
+   "kind": "listening",
+   "duration": 104.83,
+   "key": "89fb4add93dcd7c78ce570564c2e718d4caa1954d1523dd876ea7f4c45cfcde1",
+   "transcript": "Thanks for coming, Alex. The system has been running for three months now, so let's look back. What went well? Online bookings have tripled, and calls about changing a booking have fallen by half. Overall, I think the launch was a success. I agree. And what would you do differently? If we had tested the booking page on phones earlier, we would have fixed the speed problem before the launch. That's true. It took us another week after the launch. I also wish we had moved the old records sooner. If we had started in October, we wouldn't have needed test data for the training. Well, while it's true that the training used test data, people still learned the system quickly. That's a fair point. On the other hand, some front desk staff told me they felt less confident with real customers at first. I see. I think we also need to look at the bigger picture. Sorry, do you mean that we should think about our next projects too, not only this one? Exactly. The Lakeview Hotel booking page starts soon. What should we take from this? I wish we had a simple checklist for testing. I suggest that we write one before the hotel project starts. Good idea. Could you draft it? Sure. And to be fair, if Nora's team hadn't worked so hard in November, we wouldn't have launched on time. I'd like to thank them in the report. Definitely. When can you send me the review report? I'll send it to you by next Wednesday."
+  },
+  {
+   "id": "g06-l2",
+   "file": "audio/g06-l2.mp3",
+   "kind": "listening",
+   "duration": 356.95,
+   "key": "fe425fa3409ce86ac1bc8c6ce7969d9842065e778d79093925be93dae59466b2",
+   "transcript": "Morning, everyone. The two new meeting rooms opened last Friday, so let's do a quick review while it's still fresh. Sure. Looking back, I'm glad they're finally open, even though they opened five weeks later than your first plan. Right. The storage room was full of the building's winter equipment until the end of February, and then the fire safety check added another week. If we had asked the building office about their rules before you wrote the plan, we would have known about both from the start. True. I wish I had checked with Ruth Diaz before I made the schedule. That's definitely a lesson for the hotel project. So, Sam, what are people saying about the rooms? Most people really like them. The size is just right for small meetings, and the screens are great. And both rooms were booked almost all day on Friday. They're full again today. That's the good news. But I've already heard one complaint. Oh? What is it? The noise. I wish the walls weren't so thin. You can hear almost every word from the next room. Yeah, I noticed that on Friday afternoon. While it's true that the rooms are noisy, they're full every day, so I think the project still worked. I agree, but we can't just leave the noise problem as it is, especially for calls with clients. Right. I looked up sound panels for the walls this morning. They would cost about eight hundred dollars for both rooms. Wait, let me check how much of the budget we have left. Our total budget was sixty-four hundred dollars, right? Yes, and we've already spent six thousand one hundred. That means only three hundred dollars is left. So we would need five hundred dollars more to buy the panels. Exactly. We'd have to ask Ms. Reed to approve the extra five hundred. Even if she says yes, it will take a week or two for the panels to arrive. What should we do until then? Good question. Any ideas? Until the panels arrive, we could put a sign on each door asking people to keep their voices down, and use the rooms for short meetings only. Hmm. I could live with that. It won't solve everything, but it should help for now. Sounds good. I'll ask Ms. Reed for the extra five hundred dollars by Wednesday. Great. And I'll make the signs and put them up today. Morning, everyone. The two new meeting rooms opened last Friday, so let's do a quick review while it's still fresh. Sure. Looking back, I'm glad they're finally open, even though they opened five weeks later than your first plan. Right. The storage room was full of the building's winter equipment until the end of February, and then the fire safety check added another week. If we had asked the building office about their rules before you wrote the plan, we would have known about both from the start. True. I wish I had checked with Ruth Diaz before I made the schedule. That's definitely a lesson for the hotel project. So, Sam, what are people saying about the rooms? Most people really like them. The size is just right for small meetings, and the screens are great. And both rooms were booked almost all day on Friday. They're full again today. That's the good news. But I've already heard one complaint. Oh? What is it? The noise. I wish the walls weren't so thin. You can hear almost every word from the next room. Yeah, I noticed that on Friday afternoon. While it's true that the rooms are noisy, they're full every day, so I think the project still worked. I agree, but we can't just leave the noise problem as it is, especially for calls with clients. Right. I looked up sound panels for the walls this morning. They would cost about eight hundred dollars for both rooms. Wait, let me check how much of the budget we have left. Our total budget was sixty-four hundred dollars, right? Yes, and we've already spent six thousand one hundred. That means only three hundred dollars is left. So we would need five hundred dollars more to buy the panels. Exactly. We'd have to ask Ms. Reed to approve the extra five hundred. Even if she says yes, it will take a week or two for the panels to arrive. What should we do until then? Good question. Any ideas? Until the panels arrive, we could put a sign on each door asking people to keep their voices down, and use the rooms for short meetings only. Hmm. I could live with that. It won't solve everything, but it should help for now. Sounds good. I'll ask Ms. Reed for the extra five hundred dollars by Wednesday. Great. And I'll make the signs and put them up today."
+  },
+  {
+   "id": "g06-l3",
+   "file": "audio/g06-l3.mp3",
+   "kind": "listening",
+   "duration": 105.79,
+   "key": "ba4fc0a1a81039d21f5b33dca8f914684bf542529ec7063077878210c9b4d26e",
+   "transcript": "Number one. How did the product launch go? A. It goes on sale on Monday. B. Better than expected, but I wish we'd had more staff that day. C. Yes, it went. Number two. What would you have done if the client had said no? A. I'd have offered them a smaller package. B. I'll call them tomorrow morning. C. No, I didn't say anything. Number three. We missed the deadline by one day. A. The line was busy all day. B. It's due next week. C. If we'd started a day earlier, we would have made it. Number four. I wish I'd brought an umbrella. A. I brought it on Monday. B. You can borrow mine. C. Yes, it's an umbrella. Number five. Do you think the new rule is fair? A. Yes, the fair is in May. B. The ruler is on my desk. C. While it's true that it saves money, it's hard on part-time staff. Number six. I suggest that we write a testing checklist before the next project. A. Good idea. A checklist like that would have saved us a lot of time last time. B. No, I didn't check the list yesterday. C. It's right next to the printer."
+  },
+  {
+   "id": "g06-l4",
+   "file": "audio/g06-l4.mp3",
+   "kind": "listening",
+   "duration": 394.32,
+   "key": "2cf91813b61fdd4f2408193c5a10ec3e657ec3d1b42a474ce32735394265845e",
+   "transcript": "Good evening, everyone, and thank you for coming to tonight's public meeting about Maple Street. Before we look at the options on your handout, I want to look back honestly at last year's trial. As many of you know, closing Maple Street on Sundays brought thirty percent more visitors to our main shopping street, and more than half of the shops reported higher sales. At the same time, residents on the side streets told us clearly that Sunday traffic went up by about fifteen percent, and that parking became very difficult. To be honest, the city could have prepared much better. If we had talked to shop owners and residents before the trial, it would have gone more smoothly, and I wish we had counted cars on the side streets from the start. Now, please look at the four options in the table. Each option has clear advantages and clear drawbacks. While it is true that closing the street every weekend would bring the most visitors, it would also cost the most each year and cause the most traffic for nearby residents. On the other hand, not closing the street at all would waste what last year's trial achieved, and wider sidewalks would need a very large one-time payment. We also looked at closing the street every single Sunday of the year, including the cold winter months, when fewer people walk outside. On balance, the city council recommends the closing option with the lowest yearly cost. That way, shops can benefit during the busiest seasons, while residents get a break for the rest of the year. We have also listened to shop owners about deliveries. Under our plan, delivery trucks will be allowed on Maple Street before ten on Sunday mornings. We will also put up clearer signs to send drivers to the main city parking garage instead of the side streets. Before the council votes on Tuesday, April fourteenth, we want to hear from as many residents as possible. Please send your comments through the city's website by Friday, April third. Thank you again for being here tonight. Good evening, everyone, and thank you for coming to tonight's public meeting about Maple Street. Before we look at the options on your handout, I want to look back honestly at last year's trial. As many of you know, closing Maple Street on Sundays brought thirty percent more visitors to our main shopping street, and more than half of the shops reported higher sales. At the same time, residents on the side streets told us clearly that Sunday traffic went up by about fifteen percent, and that parking became very difficult. To be honest, the city could have prepared much better. If we had talked to shop owners and residents before the trial, it would have gone more smoothly, and I wish we had counted cars on the side streets from the start. Now, please look at the four options in the table. Each option has clear advantages and clear drawbacks. While it is true that closing the street every weekend would bring the most visitors, it would also cost the most each year and cause the most traffic for nearby residents. On the other hand, not closing the street at all would waste what last year's trial achieved, and wider sidewalks would need a very large one-time payment. We also looked at closing the street every single Sunday of the year, including the cold winter months, when fewer people walk outside. On balance, the city council recommends the closing option with the lowest yearly cost. That way, shops can benefit during the busiest seasons, while residents get a break for the rest of the year. We have also listened to shop owners about deliveries. Under our plan, delivery trucks will be allowed on Maple Street before ten on Sunday mornings. We will also put up clearer signs to send drivers to the main city parking garage instead of the side streets. Before the council votes on Tuesday, April fourteenth, we want to hear from as many residents as possible. Please send your comments through the city's website by Friday, April third. Thank you again for being here tonight."
+  },
+  {
+   "id": "g06-rp",
+   "file": "audio/g06-rp.mp3",
+   "kind": "listening",
+   "duration": 143.47,
+   "key": "5dd153a4a16e9fd9d1a5b71ce3ecb6de7bd7f13caaa176334edc3b1888ddaeec",
+   "transcript": "Hi, thanks for joining. Which project or event would you like to look back on today? Okay. Could you take about a minute to review it? What went well, what would you do differently, and what will you do next time? Who helped you the most? To be honest, it sounds like most of the problems came from poor planning. Isn't that the real lesson here? If you could do it all again with twice the budget, what's the first thing you'd change? Thanks. Could you write up your review? When can I have it?"
+  },
+  {
+   "id": "g06-rp2",
+   "file": "audio/g06-rp2.mp3",
+   "kind": "listening",
+   "duration": 204.07,
+   "key": "14f7c0ebbb632af93a1550eaebb4ab8a54677bc9a8df3cdc8422bbfa53353c24",
+   "transcript": "Hi, thanks for joining. Which project or event would you like to look back on today? Okay. Could you take about a minute to review it? What went well, what would you do differently, and what will you do next time? Who helped you the most? To be honest, it sounds like most of the problems came from poor planning. Isn't that the real lesson here? If you could do it all again with twice the budget, what's the first thing you'd change? Thanks. Could you write up your review? When can I have it?"
+  },
+  {
+   "id": "g06-s1",
+   "file": "audio/g06-s1.mp3",
+   "kind": "speaking",
+   "duration": 44.57,
+   "key": "c77379f3cfcf76117931fae2592b0e184c8654027542e5ed5342589f331ac22f",
+   "transcript": "Online bookings have tripled, and calls about changing a booking have fallen by half. Overall, I think the launch was a success. If we had tested the booking page on phones earlier, we would have fixed the speed problem before the launch. I also wish we had moved the old records sooner. If we had started in October, we wouldn't have needed test data for the training. That's a fair point. On the other hand, some front desk staff told me they felt less confident with real customers at first. I wish we had a simple checklist for testing. I suggest that we write one before the hotel project starts. Sure. And to be fair, if Nora's team hadn't worked so hard in November, we wouldn't have launched on time."
+  },
+  {
+   "id": "g06-s1-r",
+   "file": "audio/g06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 123.1,
+   "key": "d17f5571fb4796ff7ec4dc7d758aa7050f7879e428e22d52c7f65da4cde067ef",
+   "transcript": "Online bookings have tripled, and calls about changing a booking have fallen by half. Overall, I think the launch was a success. If we had tested the booking page on phones earlier, we would have fixed the speed problem before the launch. I also wish we had moved the old records sooner. If we had started in October, we wouldn't have needed test data for the training. That's a fair point. On the other hand, some front desk staff told me they felt less confident with real customers at first. I wish we had a simple checklist for testing. I suggest that we write one before the hotel project starts. Sure. And to be fair, if Nora's team hadn't worked so hard in November, we wouldn't have launched on time."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -2653,6 +2890,45 @@
    "limit": 0.42,
    "longestRun": 2,
    "sequence": "イウアウアイウイアイウアウイアエエウアイウイアイウアイイアウイウアアイ"
+  },
+  "source/units/g04.md": {
+   "items": 35,
+   "keys": {
+    "ア": 12,
+    "イ": 11,
+    "ウ": 11,
+    "エ": 1
+   },
+   "maxShare": 0.34,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イウアウアイウアイイウアウイエウアアウイアウイアウイアイアウイウアイア"
+  },
+  "source/units/g05.md": {
+   "items": 35,
+   "keys": {
+    "ア": 11,
+    "イ": 13,
+    "ウ": 10,
+    "エ": 1
+   },
+   "maxShare": 0.37,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イウアウアイウアウイウイアイエイアウウイアイアアウイイアイウイアウイア"
+  },
+  "source/units/g06.md": {
+   "items": 35,
+   "keys": {
+    "ア": 11,
+    "イ": 12,
+    "ウ": 11,
+    "エ": 1
+   },
+   "maxShare": 0.34,
+   "limit": 0.42,
+   "longestRun": 2,
+   "sequence": "イウアウアイウアイイウアイイエアウイアウアイウイアイウイアウイウアウア"
   },
   "source/units/p00.md": {
    "items": 11,
