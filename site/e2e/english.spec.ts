@@ -181,6 +181,8 @@ for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 
     await page.setViewportSize({ width, height: 900 });
     await page.goto(route);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route} ${width}`).toBe(true);
+    // Rubric, sample-answer and frame tables stack into cards on phones instead of scrolling sideways.
+    if (width < 640) expect(await page.evaluate(() => Array.from(document.querySelectorAll('.table-stack')).filter(t => t.parentElement!.scrollWidth > t.parentElement!.clientWidth + 1).length), `${route} ${width} stacked tables`).toBe(0);
   }
 });
 

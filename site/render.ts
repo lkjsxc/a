@@ -79,6 +79,23 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     wrapper.setAttribute('tabindex', '0'); wrapper.setAttribute('role', 'region'); wrapper.setAttribute('aria-label', '横にスクロールできる表');
     table.replaceWith(wrapper); wrapper.append(table);
     table.querySelectorAll('thead th').forEach(th => th.setAttribute('scope', 'col'));
+    // Wide sentence tables (rubrics, sample answers, sentence frames: 4+ columns, cells averaging 18+ characters) squeeze
+    // to one word per line on a phone, so style.css stacks each row as a labelled card below 640px. Short or numeric
+    // tables keep side-by-side columns and scroll, because comparing across a row is their purpose. Explicit roles keep
+    // the table semantics that display:block would drop.
+    const heads = Array.from(table.querySelectorAll('thead th')).map(th => (th.textContent || '').trim());
+    const cells = Array.from(table.querySelectorAll('tbody td'));
+    const mean = cells.reduce((sum, td) => sum + (td.textContent || '').trim().length, 0) / Math.max(1, cells.length);
+    if (heads.length >= 4 && mean >= 18) {
+      table.classList.add('table-stack'); table.setAttribute('role', 'table');
+      table.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role', 'rowgroup'));
+      table.querySelectorAll('tr').forEach(tr => tr.setAttribute('role', 'row'));
+      table.querySelectorAll('thead th').forEach(th => th.setAttribute('role', 'columnheader'));
+      table.querySelectorAll('tbody tr').forEach(tr => Array.from(tr.children).forEach((cell, i) => {
+        cell.setAttribute('role', cell.localName === 'th' ? 'rowheader' : 'cell');
+        if (heads[i]) cell.setAttribute('data-label', heads[i]);
+      }));
+    }
   }
   for (const pre of document.querySelectorAll('pre')) pre.setAttribute('tabindex', '0');
   // A static print copy works even in engines that hide a closed details shadow tree.
