@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 590,
- "exact": 558,
+ "files": 707,
+ "exact": 670,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -131,6 +131,44 @@
    "errors": 1,
    "words": 77,
    "review": "Easier-retry track at speed 0.8: small.en hears the opening \"Hi,\" (/hˈaɪ/, phonemes reviewed) before \"are you\" as \"How\". medium.en with VAD hears the whole track exactly (2026-12-13)."
+  },
+  "e04-l1": {
+   "expected": "this is lakeview grill have you ever been here no i haven't this is my first time have you been here before yes i've been here three times the food is great what do you recommend you should try the grilled salmon it is the best dish here hmm have you ever tried the lamb no i've never tried it i usually have the salmon the special tonight is a lamb curry the server said it is a little spicy sorry could you say that again tonight's special is lamb curry it is spicy i love spicy food i had a great curry in northgate last year then let's try the curry and the salmon",
+   "heard": "This is Lakeview Grill. Have you ever been here? No, I haven't. This is my first time. Have you been here before? Yes, I've been here three times. The food is great. What do you recommend? You should try the grilled salmon. It's the best dish here. Um, have you ever tried the lamb? No, I've never tried it. I usually have the salmon. The special tonight is a lamb curry. The server said it's a little spicy. Sorry, could you say that again? Tonight's special is lamb curry. It's spicy. I love spicy food. I had a great curry in Northgate last year. Then let's try the curry and the salmon.",
+   "errors": 1,
+   "words": 115,
+   "review": "\"Hmm.\" is synthesized /həm/ as in e03-l2 and small.en writes it \"Um\" (the only difference); every other word is exact (2026-12-13)."
+  },
+  "e05-l2": {
+   "expected": "good evening welcome to the lakeview hotel hi i am sam i have a reservation for tonight let me check hmm i am sorry i cannot find your name for tonight really i booked online two weeks ago and i've already paid for the room do you have the confirmation email yes it is right here on my phone thank you oh i see the problem your reservation is for next friday not tonight oh no i picked the wrong date do you have a room for tonight we are almost full tonight we do not have a double room but we have one single room it is a little smaller that is fine i am really tired my train was forty minutes late and i was waiting on the cold platform i am sorry to hear that i've just moved your reservation from next friday to tonight thank you so much do i need to pay anything more no you've already paid and the single room is cheaper i will also give you a free breakfast voucher for tomorrow morning that is very kind of you what time is breakfast from seven to nine thirty in the dining room here's your key you are in room three one four thank you good night good evening welcome to the lakeview hotel hi i am sam i have a reservation for tonight let me check hmm i am sorry i cannot find your name for tonight really i booked online two weeks ago and i've already paid for the room do you have the confirmation email yes it is right here on my phone thank you oh i see the problem your reservation is for next friday not tonight oh no i picked the wrong date do you have a room for tonight we are almost full tonight we do not have a double room but we have one single room it is a little smaller that is fine i am really tired my train was forty minutes late and i was waiting on the cold platform i am sorry to hear that i've just moved your reservation from next friday to tonight thank you so much do i need to pay anything more no you've already paid and the single room is cheaper i will also give you a free breakfast voucher for tomorrow morning that is very kind of you what time is breakfast from seven to nine thirty in the dining room here's your key you are in room three one four thank you good night",
+   "heard": "Good evening, welcome to the Lakeview Hotel. Hi, I'm Sam. I have a reservation for tonight. Let me check. I'm sorry, I can't find your name for tonight. Really? I booked online two weeks ago, and I've already paid for the room. Do you have the confirmation email? Yes, it's right here on my phone. Thank you. Oh, I see the problem. Your reservation is for next Friday. Not tonight. Oh, no, I Picked the wrong date Do you have a room for tonight? We're almost full tonight. We don't have a double room, but we have one single room. It's a little smaller That's fine I'm really tired My train was 40 minutes late and I was waiting on the cold platform I'm sorry to hear that. I've just moved your reservation from next Friday to tonight. Thank you so much. Do I need to pay anything more? No, you've already paid and the single room is cheaper. I'll also give you a free breakfast voucher for tomorrow morning. That's very kind of you. What time is breakfast? From seven to nine thirty in the dining room, here's your key. You're in room three one four. Thank you. Good night. Good evening. Welcome to the Lakeview Hotel. Hi, I'm Sam. I have a reservation for tonight. Let me check. I'm sorry. I can't find your name for tonight. Really? I booked online two weeks ago, and I've already paid for the room. Do you have the confirmation email? Yes, it's right here on my phone. Thank you. Oh, I see the problem. Your reservation is for next Friday, not tonight. Oh, no. I picked the wrong date. Do you have a room for tonight? We're almost full tonight. We don't have a double room, but we have one single room. It's a little smaller. That's fine. I'm really tired. My train was 40 minutes late, and I was waiting on the cold platform. I'm sorry to hear that. I've just moved your reservation from next Friday to tonight. Thank you so much. Do I need to pay anything more? No, you've already paid and the single room is cheaper. I'll also give you a free breakfast voucher for tomorrow morning. That's very kind of you. What time is breakfast? From seven to nine thirty in the dining room, Here's your key, you're in room 314. Thank you, goodnight.",
+   "errors": 2,
+   "words": 428,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "Dialogue played twice; small.en drops both \"Hmm,\" (/həm/, as in e03-l2) and writes the spoken room number \"three one four\" as 314, which canonicalizes to \"three hundred and fourteen\"; the digits are said one by one in the audio, as hotel room numbers are. Every other word is exact (2026-12-13)."
+  },
+  "e05-rp": {
+   "expected": "good afternoon how can i help you oh i am sorry to hear that what does it look like can you tell me what happened what were you doing when did you last see it have you called that place yet all right we will contact you when someone finds it can i have your room number",
+   "heard": "Good afternoon, how can I help you? Oh, I'm sorry to hear that, what does it look like? Can you tell me what happened, what were you doing? When did you last see it? Have you called that place yet? Alright, we'll contact you when someone finds it, can I have your room number?",
+   "errors": 2,
+   "words": 57,
+   "note": "second decode (VAD segmentation)",
+   "review": "small.en spells \"All right\" as \"Alright\"; the audio says the two words /ɔːl ɹˈaɪt/ and every other word is exact (2026-12-13)."
+  },
+  "e06-l3": {
+   "expected": "one would you mind closing the window a yes it is a big window b not at all c in the meeting room two do i have to bring my laptop tomorrow a no you do not have to b yes it is a new laptop c at nine tomorrow three what will we do if it rains a yes it rained yesterday b last saturday c we will eat inside four could you send me the file by friday a last friday b sure i will send it today c yes i filed it five do visitors have to sign in a yes at the front desk b yes it is a big sign c no i am not a visitor",
+   "heard": "Number one, would you mind closing the window a yes, it's a big window B not at all C in the meeting room Number two, do I have to bring my laptop tomorrow? Hey, no, you don't have to B. Yes, it's a new laptop C at 9 tomorrow number three What will we do if it rains? A. Yes, it rained yesterday. B. Last Saturday. C. We'll eat inside. Number four. Could you send me the file by Friday? A. Last Friday. B. Sure. I'll send it today. C. Yes, I filed it. Do visitors have to sign in? A. Yes, at the front desk. B. Yes, it's a big sign. C. No, I'm not a visitor.",
+   "errors": 2,
+   "words": 122,
+   "note": "second decode (VAD segmentation)",
+   "review": "Quick-reply track: small.en hears the reply letter \"A.\" as \"hey\" (letter noise, as in earlier l3 tracks) and drops \"five\" in \"Number five.\" after the 4 s silence; medium.en without VAD hears \"Number five.\" (2026-12-13)."
+  },
+  "e06-rp2": {
+   "expected": "hi do you have a minute i have to leave early today would you mind answering my phone this afternoon thanks is there anything i should know about your schedule this afternoon oh one more thing a client is coming at four visitors must sign in at the front desk could you meet her there if someone calls about the sales report what will you tell them great tomorrow morning would you mind sending me a short email about the calls",
+   "heard": "Hi, do you have a minute? I have to leave early today. Would you mind answering my phone this afternoon? Thanks, is there anything I should know about your schedule this afternoon? Oh, one more thing, a client is coming at 4. Visitors must sign in at the front desk. Could you meet her there? If someone calls about the sales report, what will you tell them? Great, tomorrow morning, would you mind sending me a short email about the calls? You",
+   "errors": 1,
+   "words": 81,
+   "review": "Easier-retry track at speed 0.8: every word is exact; small.en adds a trailing \"you\" in the final 9 s silence (a known silence artifact, no audio there) (2026-12-13)."
   },
   "ead-a01-005-s": {
    "expected": "sure for here or to go",

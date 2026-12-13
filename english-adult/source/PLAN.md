@@ -77,9 +77,12 @@ educational check before anything is published. Lead decides sequencing and publ
 
 Status (2026-12-13): published on main: P00 placement, A0 stage S01-S03, A1 service scenes A01, A01A (easier retry),
 A01B-A01F (each with an in-page easier retry), C01, the cumulative A1 check; the A1+ stage D01-D05 (present, past,
-plans, phone calls, problems) and C02, the cumulative A1+ check and skip check; and the first A2 increment mapped in
+plans, phone calls, problems) and C02, the cumulative A1+ check and skip check; and the A2 lessons mapped in
 `BLUEPRINT.md`: E01 the present continuous (finding someone, what is happening now), E02 health and should (clinic and
-pharmacy), E03 comparison (choosing a plan), each in the A1+ lesson shape plus the A2 additions (quick replies by ear,
-a longer listening read question-first, a real-format document, a 40-70 word e-mail). C02's pass row links E01.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E03.
-Next: E04-E06 (experience, travel problems, workplace requests and e-mail), then C03. Lead decides publication scope.
+pharmacy), E03 comparison (choosing a plan), E04 the present perfect for experience (hosting a visitor, reviews),
+E05 just / already / yet and the past continuous (lost baggage, a hotel booking problem, a delay notice), E06 have to /
+must / Would you mind ~ing? / if (covering for a colleague, an e-mail thread, rescheduling), each in the A1+ lesson
+shape plus the A2 additions (quick replies by ear, a longer listening read question-first, a real-format document, a
+40-70 word e-mail). C02's pass row links E01.
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06.
+Next: C03, the cumulative A2 check and skip check. Lead decides publication scope.

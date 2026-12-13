@@ -307,22 +307,67 @@
     "check": 3
    },
    "total": 60
+  },
+  {
+   "id": "e04",
+   "title": "経験を話す・すすめる（現在完了：経験）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
+  },
+  {
+   "id": "e05",
+   "title": "旅行のトラブル（現在完了 just / already / yet・過去進行形）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
+  },
+  {
+   "id": "e06",
+   "title": "職場の依頼とメール（have to・must・Would you mind ~ing?・if）",
+   "group": "A2 実用",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 12,
+    "reading": 6,
+    "writing": 8,
+    "speaking": 12,
+    "check": 3
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 21,
-  "cards": 237,
-  "ankiCards": 474,
-  "apkgMedia": 474,
-  "siteAudio": 116,
-  "siteAudioSeconds": 6170.3,
-  "diagrams": 16,
-  "listening_tracks": 82,
-  "practice_basic": 174,
-  "practice_items": 617,
-  "practice_standard": 144,
-  "reading_passages": 22,
-  "speaking_tracks": 32
+  "units": 24,
+  "cards": 285,
+  "ankiCards": 570,
+  "apkgMedia": 570,
+  "siteAudio": 137,
+  "siteAudioSeconds": 7604.3,
+  "diagrams": 22,
+  "listening_tracks": 97,
+  "practice_basic": 219,
+  "practice_items": 749,
+  "practice_standard": 180,
+  "reading_passages": 25,
+  "speaking_tracks": 38
  },
  "audio": [
   {
@@ -1094,6 +1139,174 @@
    "transcript": "Yes. My plan is too expensive. Which plan is cheaper, Basic or Plus? Sorry, could you say that again? Which plan is the most popular? I watch videos on the train every day. Is Basic fast enough for videos? Then Plus is better for me. It's not as cheap as Basic, but it's fast enough. I'll take Plus."
   },
   {
+   "id": "e04-l1",
+   "file": "audio/e04-l1.mp3",
+   "kind": "listening",
+   "duration": 48.82,
+   "key": "d4a0d91a861c7e89881a1a027ac8a2c21c290aa5411d62550e9b062ac7c8d53c",
+   "transcript": "This is Lakeview Grill. Have you ever been here? No, I haven't. This is my first time. Have you been here before? Yes, I've been here three times. The food is great. What do you recommend? You should try the grilled salmon. It's the best dish here. Hmm. Have you ever tried the lamb? No, I've never tried it. I usually have the salmon. The special tonight is a lamb curry. The server said it's a little spicy. Sorry, could you say that again? Tonight's special is lamb curry. It's spicy. I love spicy food. I had a great curry in Northgate last year. Then let's try the curry and the salmon."
+  },
+  {
+   "id": "e04-l2",
+   "file": "audio/e04-l2.mp3",
+   "kind": "listening",
+   "duration": 155.26,
+   "key": "6c6e050293456c6dfec25b1ce30eb91919db09789d17984256d2dc7816b0f296",
+   "transcript": "Sam, my cousin is visiting this weekend. Have you ever been to the Riverside Night Market? Yes, I have. I've been there four times. I really like it. Four times? When did you last go? I went there last Friday with my sister. What kind of food do they have? Is the grilled chicken good? I've had it. It's okay, but the dumplings are the best food there. Sounds great. What about dessert? You should try the mango ice cream. It's fresh and not too sweet. Nice. Is the market open every evening? No, it's only open on Fridays and Saturdays, from six to eleven at night. Should we go on Friday or Saturday? You should go on Friday. It's much more crowded on Saturday. Okay. Is there anything else to do near the river? There's a short boat tour on the river. I've never been on it, but my friend says it's great. Thanks, Sam. That really helps. I'll take my cousin there on Friday. Have fun with your cousin. Sam, my cousin is visiting this weekend. Have you ever been to the Riverside Night Market? Yes, I have. I've been there four times. I really like it. Four times? When did you last go? I went there last Friday with my sister. What kind of food do they have? Is the grilled chicken good? I've had it. It's okay, but the dumplings are the best food there. Sounds great. What about dessert? You should try the mango ice cream. It's fresh and not too sweet. Nice. Is the market open every evening? No, it's only open on Fridays and Saturdays, from six to eleven at night. Should we go on Friday or Saturday? You should go on Friday. It's much more crowded on Saturday. Okay. Is there anything else to do near the river? There's a short boat tour on the river. I've never been on it, but my friend says it's great. Thanks, Sam. That really helps. I'll take my cousin there on Friday. Have fun with your cousin."
+  },
+  {
+   "id": "e04-l3",
+   "file": "audio/e04-l3.mp3",
+   "kind": "listening",
+   "duration": 70.42,
+   "key": "adb7d563fa2c2a4a1fac53b5748d82e55915b9bb6637207ff91205828ebb0706",
+   "transcript": "Number one. Have you ever been to Northgate? A. Yes, I'm going north. B. Yes, twice. C. Next week, I think. Number two. Have you tried the new cafe? A. No, I haven't. Is it good? B. Yes, I'm tired. C. At the station. Number three. How many times have you been here? A. At three o'clock. B. Yes, I have. C. This is my third time. Number four. What do you recommend? A. Yes, I recommend it. B. The fish is very good. C. Last night. Number five. Has Sam ever worked in Northgate? A. Yes, she has. B. Yes, she works hard. C. No, it isn't."
+  },
+  {
+   "id": "e04-rp",
+   "file": "audio/e04-rp.mp3",
+   "kind": "listening",
+   "duration": 56.54,
+   "key": "64a7adc44260a1d73f86f099eea41bc2313c0432acc50a1a48551c677ebb15bd",
+   "transcript": "Thanks for bringing me here. Do you come to this restaurant often? Have you ever been to Northgate? Everything on the menu looks good. What do you recommend? My hotel recommended a place called Blue Door Kitchen. Have you been there? Is it better than this place? I have a free afternoon on Saturday. What should I do in this city? Have you ever tried the dessert here?"
+  },
+  {
+   "id": "e04-rp2",
+   "file": "audio/e04-rp2.mp3",
+   "kind": "listening",
+   "duration": 78.12,
+   "key": "5845e2560bdd24fb720b1acd3e5a139bf555f0481372398dcb7e350b642d5c4e",
+   "transcript": "Thanks for bringing me here. Do you come to this restaurant often? Have you ever been to Northgate? Everything on the menu looks good. What do you recommend? My hotel recommended a place called Blue Door Kitchen. Have you been there? Is it better than this place? I have a free afternoon on Saturday. What should I do in this city? Have you ever tried the dessert here?"
+  },
+  {
+   "id": "e04-s1",
+   "file": "audio/e04-s1.mp3",
+   "kind": "speaking",
+   "duration": 21.65,
+   "key": "3d5afc76966bb33f0159bc75c6a839846fc282b29abe2c41da89b2f7669f1b40",
+   "transcript": "This is Lakeview Grill. Have you ever been here? Yes, I've been here three times. The food is great. You should try the grilled salmon. It's the best dish here. No, I've never tried it. I usually have the salmon. Sorry, could you say that again? I love spicy food. I had a great curry in Northgate last year."
+  },
+  {
+   "id": "e04-s1-r",
+   "file": "audio/e04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 56.18,
+   "key": "b1cf608e5c40aebc62c3036653f20dc8dc72beb22cf0ccd71d2625ec4d4937fc",
+   "transcript": "This is Lakeview Grill. Have you ever been here? Yes, I've been here three times. The food is great. You should try the grilled salmon. It's the best dish here. No, I've never tried it. I usually have the salmon. Sorry, could you say that again? I love spicy food. I had a great curry in Northgate last year."
+  },
+  {
+   "id": "e05-l1",
+   "file": "audio/e05-l1.mp3",
+   "kind": "listening",
+   "duration": 48.14,
+   "key": "f568d1945213cd9643295d546bdb077f645a5040a0c2873c566c822cd3ae819e",
+   "transcript": "Hello. How can I help you? Hi. My suitcase hasn't arrived yet. I was on Flight two oh eight from Riverside. I'm sorry. Have you checked the other carousel? Yes, I've already checked it. It isn't there. What does your suitcase look like? It's a large black suitcase with a red tag. Could I see your boarding pass and your baggage claim ticket? The ticket is the small sticker the airline gave you. Sorry, could you say that again? Your boarding pass and the baggage sticker, please. Here you go. Thank you. I've just found it in the system. It's still in Riverside. It will arrive on the next flight at six o'clock tonight. I'm staying at the Lakeview Hotel. Could you send it there? Of course. We'll send it to your hotel tonight."
+  },
+  {
+   "id": "e05-l2",
+   "file": "audio/e05-l2.mp3",
+   "kind": "listening",
+   "duration": 175.54,
+   "key": "90d4f893ca7e5041db15d735392beb1fc1f853b403dfeabe210c410b175d4548",
+   "transcript": "Good evening. Welcome to the Lakeview Hotel. Hi, I'm Sam. I have a reservation for tonight. Let me check. Hmm, I'm sorry. I can't find your name for tonight. Really? I booked online two weeks ago, and I've already paid for the room. Do you have the confirmation e-mail? Yes, it's right here on my phone. Thank you. Oh, I see the problem. Your reservation is for next Friday, not tonight. Oh no. I picked the wrong date. Do you have a room for tonight? We're almost full tonight. We don't have a double room, but we have one single room. It's a little smaller. That's fine. I'm really tired. My train was forty minutes late, and I was waiting on the cold platform. I'm sorry to hear that. I've just moved your reservation from next Friday to tonight. Thank you so much. Do I need to pay anything more? No, you've already paid, and the single room is cheaper. I'll also give you a free breakfast voucher for tomorrow morning. That's very kind of you. What time is breakfast? From seven to nine thirty in the dining room. Here's your key. You're in room three one four. Thank you. Good night. Good evening. Welcome to the Lakeview Hotel. Hi, I'm Sam. I have a reservation for tonight. Let me check. Hmm, I'm sorry. I can't find your name for tonight. Really? I booked online two weeks ago, and I've already paid for the room. Do you have the confirmation e-mail? Yes, it's right here on my phone. Thank you. Oh, I see the problem. Your reservation is for next Friday, not tonight. Oh no. I picked the wrong date. Do you have a room for tonight? We're almost full tonight. We don't have a double room, but we have one single room. It's a little smaller. That's fine. I'm really tired. My train was forty minutes late, and I was waiting on the cold platform. I'm sorry to hear that. I've just moved your reservation from next Friday to tonight. Thank you so much. Do I need to pay anything more? No, you've already paid, and the single room is cheaper. I'll also give you a free breakfast voucher for tomorrow morning. That's very kind of you. What time is breakfast? From seven to nine thirty in the dining room. Here's your key. You're in room three one four. Thank you. Good night."
+  },
+  {
+   "id": "e05-l3",
+   "file": "audio/e05-l3.mp3",
+   "kind": "listening",
+   "duration": 73.06,
+   "key": "ab02d034f877575817e918dd386b8ee97d7ac02b4d0ad983bfd45afdcb96512e",
+   "transcript": "Number one. Has your bag arrived yet? A. Yes, it's a big bag. B. No, not yet. C. At gate seven. Number two. Have you had lunch yet? A. Yes, I've just had a sandwich. B. Yes, I'll have a sandwich tomorrow. C. Near the station. Number three. When did you last see your keys? A. Yes, I did. B. At the key shop. C. This morning, at home. Number four. What were you doing at eight last night? A. I was watching a movie. B. I'm watching a movie now. C. It was eight o'clock. Number five. Has the meeting started yet? A. Yes, it's a long meeting. B. Yes, it started five minutes ago. C. In Room three."
+  },
+  {
+   "id": "e05-rp",
+   "file": "audio/e05-rp.mp3",
+   "kind": "listening",
+   "duration": 59.59,
+   "key": "e2152ed3a0a1b17f58b3474d4e44209edf2323c85e9bd853aa713574cd5f19af",
+   "transcript": "Good afternoon. How can I help you? Oh, I'm sorry to hear that. What does it look like? Can you tell me what happened? What were you doing? When did you last see it? Have you called that place yet? All right. We'll contact you when someone finds it. Can I have your room number?"
+  },
+  {
+   "id": "e05-rp2",
+   "file": "audio/e05-rp2.mp3",
+   "kind": "listening",
+   "duration": 81.98,
+   "key": "d36a448fdff16304a2cb71b8a2cf7e7e1b6ce2ea46f10651cff68dd6fc939a27",
+   "transcript": "Good afternoon. How can I help you? Oh, I'm sorry to hear that. What does it look like? Can you tell me what happened? What were you doing? When did you last see it? Have you called that place yet? All right. We'll contact you when someone finds it. Can I have your room number?"
+  },
+  {
+   "id": "e05-s1",
+   "file": "audio/e05-s1.mp3",
+   "kind": "speaking",
+   "duration": 18.67,
+   "key": "e174f9a67ef0db4cd024a3a6ea08493f3089ec266901cc49dfa610603aef877b",
+   "transcript": "Hi. My suitcase hasn't arrived yet. I was on Flight two oh eight from Riverside. Yes, I've already checked it. It isn't there. It's a large black suitcase with a red tag. Sorry, could you say that again? I'm staying at the Lakeview Hotel. Could you send it there?"
+  },
+  {
+   "id": "e05-s1-r",
+   "file": "audio/e05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 48.26,
+   "key": "4e67789e6859c1b0eeb70574b2b724a149085dbabc8f05985512f18da57e6dcb",
+   "transcript": "Hi. My suitcase hasn't arrived yet. I was on Flight two oh eight from Riverside. Yes, I've already checked it. It isn't there. It's a large black suitcase with a red tag. Sorry, could you say that again? I'm staying at the Lakeview Hotel. Could you send it there?"
+  },
+  {
+   "id": "e06-l1",
+   "file": "audio/e06-l1.mp3",
+   "kind": "listening",
+   "duration": 64.94,
+   "key": "8ed14d3d6e18058ec5bd3e7473d1ecb9981442e621b9ebcba4cc45acea227b3c",
+   "transcript": "Alex, do you have a minute? Sure. What's up? I have to leave at one thirty today. I have a dentist appointment. Would you mind covering my two o'clock meeting with Ms. Reed? Not at all. What do I have to do? You have to show her the new schedule and answer her questions. You don't have to bring the price list. She already has it. Okay. Where is the meeting? It's in Room five on the third floor. Visitors must sign in at the front desk, so could you meet her in the lobby first? Sorry, could you say that again? Room five. Please meet her in the lobby first. Got it. Could you send me the schedule by noon? Sure, I'll send it now. If you have any questions, please call me. Thanks. I'll call you if I have any questions."
+  },
+  {
+   "id": "e06-l2",
+   "file": "audio/e06-l2.mp3",
+   "kind": "listening",
+   "duration": 106.9,
+   "key": "7eda310a23f2f7473a9939f6055692503580d5de5bf2bd0ad8f635687bd4a7a5",
+   "transcript": "Hi, Sam. This is Jordan. I'm calling about the team picnic at Riverside Park this Saturday. First, we changed the meeting time. My old e-mail said ten o'clock, but now we're meeting at eleven. Please meet us at the north gate of the park. Everyone has to bring something to drink. The company will buy all the food. You don't have to bring chairs, because there are tables at the park. Also, visitors must not cook food in the park. It's a park rule, so we'll order sandwiches. If it rains on Saturday, we'll have the picnic in the cafeteria at the Riverside Office. The time will be the same, eleven o'clock. Oh, and one more thing. Would you mind bringing the speaker for music? If you can't come on Saturday, please call me back by Thursday. Thanks, Sam. Talk to you soon. Hi, Sam. This is Jordan. I'm calling about the team picnic at Riverside Park this Saturday. First, we changed the meeting time. My old e-mail said ten o'clock, but now we're meeting at eleven. Please meet us at the north gate of the park. Everyone has to bring something to drink. The company will buy all the food. You don't have to bring chairs, because there are tables at the park. Also, visitors must not cook food in the park. It's a park rule, so we'll order sandwiches. If it rains on Saturday, we'll have the picnic in the cafeteria at the Riverside Office. The time will be the same, eleven o'clock. Oh, and one more thing. Would you mind bringing the speaker for music? If you can't come on Saturday, please call me back by Thursday. Thanks, Sam. Talk to you soon."
+  },
+  {
+   "id": "e06-l3",
+   "file": "audio/e06-l3.mp3",
+   "kind": "listening",
+   "duration": 73.01,
+   "key": "5942b2121e7d724c6c0811ebb9431f4eed465f87ca83f51bf6fbff69f52d99cb",
+   "transcript": "Number one. Would you mind closing the window? A. Yes, it's a big window. B. Not at all. C. In the meeting room. Number two. Do I have to bring my laptop tomorrow? A. No, you don't have to. B. Yes, it's a new laptop. C. At nine tomorrow. Number three. What will we do if it rains? A. Yes, it rained yesterday. B. Last Saturday. C. We'll eat inside. Number four. Could you send me the file by Friday? A. Last Friday. B. Sure, I'll send it today. C. Yes, I filed it. Number five. Do visitors have to sign in? A. Yes, at the front desk. B. Yes, it's a big sign. C. No, I'm not a visitor."
+  },
+  {
+   "id": "e06-rp",
+   "file": "audio/e06-rp.mp3",
+   "kind": "listening",
+   "duration": 60.65,
+   "key": "f91423df7c1d674cfec9c1d69b02502ad870bb83668f2ea99a21e8d55003ade7",
+   "transcript": "Hi, do you have a minute? I have to leave early today. Would you mind answering my phone this afternoon? Thanks. Is there anything I should know about your schedule this afternoon? Oh, one more thing. A client is coming at four. Visitors must sign in at the front desk. Could you meet her there? If someone calls about the sales report, what will you tell them? Great. Tomorrow morning, would you mind sending me a short e-mail about the calls?"
+  },
+  {
+   "id": "e06-rp2",
+   "file": "audio/e06-rp2.mp3",
+   "kind": "listening",
+   "duration": 83.06,
+   "key": "dee94050a38b0c1fbb693698643e407a513dd6ab2a05212fb6cbdd9c02dbdf4f",
+   "transcript": "Hi, do you have a minute? I have to leave early today. Would you mind answering my phone this afternoon? Thanks. Is there anything I should know about your schedule this afternoon? Oh, one more thing. A client is coming at four. Visitors must sign in at the front desk. Could you meet her there? If someone calls about the sales report, what will you tell them? Great. Tomorrow morning, would you mind sending me a short e-mail about the calls?"
+  },
+  {
+   "id": "e06-s1",
+   "file": "audio/e06-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.95,
+   "key": "17cd067d79b370373bf1be603b088693a605177ef71a7e006ab381feb24469f2",
+   "transcript": "Sure. What's up? Not at all. What do I have to do? Okay. Where is the meeting? Sorry, could you say that again? Got it. Could you send me the schedule by noon? Thanks. I'll call you if I have any questions."
+  },
+  {
+   "id": "e06-s1-r",
+   "file": "audio/e06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 38.28,
+   "key": "7e6c63fc7d6bd6697fa41b4886efc90acd21ed49d0f838e7124afd9ac5c344c4",
+   "transcript": "Sure. What's up? Not at all. What do I have to do? Okay. Where is the meeting? Sorry, could you say that again? Got it. Could you send me the schedule by noon? Thanks. I'll call you if I have any questions."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -1448,6 +1661,42 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアアウイアウイウアイウイウアアイウアイウアイウアイ"
+  },
+  "source/units/e04.md": {
+   "items": 27,
+   "keys": {
+    "ア": 8,
+    "イ": 10,
+    "ウ": 9
+   },
+   "maxShare": 0.37,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイイアイウイアイアウイイウアウウアウイアウイアウイ"
+  },
+  "source/units/e05.md": {
+   "items": 27,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 9
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアイイアウイウアウアイウイウアイイアウアイウア"
+  },
+  "source/units/e06.md": {
+   "items": 27,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 9
+   },
+   "maxShare": 0.33,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイウアイウアウアイウイアウイウアイイアウイアウア"
   },
   "source/units/p00.md": {
    "items": 11,
