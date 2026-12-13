@@ -6,3 +6,9 @@ eg9-u01-016-w:
 eg9-u01-017-w:
   heard: Ben
   reason: Isolated word with no context. Synthesized as American /bɪn/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both write the name "Ben", a near minimal pair. The example-sentence clip (eg9-u01-017-s) is heard exactly.
+eg9-u02-020-w:
+  heard: It's known
+  reason: Isolated word with no context. Synthesized as /nˈoʊn/ (phonemes reviewed); small.en prefixes a hallucinated "It's", medium.en (recheck 2026-12-13, with and without VAD) hears "known" exactly. The example-sentence clip (eg9-u02-020-s) is heard exactly.
+eg9-u02-013-w:
+  heard: ...a sense.
+  reason: Isolated word with no context. Synthesized as /sˈɪns/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both hear "a sense" (/ɪ/ before a nasal is close to /ɛ/ in American speech). A held /sˈɪːns/ override was tried and rejected (small.en "The Saints", medium.en "a sense" on the built clip). The example-sentence clip (eg9-u02-013-s) is heard exactly.

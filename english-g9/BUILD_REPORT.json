@@ -15,23 +15,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "u02",
+   "title": "現在完了②　完了・継続　already / yet / just・for / since・How long",
+   "group": "中3 第1部 1学期の文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 1,
-  "cards": 26,
-  "ankiCards": 52,
-  "apkgMedia": 52,
-  "siteAudio": 6,
-  "siteAudioSeconds": 350.6,
-  "diagrams": 4,
-  "listening_tracks": 3,
-  "practice_basic": 15,
-  "practice_exam": 15,
-  "practice_items": 58,
-  "practice_standard": 12,
-  "reading_passages": 1,
-  "speaking_tracks": 2
+  "units": 2,
+  "cards": 52,
+  "ankiCards": 104,
+  "apkgMedia": 104,
+  "siteAudio": 12,
+  "siteAudioSeconds": 680.9,
+  "diagrams": 8,
+  "listening_tracks": 6,
+  "practice_basic": 30,
+  "practice_exam": 30,
+  "practice_items": 116,
+  "practice_standard": 24,
+  "reading_passages": 2,
+  "speaking_tracks": 4
  },
  "audio": [
   {
@@ -81,6 +96,54 @@
    "duration": 66.17,
    "key": "5de4fe648f68f3b5f5744579e191973305111da281d37dc3fb8234ef4cda0804",
    "transcript": "Have you ever been to Canada, Ms. Green? Yes, I have. I've been there once. When did you go there? I went there ten years ago. I visited Emma's town! Really? What did you see there? I saw a lot of beautiful lakes. The mountains were wonderful, too. That sounds great. I have never been abroad, so I want to go to Canada someday. I hope you can go there someday!"
+  },
+  {
+   "id": "u02-l1",
+   "file": "audio/u02-l1.mp3",
+   "kind": "listening",
+   "duration": 29.66,
+   "key": "f8080c44576204b76f257f5bc52550f63b60ccc425a8c0b4aba50eed0fdb1b7c",
+   "transcript": "Good morning, Ken. Have you finished your homework yet? Not yet. I've just started it. I see. How about your room? Have you cleaned it? Yes, I've already cleaned it. Look! Oh, it's very clean. Good job. Thanks. By the way, where's Dad? He has gone to the supermarket. He'll come back soon. OK. I'm hungry. What's for lunch? I'm going to make curry. Please finish your homework before lunch. Sure, Mom. I'll do my best!"
+  },
+  {
+   "id": "u02-l2",
+   "file": "audio/u02-l2.mp3",
+   "kind": "listening",
+   "duration": 78.1,
+   "key": "fa11fcca761ff5af6bcf8f9883746a7b5ca3697e2c31cb5a86249f940ec51329",
+   "transcript": "Number one. Sorry, Lisa. Have you been waiting long? Yes, for about twenty minutes. But it's OK. The train was late. Let's go! Question. How long has Lisa been waiting? Number two. Daniel, is Yuki in the classroom? No. She has gone to the library. She'll come back at one. OK. I'll go there. Question. Where is Yuki now? Number three. Ken, how long have you known Mika? Since we were five. We have been good friends for ten years. That's nice. Question. How long have Ken and Mika been friends? Number one. Sorry, Lisa. Have you been waiting long? Yes, for about twenty minutes. But it's OK. The train was late. Let's go! Question. How long has Lisa been waiting? Number two. Daniel, is Yuki in the classroom? No. She has gone to the library. She'll come back at one. OK. I'll go there. Question. Where is Yuki now? Number three. Ken, how long have you known Mika? Since we were five. We have been good friends for ten years. That's nice. Question. How long have Ken and Mika been friends?"
+  },
+  {
+   "id": "u02-l3",
+   "file": "audio/u02-l3.mp3",
+   "kind": "listening",
+   "duration": 74.42,
+   "key": "34953f79e0dde084a6bc4484c07f1575601a4b61f1433cca5416ac14520085f7",
+   "transcript": "Hello, everyone. I want to talk about my first year in Japan. I came to Japan one year ago, so I have been in Japan for one year. I have been in the kendo club since last May. I have been practicing kendo every day after school. Kendo was hard at first, but now I love it very much. I have already made many friends in the club. I haven't had a real match yet, but my first match is next month. Thank you for listening. Question one. How long has Tom been in Japan? Question two. What has Tom been practicing since last May? Hello, everyone. I want to talk about my first year in Japan. I came to Japan one year ago, so I have been in Japan for one year. I have been in the kendo club since last May. I have been practicing kendo every day after school. Kendo was hard at first, but now I love it very much. I have already made many friends in the club. I haven't had a real match yet, but my first match is next month. Thank you for listening. Question one. How long has Tom been in Japan? Question two. What has Tom been practicing since last May?"
+  },
+  {
+   "id": "u02-r1",
+   "file": "audio/u02-r1.mp3",
+   "kind": "reading",
+   "duration": 52.51,
+   "key": "242a6131e980d2d0882b9a76398c9bb555176d70b26567c5a3824dc24e9f5fc1",
+   "transcript": "Hello, everyone. I am from Australia. I came to Japan eight years ago. First, I lived in Osaka for three years. Then I moved to Midori City five years ago. I have lived here for five years, and I have taught English at Midori Junior High School since then. I love Japanese culture very much. Last spring, I started to learn shodo at a community center. I have been learning it for about a year. At first, it was difficult for me to write kanji, but now I like it very much. I have just finished my first big work, and I want to show it to you today. I have already visited many places in Japan. I went to Kyoto and Okinawa, and I enjoyed them a lot. But I have never been to Hokkaido. I want to go there this winter. Please tell me about your favorite places!"
+  },
+  {
+   "id": "u02-s1",
+   "file": "audio/u02-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.93,
+   "key": "ad05ef8058d769993a5738db98bf78f7d94012fc6037f6b10787113fb456eeac",
+   "transcript": "Hi, Ken. Have you had lunch yet? Yes, I've just eaten. How about you? I ate an hour ago. By the way, how long have you played tennis? For three years. I started it in the sixth grade. That's great. I have been practicing tennis since April, and it is still hard for me. You're doing well, Daniel! Let's practice together after school today. Really? Thank you so much, Ken!"
+  },
+  {
+   "id": "u02-s1-r",
+   "file": "audio/u02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 68.59,
+   "key": "b66a0bf1c8c8e6d8732b4b018fb87c0ddd81b84a00201c07e48784ae87873000",
+   "transcript": "Hi, Ken. Have you had lunch yet? Yes, I've just eaten. How about you? I ate an hour ago. By the way, how long have you played tennis? For three years. I started it in the sixth grade. That's great. I have been practicing tennis since April, and it is still hard for me. You're doing well, Daniel! Let's practice together after school today. Really? Thank you so much, Ken!"
   }
  ],
  "spellingUnknown": [],
@@ -97,6 +160,19 @@
    "limit": 0.37,
    "longestRun": 1,
    "sequence": "ウアエイエアイウアエウイエアウイエイウアイエウイウアイアウアイ"
+  },
+  "source/units/u02.md": {
+   "items": 31,
+   "keys": {
+    "ア": 7,
+    "イ": 8,
+    "ウ": 9,
+    "エ": 7
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエイエイアウエエウアエエアウエウアイイウイウイアウイアイウ"
   }
  },
  "tts": {

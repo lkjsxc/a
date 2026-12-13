@@ -98,4 +98,26 @@ We have climbed Midori Mountain.) with a note. ASR: 56/58 exact; the two lone fu
 table plus report reading and the first experience writing (4–6 sentences, two models). 26 cards start the 英語 中3 deck (own note
 type 英語中3, deck_offsets [u01]); importing it beside reviewed Grade 7, Grade 8 and adult decks changes none of their notes,
 scheduling or review logs. 中2 R03 now turns to 中3 U01.
-Next: U02, present perfect ② (already / yet / just, for / since, How long, have been ～ing).
+
+## U02 present perfect ② completion and continuation (staged 2026-12-13)
+
+Learner prose: Gemini Neon Web Task (run ask-rdvxhbjm, "4 Neon", Deeper analysis) from the editor's design; a Sonnet agent
+converted it, Opus edited it and placed the keys. Retrieval opener: has with one person and written (U01), is running (U16),
+finished with two hours ago (U17A). Four explanation sections: just / already / yet (完了) with Have you ～ yet? — No, not yet.;
+for + length versus since + starting point with live / know / be / want and How long; have been ～ing for actions (know never
+～ing); has gone to (not here now) versus has been to, the three meanings side by side and the past with a finished time.
+Teaching decisions: a perfect-versus-past choice only with ago / last ～ / yesterday / when ～; perfect and perfect progressive never
+compete with action verbs (both in ALT); know takes known / know / knowing / knows, never knew; already never wrong in a question;
+negative-final slots offer yet / already / just / ago (not ever, since haven't ～ ever is English); between have and the participle
+no adverbial since (I have since ～ is English); for / since never both offered where the noun allows both; answers to How long avoid
+times / past points / clock times; Yes, I did. never a wrong answer to ～ yet?; has gone to only with a not-here cue, been never its
+distractor; translations the past could also answer say （現在完了の文で）; he's / she's / it's never written for has. New words:
+done, gone, known, just, already, yet, since, move, finally. Editor changes: keys spread (ア7 イ8 ウ9 エ7), the arguable distractors
+above replaced, correct 3 and 4 accept the other fix with a note (since we were five; I have watched this movie.), more He / Tom
+answers for the speech, the exam notice note names the option instead of its position. Blind solve (fresh Sonnet, answers closed):
+33/33 keys; applied from its flags: the speech lead says which questions it covers and asks for 現在完了, the L1 task says choose,
+the writing condition says 過去形の文を1文以上. Declined: the L1 distractor まだ始めていない stays (the trap for Not yet. I've just
+started it.; the audio rules it out). Ms. Green's timeline (Australia; Japan eight years ago, Osaka three years, Midori City and
+the school five years, shodo since last spring) plus her talk, the first long-time writing (4–6 sentences, two models), Tom's kendo
+e-mail (exam A) and speech (L3) share one timeline. 26 cards append the U02 subdeck (deck_offsets [u01, u02]).
+Next: U03, want / ask / tell ＋ 人 ＋ to ～ and let / help / make ＋ 人 ＋ 原形.

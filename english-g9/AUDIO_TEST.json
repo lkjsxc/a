@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 58,
- "exact": 56,
+ "files": 116,
+ "exact": 112,
  "reviewed": {
   "eg9-u01-016-w": {
    "expected": "ever",
@@ -16,6 +16,20 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as American /bɪn/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both write the name \"Ben\", a near minimal pair. The example-sentence clip (eg9-u01-017-s) is heard exactly."
+  },
+  "eg9-u02-013-w": {
+   "expected": "since",
+   "heard": "...a sense.",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /sˈɪns/ (phonemes reviewed); small.en and medium.en (recheck 2026-12-13) both hear \"a sense\" (/ɪ/ before a nasal is close to /ɛ/ in American speech). A held /sˈɪːns/ override was tried and rejected (small.en \"The Saints\", medium.en \"a sense\" on the built clip). The example-sentence clip (eg9-u02-013-s) is heard exactly."
+  },
+  "eg9-u02-020-w": {
+   "expected": "known",
+   "heard": "It's known",
+   "errors": 2,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /nˈoʊn/ (phonemes reviewed); small.en prefixes a hallucinated \"It's\", medium.en (recheck 2026-12-13, with and without VAD) hears \"known\" exactly. The example-sentence clip (eg9-u02-020-s) is heard exactly."
   }
  },
  "unresolved": {},
