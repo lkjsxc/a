@@ -88,9 +88,11 @@ E lesson, an unscripted role-play with a 15-second story turn, an e-mail). C02's
 The A2 stage is complete. B1 (自立) is mapped in `BLUEPRINT.md` (F01-F06 + C04, finishing the grammar chain:
 infinitive and gerund, passive, relative clauses, conditionals) and its first increment is built: F01 telling a story in
 order (past perfect, when / while / before / after), F02 -ing and to after verbs and used to (classes and volunteering),
-F03 opinions with reasons and polite disagreement (I don't think, because / so / although), each in the A2 lesson shape
+F03 opinions with reasons and polite disagreement (I don't think, because / so / although); the second increment adds
+F04 passing on notices (the passive, says that, asked us to), F05 describing people and places (who / which / that /
+where) and F06 negotiating with conditions (real and imagined if, Would it be possible to ~?); each in the A2 lesson shape
 plus the B1 additions (a one-speaker talk followed with a printed graphic, two linked documents, word-form items, a
 story turn and an opinion turn in the role-play, an 80-120 word paragraph). C03's pass and skip rows link F01.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F03.
-Next: F04-F06 (passive and relaying notices, relative clauses, conditionals for negotiating), then C04. Lead decides
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06.
+Next: C04, the cumulative B1 check and skip check. Lead decides
 publication scope.

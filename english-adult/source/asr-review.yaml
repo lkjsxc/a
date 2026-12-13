@@ -218,3 +218,98 @@ f03-l2:
   reason: Dialogue played twice; "Hmm," is synthesized /həm/ and written "Hum"/"Um" (as in e03-l2), small.en adds "that" before
     "everyone had to call in" and spells "Reed" as "Reid". medium.en with VAD hears "That's true", "Ms. Reed" and every other
     word exactly apart from "Hum" (2026-12-13).
+f04-l2:
+  heard: Hey, Alex, are you ready for the company training day next Wednesday? Almost. By the way, did you see the new notice
+    from Ms. Reed? No, not yet. Did something change? Yes, you know the training was planned at Riverside Community Center,
+    right? Right. I went there last year. Well, the hall there was booked by another group, so the place was changed. Really?
+    Where will it be held now? It will be held at Lakeview Hotel instead. Lakeview Hotel is nice. Is lunch included? Yes,
+    lunch is included, and coffee will be served in the morning too. Great. Do we need to bring anything? The notice says
+    that everyone is asked to bring a laptop. Got it. How are we getting there? Should I drive? No, there's no parking at
+    the hotel. A bus will leave from our office at 8.30. Oh, I have a doctor's appointment on Wednesday morning. So I'll be
+    late. Ms. Reed told us to email her if we're going to be late. Thanks for telling me. I'll email her right now. Good idea.
+    I'll forward the notice to you, too. Hey, Alex. Are you ready for the company training day? next Wednesday. Almost. By
+    the way, did you see the new notice from Ms. Reed? No, not yet. Did something change? Yes, you know the training was planned
+    at Riverside Community Center, right? Right. I went there last year. Well, the hall there was booked by another group,
+    so the place was changed. Oh, really? Where will it be held now? It will be held at Lakeview Hotel instead. Lakeview Hotel
+    is nice. Is lunch included? Yes, lunch is included, and coffee will be served in the morning too. Great. Do we need to
+    bring anything? The notice says that everyone is asked to bring a laptop. Got it. How are we getting there? Should I drive?
+    No, there's no parking at the hotel. A bus will leave from our office at 830. Oh, I have a doctor's appointment. on Wednesday
+    morning. So I'll be late." Ms. Reed told us to email her if we're going to be late. Thanks for telling me. I'll email
+    her right now. Good idea. I'll forward the notice to you, too.
+  reason: 'Conversation played twice: small.en drops "Oh," before "really" in the first play and writes contractions (I''ll,
+    we''re) and "8:30" as digits. medium.en with and without VAD hears "Oh, really" in both plays; no wrong word (2026-12-13).'
+f04-l3:
+  heard: Number one is breakfast included in the price a yes. I already had breakfast B. Yes, it's served from seven See it's
+    a nice price Number two when will the new printer be delivered a I'm not sure Let me ask miss read B. It was printed yesterday
+    See next to the front desk number three Did Miss Reed ask us to come in on Saturday? A, yes, she asked a good question.
+    B, her office is on the fourth floor. C, no, she told us to stay home. Number four, was the meeting room cleaned this
+    morning? A, yes, I cleaned my desk. B, not yet. They'll do it after lunch. C, it's on the second floor. Number five, where
+    can I park my car today? A. The notice says the parking lot is open. B. It was parked by Alex. C. Yes you can.
+  reason: 'Quick-reply track: small.en adds "Number" from the spoken item numbers, writes the letter C as "see" and "Ms. Reed"
+    as "Miss Read". medium.en with VAD hears "C." and "Ms. Reed" (2026-12-13).'
+f05-l3:
+  heard: Number one. Do you know anyone who can fix this printer? A. Yes, I know the printer. B. Ask Ken. He fixed mine last
+    week. C. It's printed on both sides. Number two. Is this the bag you were looking for? A. Yes, it is. Where did you find
+    it? B. No, I'm looking at it. C. It's a big bag. Number three. Who's the woman who's talking to Ms. Reed? A. She's talking
+    about the event. B. Yes, she is. C. That's Mia from the community center. Number four. Which restaurant should we choose
+    for Friday? A. Yes, we should. B. It depends on how many people are coming. C. I'm free on Friday. Number five. Is there
+    a place near here where I can print this? A. There's a shop across from the station. B. Yes, I printed it. C. It's a place
+    I like. You
+  reason: 'Quick-reply track: small.en adds "Number", writes C as "see" and adds a stray "you" in the final silence. medium.en
+    with VAD hears "C," and every word, with no trailing "you" (2026-12-13).'
+f06-l1:
+  heard: Hillside print this is Dana Cole speaking Hi, Dana. This is Alex from the Riverside office. I'm calling about your
+    quote for the brochures of course Five hundred brochures delivered on May 20th, right? Yes, would it be possible to get
+    them by May 15th? Our event starts on the 16th. That's quick If you send us the final design by Friday We can deliver
+    them on the fifteenth. That works. The price is a little high for us, though. If we order eight hundred, can you give
+    us a discount? We could take ten percent off the total. But only if the orders confirmed before the end of the week. And
+    it all goes to one address. Sorry, could you say that again? If you order eight hundred by Friday, we'll give you ten
+    percent off. Thank you, if I were the only person deciding, I'd say yes now, but I have to check with my manager. I understand.
+    If we had more time, we could print them on recycled paper too, but not by the fifteenth. I see, could we use thinner
+    paper instead to keep the price down? might work. I'll send you a new quote this afternoon. Great, I'll call you back
+    tomorrow morning.
+  reason: 'Dialogue: small.en writes contractions and dates as digits (20th, 15th) and drops "That" in "That might work" after
+    the speaker change; medium.en also hears "might work" without "That" in both modes. The word is synthesized (TTS line
+    starts with it); a short function word lost at a speaker change, not a wrong word (2026-12-13).'
+f06-l4:
+  heard: Hello, this message is for Alex at the Riverside office. This is Green Hill Catering calling about your order for
+    this Friday. Thank you for ordering 60 rice boxes for your team meeting. I'm sorry, but we can't make 60 rice boxes this
+    time because one of our cooks is sick this week. We can make 30 rice boxes without any problem. If you change the other
+    half of the order to another box, we can still deliver everything by 12 on Friday. If I were you, I'd choose the box that's
+    $1 cheaper than the rice box. It's our most popular box and it's easy to eat at a meeting. Also, if you can confirm the
+    new order by 3 tomorrow afternoon, delivery will be free. Please call me back at 555-0142. Thank you and sorry again for
+    the trouble. Hello, this message is for Alex at the Riverside office. This is Green Hill Catering, calling about your
+    order for this Friday. Thank you for ordering 60 rice boxes for your team meeting. I'm sorry but we can't make 60 rice
+    boxes this time because one of our cooks is sick this week. We can make 30 rice boxes without any problem. If you change
+    the other half of the order to another box, we can still deliver everything by twelve on Friday. If I were you, I'd choose
+    the box that's one dollar cheaper than the rice box. It's our most popular box and it's easy to eat at a meeting. Also,
+    if you can confirm the new order by three tomorrow afternoon, delivery will be free. Please call me back at 555-0142.
+    Thank you and sorry again for the trouble.
+  reason: 'Voicemail played twice: small.en writes numbers as digits (60, 30, 12, 555-0142) and "one dollar" as "$1"; the
+    word aligner then mismatches the second play. medium.en hears both plays with the same digit forms; no wrong word (2026-12-13).'
+f06-rp:
+  heard: Lakeview hotel events office. How can I help you? Sure. How many people in what time? Have you held an event like
+    this before if so, how did it go last time? I'm sorry that day is almost full. We only have our large room and it's $800
+    Let me see what I can do I can offer you two options the large room on your day for seven hundred dollars or a smaller
+    room the day before for 500 which would you choose and why? Alright, would you like me to hold the room for you until
+    Friday?
+  reason: 'Role-play track: small.en hears "and what time" as "in what time" and writes prices as digits; medium.en without
+    VAD hears "and what time" (2026-12-13).'
+f04-l4:
+  heard: Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few
+    changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed
+    by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched.
+    The workshop on writing clear emails will start first, at one o'clock. The opening talk will be given in the workshop's
+    time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because
+    this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags
+    in the box by the exit. Thank you for your understanding and enjoy the afternoon. Good afternoon, everyone, and welcome
+    back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please
+    look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on
+    her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear emails
+    will start first, at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at
+    the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during
+    the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you
+    for your understanding, and enjoy the afternoon.
+  reason: 'Talk played twice: small.en writes "e-mails" as "emails" and adds "o''clock" after "one", which the expected text
+    drops; "Hall B" (renamed from Hall A, which both small.en and medium.en heard as "Hall") and every other word are heard
+    (2026-12-13).'

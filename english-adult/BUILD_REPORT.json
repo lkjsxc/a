@@ -412,22 +412,67 @@
     "check": 3
    },
    "total": 70
+  },
+  {
+   "id": "f04",
+   "title": "お知らせを読んで伝える（受け身・says that・asked us to）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
+  },
+  {
+   "id": "f05",
+   "title": "人や物を説明する（関係詞 who / which / that / where）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
+  },
+  {
+   "id": "f06",
+   "title": "条件を出して交渉する（if：現実の条件と仮定・Would it be possible to ~?）",
+   "group": "B1 自立",
+   "minutes": {
+    "explain": 10,
+    "practice": 9,
+    "listening": 15,
+    "reading": 8,
+    "writing": 10,
+    "speaking": 15,
+    "check": 3
+   },
+   "total": 70
   }
  ],
  "counts": {
-  "units": 28,
-  "cards": 333,
-  "ankiCards": 666,
-  "apkgMedia": 666,
-  "siteAudio": 166,
-  "siteAudioSeconds": 10437.5,
-  "diagrams": 28,
-  "listening_tracks": 120,
-  "practice_basic": 264,
-  "practice_items": 922,
-  "practice_standard": 216,
-  "reading_passages": 31,
-  "speaking_tracks": 44
+  "units": 31,
+  "cards": 381,
+  "ankiCards": 762,
+  "apkgMedia": 762,
+  "siteAudio": 190,
+  "siteAudioSeconds": 12764.6,
+  "diagrams": 34,
+  "listening_tracks": 138,
+  "practice_basic": 309,
+  "practice_items": 1066,
+  "practice_standard": 252,
+  "reading_passages": 34,
+  "speaking_tracks": 50
  },
  "audio": [
   {
@@ -1599,6 +1644,198 @@
    "transcript": "Yes. In my opinion, the dinner at Lakeview Grill is the best option. The food is great, and it's close to the office. That's true. What about the day trip to Pine Lake? Why do you think so? That sounds interesting. How does the class work? Sorry, could you say that again? Oh, I agree with you. That sounds fun, and it's cheaper, so more people can come."
   },
   {
+   "id": "f04-l1",
+   "file": "audio/f04-l1.mp3",
+   "kind": "listening",
+   "duration": 70.58,
+   "key": "224d70aff154ee9aee83005a0182f9c8afb48caac6000bf8a65ba91e3370a713",
+   "transcript": "Hi, Alex. I missed the meeting this morning. Did I miss anything important? A few things. There's a notice from the building office. The elevators will be checked this Saturday. So we can't use them? Not from nine to three. The notice says that the stairs will stay open. Okay. Anything else? The water will be turned off on Saturday morning too. And Ms. Reed asked us to take our laptops home on Friday. Why? What's happening on our floor? Some windows on our floor will be replaced, and the desks near the windows will be moved. Did she say whether we're supposed to move our monitors and chairs ourselves, or leave everything where it is? Sorry, could you say that again? Do we have to move our monitors? No, we don't. She told us not to move anything. The desks will be moved by the building staff. Good, that's helpful. Was the notice sent to everyone? I don't think so. It was sent to the managers. I'll forward it to you."
+  },
+  {
+   "id": "f04-l2",
+   "file": "audio/f04-l2.mp3",
+   "kind": "listening",
+   "duration": 159.26,
+   "key": "2b6a59387dc8723ab7da4c18bb69596bec8ab508a3c6957a971106ba34840098",
+   "transcript": "Hey, Alex. Are you ready for the company training day next Wednesday? Almost. By the way, did you see the new notice from Ms. Reed? No, not yet. Did something change? Yes. You know the training was planned at Riverside Community Center, right? Right. I went there last year. Well, the hall there was booked by another group, so the place was changed. Oh, really? Where will it be held now? It will be held at Lakeview Hotel instead. Lakeview Hotel is nice. Is lunch included? Yes, lunch is included, and coffee will be served in the morning too. Great. Do we need to bring anything? The notice says that everyone is asked to bring a laptop. Got it. How are we getting there? Should I drive? No, there's no parking at the hotel. A bus will leave from our office at eight thirty. Oh, I have a doctor's appointment on Wednesday morning, so I'll be late. Ms. Reed told us to e-mail her if we're going to be late. Thanks for telling me. I'll e-mail her right now. Good idea. I'll forward the notice to you too. Hey, Alex. Are you ready for the company training day next Wednesday? Almost. By the way, did you see the new notice from Ms. Reed? No, not yet. Did something change? Yes. You know the training was planned at Riverside Community Center, right? Right. I went there last year. Well, the hall there was booked by another group, so the place was changed. Oh, really? Where will it be held now? It will be held at Lakeview Hotel instead. Lakeview Hotel is nice. Is lunch included? Yes, lunch is included, and coffee will be served in the morning too. Great. Do we need to bring anything? The notice says that everyone is asked to bring a laptop. Got it. How are we getting there? Should I drive? No, there's no parking at the hotel. A bus will leave from our office at eight thirty. Oh, I have a doctor's appointment on Wednesday morning, so I'll be late. Ms. Reed told us to e-mail her if we're going to be late. Thanks for telling me. I'll e-mail her right now. Good idea. I'll forward the notice to you too."
+  },
+  {
+   "id": "f04-l3",
+   "file": "audio/f04-l3.mp3",
+   "kind": "listening",
+   "duration": 82.44,
+   "key": "73fe30d54d73d2f8a2a032ce417ad9f48ff4ab673d8d2c4360fac7823fafcf91",
+   "transcript": "Number one. Is breakfast included in the price? A. Yes, I already had breakfast. B. Yes, it's served from seven. C. It's a nice price. Number two. When will the new printer be delivered? A. I'm not sure. Let me ask Ms. Reed. B. It was printed yesterday. C. Next to the front desk. Number three. Did Ms. Reed ask us to come in on Saturday? A. Yes, she asked a good question. B. Her office is on the fourth floor. C. No, she told us to stay home. Number four. Was the meeting room cleaned this morning? A. Yes, I cleaned my desk. B. Not yet. They'll do it after lunch. C. It's on the second floor. Number five. Where can I park my car today? A. The notice says the parking lot is open. B. It was parked by Alex. C. Yes, you can."
+  },
+  {
+   "id": "f04-l4",
+   "file": "audio/f04-l4.mp3",
+   "kind": "listening",
+   "duration": 104.86,
+   "key": "403a1dfd95d3b4833b9139ecfab34e5a86ea560f43a09ff0c685a8218fa7834c",
+   "transcript": "Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear e-mails will start first, at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding, and enjoy the afternoon. Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear e-mails will start first, at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding, and enjoy the afternoon."
+  },
+  {
+   "id": "f04-rp",
+   "file": "audio/f04-rp.mp3",
+   "kind": "listening",
+   "duration": 81.38,
+   "key": "9e8b41660a0237da468531a27157e6158ebad04705fc3be3a7493004b3a0cff5",
+   "transcript": "Hi. I couldn't come to the meeting this morning. Did I miss anything? Oh, okay. Sam said something about a new notice. What does it say? And what happened at the meeting? Tell me everything from the start. Wait, about the notice. Who decided that? Was it decided by the building office or by our manager? Do you think it's a good idea? Why or why not? Okay, thanks. Could you send me the notice?"
+  },
+  {
+   "id": "f04-rp2",
+   "file": "audio/f04-rp2.mp3",
+   "kind": "listening",
+   "duration": 117.31,
+   "key": "4fc441a644a58700d61af2e348c5d16b6de3c1ed27dd1efc4e7e20fcf0b07ebe",
+   "transcript": "Hi. I couldn't come to the meeting this morning. Did I miss anything? Oh, okay. Sam said something about a new notice. What does it say? And what happened at the meeting? Tell me everything from the start. Wait, about the notice. Who decided that? Was it decided by the building office or by our manager? Do you think it's a good idea? Why or why not? Okay, thanks. Could you send me the notice?"
+  },
+  {
+   "id": "f04-s1",
+   "file": "audio/f04-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.58,
+   "key": "7e1b55dd74b5ee4fdb69c0f94953d1b89bd8ad22f1fd8d07bf5a7aa56225d293",
+   "transcript": "A few things. There's a notice from the building office. The elevators will be checked this Saturday. Not from nine to three. The notice says that the stairs will stay open. The water will be turned off on Saturday morning too. And Ms. Reed asked us to take our laptops home on Friday. Some windows on our floor will be replaced, and the desks near the windows will be moved. No, we don't. She told us not to move anything. The desks will be moved by the building staff. I don't think so. It was sent to the managers. I'll forward it to you."
+  },
+  {
+   "id": "f04-s1-r",
+   "file": "audio/f04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 94.75,
+   "key": "07b55ec1091d7c611eb19866035c6af9763daae04e9da8b8587b1666a9a2f9ce",
+   "transcript": "A few things. There's a notice from the building office. The elevators will be checked this Saturday. Not from nine to three. The notice says that the stairs will stay open. The water will be turned off on Saturday morning too. And Ms. Reed asked us to take our laptops home on Friday. Some windows on our floor will be replaced, and the desks near the windows will be moved. No, we don't. She told us not to move anything. The desks will be moved by the building staff. I don't think so. It was sent to the managers. I'll forward it to you."
+  },
+  {
+   "id": "f05-l1",
+   "file": "audio/f05-l1.mp3",
+   "kind": "listening",
+   "duration": 68.28,
+   "key": "dc9876f718d88e904aa4ab2a460e105380d3d5cf64da4fbb7dd9583c9e87f6dd",
+   "transcript": "Alex, do you know the woman who is standing by the window? Yes, that's Mia. She's the person who organized tonight's event. Oh, so the e-mail that we got last week was from her? That's right. She works at the community center. This is the building where we had our team event last year. I remember. By the way, we need someone who can help with the Northgate project for three months. Do you know anyone? Actually, I do. My friend Ken is a designer who used to work at a travel company. Has he had much experience with projects that have short deadlines and a lot of different clients? Sorry, could you say that again? Is he good at working fast? Yes, he is. He made the website I showed you last month. The one with the map? I really liked it. That's the one. I'll send you his e-mail address. Great. Let's talk to Mia first, though. She knows everyone here."
+  },
+  {
+   "id": "f05-l2",
+   "file": "audio/f05-l2.mp3",
+   "kind": "listening",
+   "duration": 186.79,
+   "key": "c63020fa7a44d109c56fd09297c9eeafa4b177b24d3d52763674f21ed8dfb81f",
+   "transcript": "Hey Alex, how's your new apartment? You moved in last month, right? Yes, and I really like it so far. That's great. What's the building like? It's a quiet building where there's a small gym on the first floor. I go there twice a week. Nice. That sounds really convenient. What about your neighbors? The man who lives next door is really friendly. He's a cook who works at Lakeview Grill. Oh, I know that restaurant. The food there is great. It is. And sometimes he gives me food that he made at home. You're so lucky. How far is it from the station? The station that's closest is Pine Hill. It takes about ten minutes on foot. That's not bad. Are there any problems with the place? Just one. The street in front of the building is noisy on Friday nights, because there are two busy restaurants across the road. I see. Is there a park nearby? Yes. The park I walk in every morning is right next to the river. It's very peaceful. Actually, I'm looking for a new apartment too. Are there any empty rooms in your building? I'm not sure, but I'll ask the building office tomorrow and let you know. Thanks, Alex. That would be really helpful. No problem. I'll send you a message after I talk to them. Hey Alex, how's your new apartment? You moved in last month, right? Yes, and I really like it so far. That's great. What's the building like? It's a quiet building where there's a small gym on the first floor. I go there twice a week. Nice. That sounds really convenient. What about your neighbors? The man who lives next door is really friendly. He's a cook who works at Lakeview Grill. Oh, I know that restaurant. The food there is great. It is. And sometimes he gives me food that he made at home. You're so lucky. How far is it from the station? The station that's closest is Pine Hill. It takes about ten minutes on foot. That's not bad. Are there any problems with the place? Just one. The street in front of the building is noisy on Friday nights, because there are two busy restaurants across the road. I see. Is there a park nearby? Yes. The park I walk in every morning is right next to the river. It's very peaceful. Actually, I'm looking for a new apartment too. Are there any empty rooms in your building? I'm not sure, but I'll ask the building office tomorrow and let you know. Thanks, Alex. That would be really helpful. No problem. I'll send you a message after I talk to them."
+  },
+  {
+   "id": "f05-l3",
+   "file": "audio/f05-l3.mp3",
+   "kind": "listening",
+   "duration": 81.65,
+   "key": "dbaa51f24f164901faeb873b441a07c7c7f20f4bec2a41f700bb279ff3b483b3",
+   "transcript": "Number one. Do you know anyone who can fix this printer? A. Yes, I know the printer. B. Ask Ken. He fixed mine last week. C. It's printed on both sides. Number two. Is this the bag you were looking for? A. Yes, it is. Where did you find it? B. No, I'm looking at it. C. It's a big bag. Number three. Who's the woman who's talking to Ms. Reed? A. She's talking about the event. B. Yes, she is. C. That's Mia from the community center. Number four. Which restaurant should we choose for Friday? A. Yes, we should. B. It depends on how many people are coming. C. I'm free on Friday. Number five. Is there a place near here where I can print this? A. There's a shop across from the station. B. Yes, I printed it. C. It's a place I like."
+  },
+  {
+   "id": "f05-l4",
+   "file": "audio/f05-l4.mp3",
+   "kind": "listening",
+   "duration": 135.58,
+   "key": "438f3dad08030d442072f081151191af490325cf74315b51c4381e2d22fe40be",
+   "transcript": "Good morning, everyone, and welcome to the new Northgate Office. Today I'll give you a quick tour of the fifth floor, so you know where everything is. First, the room next to the elevators is the meeting room where we have our team meeting every Monday at nine. You can also book it online when you need to talk with a client. Right next to the meeting room is the kitchen, where you can make coffee and keep your lunch in the fridge. Please write your name on anything you put in the fridge, because the fridge is cleaned every Friday afternoon. The room after the kitchen is the quiet room, which is for people who need to concentrate. Because of that, phones can't be used there, and we ask everyone to keep their voices down. At the end of the hall is the supply room, where we keep paper, pens and extra cables. The room is usually locked, and the person who has the key is the woman at the front desk. Finally, your training this afternoon will be in the room where phones can't be used, so please turn your phone off before you go in. Good morning, everyone, and welcome to the new Northgate Office. Today I'll give you a quick tour of the fifth floor, so you know where everything is. First, the room next to the elevators is the meeting room where we have our team meeting every Monday at nine. You can also book it online when you need to talk with a client. Right next to the meeting room is the kitchen, where you can make coffee and keep your lunch in the fridge. Please write your name on anything you put in the fridge, because the fridge is cleaned every Friday afternoon. The room after the kitchen is the quiet room, which is for people who need to concentrate. Because of that, phones can't be used there, and we ask everyone to keep their voices down. At the end of the hall is the supply room, where we keep paper, pens and extra cables. The room is usually locked, and the person who has the key is the woman at the front desk. Finally, your training this afternoon will be in the room where phones can't be used, so please turn your phone off before you go in."
+  },
+  {
+   "id": "f05-rp",
+   "file": "audio/f05-rp.mp3",
+   "kind": "listening",
+   "duration": 79.7,
+   "key": "5e5d4dc5ab91b499de700ec2f1bdf0047ae93b25c2d664a91265d0eed38fcfb7",
+   "transcript": "Hi, I'm Chris. I just started here this week. Do you know many people here? Who's someone I should talk to tonight? How did you meet that person? Tell me the story. By the way, is there a good place near the office where I can have lunch? Our team needs a part-time assistant. Do you know anyone who would be good for the job? Why? Okay, thanks. It was nice talking with you."
+  },
+  {
+   "id": "f05-rp2",
+   "file": "audio/f05-rp2.mp3",
+   "kind": "listening",
+   "duration": 115.51,
+   "key": "8a9255972f5e618aa50f445e7f0cd512b147830bf7dce75b7dd8277e996bf19e",
+   "transcript": "Hi, I'm Chris. I just started here this week. Do you know many people here? Who's someone I should talk to tonight? How did you meet that person? Tell me the story. By the way, is there a good place near the office where I can have lunch? Our team needs a part-time assistant. Do you know anyone who would be good for the job? Why? Okay, thanks. It was nice talking with you."
+  },
+  {
+   "id": "f05-s1",
+   "file": "audio/f05-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.3,
+   "key": "3a2530eb1e2a89312cf33640345762c48264ca3cccc54379103a7474a11c6168",
+   "transcript": "Yes, that's Mia. She's the person who organized tonight's event. That's right. She works at the community center. This is the building where we had our team event last year. Actually, I do. My friend Ken is a designer who used to work at a travel company. Sorry, could you say that again? Yes, he is. He made the website I showed you last month. That's the one. I'll send you his e-mail address."
+  },
+  {
+   "id": "f05-s1-r",
+   "file": "audio/f05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 70.42,
+   "key": "cbb538d380b5370e21744d3c342835ba7c6a7912272815d518fc4aaa59dfb849",
+   "transcript": "Yes, that's Mia. She's the person who organized tonight's event. That's right. She works at the community center. This is the building where we had our team event last year. Actually, I do. My friend Ken is a designer who used to work at a travel company. Sorry, could you say that again? Yes, he is. He made the website I showed you last month. That's the one. I'll send you his e-mail address."
+  },
+  {
+   "id": "f06-l1",
+   "file": "audio/f06-l1.mp3",
+   "kind": "listening",
+   "duration": 91.78,
+   "key": "6770f5435179735ff86b0be1932114ba4d1f51d92314b6fbc67cf48384b4c656",
+   "transcript": "Hillside Print, this is Dana Cole speaking. Hi, Dana. This is Alex from the Riverside Office. I'm calling about your quote for the brochures. Of course. Five hundred brochures, delivered on May twentieth, right? Yes. Would it be possible to get them by May fifteenth? Our event starts on the sixteenth. That's quick. If you send us the final design by Friday, we can deliver them on the fifteenth. That works. The price is a little high for us, though. If we order eight hundred, can you give us a discount? We could take ten percent off the total, but only if the order's confirmed before the end of the week and it all goes to one address. Sorry, could you say that again? If you order eight hundred by Friday, we'll give you ten percent off. Thank you. If I were the only person deciding, I'd say yes now, but I have to check with my manager. I understand. If we had more time, we could print them on recycled paper too, but not by the fifteenth. I see. Could we use thinner paper instead to keep the price down? That might work. I'll send you a new quote this afternoon. Great. I'll call you back tomorrow morning."
+  },
+  {
+   "id": "f06-l2",
+   "file": "audio/f06-l2.mp3",
+   "kind": "listening",
+   "duration": 201.84,
+   "key": "cfee889415818eb5929a84006a4c5b42a92a2f18d8e5e9fc91fdd402b20b8986",
+   "transcript": "Alex, have you thought about how we're going to get to Pine Lake next Friday? Yes. I was thinking we could rent a car and drive from here. Really? Why do you want to drive all the way? Well, if we drive, we can stop at the client's factory on the way to their main office. That's true, but the train is much cheaper than renting a car for the whole day. I know. But with a car, we can go anywhere we want. Also, next Friday is the day before the holiday. The highway will be really busy in the morning. Good point. I forgot about the holiday. If I were you, I'd take the train. We can work on our laptops on the way, too. I see your point. If the factory were near the station, I'd agree right away. How far is the factory from Pine Lake Station? About twenty minutes by car. There's no direct bus. Then how about this? Could we take the train to Pine Lake Station and rent a car there for the afternoon? Oh, that might work. If we only rent a car for four hours, it'll be cheaper, and we won't have to drive on the highway. Great. And we can still visit the factory after lunch. Okay, let's do that. I'll book the train tickets tonight. And I'll call the rental shop at Pine Lake Station tomorrow morning. Thanks, Sam. That's a much better plan. Alex, have you thought about how we're going to get to Pine Lake next Friday? Yes. I was thinking we could rent a car and drive from here. Really? Why do you want to drive all the way? Well, if we drive, we can stop at the client's factory on the way to their main office. That's true, but the train is much cheaper than renting a car for the whole day. I know. But with a car, we can go anywhere we want. Also, next Friday is the day before the holiday. The highway will be really busy in the morning. Good point. I forgot about the holiday. If I were you, I'd take the train. We can work on our laptops on the way, too. I see your point. If the factory were near the station, I'd agree right away. How far is the factory from Pine Lake Station? About twenty minutes by car. There's no direct bus. Then how about this? Could we take the train to Pine Lake Station and rent a car there for the afternoon? Oh, that might work. If we only rent a car for four hours, it'll be cheaper, and we won't have to drive on the highway. Great. And we can still visit the factory after lunch. Okay, let's do that. I'll book the train tickets tonight. And I'll call the rental shop at Pine Lake Station tomorrow morning. Thanks, Sam. That's a much better plan."
+  },
+  {
+   "id": "f06-l3",
+   "file": "audio/f06-l3.mp3",
+   "kind": "listening",
+   "duration": 78.0,
+   "key": "5ab96cf62adb7e791974abaa7dbc48cfdc3b344584329d9102f13d510f347c0b",
+   "transcript": "Number one. Would it be possible to move the meeting to Thursday? A. Yes, it was possible. B. I'm not sure. Let me check with Ms. Reed. C. I moved here on Thursday. Number two. If you were me, which one would you choose? A. I'd take the cheaper one. B. I chose it yesterday. C. Yes, I would. Number three. If we order today, when can we get them? A. Yes, you can order. B. We got them yesterday. C. By Wednesday, if the design is ready. Number four. Could we pay half now and half later? A. I'm afraid we can't do that. B. It's half past two. C. Yes, I paid it. Number five. Can you give us a better price? A. Yes, it's a good price. B. It depends on how many you need. C. I gave it to her."
+  },
+  {
+   "id": "f06-l4",
+   "file": "audio/f06-l4.mp3",
+   "kind": "listening",
+   "duration": 107.33,
+   "key": "711289f9b68504a12853c3816adc7be78d728a7091207bf7cf4c20ab0586fd0b",
+   "transcript": "Hello, this message is for Alex at the Riverside Office. This is Green Hill Catering, calling about your order for this Friday. Thank you for ordering sixty rice boxes for your team meeting. I'm sorry, but we can't make sixty rice boxes this time, because one of our cooks is sick this week. We can make thirty rice boxes without any problem. If you change the other half of the order to another box, we can still deliver everything by twelve on Friday. If I were you, I'd choose the box that's one dollar cheaper than the rice box. It's our most popular box, and it's easy to eat at a meeting. Also, if you can confirm the new order by three tomorrow afternoon, delivery will be free. Please call me back at five five five, oh one four two. Thank you, and sorry again for the trouble. Hello, this message is for Alex at the Riverside Office. This is Green Hill Catering, calling about your order for this Friday. Thank you for ordering sixty rice boxes for your team meeting. I'm sorry, but we can't make sixty rice boxes this time, because one of our cooks is sick this week. We can make thirty rice boxes without any problem. If you change the other half of the order to another box, we can still deliver everything by twelve on Friday. If I were you, I'd choose the box that's one dollar cheaper than the rice box. It's our most popular box, and it's easy to eat at a meeting. Also, if you can confirm the new order by three tomorrow afternoon, delivery will be free. Please call me back at five five five, oh one four two. Thank you, and sorry again for the trouble."
+  },
+  {
+   "id": "f06-rp",
+   "file": "audio/f06-rp.mp3",
+   "kind": "listening",
+   "duration": 89.83,
+   "key": "d591996817b0a378aa42af1e1e0d495ca617a684127668af856afce0048a42a5",
+   "transcript": "Lakeview Hotel events office. How can I help you? Sure. How many people, and what time? Have you held an event like this before? If so, how did it go last time? I'm sorry, that day is almost full. We only have our large room, and it's eight hundred dollars. Let me see what I can do. I can offer you two options: the large room on your day for seven hundred dollars, or a smaller room the day before for five hundred. Which would you choose, and why? Alright. Would you like me to hold the room for you until Friday?"
+  },
+  {
+   "id": "f06-rp2",
+   "file": "audio/f06-rp2.mp3",
+   "kind": "listening",
+   "duration": 127.42,
+   "key": "800550345b6ade5ec6fa0be43beed819df7de24f9413dd3811d07348c8fa5b72",
+   "transcript": "Lakeview Hotel events office. How can I help you? Sure. How many people, and what time? Have you held an event like this before? If so, how did it go last time? I'm sorry, that day is almost full. We only have our large room, and it's eight hundred dollars. Let me see what I can do. I can offer you two options: the large room on your day for seven hundred dollars, or a smaller room the day before for five hundred. Which would you choose, and why? Alright. Would you like me to hold the room for you until Friday?"
+  },
+  {
+   "id": "f06-s1",
+   "file": "audio/f06-s1.mp3",
+   "kind": "speaking",
+   "duration": 32.4,
+   "key": "a4064dc034ce46bf5592c1b198a65d58a010463795edcb9f2de79068c7db74a9",
+   "transcript": "Hi, Dana. This is Alex from the Riverside Office. I'm calling about your quote for the brochures. Yes. Would it be possible to get them by May fifteenth? Our event starts on the sixteenth. That works. The price is a little high for us, though. If we order eight hundred, can you give us a discount? Thank you. If I were the only person deciding, I'd say yes now, but I have to check with my manager. I see. Could we use thinner paper instead to keep the price down? Great. I'll call you back tomorrow morning."
+  },
+  {
+   "id": "f06-s1-r",
+   "file": "audio/f06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 89.04,
+   "key": "f18ef841097378b7e425df4d8139a7c6082b4231b15f8914b1e1e7c76a52299b",
+   "transcript": "Hi, Dana. This is Alex from the Riverside Office. I'm calling about your quote for the brochures. Yes. Would it be possible to get them by May fifteenth? Our event starts on the sixteenth. That works. The price is a little high for us, though. If we order eight hundred, can you give us a discount? Thank you. If I were the only person deciding, I'd say yes now, but I have to check with my manager. I see. Could we use thinner paper instead to keep the price down? Great. I'll call you back tomorrow morning."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -2037,6 +2274,42 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアイウアウイアウアイウイイウアアウイアイウアイアウイアウイ"
+  },
+  "source/units/f04.md": {
+   "items": 31,
+   "keys": {
+    "ア": 10,
+    "イ": 11,
+    "ウ": 10
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウアイアウイイウアイイアイウウアイウアウイイアウイアウア"
+  },
+  "source/units/f05.md": {
+   "items": 31,
+   "keys": {
+    "ア": 11,
+    "イ": 11,
+    "ウ": 9
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアイウアウイイウアウアイイアウイアイアイイアウイアウア"
+  },
+  "source/units/f06.md": {
+   "items": 31,
+   "keys": {
+    "ア": 11,
+    "イ": 11,
+    "ウ": 9
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウアイウイアイウアイイウアイアウイアウアイイアウアイアウ"
   },
   "source/units/p00.md": {
    "items": 11,
