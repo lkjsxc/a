@@ -208,23 +208,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "e05",
+   "title": "入試の英作文",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "explain": 10,
+    "practice": 8,
+    "reading": 3,
+    "listening": 3,
+    "writing": 30,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 14,
-  "cards": 330,
-  "ankiCards": 660,
-  "apkgMedia": 660,
-  "siteAudio": 87,
-  "siteAudioSeconds": 5367.0,
-  "diagrams": 33,
-  "listening_tracks": 43,
-  "practice_basic": 166,
-  "practice_exam": 207,
-  "practice_items": 739,
-  "practice_standard": 128,
+  "units": 15,
+  "cards": 353,
+  "ankiCards": 706,
+  "apkgMedia": 706,
+  "siteAudio": 90,
+  "siteAudioSeconds": 5537.3,
+  "diagrams": 34,
+  "listening_tracks": 44,
+  "practice_basic": 174,
+  "practice_exam": 214,
+  "practice_items": 765,
+  "practice_standard": 132,
   "reading_passages": 18,
-  "speaking_tracks": 28
+  "speaking_tracks": 30
  },
  "audio": [
   {
@@ -426,6 +441,30 @@
    "duration": 90.48,
    "key": "4e236e2dabb20d53607b2428d21c52c72609e52e7a22c7e010be7c134e0f48f3",
    "transcript": "Ken, did Yuki tell you about her little brother and his card? Yes. First, he asked her to play a card game, but she was busy and got angry. After that, he made a good luck card for her exam, and she found it on her desk. Why do you think he made the card? I think he made it because he wanted to help his sister. You're right. He was sad, but he was kind to her. Yuki said sorry to him, and they played the card game together. That's a nice story. I'll make a card for my sister before her next test."
+  },
+  {
+   "id": "e05-l1",
+   "file": "audio/e05-l1.mp3",
+   "kind": "listening",
+   "duration": 47.21,
+   "key": "b44abac287c368011a3e3e396bd341c9ee3ac8bea398007329fd97bfca31ccee",
+   "transcript": "Hello, everyone. Today's writing is a message for the new first-year students. They will come to our school in April. Please write three or four sentences in English. First, tell them about one school event you enjoyed. Then write one thing they should do at our school. Please use the word because once. Give your message to me on Friday. Hello, everyone. Today's writing is a message for the new first-year students. They will come to our school in April. Please write three or four sentences in English. First, tell them about one school event you enjoyed. Then write one thing they should do at our school. Please use the word because once. Give your message to me on Friday."
+  },
+  {
+   "id": "e05-s1",
+   "file": "audio/e05-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.87,
+   "key": "2c28f3428d21e246d83d21b4966966b7dcd02bc94e761cb434b06436b1f73309",
+   "transcript": "Ken, can you check my answer to Ms. Green's question? Sure. Your first sentence answers the question, and your reason is clear. Thanks. How can I make it better? You gave only one reason. You need to write one more reason. I see. I'll add a sentence about the big libraries in the city. Can I read your answer now? Of course. Here you are. Your two reasons are good. How about adding an example for your second reason? Good idea. I'll write about the vegetables I want to grow."
+  },
+  {
+   "id": "e05-s1-r",
+   "file": "audio/e05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 88.18,
+   "key": "c9dbad8fa52e42aadbb4d2f9a87a72964651bcd587bacd367d365ae6e21e1daf",
+   "transcript": "Ken, can you check my answer to Ms. Green's question? Sure. Your first sentence answers the question, and your reason is clear. Thanks. How can I make it better? You gave only one reason. You need to write one more reason. I see. I'll add a sentence about the big libraries in the city. Can I read your answer now? Of course. Here you are. Your two reasons are good. How about adding an example for your second reason? Good idea. I'll write about the vegetables I want to grow."
   },
   {
    "id": "r01-l1",
@@ -977,6 +1016,19 @@
    "limit": 0.37,
    "longestRun": 3,
    "sequence": "アイアウエイアイウエイウウエアアウエイアアウイウイイイウイアイア"
+  },
+  "source/units/e05.md": {
+   "items": 18,
+   "keys": {
+    "ア": 6,
+    "イ": 4,
+    "ウ": 6,
+    "エ": 2
+   },
+   "maxShare": 0.33,
+   "limit": 0.38,
+   "longestRun": 2,
+   "sequence": "アイアイエウイアウエイアウアウウアウ"
   },
   "source/units/r01.md": {
    "items": 18,

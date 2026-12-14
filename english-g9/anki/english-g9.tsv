@@ -101,6 +101,29 @@ g9-e04-021	It was snowing, so we stayed home.	雪が降っていたので、私�
 g9-e04-022	Before I went to bed, I finished my homework.	寝る前に、宿題を終えました。	Before she went out, she took her umbrella.	出かける前に、彼女はかさを持っていきました。	B で始まる9語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
 g9-e04-023	Why did he feel sad?	彼はなぜ悲しく感じたのですか。	Why did she look surprised?	彼女はなぜ驚いたように見えたのですか。	W で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
 g9-e04-024	Which is the best title for this story?	この物語に最もよい題名はどれですか。	Which is the best color for my new room?	私の新しい部屋に最もよい色はどれですか。	W で始まる8語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e05-001	Thank you for your e-mail.	メールをありがとう。	Thank you for your nice postcard.	すてきな絵はがきをありがとう。	T で始まる5語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-002	I think this book is better than that one.	この本はあの本よりよいと思います。	I think the red cap is better than the blue one.	赤いぼうしは青いのよりよいと思います。	I で始まる9語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-003	I like trains better than buses.	私はバスより電車のほうが好きです。	My sister likes orange juice better than milk.	姉（妹）は牛乳よりオレンジジュースのほうが好きです。	I で始まる6語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-004	I&#x27;d like to visit Canada someday.	いつかカナダを訪れたいです。	I&#x27;d like to see the sea in Okinawa someday.	いつか沖縄の海を見たいです。	I で始まる6語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-005	First, we can learn a lot.	まず、私たちはたくさんのことを学べます。	First, it is good for our town.	まず、それは私たちの町によいです。	F で始まる6語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-006	Second, it is not expensive.	2つ目に、それは高くありません。	Second, we can walk there from school.	2つ目に、学校からそこまで歩いて行けます。	S で始まる5語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-007	For example, I often cook dinner for my family.	たとえば、私はよく家族のために夕食を作ります。	For example, we clean the classroom together every afternoon.	たとえば、私たちは毎日午後にいっしょに教室をそうじします。	F で始まる9語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-008	So I think walking is better.	だから、私は歩くほうがよいと思います。	So I think the library is the best place.	だから、図書館がいちばんよい場所だと思います。	S で始まる6語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-009	I don&#x27;t think so because it is very expensive.	とても高いので、私はそうは思いません。	I don&#x27;t think so because we have a lot of homework.	宿題がたくさんあるので、私はそうは思いません。	I で始まる9語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-010	It was cold, so I closed the window.	寒かったので、私は窓を閉めました。	It was sunny, so we had lunch in the park.	晴れていたので、私たちは公園で昼食を食べました。	I で始まる8語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-011	because	〜なので、〜だから	Tom is tired because he ran in the park.	公園で走ったので、トムはつかれています。	b で始まる7文字		E05 入試の英作文	english-g9::e05 english-g9::word
+g9-e05-012	friend	友だち	My friend lives near Midori Station.	私の友だちはみどり駅の近くに住んでいます。	f で始まる6文字		E05 入試の英作文	english-g9::e05 english-g9::word
+g9-e05-013	beautiful	美しい、きれいな	We saw a beautiful lake from the top of the mountain.	私たちは山の頂上から美しい湖を見ました。	b で始まる9文字		E05 入試の英作文	english-g9::e05 english-g9::word
+g9-e05-014	clear	わかりやすい、はっきりしている	Mr. Brown&#x27;s message was very clear.	ブラウン先生のメッセージはとてもわかりやすかったです。	c で始まる5文字		E05 入試の英作文	english-g9::e05 english-g9::word
+g9-e05-015	add a reason	理由を加える	Please add your address to this card.	このカードにあなたの住所を加えてください。	a で始まる3語		E05 入試の英作文	english-g9::e05 english-g9::phrase
+g9-e05-016	sentence	文	Can you write a short sentence in English?	英語で短い文を書けますか。	s で始まる8文字		E05 入試の英作文	english-g9::e05 english-g9::word
+g9-e05-017	Your reason is clear.	あなたの理由はわかりやすいです。	Thank you, Ken. Your map is very clear.	ありがとう、ケン。あなたの地図はとてもわかりやすいです。	Y で始まる4語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-018	How about adding an example?	例を加えてはどうですか。	How about adding a picture to your poster?	ポスターに絵を加えてはどうですか。	H で始まる5語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-019	You need one more sentence.	もう1文必要です。	You need one more ticket for your sister.	妹さんのためにチケットがもう1枚必要です。	Y で始まる5語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-020	How about going together?	いっしょに行くのはどうですか。	How about eating lunch together?	いっしょに昼食を食べるのはどうですか。	H で始まる4語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-021	There are three boys by the river.	川のそばに男の子が3人います。	There are five birds in the tall tree.	背の高い木に鳥が5羽います。	T で始まる7語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-022	The boy sitting by the window is Tom.	窓のそばに座っている男の子はトムです。	The boy running with a ball is my brother.	ボールを持って走っている男の子は私の兄（弟）です。	T で始まる8語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e05-023	The table shows that soccer is popular.	その表は、サッカーが人気があることを示しています。	The table shows that ten students have a dog.	その表は、10人の生徒が犬を飼っていることを示しています。	T で始まる7語		E05 入試の英作文	english-g9::e05 english-g9::sentence
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence

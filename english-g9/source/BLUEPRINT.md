@@ -445,3 +445,27 @@ Shared code: english-tools/build.py reading `voice: speakers` (each `Name: line`
 so G7, G8 and the adult course rebuild byte-identical); AUTHORING.md documents it.
 24 cards append the E04 subdeck (deck_offsets [..., e03, e04]); E03 now links on to E04.
 Next: E05 入試の英作文 (route above).
+
+## E05 入試の英作文 (staged 2026-12-15)
+
+Learner prose: Gemini Neon Web Task from the editor's item-by-item design, in which the design wrote every task, condition,
+model answer, weak answer, rewrite, option and answer in English (Gemini wrote the Japanese explanations, notes, translations
+and card examples); a subagent converted it, a fresh Opus read edited it, and the keys were placed with the seeded script
+(seed 2605), then the natural-order script. A writing page: three explanation sections (marking the conditions and how this
+page counts words; answering every question in an e-mail and adding one thing; the opinion order 答え → 理由2つ → 例 →
+まとめ), a 4-criterion rubric (内容・構成・語彙・文法・語数・形式, 2 points each), a traps table, keyed practice on
+conditions, common errors (because with no subject, spelling) and joining sentences, Tom's weak opinion answer with
+rewrite items (書き直し①–④) and his rewritten model, three open tasks (an e-mail reply, a picture description with There is /
+are, the present progressive and a noun described from behind, an opinion of 25–50 words), each with an 8-point and a
+6-point model scored line by line, a transfer card, one listening track (Mr. Brown sets a message for the new first-year
+students) with a writing task, and a speaking dialogue on the rubric. No new grammar; 26 keyed items, 23 cards.
+Key rules: each condition item has one option that meets every printed condition and its note names what each other option
+breaks; open tasks are not keyed (models and the rubric are printed openly, as in earlier 書く sections); every model's word
+count follows the page's counting rule.
+Blind solve (fresh Sonnet): 18/18 keys; applied from its flags: the because-with-no-subject item also accepts because it
+rained hard, and the listening writing task says 語数・形式 is scored on the number of sentences and capitals / periods.
+Kept: 書き直し② ウ (when) is grammatical but the stem asks for (3) 理由として, and its note says when is not a reason.
+Audio: card 015 is the phrase add a reason (a lone add was heard as That); one speak line says You need to write one more
+reason.; asr-review entry eg9-e05-022-w (boy heard as body by small.en; medium.en exact); 764/796 exact, 0 unresolved.
+23 cards append the E05 subdeck (deck_offsets [..., e04, e05]); E04 now links on to E05.
+Next: R03 中3 入試形式の総合テスト (route above).
