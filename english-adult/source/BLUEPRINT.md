@@ -42,14 +42,14 @@ so names and places recur across units; new staff names per unit.
 | V01 | 人を採用する（求人・応募・研修の語彙） | applicant, candidate, qualification, vacancy, recruit, reference, temporary, contract, supervisor, personnel, evaluate, trainee, orientation | 60 |
 | V02 | お金を払う・請求する（経理の語彙） | expense, reimburse, transfer, estimate, revenue, profit, overdue, deposit, annual / quarterly | 60 |
 | V03 | 注文と配送（物流の語彙） | shipment, inventory, stock, supplier, dispatch, tracking, fragile, quantity, bulk, assemble, manufacture | 60 |
-| V04 | 宣伝して売る（販売とマーケティングの語彙） | advertise, campaign, promotion, competitor, demand, retail, wholesale, brand, figure, feedback, target, region, consumer | 60 |
+| V04 | 宣伝して売る（販売とマーケティングの語彙） | advertise, campaign, slogan, competitor, demand, retail, wholesale, brand, forecast, feedback, target, region, consumer | 60 |
 | V05 | 出張と会議・行事（予定と手配の語彙） | itinerary, accommodation, venue, registration, attendee, reception, postpone, keynote, refreshments, transportation | 60 |
 | V06 | 建物と設備（施設管理の語彙） | renovation, tenant, landlord, lease, facility, utilities, inspection, contractor, install, access, temporarily | 60 |
 | V07 | 機器とサポート（ITと顧客対応の語彙） | upgrade, device, subscription, warranty, compatible, feature, inquiry, troubleshoot, technician, malfunction, valid | 60 |
 | V08 | 地域と暮らし（行政・健康・環境の語彙） | resident, regulation, permit, donation, insurance, prescription, emission, recycle, commute, pollution | 60 |
 | C06 | 語彙のまとめチェック | cumulative V01-V08: about 40 receptive items tagged by unit (meaning in context, word form, collocation), one article read under time; routing back to the weak units; no cards | 30 |
 
-First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Built 2026-12-15: V01-V03 (M01's last routing row and a T01/T02 row for unknown words link V01). Targets are checked before drafting:
+First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Built 2026-12-15: V01-V03 and V04-V06 (M01's last routing row and a T01/T02 row for unknown words link V01). Targets are checked before drafting:
 no card's headword repeats an existing adult card (no duplicate `en`); at least 20 of a unit's 30 card headwords are CEFR-J
 B1/B2 entries or topic words outside CEFR-J that business and service texts use often (invoice, warehouse, itinerary);
 A1/A2 words appear only as members of a word family. A word that already occurs once in a T01/T02/K passage still counts as new:

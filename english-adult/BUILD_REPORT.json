@@ -677,22 +677,64 @@
     "check": 6
    },
    "total": 60
+  },
+  {
+   "id": "v04",
+   "title": "宣伝して売る（販売とマーケティングの語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v05",
+   "title": "出張と会議・行事（予定と手配の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v06",
+   "title": "建物と設備（施設管理の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 47,
-  "cards": 567,
-  "ankiCards": 1134,
-  "apkgMedia": 1134,
-  "siteAudio": 280,
-  "siteAudioSeconds": 26231.9,
+  "units": 50,
+  "cards": 657,
+  "ankiCards": 1314,
+  "apkgMedia": 1314,
+  "siteAudio": 292,
+  "siteAudioSeconds": 28025.0,
   "diagrams": 46,
-  "listening_tracks": 207,
-  "practice_basic": 444,
-  "practice_items": 1745,
-  "practice_standard": 360,
-  "reading_passages": 68,
-  "speaking_tracks": 68
+  "listening_tracks": 210,
+  "practice_basic": 489,
+  "practice_items": 1901,
+  "practice_standard": 396,
+  "reading_passages": 74,
+  "speaking_tracks": 74
  },
  "audio": [
   {
@@ -2934,11 +2976,105 @@
    "duration": 100.92,
    "key": "3f728bf4a7b475e7bf6cc237a48d67342d8e9bd5e2e2541d27af4e5f60b9e291",
    "transcript": "We check the inventory every Monday morning. That recycled copy paper is out of stock right now. Please load those heavy boxes onto a wooden pallet. We need to assemble twelve desks before Friday. The team found three defective chairs in the warehouse. Workers wrap each fragile glass panel in thick paper. Every desk must meet the school district's specifications. We will dispatch the first shipment tomorrow morning. We sent the customer a tracking number by email. This delivery requires a signature from the recipient."
+  },
+  {
+   "id": "v04-l1",
+   "file": "audio/v04-l1.mp3",
+   "kind": "listening",
+   "duration": 275.45,
+   "key": "057b108151903946ded38433b2985387edbf33617b685019d4036b5ecca8f08a",
+   "transcript": "Thanks for coming, Peter. Have you looked at the early sales numbers for Harbor Green? Yes, Nina. Our new brand had a strong first two months, and wholesale demand was higher than we expected. That's good to hear. Did the price cut by our main competitor hurt us much? A little. Retail sales dropped by about six percent in June, and our regional distributor reported slower reorders. I spoke with Amy Chen yesterday, and her feedback was very encouraging. Really? What did she say about shoppers in Lakeview? She said her loyal customers prefer our thick recycled paper, even though the competitor is cheaper now. This fits our reputation for quality. Still, we need a clear plan to boost sales in July. I agree. So should we expand the campaign into neighboring towns, or change our target customers? Changing our target market now would be risky. Small offices and students already like the product. True. Let's keep the same customers and the same towns for now, so we can use our budget more wisely. Right. Instead of paying for an expensive radio commercial, let's put the money into the summer bundle offer. A notebook and folder set could work well, especially if we feature it in the July catalog. And we could sponsor the Lakeview summer book fair. That would give us some free local publicity. Good idea. With that extra attention, I think July sales can exceed our target, just as the forecast says. And we can keep the whole line profitable without cutting our prices. Then let's do it. I'll update the catalog draft and contact the book fair organizers today. Great. I'll call our distributor this afternoon to explain the bundle offer. Thanks for coming, Peter. Have you looked at the early sales numbers for Harbor Green? Yes, Nina. Our new brand had a strong first two months, and wholesale demand was higher than we expected. That's good to hear. Did the price cut by our main competitor hurt us much? A little. Retail sales dropped by about six percent in June, and our regional distributor reported slower reorders. I spoke with Amy Chen yesterday, and her feedback was very encouraging. Really? What did she say about shoppers in Lakeview? She said her loyal customers prefer our thick recycled paper, even though the competitor is cheaper now. This fits our reputation for quality. Still, we need a clear plan to boost sales in July. I agree. So should we expand the campaign into neighboring towns, or change our target customers? Changing our target market now would be risky. Small offices and students already like the product. True. Let's keep the same customers and the same towns for now, so we can use our budget more wisely. Right. Instead of paying for an expensive radio commercial, let's put the money into the summer bundle offer. A notebook and folder set could work well, especially if we feature it in the July catalog. And we could sponsor the Lakeview summer book fair. That would give us some free local publicity. Good idea. With that extra attention, I think July sales can exceed our target, just as the forecast says. And we can keep the whole line profitable without cutting our prices. Then let's do it. I'll update the catalog draft and contact the book fair organizers today. Great. I'll call our distributor this afternoon to explain the bundle offer."
+  },
+  {
+   "id": "v04-r1",
+   "file": "audio/v04-r1.mp3",
+   "kind": "reading",
+   "duration": 165.5,
+   "key": "f5c8c9d01278a802a8c827d21974c5dc55f7952fc5fdc5b7eec9b7221bfc02ab",
+   "transcript": "Harbor Point Supplies, a mid-sized office-supply company based on Maple Avenue in Lakeview, decided last year to launch its own brand of recycled stationery. The new line, called Harbor Green, includes thick notebooks and durable folders made entirely from recycled paper. For years, the company had only distributed products made by outside manufacturers, so creating an original brand was a major step. Marketing manager Nina Clark explained that consumer demand for eco-friendly office supplies has grown steadily across the region over the past three years. To build publicity before the April launch, Clark's team planned a focused campaign with a simple slogan: \"Better Paper, Lighter Footprint.\" Instead of paying for an expensive television commercial, they chose to advertise in local newspapers, print a colorful catalog, and sponsor a river cleanup in Lakeview. They also invited local teachers and designers to test the notebooks and endorse the line on social media. By targeting small offices and university students rather than large corporate customers, Harbor Point Supplies kept its marketing costs low while reaching people who care about the growing trend toward greener products. The company sells Harbor Green through two main channels: retail partnerships with independent shops in Lakeview, and wholesale orders handled by a regional distributor that serves neighboring towns. Amy Chen, who owns a small stationery shop near the Lakeview train station, placed the merchandise next to her front counter. According to Chen, shoppers who tried one notebook often came back within weeks, showing a strong preference for the smooth recycled pages. That early customer feedback convinced sales director Peter Lang that the brand was already earning a solid reputation for quality. However, the launch has not been without challenges. In June, a much larger national competitor cut its retail prices by fifteen percent, causing Harbor Green sales in some towns to decline slightly. Rather than matching the discount and reducing its profit margin, Harbor Point Supplies relied on its loyal local buyers and added a summer bundle offer to boost sales. The latest quarterly forecast shows that sales are still on track to exceed the original target, and the line is expected to become profitable ahead of schedule. If orders remain steady through the autumn, Lang plans to expand distribution into two neighboring counties next year."
+  },
+  {
+   "id": "v04-s1",
+   "file": "audio/v04-s1.mp3",
+   "kind": "speaking",
+   "duration": 43.73,
+   "key": "b29a963443b82ca8b0664a8db0735e1dcc6325ff660ac640d339ef4b97a7ff2e",
+   "transcript": "We plan to launch a new brand in April. Our new radio commercial runs every morning on local stations. The company will sponsor a local event this summer. There is strong demand for recycled paper notebooks. Customer feedback helps us improve our products. Our main competitor lowered its prices last week. This new campaign should boost our sales in July. We sell to stores through a regional distributor. Sales are expected to exceed the target this month. The recycled notebooks have become a profitable product line."
+  },
+  {
+   "id": "v04-s1-r",
+   "file": "audio/v04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 101.95,
+   "key": "8424da5cd777da3d24f608ae7ab3e4054fe4f974db682458ad8c699c64c8169f",
+   "transcript": "We plan to launch a new brand in April. Our new radio commercial runs every morning on local stations. The company will sponsor a local event this summer. There is strong demand for recycled paper notebooks. Customer feedback helps us improve our products. Our main competitor lowered its prices last week. This new campaign should boost our sales in July. We sell to stores through a regional distributor. Sales are expected to exceed the target this month. The recycled notebooks have become a profitable product line."
+  },
+  {
+   "id": "v05-l1",
+   "file": "audio/v05-l1.mp3",
+   "kind": "listening",
+   "duration": 335.83,
+   "key": "5788c00178c51ee167f7237a0a4b71a4e3c8a0f6c11a6dbfbf891b5581599d3d",
+   "transcript": "Good afternoon, everyone, and thank you for coming to this short briefing before tomorrow's trip. First, please look at the updated itinerary I sent you this morning, because our departure time has changed. The direct train isn't running tomorrow, so we'll leave Lakeview Station at seven fifteen on a local train. There's a forty-minute layover on the way, and we'll have to change platforms, so please bring light luggage. We arrive in Westbrook at ten fifty-five. I've booked hotel accommodations two blocks from the station, but we can't check in until three. So we'll take the free shuttle straight from the station to the venue. At the convention center, please go to the registration desk in the lobby and pick up your badge. You'll need a photo ID and the confirmation number from my email. Julia Hayes, the conference organizer, told me that our display boxes will be at Booth fourteen by twelve thirty. Adam and I will set up the booth and work there until three, and the other two of you will take over until six. Also, the opening keynote has been postponed to one thirty, so the afternoon refreshments will be served at three. At six, everyone is invited to the welcome reception in the Garden Room, where a catering company will serve dinner. That means your daily meal allowance of fifty dollars is only for lunch tomorrow. Please keep your lunch receipts and give them to the accounting office when we get back. You don't need receipts for the train fare or the hotel, because the company has already paid for those. Finally, before you go home tonight, please check that you have your confirmation number, and reply to my email if anything is missing. See you at the station at seven tomorrow. Good afternoon, everyone, and thank you for coming to this short briefing before tomorrow's trip. First, please look at the updated itinerary I sent you this morning, because our departure time has changed. The direct train isn't running tomorrow, so we'll leave Lakeview Station at seven fifteen on a local train. There's a forty-minute layover on the way, and we'll have to change platforms, so please bring light luggage. We arrive in Westbrook at ten fifty-five. I've booked hotel accommodations two blocks from the station, but we can't check in until three. So we'll take the free shuttle straight from the station to the venue. At the convention center, please go to the registration desk in the lobby and pick up your badge. You'll need a photo ID and the confirmation number from my email. Julia Hayes, the conference organizer, told me that our display boxes will be at Booth fourteen by twelve thirty. Adam and I will set up the booth and work there until three, and the other two of you will take over until six. Also, the opening keynote has been postponed to one thirty, so the afternoon refreshments will be served at three. At six, everyone is invited to the welcome reception in the Garden Room, where a catering company will serve dinner. That means your daily meal allowance of fifty dollars is only for lunch tomorrow. Please keep your lunch receipts and give them to the accounting office when we get back. You don't need receipts for the train fare or the hotel, because the company has already paid for those. Finally, before you go home tonight, please check that you have your confirmation number, and reply to my email if anything is missing. See you at the station at seven tomorrow."
+  },
+  {
+   "id": "v05-r1",
+   "file": "audio/v05-r1.mp3",
+   "kind": "reading",
+   "duration": 156.14,
+   "key": "13212ba37ab9ce7626b7520c4a700a1dd4b9f8ff334bedc09a5ea8a9662a6b92",
+   "transcript": "Next Thursday, four employees from Harbor Point Supplies will travel to the city of Westbrook for a two-day regional trade conference for office and school suppliers. The event will be held at the Westbrook Convention Center, a large modern venue about three hours from Lakeview by train. The company has rented a booth in the main exhibition hall. Sales representative Adam Price and three colleagues will meet buyers from schools and offices, show the new Harbor Green notebooks and discuss bulk orders. Events coordinator Grace Miller has spent the past month planning every detail of the trip. She completed online registration for all four employees, booked hotel accommodations near Westbrook Station and arranged transportation to and from their destination. After she received confirmation from the hotel and from Julia Hayes, the conference organizer, she sent each traveler a detailed itinerary. Each employee will also receive a daily meal allowance of fifty dollars for lunch and dinner, while the train fare and the hotel are paid directly by the company. The plan changed last week. Because of track repairs, the direct morning train will not run on Thursday, so Miller had to rewrite the itinerary. The team will now take a slower local train with a forty-minute layover, which moves their departure from Lakeview to seven fifteen. Because they must change trains on the way, everyone will travel with light luggage. At Westbrook Station, a free shuttle will take them straight to the convention center. The conference program offers something for every attendee. It opens with a keynote speech on reducing packaging waste, followed by a practical workshop on running a warehouse and an afternoon seminar on how schools choose their suppliers. On the second day, the company's operations manager will speak on a panel about reliable deliveries. Every participant must wear a name badge to enter a session, and a local catering company will serve light refreshments between the talks. On Thursday evening, a welcome reception in the Garden Room will give visitors a chance to meet people from other companies and enjoy the hospitality of Westbrook's business community. Before the doors open, Miller will coordinate with Hayes so that the company's display boxes arrive at the booth on time. For Harbor Point Supplies, the trip is an important step toward finding new customers outside Lakeview."
+  },
+  {
+   "id": "v05-s1",
+   "file": "audio/v05-s1.mp3",
+   "kind": "speaking",
+   "duration": 41.98,
+   "key": "c7451a4c54c95c75085f19b20e4dfdfba99225de1420ddd304ee502c55e5f5dd",
+   "transcript": "Please check the detailed itinerary before you leave. Grace Miller books hotel accommodations for every business trip. Our departure time has changed to seven fifteen. We have a forty-minute layover before the next train. You can take the free shuttle from the station. Each of us gets a daily meal allowance. Four of our staff will attend a trade conference. Please complete online registration by Friday afternoon. Our sales manager will speak on a panel. They will serve light refreshments after the opening session."
+  },
+  {
+   "id": "v05-s1-r",
+   "file": "audio/v05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 100.08,
+   "key": "e117318c20e0e71e5d23d3e8baac82c11f6bf2684a9e6a5abb62b3a2ba518951",
+   "transcript": "Please check the detailed itinerary before you leave. Grace Miller books hotel accommodations for every business trip. Our departure time has changed to seven fifteen. We have a forty-minute layover before the next train. You can take the free shuttle from the station. Each of us gets a daily meal allowance. Four of our staff will attend a trade conference. Please complete online registration by Friday afternoon. Our sales manager will speak on a panel. They will serve light refreshments after the opening session."
+  },
+  {
+   "id": "v06-l1",
+   "file": "audio/v06-l1.mp3",
+   "kind": "listening",
+   "duration": 281.69,
+   "key": "147e394bc98f2fe745d313a01f3eb56f1aab5e850aa6b9b0cf8970e57b4c9359",
+   "transcript": "Ridgeway Properties, Helen Ward speaking. Hi Helen, this is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at eight. Great. And is the vacant second floor in the adjacent building still ready for Sandra's team to occupy temporarily? Yes, it's fully furnished and quite spacious. Our security team set up thirty access cards this morning. Can I pick them up on Friday afternoon? Sure, just stop by the security desk after three o'clock. Thanks. I also wanted to check the dates when the utilities will be shut off. Is it still Saturday the sixteenth and Saturday the thirtieth? Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third-floor break room, so on the sixteenth the water will stay off two hours longer, until six in the evening. I see. What about the power? Will the electrician finish on time? Yes, the power will come back on at four as planned, and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week? Only on Monday the eighteenth, until noon, while a crane lifts the new heating unit onto the roof. Okay, I'll let our staff know. And is the city safety inspection still on Thursday, June eighteenth? Yes, the inspector is coming at one o'clock that afternoon. Before then, please keep every hallway clear, so there's no tripping hazard. Understood. I'll send an e-mail to Sandra and the rest of the staff right after this call. Good. And I'll send you the plumber's updated report by the end of the day. Thanks, Helen. Talk to you on Friday. Ridgeway Properties, Helen Ward speaking. Hi Helen, this is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at eight. Great. And is the vacant second floor in the adjacent building still ready for Sandra's team to occupy temporarily? Yes, it's fully furnished and quite spacious. Our security team set up thirty access cards this morning. Can I pick them up on Friday afternoon? Sure, just stop by the security desk after three o'clock. Thanks. I also wanted to check the dates when the utilities will be shut off. Is it still Saturday the sixteenth and Saturday the thirtieth? Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third-floor break room, so on the sixteenth the water will stay off two hours longer, until six in the evening. I see. What about the power? Will the electrician finish on time? Yes, the power will come back on at four as planned, and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week? Only on Monday the eighteenth, until noon, while a crane lifts the new heating unit onto the roof. Okay, I'll let our staff know. And is the city safety inspection still on Thursday, June eighteenth? Yes, the inspector is coming at one o'clock that afternoon. Before then, please keep every hallway clear, so there's no tripping hazard. Understood. I'll send an e-mail to Sandra and the rest of the staff right after this call. Good. And I'll send you the plumber's updated report by the end of the day. Thanks, Helen. Talk to you on Friday."
+  },
+  {
+   "id": "v06-r1",
+   "file": "audio/v06-r1.mp3",
+   "kind": "reading",
+   "duration": 152.54,
+   "key": "3f979daa1ac69da759680da50a0d4f1d491a2e2da26981bcb3ef47517be7812d",
+   "transcript": "Harbor Point Supplies will begin a six-week renovation of its Maple Avenue head office next Monday. The company has been a tenant in the three-story property for eight years, since it signed a ten-year lease with its landlord, Ridgeway Properties. Because the building is about thirty years old, several major systems now need upgrading. According to facilities manager Greg Walker, the project will modernize the heating and ventilation, replace aging kitchen appliances, and install a quieter, more energy-efficient elevator. To keep daily operations running smoothly during construction, Harbor Point Supplies has arranged to relocate thirty staff members temporarily to the adjacent office building. The second floor there has been vacant since last autumn and is already furnished with desks, chairs and meeting tables. Office manager Sandra Hill, whose customer support team will occupy the spacious floor for six weeks, said the short move will spare her staff from constant drilling noise and dust. Ridgeway Properties has hired a local building contractor to carry out the work. On the first two days, a licensed electrician and a plumber will check the wiring and pipes. This matters because a small water leak was recently found behind the third-floor break room. While heavy equipment is brought onto the premises, access to the east staircase and the loading area will be restricted. The utilities, mainly water and power, will also be shut off on two Saturdays so that weekday business is not disrupted. Safety remains the top priority throughout the project. Security staff will issue temporary access cards for the building next door and check workers' badges at the front desk. Workers have been asked to keep hallways clear of tools and cables so that they do not become a tripping hazard. If an alarm sounds, employees and workers must evacuate the facility immediately through the north exit. There will also be a brief closure of the main parking lot on the second Monday, while a crane lifts a new heating unit onto the roof. When the work is finished, a city safety inspection is scheduled for the last Thursday of the project. Walker and Helen Ward, the property manager at Ridgeway Properties, expect the upgraded building to cut energy costs by about fifteen percent and to give all one hundred twenty employees a healthier place to work."
+  },
+  {
+   "id": "v06-s1",
+   "file": "audio/v06-s1.mp3",
+   "kind": "speaking",
+   "duration": 41.28,
+   "key": "f8b009fff8fc330ddf4dd6f648203781955a8ae389f0d03457bbfbceac6ff138",
+   "transcript": "We signed a five-year lease for this building. Our sales team occupies the third floor. Several departments will relocate temporarily next month. The renovation work begins on Monday morning. A licensed electrician will install the new lights. Please report any water leak to the facilities team. The city carries out a safety inspection every year. The utilities will be shut off on Saturday. Employees need an access card at the entrance. Everyone must evacuate the building during a fire drill."
+  },
+  {
+   "id": "v06-s1-r",
+   "file": "audio/v06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 96.96,
+   "key": "c441976f206634ff0b8cb29314c999cc40a0ddb18820a9236025fba0268dd75c",
+   "transcript": "We signed a five-year lease for this building. Our sales team occupies the third floor. Several departments will relocate temporarily next month. The renovation work begins on Monday morning. A licensed electrician will install the new lights. Please report any water leak to the facilities team. The city carries out a safety inspection every year. The utilities will be shut off on Saturday. Employees need an access card at the entrance. Everyone must evacuate the building during a fire drill."
   }
  ],
- "spellingUnknown": [
-  "financials (source/units/v02.md:practice item 2)"
- ],
+ "spellingUnknown": [],
  "choiceKeyBalance": {
   "source/units/a01.md": {
    "items": 13,
@@ -3468,6 +3604,45 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "ウアエイエアウウイエアウアエイアウイエアウイアウエイエイアウイエウアエイアウ"
+  },
+  "source/units/v04.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 8,
+    "エ": 10
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "イエアウアエイアウイエイエアウエアウイエアイエウアイエアウイイウアエウイエア"
+  },
+  "source/units/v05.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 8,
+    "ウ": 10,
+    "エ": 10
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "ウアエイエウアイエアウイエアウエアイウアエイアウエウイエアウイエアエウイウア"
+  },
+  "source/units/v06.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 9,
+    "ウ": 10,
+    "エ": 9
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "ウアエイエアウアイエウイウアエアウイエアウイアエイウエイウアウアエイエアイウ"
   }
  },
  "tts": {

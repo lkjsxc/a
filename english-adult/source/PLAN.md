@@ -55,7 +55,7 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | A2 Practical | Handle services, appointments, travel problems, simple workplace talk and e-mails | A1+ | none planned; new material |
 | B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |
 | B2 Work and public life | Follow three-person discussions and two-minute talks, read articles and three linked documents under time, speak for a minute and defend a view, write 150–200 word reports, complaints and proposals | B1 | none |
-| B2+ Vocabulary breadth (V01-V08, C06; mapped 2026-12-14, V01-V03 built 2026-12-15) | Recognise and use about 240 more B1-B2 work and public-life words with their families and collocations, read 330-400 word articles in about 5 minutes | B2 | none |
+| B2+ Vocabulary breadth (V01-V08, C06; mapped 2026-12-14, V01-V06 built 2026-12-15) | Recognise and use about 240 more B1-B2 work and public-life words with their families and collocations, read 330-400 word articles in about 5 minutes | B2 | none |
 | TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B2 | none |
 | Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B2, running alongside TOEIC preparation | none |
 
@@ -145,6 +145,8 @@ V01-V03 (B2+ 語彙を広げる, first increment of the V stage in BLUEPRINT.md)
 words outside it, none repeating an existing adult card), word families, collocations, 24 practice items, a 330-400 word
 article read under time, two linked documents, a two-person conversation or a talk, four own-life sentences, an 8-item check and
 30 cards. M01's last routing row and a new T01/T02 row for unknown words link V01.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06, V01-V03.
+V04-V06 (second increment) continue at the same company: selling and marketing a new own brand (V04), a trip to a
+regional trade conference (V05) and a renovation of the leased head office (V06), in the same lesson shape.
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06, V01-V06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.
