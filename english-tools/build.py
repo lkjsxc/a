@@ -31,6 +31,7 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import zipfile
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
@@ -814,7 +815,8 @@ def spelling(compiler: Compiler) -> list[str]:
 # transcript go through asr_canon, so these never hide a wrong word, only a different spelling.
 ASR_SPELLING = {"ok": "okay", "cancelled": "canceled", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
                 "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math",
-                "harborview": "harbor view"}
+                "harborview": "harbor view", "over time": "overtime",
+                "back order": "backorder", "back ordered": "backordered", "intransit": "in transit", "eastside": "east side"}
 
 
 NUM_UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine".split())} | {"oh": 0}
@@ -851,6 +853,8 @@ def asr_canon(text: str, digits: bool = False) -> list[str]:
     from num2words import num2words
     if digits:
         text = re.sub(r"(?<=\d)-(?=\d)", "", text)  # phone numbers: 555-218-047
+    # Fold accents (résumé, café) so the script and Whisper's plain spelling compare as the same word.
+    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
     text = text.replace("’", "'").replace("Mr.", "Mister").replace("Ms.", "Miz").replace("Mrs.", "Missus").replace("M.S.", "Miz")
     text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)  # thousands separator: Whisper writes "two thousand yen" as "2,000 yen" (before the $ rule)
     text = re.sub(r"(?<=\d)\s?%", " percent", text)  # Whisper writes "eighty percent" as "80%"

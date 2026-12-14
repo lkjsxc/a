@@ -635,22 +635,64 @@
     "practice": 40
    },
    "total": 50
+  },
+  {
+   "id": "v01",
+   "title": "人を採用する（求人・応募・研修の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v02",
+   "title": "お金を払う・請求する（経理の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v03",
+   "title": "注文と配送（物流の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 44,
-  "cards": 477,
-  "ankiCards": 954,
-  "apkgMedia": 954,
-  "siteAudio": 268,
-  "siteAudioSeconds": 24463.7,
+  "units": 47,
+  "cards": 567,
+  "ankiCards": 1134,
+  "apkgMedia": 1134,
+  "siteAudio": 280,
+  "siteAudioSeconds": 26231.9,
   "diagrams": 46,
-  "listening_tracks": 204,
-  "practice_basic": 399,
-  "practice_items": 1589,
-  "practice_standard": 324,
-  "reading_passages": 62,
-  "speaking_tracks": 62
+  "listening_tracks": 207,
+  "practice_basic": 444,
+  "practice_items": 1745,
+  "practice_standard": 360,
+  "reading_passages": 68,
+  "speaking_tracks": 68
  },
  "audio": [
   {
@@ -2796,9 +2838,107 @@
    "duration": 86.11,
    "key": "66d32b3429c855db4b6e905c0e877bd807b7c98296ff9805d351d20d2504876f",
    "transcript": "May I have your attention, please? I have an update about this afternoon's airport shuttle, which Silverline Travel has arranged for conference guests. Our closing panel discussion has been extended by thirty minutes, so it will now end at two ten instead of one forty. If you're staying until the end of the panel and you need to get off at Stonebridge Station, you'll miss the earlier local bus. In that case, please take the next local shuttle after the panel finishes. Express buses go directly to Clearwater Airport for nineteen dollars, while local buses cost thirteen dollars. If you haven't bought a ticket yet, you can buy one at the Silverline Travel desk in the main lobby by credit card or with your phone. Please remember that drivers can't accept cash on the bus. All shuttles leave from the west entrance, and boarding begins ten minutes before each departure."
+  },
+  {
+   "id": "v01-l1",
+   "file": "audio/v01-l1.mp3",
+   "kind": "listening",
+   "duration": 291.12,
+   "key": "5b349f4afc7c261738bdd7d56fea471461f8808d55f7bec948242cbf0d22c790",
+   "transcript": "Good morning, Raymond. Thanks for looking over the shortlist for the warehouse supervisor vacancy. Happy to help, Laura. Rachel Grant and our other final candidate both look well qualified on paper. Yes, and Rachel's references were especially impressive. She has six years of experience and a forklift license. Let's interview both of them this Thursday in Conference Room Two. Does ten o'clock work for Rachel? Ten o'clock is fine for her, and we can see the second candidate at one thirty. Sounds good. Did they both submit their full applications and work history? They did. I'll print both files for the meeting so that we can evaluate their experience side by side. Great. What about the six temporary workers we need to recruit for the busy autumn season? Four have already signed their contracts, and the other two will come to the personnel office tomorrow afternoon. That's a relief. Having them on board will cut down on overtime for our full-time crew. Exactly. All the new staff, including our office trainee, Jason Park, will attend orientation next Monday at nine o'clock. Will you cover payroll and the safety rules during the morning session? I'll explain payroll and the contracts first, and then you could give everyone a tour of the second floor. Sure, I can do that. Who will be Jason's mentor during his three-month probation period? I asked the senior clerk in accounting, and she was very enthusiastic about helping him learn the daily tasks. That's a great match. After ninety days, we'll sit down and evaluate everyone's progress together. Right. Could you send me your interview questions before Wednesday afternoon so that I can prepare the folders? Of course. I'll email them to you right after lunch today. Good morning, Raymond. Thanks for looking over the shortlist for the warehouse supervisor vacancy. Happy to help, Laura. Rachel Grant and our other final candidate both look well qualified on paper. Yes, and Rachel's references were especially impressive. She has six years of experience and a forklift license. Let's interview both of them this Thursday in Conference Room Two. Does ten o'clock work for Rachel? Ten o'clock is fine for her, and we can see the second candidate at one thirty. Sounds good. Did they both submit their full applications and work history? They did. I'll print both files for the meeting so that we can evaluate their experience side by side. Great. What about the six temporary workers we need to recruit for the busy autumn season? Four have already signed their contracts, and the other two will come to the personnel office tomorrow afternoon. That's a relief. Having them on board will cut down on overtime for our full-time crew. Exactly. All the new staff, including our office trainee, Jason Park, will attend orientation next Monday at nine o'clock. Will you cover payroll and the safety rules during the morning session? I'll explain payroll and the contracts first, and then you could give everyone a tour of the second floor. Sure, I can do that. Who will be Jason's mentor during his three-month probation period? I asked the senior clerk in accounting, and she was very enthusiastic about helping him learn the daily tasks. That's a great match. After ninety days, we'll sit down and evaluate everyone's progress together. Right. Could you send me your interview questions before Wednesday afternoon so that I can prepare the folders? Of course. I'll email them to you right after lunch today."
+  },
+  {
+   "id": "v01-r1",
+   "file": "audio/v01-r1.mp3",
+   "kind": "reading",
+   "duration": 156.34,
+   "key": "19456975c10dc238fdd7f4a8d6e9ae50fc3f0a951181192a0038c792611f9014",
+   "transcript": "Harbor Point Supplies is preparing for its busiest year since the company opened on Maple Avenue twelve years ago. Because orders from schools and local offices have grown steadily, the company is opening a second floor in its east-side warehouse this October. To keep deliveries on schedule, the personnel department has announced several new jobs: a full-time warehouse supervisor on a permanent contract, six temporary staff for the autumn rush, and one office trainee. Laura Bennett, the personnel manager, says the company aims to recruit locally whenever possible. The biggest vacancy is the warehouse supervisor position, which offers a competitive salary and clear responsibility for daily packing, safety checks and shift planning. Every applicant must submit an application, a short summary of their work history and the names of two professional references by the end of the month. One key requirement is a valid forklift license, although the company also values strong communication skills. So far, the response from Lakeview residents has been impressive. More than forty people have applied, and Bennett has already placed four well-qualified candidates on the shortlist for interviews next week. Among them is Rachel Grant, who previously managed a distribution team in a neighboring town. Raymond Cole, the operations director, noted that the seasonal workers will help the warehouse handle peak orders without forcing regular staff to work excessive overtime. Once hired, all new staff will attend a full-day orientation at the Maple Avenue office to review workplace rules and payroll procedures. Each newcomer will also be paired with an experienced mentor during a three-month probation period. For example, Jason Park, the enthusiastic office trainee who joins the company next Monday, will spend his first weeks beside a senior clerk, learning how customer accounts are handled. At the end of the ninety-day period, managers will evaluate each employee's progress and discuss future goals. Bennett explains that Harbor Point Supplies prefers to support long-term careers rather than simply fill short-term gaps. Several current team leaders began as temporary workers and earned a promotion after showing that they were reliable on the floor. Because staff feel supported from their first week, very few employees choose to resign, which makes the company one of Lakeview's most stable employers."
+  },
+  {
+   "id": "v01-s1",
+   "file": "audio/v01-s1.mp3",
+   "kind": "speaking",
+   "duration": 47.11,
+   "key": "3645e93af37d914de6e9f2a9e8af4b64a14d82b2438b29f2a198221d32156575",
+   "transcript": "We need to fill a vacancy for a warehouse supervisor. The job is a full-time position on a permanent contract. We also want to recruit six temporary workers this autumn. Every applicant must submit an application by Friday. Please give us the names of two professional references. Four well-qualified candidates have made the shortlist. All new staff attend orientation on Monday morning. An experienced mentor will help our new office trainee. New employees complete a three-month probation period. The supervisor will evaluate performance before any promotion."
+  },
+  {
+   "id": "v01-s1-r",
+   "file": "audio/v01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 109.94,
+   "key": "4bc307f5095ab05fefa91645b2b1d631ea81f0374c7b29113a58d3c25fd3bcc6",
+   "transcript": "We need to fill a vacancy for a warehouse supervisor. The job is a full-time position on a permanent contract. We also want to recruit six temporary workers this autumn. Every applicant must submit an application by Friday. Please give us the names of two professional references. Four well-qualified candidates have made the shortlist. All new staff attend orientation on Monday morning. An experienced mentor will help our new office trainee. New employees complete a three-month probation period. The supervisor will evaluate performance before any promotion."
+  },
+  {
+   "id": "v02-l1",
+   "file": "audio/v02-l1.mp3",
+   "kind": "listening",
+   "duration": 359.42,
+   "key": "59e38a9fd6f3f36dda6436bccbd4d53fa7ab579717599ea2890729f2477f1e70",
+   "transcript": "Good morning, everyone. Before our fourth fiscal quarter begins next week, I want to explain our updated expense and reimbursement process. As many of you know, our sales team has been traveling more often, and we need cleaner financial records for our annual audit in November. Starting Monday, please submit all travel and client meal expenses through the online form instead of leaving paper folders on my desk. For every purchase, you must attach a clear photo of the original receipt showing the vendor's name, the date and any sales tax. Credit card slips that only show the final total will no longer be accepted, because our accounting team cannot deduct those costs properly without full details. If you expect a single hotel stay or client dinner to cost more than two hundred dollars, please send an estimate to your manager for approval before you go. Remember that all expense claims for a given month are due by the fifth business day of the following month. For example, Owen, your September travel costs must be submitted by next Wednesday at five o'clock. Once I review and approve your claim, we will reimburse you by direct bank transfer on the fifteenth of the month. We will no longer issue paper checks for staff payments, so please make sure your bank account details are up to date. Finally, please note what the company cannot cover. Personal hotel charges, such as movies, room service snacks or fees for checking out late, will not be reimbursed. Also, parking tickets and traffic fines are always the employee's own responsibility. If you have any questions about a specific receipt or your quarterly budget limit, please stop by my office after this meeting. Thank you, everyone, for helping us keep our records accurate. Good morning, everyone. Before our fourth fiscal quarter begins next week, I want to explain our updated expense and reimbursement process. As many of you know, our sales team has been traveling more often, and we need cleaner financial records for our annual audit in November. Starting Monday, please submit all travel and client meal expenses through the online form instead of leaving paper folders on my desk. For every purchase, you must attach a clear photo of the original receipt showing the vendor's name, the date and any sales tax. Credit card slips that only show the final total will no longer be accepted, because our accounting team cannot deduct those costs properly without full details. If you expect a single hotel stay or client dinner to cost more than two hundred dollars, please send an estimate to your manager for approval before you go. Remember that all expense claims for a given month are due by the fifth business day of the following month. For example, Owen, your September travel costs must be submitted by next Wednesday at five o'clock. Once I review and approve your claim, we will reimburse you by direct bank transfer on the fifteenth of the month. We will no longer issue paper checks for staff payments, so please make sure your bank account details are up to date. Finally, please note what the company cannot cover. Personal hotel charges, such as movies, room service snacks or fees for checking out late, will not be reimbursed. Also, parking tickets and traffic fines are always the employee's own responsibility. If you have any questions about a specific receipt or your quarterly budget limit, please stop by my office after this meeting. Thank you, everyone, for helping us keep our records accurate."
+  },
+  {
+   "id": "v02-r1",
+   "file": "audio/v02-r1.mp3",
+   "kind": "reading",
+   "duration": 152.28,
+   "key": "8d21c882eca05ae0e4e76364b22056a9e5a24e04f1851e08569410ffa7bdaacf",
+   "transcript": "At the end of the third quarter of its fiscal year, Harbor Point Supplies reported solid financial results at its Maple Avenue head office. Total revenue rose six percent compared with the same period last year. Even after covering its operating costs and a small loss in its paper division, the company made a healthy profit. Finance manager Priya Shah, who is a certified accountant, shared the quarterly earnings with department heads on Tuesday morning. Despite the positive figures, the finance manager noted that collecting payment on time remains a key challenge. Several local clients still owe the company money for orders placed in August. One major client, Lakeview Dental Clinic, has an outstanding balance of three thousand dollars, and part of it is now more than three weeks overdue. To help smaller clients manage their budgets, Harbor Point Supplies lets them pay a twenty percent deposit and then pay the rest in two monthly installments. Even so, the finance team spends hours each week following up on late bank transfers. Rising supplier prices also reduced the company's income this quarter. The local vendor that prints its product catalogs raised its delivery charge by eight percent in July. Before approving any major purchase next quarter, managers must now request a written estimate from at least two suppliers. According to the finance manager, this simple step helps the company compare costs carefully and decide what it can realistically afford. Employee travel expenses have also increased as sales representatives visit more towns outside Lakeview. To keep records accurate for tax purposes, staff must now submit original receipts. The finance team can then reimburse them quickly and deduct approved business costs correctly. Accurate records matter even more this autumn because the company is preparing for its annual audit in November, when outside reviewers will examine receipts, invoices and bank statements. Looking ahead, management plans a major investment in new packing equipment for the east-side warehouse early next year. Rather than taking out a large bank loan, the company expects to pay for most of the upgrade from its own savings and to withdraw only a modest amount from its reserve account. If fourth-quarter sales stay steady, Harbor Point Supplies should finish the year in a strong position."
+  },
+  {
+   "id": "v02-s1",
+   "file": "audio/v02-s1.mp3",
+   "kind": "speaking",
+   "duration": 41.62,
+   "key": "02151090278fba2233d54ddf55167fc9f28d17f83481efbf6e422f25b8a12932",
+   "transcript": "Please make a payment before the end of the month. There is a small delivery charge for express orders. This client still has an outstanding balance from August. You can pay in installments over three months. The company will reimburse you for your travel expenses. Harbor Point Supplies made a healthy profit this quarter. Our accountant is preparing for the annual audit. We need a written estimate from a local vendor. We will deduct the deposit from your final bill. The company decided not to take out a bank loan."
+  },
+  {
+   "id": "v02-s1-r",
+   "file": "audio/v02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 99.72,
+   "key": "8c0a31ad93310e79dcd0108c80a22f00d971ccbb9d1cdb7a8915a0b49c838f7a",
+   "transcript": "Please make a payment before the end of the month. There is a small delivery charge for express orders. This client still has an outstanding balance from August. You can pay in installments over three months. The company will reimburse you for your travel expenses. Harbor Point Supplies made a healthy profit this quarter. Our accountant is preparing for the annual audit. We need a written estimate from a local vendor. We will deduct the deposit from your final bill. The company decided not to take out a bank loan."
+  },
+  {
+   "id": "v03-l1",
+   "file": "audio/v03-l1.mp3",
+   "kind": "listening",
+   "duration": 219.79,
+   "key": "b7d08bfbed91de99458218c64b0235f8f8b49425c64b2a9c45001efc3071de21",
+   "transcript": "Do you have a minute to go over the Lakeview school order? Sure. I just finished checking the inventory in the warehouse. Great. Are all one hundred eighty desks in stock? Yes, they're already stacked on six pallets and ready to load. And what about the recycled copy paper from our supplier? Only half of it has arrived. One hundred boxes are still on backorder because of the paper shortage. I see. And how many chairs are ready? One hundred sixty-eight are fine, but twelve arrived defective. A metal component under the seat was bent. The manufacturer is sending replacements. Can your team assemble them by next Monday? Yes, we can. Should we hold the whole order until then? No, let's split the shipment. We'll dispatch the desks, the good chairs and one hundred boxes of paper on Thursday morning. Understood. What about the sixty glass desk dividers? They're very fragile. Please make sure the crew wraps each divider in thick foam and adds a clear warning label. Will do. Has Ben sent the tracking number to the school district yet? Yes, he emailed it this morning, along with the estimated arrival time of nine o'clock. Good. Who will sign for the freight at each school? Each school office has named one recipient, and the driver will collect a signature before leaving. Perfect. I'll double-check the labels and call you once the truck leaves on Thursday. Do you have a minute to go over the Lakeview school order? Sure. I just finished checking the inventory in the warehouse. Great. Are all one hundred eighty desks in stock? Yes, they're already stacked on six pallets and ready to load. And what about the recycled copy paper from our supplier? Only half of it has arrived. One hundred boxes are still on backorder because of the paper shortage. I see. And how many chairs are ready? One hundred sixty-eight are fine, but twelve arrived defective. A metal component under the seat was bent. The manufacturer is sending replacements. Can your team assemble them by next Monday? Yes, we can. Should we hold the whole order until then? No, let's split the shipment. We'll dispatch the desks, the good chairs and one hundred boxes of paper on Thursday morning. Understood. What about the sixty glass desk dividers? They're very fragile. Please make sure the crew wraps each divider in thick foam and adds a clear warning label. Will do. Has Ben sent the tracking number to the school district yet? Yes, he emailed it this morning, along with the estimated arrival time of nine o'clock. Good. Who will sign for the freight at each school? Each school office has named one recipient, and the driver will collect a signature before leaving. Perfect. I'll double-check the labels and call you once the truck leaves on Thursday."
+  },
+  {
+   "id": "v03-r1",
+   "file": "audio/v03-r1.mp3",
+   "kind": "reading",
+   "duration": 147.62,
+   "key": "97626823846168e23d10784e30431d6b6afec9036e57feac751c4a5564ec7078",
+   "transcript": "Two weeks before the autumn term begins, Harbor Point Supplies is handling its largest order of the year. The Lakeview school district has ordered desks, chairs and copy paper in bulk for six local schools. Because every classroom must be ready by September first, each item has to meet the district's strict specifications and arrive on time. Megan Doyle, the company's logistics coordinator, has been reviewing the inventory every morning with Luis Romero, who manages the warehouse on the east side of town. Most of the desks were already in stock, stacked on wooden pallets in the main storage area. This week, however, two problems appeared. First, Northfield Paper Company, the main paper supplier, reported a sudden shortage of recycled paper. Half of the district's paper is now on backorder, and the supplier expects new stock at the end of next week. Second, when Romero's team opened a delivery from the manufacturer, they found that twelve chairs were defective. A metal component under the seat had been bent in transit, so those chairs were neither safe nor durable enough for daily use in a classroom. Rather than delay the entire order, Doyle decided to split the shipment. Her team will dispatch the desks, the undamaged chairs and the available paper first, using Swift Line Freight, a regional carrier that the company has worked with for years. In the warehouse, staff are checking the quantity of every item, reinforcing the packaging and adding clear labels with each school's name and room number. Because the glass desk dividers are fragile, workers wrap each panel in thick foam before it is loaded onto the freight truck. The twelve replacement chairs, which still need to be assembled, and the backordered paper will follow later. Meanwhile, Ben Turner, a customer service representative, has sent each school office an updated schedule with an estimated delivery time and a tracking number. For urgent documents and spare parts that cannot wait for the truck, the company is using a local courier. When the truck reaches each school, a recipient chosen by the school office will check the boxes and give a signature before the driver leaves. Even with the paper shortage, Doyle expects all six schools to be ready before the first day of classes."
+  },
+  {
+   "id": "v03-s1",
+   "file": "audio/v03-s1.mp3",
+   "kind": "speaking",
+   "duration": 42.38,
+   "key": "807d8a51b741c7165fbffd14e4d8c13d09aac871ec8df09fb4ec88b38679a5aa",
+   "transcript": "We check the inventory every Monday morning. That recycled copy paper is out of stock right now. Please load those heavy boxes onto a wooden pallet. We need to assemble twelve desks before Friday. The team found three defective chairs in the warehouse. Workers wrap each fragile glass panel in thick paper. Every desk must meet the school district's specifications. We will dispatch the first shipment tomorrow morning. We sent the customer a tracking number by email. This delivery requires a signature from the recipient."
+  },
+  {
+   "id": "v03-s1-r",
+   "file": "audio/v03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 100.92,
+   "key": "3f728bf4a7b475e7bf6cc237a48d67342d8e9bd5e2e2541d27af4e5f60b9e291",
+   "transcript": "We check the inventory every Monday morning. That recycled copy paper is out of stock right now. Please load those heavy boxes onto a wooden pallet. We need to assemble twelve desks before Friday. The team found three defective chairs in the warehouse. Workers wrap each fragile glass panel in thick paper. Every desk must meet the school district's specifications. We will dispatch the first shipment tomorrow morning. We sent the customer a tracking number by email. This delivery requires a signature from the recipient."
   }
  ],
- "spellingUnknown": [],
+ "spellingUnknown": [
+  "financials (source/units/v02.md:practice item 2)"
+ ],
  "choiceKeyBalance": {
   "source/units/a01.md": {
    "items": 13,
@@ -3289,6 +3429,45 @@
    "limit": 0.36,
    "longestRun": 2,
    "sequence": "イアウイウアウイアウエアウイエアウイエアウイイエアウアエイウアウイエアウエイアエウアイイエウアエイウアウイエアイエアウイイエアウイエ"
+  },
+  "source/units/v01.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 9,
+    "エ": 9
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアイエイエイアアイアイウエイウウアイウアウエエアアイアエウイアイエウエウエ"
+  },
+  "source/units/v02.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 8,
+    "ウ": 11,
+    "エ": 9
+   },
+   "maxShare": 0.29,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアエイエアウイアエウアウエイウアエイアウイアイウエウアエイイエアウエウウア"
+  },
+  "source/units/v03.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 9,
+    "ウ": 10,
+    "エ": 9
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアエイエアウウイエアウアエイアウイエアウイアウエイエイアウイエウアエイアウ"
   }
  },
  "tts": {

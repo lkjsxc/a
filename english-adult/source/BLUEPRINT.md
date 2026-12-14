@@ -49,7 +49,7 @@ so names and places recur across units; new staff names per unit.
 | V08 | 地域と暮らし（行政・健康・環境の語彙） | resident, regulation, permit, donation, insurance, prescription, emission, recycle, commute, pollution | 60 |
 | C06 | 語彙のまとめチェック | cumulative V01-V08: about 40 receptive items tagged by unit (meaning in context, word form, collocation), one article read under time; routing back to the weak units; no cards | 30 |
 
-First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Targets are checked before drafting:
+First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Built 2026-12-15: V01-V03 (M01's last routing row and a T01/T02 row for unknown words link V01). Targets are checked before drafting:
 no card's headword repeats an existing adult card (no duplicate `en`); at least 20 of a unit's 30 card headwords are CEFR-J
 B1/B2 entries or topic words outside CEFR-J that business and service texts use often (invoice, warehouse, itinerary);
 A1/A2 words appear only as members of a word family. A word that already occurs once in a T01/T02/K passage still counts as new:
