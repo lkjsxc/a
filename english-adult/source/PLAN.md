@@ -55,7 +55,7 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | A2 Practical | Handle services, appointments, travel problems, simple workplace talk and e-mails | A1+ | none planned; new material |
 | B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |
 | B2 Work and public life | Follow three-person discussions and two-minute talks, read articles and three linked documents under time, speak for a minute and defend a view, write 150–200 word reports, complaints and proposals | B1 | none |
-| B2+ Vocabulary breadth (V01-V08, C06; mapped 2026-12-14, V01-V06 built 2026-12-15) | Recognise and use about 240 more B1-B2 work and public-life words with their families and collocations, read 330-400 word articles in about 5 minutes | B2 | none |
+| B2+ Vocabulary breadth (V01-V08, C06; mapped 2026-12-14, V01-V06 and C06 on V01-V06 built 2026-12-15) | Recognise and use about 240 more B1-B2 work and public-life words with their families and collocations, read 330-400 word articles in about 5 minutes | B2 | none |
 | TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B2 | none |
 | Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B2, running alongside TOEIC preparation | none |
 

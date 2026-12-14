@@ -719,10 +719,22 @@
     "check": 6
    },
    "total": 60
+  },
+  {
+   "id": "c06",
+   "title": "語彙のまとめチェック",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 3,
+    "practice": 17,
+    "reading": 8,
+    "check": 2
+   },
+   "total": 30
   }
  ],
  "counts": {
-  "units": 50,
+  "units": 51,
   "cards": 657,
   "ankiCards": 1314,
   "apkgMedia": 1314,
@@ -731,9 +743,9 @@
   "diagrams": 46,
   "listening_tracks": 210,
   "practice_basic": 489,
-  "practice_items": 1901,
+  "practice_items": 1943,
   "practice_standard": 396,
-  "reading_passages": 74,
+  "reading_passages": 75,
   "speaking_tracks": 74
  },
  "audio": [
@@ -3209,6 +3221,19 @@
    "limit": 0.41,
    "longestRun": 1,
    "sequence": "イウアウイアウアイウアイウアイウエアイアウエイウアウイウアイ"
+  },
+  "source/units/c06.md": {
+   "items": 42,
+   "keys": {
+    "ア": 10,
+    "イ": 11,
+    "ウ": 11,
+    "エ": 10
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウウエアウエアウイウエエイイウイイアウアウイエイエウウイエイアアイエイアアウエアアエ"
   },
   "source/units/d01.md": {
    "items": 22,
