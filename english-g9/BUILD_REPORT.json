@@ -163,23 +163,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "e02",
+   "title": "3年間の文法の総整理②　文の形と名詞を説明する形",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 11,
-  "cards": 258,
-  "ankiCards": 516,
-  "apkgMedia": 516,
-  "siteAudio": 68,
-  "siteAudioSeconds": 4078.2,
-  "diagrams": 29,
-  "listening_tracks": 33,
-  "practice_basic": 135,
-  "practice_exam": 175,
-  "practice_items": 592,
-  "practice_standard": 108,
-  "reading_passages": 13,
-  "speaking_tracks": 22
+  "units": 12,
+  "cards": 284,
+  "ankiCards": 568,
+  "apkgMedia": 568,
+  "siteAudio": 74,
+  "siteAudioSeconds": 4428.0,
+  "diagrams": 31,
+  "listening_tracks": 36,
+  "practice_basic": 150,
+  "practice_exam": 190,
+  "practice_items": 650,
+  "practice_standard": 120,
+  "reading_passages": 14,
+  "speaking_tracks": 24
  },
  "audio": [
   {
@@ -229,6 +244,54 @@
    "duration": 68.4,
    "key": "6689cd55e28c9c4484446a05a86440cf84b2da1340c07a4ce0bea15bdaacf698",
    "transcript": "Yuki, what are you reading? It's a book of practice tests for the entrance exam. I've been reading it since Monday. Have you finished the English part? Yes, I finished it last night. Now I'm studying math. Math is hard for me. Let me help you with math. I enjoy teaching it. Thanks! Can we study together after school tomorrow? Sure. Let's meet in the library at four."
+  },
+  {
+   "id": "e02-l1",
+   "file": "audio/e02-l1.mp3",
+   "kind": "listening",
+   "duration": 35.95,
+   "key": "162be2144e73e301a60936c8684cf12a99ba269cf6cf8c5b3e2cce78c2e23a88",
+   "transcript": "Ken, have you been to the new cafe near Midori Station? You mean the cafe which opened last week? Not yet. I went there with my mother yesterday. How was it? It was great. Their pancakes are bigger than my hand! Wow. Is it a popular place? Yes. I think it's the most popular cafe in Midori City now. There were a lot of people in it. Then it may be hard for us to get a seat. Let's go there early on Saturday morning. It opens at nine. OK. Let's meet at the station at 8:50."
+  },
+  {
+   "id": "e02-l2",
+   "file": "audio/e02-l2.mp3",
+   "kind": "listening",
+   "duration": 96.84,
+   "key": "8001287eb4e403f818e55349935dd809b0798a127bb6742c48d5f5266236fa43",
+   "transcript": "Number one. Dad, there is a big box at the door. Oh, that's the desk I bought for you. Really? Thank you! It looks heavy. Yes. It's bigger than your old desk, so you can put more books on it. Question. What is in the big box? Number two. Ms. Green, you look happy today. Yes. My mother sent me a box of cookies from Australia. That's nice! They're the cookies I liked the best when I was a child. Question. Why is Ms. Green happy? Number three. Daniel, I borrowed these two books from the library. Which should I read first? The blue one is shorter, but the red one is more exciting. Then I'll read the red one first. Question. Which book will Mika read first? Number one. Dad, there is a big box at the door. Oh, that's the desk I bought for you. Really? Thank you! It looks heavy. Yes. It's bigger than your old desk, so you can put more books on it. Question. What is in the big box? Number two. Ms. Green, you look happy today. Yes. My mother sent me a box of cookies from Australia. That's nice! They're the cookies I liked the best when I was a child. Question. Why is Ms. Green happy? Number three. Daniel, I borrowed these two books from the library. Which should I read first? The blue one is shorter, but the red one is more exciting. Then I'll read the red one first. Question. Which book will Mika read first?"
+  },
+  {
+   "id": "e02-l3",
+   "file": "audio/e02-l3.mp3",
+   "kind": "listening",
+   "duration": 83.14,
+   "key": "d13584cf2193fe0315d62b4eb8ee47df38fdd624841250be913f6f451c4e004f",
+   "transcript": "Hi, Ken. What did you do last Saturday? I visited a high school. I want to go to that school. Oh, which school is it? It's the one near Midori Park. It's bigger than our school. Why do you want to go there? Because it has a library which has a lot of English books. That's great. What do you want to do there? I want to read a lot of English books, and I want to try a new sport. It's important for you to study hard now. I hope you can go there. Question one. Why does Ken want to go to the high school near Midori Park? Question two. What does Ken want to do at that high school? Hi, Ken. What did you do last Saturday? I visited a high school. I want to go to that school. Oh, which school is it? It's the one near Midori Park. It's bigger than our school. Why do you want to go there? Because it has a library which has a lot of English books. That's great. What do you want to do there? I want to read a lot of English books, and I want to try a new sport. It's important for you to study hard now. I hope you can go there. Question one. Why does Ken want to go to the high school near Midori Park? Question two. What does Ken want to do at that high school?"
+  },
+  {
+   "id": "e02-r1",
+   "file": "audio/e02-r1.mp3",
+   "kind": "reading",
+   "duration": 44.64,
+   "key": "6fbec6519d8d0e043378ff96b1a9a3175ad44451bf70ee7c1a09d854d1a3c71f",
+   "transcript": "In December, our class decided to make an album for the teachers who have taught us for three years. We wanted to give them something special before our graduation. We call it the Thank-You Album. Every student wrote a message for the teachers. In the album, we also put about forty photos taken during our three years. It was difficult for us to choose the photos because we had a lot of good photos. Yuki painted a picture of our school for the cover. She is the best at painting in our class, and her picture made the album beautiful. We are going to give the album to our teachers on the last day of school in March. I don't know what they will say, but I hope it will make them happy. I think it is the best present we can give them."
+  },
+  {
+   "id": "e02-s1",
+   "file": "audio/e02-s1.mp3",
+   "kind": "speaking",
+   "duration": 24.17,
+   "key": "9528aa34c9a04287375e3f9af85d4ccf76eb6526d44bb69d323d251959d3958f",
+   "transcript": "Hello. Are you looking for something? Yes. I want to buy a cap for my father. How about this blue one? It's the most popular cap in our shop. It looks nice, but do you have a bigger one? Yes. This black one is bigger than the blue one. Do you know what color your father likes? Yes. He likes black the best. Then I think he will like this one. Great. I'll take it."
+  },
+  {
+   "id": "e02-s1-r",
+   "file": "audio/e02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 65.04,
+   "key": "12e93b3730c3afa4851e84bbf5cd45d9dae5bf7dbfd8c50c9c86af663fc23936",
+   "transcript": "Hello. Are you looking for something? Yes. I want to buy a cap for my father. How about this blue one? It's the most popular cap in our shop. It looks nice, but do you have a bigger one? Yes. This black one is bigger than the blue one. Do you know what color your father likes? Yes. He likes black the best. Then I think he will like this one. Great. I'll take it."
   },
   {
    "id": "r01-l1",
@@ -741,6 +804,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "エウエウアイイエイアイエウアイエアアウアイウエアイウアイウアウ"
+  },
+  "source/units/e02.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 7,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "エエアアウイウイウイエアウイアイアウアアエエイエウイアイウイア"
   },
   "source/units/r01.md": {
    "items": 18,

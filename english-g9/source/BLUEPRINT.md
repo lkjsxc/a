@@ -358,3 +358,31 @@ taught / been teaching and lived / been living are in ALT.
 Audio: small.en writes lunchtime, Juki and a letter in three clips; medium.en (word timings) hears them, reviewed.
 26 cards append the E01 subdeck (deck_offsets [..., r02, e01]); R02 4. 次の計画 now names E01–E05 and R03 and links on.
 Next: E02 3年間の文法の総整理②　文の形と名詞を説明する形 (route above).
+
+## E02 3年間の文法の総整理②　文の形と名詞を説明する形 (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's item-by-item design (E01's 22 sections, 58 items, 26
+cards); a subagent converted it, Opus edited it and placed the keys with the seeded script (seed 202: ア9 イ9 ウ7 エ6).
+No new grammar: one habit, まず文の骨組み（主語 ＋ 動詞）を見つけ、そのまわりの部分を見分ける, in three explanation
+sections (word order, sentence patterns and questions; the five ways to explain a noun from behind; comparison,
+It is ～ for ～ to ～ and conjunctions) and a 12-row 文の形マップ with the noun book in every row. Option-list rules: who
+and that (or which and that) never in one list; more against better after like, or the most against the best, never;
+～ing never offered after It is ＋ 形容詞; how / what / where to only where the Japanese decides; no participle blank after
+Look at (Look at him run! is English); indirect questions test statement order against question order; E01 verb forms
+are not tested (retrieval excepted). Correct items have exactly one fix and none by deleting a word, so look like tired,
+the extra it after a contact clause and more heavy live only in the error table.
+World facts checked before Gemini: Ms. Green's mother lives in Australia (no earlier line names her parents), Tom's aunt
+teaches music, Ken wants to try a new sport in high school (E01's model), Mika and Yuki are in the same class, Emma and
+Daniel are kept out of high-school talk (no length of stay is ever given).
+Editor changes after conversion: listening 3 no longer uses a contact clause ending in a preposition (I visited a high
+school. I want to go to that school.), exam B (1) offers When instead of What beside Which (What is yours, A or B? is
+heard in speech), the reading's third choice no longer offers Before the entrance exams., fill 3 became a letter written
+by Tom (retrieval already had a picture taken by my grandfather), ALT adds who is living / that is living, a bag which /
+that is smaller and an answer to listening 3 without Because.
+Blind solve (fresh Sonnet): 33/33 keys; applied from its flags: listening 1 says リサの手 (自分の手 could mean the
+learner's). Already covered: one wish alone in listening 3, my bike / mine, a smaller one / bag, who lives / living and
+town / city are in ALT.
+Audio: small.en writes Miss Green, like for liked, Meeker for Mika and The girls singing in two clips; medium.en (word
+timings) hears them except Meeker in "will Mika read" (the name runs into read; not needed for any answer), reviewed.
+26 cards append the E02 subdeck (deck_offsets [..., e01, e02]); E01 now links on to E02.
+Next: E03 入試のリスニング (route above).

@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 584,
- "exact": 556,
+ "files": 642,
+ "exact": 612,
  "reviewed": {
   "e01-l2": {
    "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
@@ -22,12 +22,30 @@
    "words": 70,
    "review": "Speaking dialogue, 70 words. small.en writes \"Juki\" for the name Yuki in the first word; medium.en (recheck 2026-12-14, word timings 0.00-0.76 s) hears \"Yuki\" and every other word is exact."
   },
+  "e02-l2": {
+   "expected": "one dad there is a big box at the door oh that is the desk i bought for you really thank you it looks heavy yes it is bigger than your old desk so you can put more books on it question what is in the big box two ms green you look happy today yes my mother sent me a box of cookies from australia that is nice they are the cookies i liked the best when i was a child question why is ms green happy three daniel i borrowed these two books from the library which should i read first the blue one is shorter but the red one is more exciting then i will read the red one first question which book will mika read first one dad there is a big box at the door oh that is the desk i bought for you really thank you it looks heavy yes it is bigger than your old desk so you can put more books on it question what is in the big box two ms green you look happy today yes my mother sent me a box of cookies from australia that is nice they are the cookies i liked the best when i was a child question why is ms green happy three daniel i borrowed these two books from the library which should i read first the blue one is shorter but the red one is more exciting then i will read the red one first question which book will mika read first",
+   "heard": "Number one, dad. There's a big box at the door. Oh, that's the desk. I bought for you Really? Thank you. It looks heavy Yes, it's bigger than your old desk. So you can put more books on it Question what is in the big box? number two Miss green you look happy today Yes, my mother sent me a box of cookies from Australia That's nice They are the cookies. I like the best when I was a child Question, why is Ms. Green happy? Number three. Daniel, I borrowed these two books from the library. Which should I read first? The blue one is shorter, but the red one is more exciting. Then I'll read the red one first. Question, which book will Meeker read first? Number one. Dad, there's a big box at the door. Oh, that's the desk I bought for you. Really, thank you, it looks heavy. Yes, it's bigger than your old desk so you can put more books on it. Question, what is in the big box? Number two. Miss Green, you look happy today. Yes, my mother sent me a box of cookies from Australia. That's nice. They are the cookies I liked the best when I was a child. Question, why is Miss Green happy? Number three. Daniel, I borrowed these two books from the library. Which should I read first? The blue one is shorter, but the red one is more exciting. Then I'll read the red one first. Question, which book will Meeker read first?",
+   "errors": 10,
+   "words": 260,
+   "errorsByPass": [
+    5,
+    5
+   ],
+   "review": "Listening track played twice, 260 words. small.en writes \"Miss Green\" for \"Ms. Green\" (as in u04-l2 and u06-l2), \"like\" for \"liked\" in the first play, \"Meeker\" for \"Mika\" in both questions, and splits \"the desk. I bought\"; medium.en (recheck 2026-12-14, word timings) hears every word of both plays exactly, \"liked\" and \"Ms. Green\" included, except \"Meeker\" for \"Mika\" at 46.02-46.20 s and 95.36-95.58 s; the name's final schwa runs into \"read\" (\"will Mika read\"), which both models write as the surname Meeker; Mika is not needed for any answer (the options are The red one. / The blue one. / The shorter one. / A book from Daniel.)."
+  },
   "eg9-e01-008-w": {
    "expected": "have you written the letter to emma yet",
    "heard": "Have you written a letter to Emma yet?",
    "errors": 1,
    "words": 8,
    "review": "Card sentence, 8 words. small.en hears \"a letter\" for \"the letter\"; medium.en (recheck 2026-12-14, word timings 0.80-0.98 s) hears \"the letter\" and every word is exact."
+  },
+  "eg9-e02-014-w": {
+   "expected": "the girl singing on the stage is mika",
+   "heard": "The girls singing on the stage is Mika.",
+   "errors": 1,
+   "words": 8,
+   "review": "Card sentence, 8 words. small.en hears \"The girls singing\" (the s of singing joined to girl); medium.en (recheck 2026-12-14) hears \"The girl singing on the stage is Mika.\" exactly."
   },
   "eg9-u01-016-w": {
    "expected": "ever",
