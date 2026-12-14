@@ -134,6 +134,11 @@ performance set: the same four task types, times, limits and rubrics with new ma
 monthly repair cafes at a town library, an essay on a four-day week of longer days, a narration about a surprise farewell
 party that has to move, and a four-question interview), three samples per task scored by those rules, and a record
 table that compares each task and criterion with K01.
+M01 (自分で作る実技課題) follows K02: how to make one's own set of the four tasks (choosing a 230-260 word article and
+writing its three points, an essay question that can be argued either way with four viewpoints, a narration of four scenes with
+bubbles, four interview questions recorded with the silences of the K tracks), the rule of doing a self-made set two or more weeks
+later or swapping with a partner, scoring with K01's rubric tables (which words to replace, every count unchanged), a record
+table and routing; no cards or audio (K02-N1 serves as the narration timer). K01's and K02's all-at-target rows link M01.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

@@ -625,10 +625,20 @@
     "check": 25
    },
    "total": 82
+  },
+  {
+   "id": "m01",
+   "title": "自分で作る実技課題（要約・意見文・説明・質疑）",
+   "group": "試験形式の練習",
+   "minutes": {
+    "explain": 10,
+    "practice": 40
+   },
+   "total": 50
   }
  ],
  "counts": {
-  "units": 43,
+  "units": 44,
   "cards": 477,
   "ankiCards": 954,
   "apkgMedia": 954,

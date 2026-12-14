@@ -9,7 +9,8 @@ editorial integration and educational QA; lead decides publication.
 
 - Same course `english-adult`, same deck 大人の英語 and note type; a unit's subdeck is appended to `deck_offsets` when it
   first has cards, so no published ID moves. Unit id letters: S = A0 sounds, A = A1 scenes, D = A1+ daily life,
-  E = A2 practical, F = B1 independent, G = B2 work and public life, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1,
+  E = A2 practical, F = B1 independent, G = B2 work and public life, T / K = timed and performance sets,
+  M = making your own practice tasks, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1,
   C05 B2).
 - Every unit keeps: a retrieval opener of 3 fresh items on the earlier lessons it builds on (named after the stage-check
   items that test them, so a miss points to that lesson); a model dialogue with a repair move; a short grammar section
@@ -49,7 +50,8 @@ project launch, a supplier problem, a proposal, a meeting summary, a report on d
 First increment: this map + G01, G02, G03. Second: G04, G05, G06. Third: C05.
 Built 2026-12-13: 92303cc G01–G03 (C04's pass and skip rows link G01), dfba830 G04–G06 (G03's last routing row links G04), then
 C05 (G06's last routing row links C05). 2026-12-14: the exam-format stage starts with T01 (C05's pass and skip rows link
-T01), then T02 and K01, then K02 (K01's last routing row links K02); see PLAN.md.
+T01), then T02 and K01, then K02 (K01's last routing row links K02), then M01, a no-card page on making one's own
+performance tasks (K01's and K02's all-at-target rows link it; M = make-your-own practice pages); see PLAN.md.
 
 ## What B2 adds to the unit (one step along each PLAN chain)
 
