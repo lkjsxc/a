@@ -223,23 +223,37 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "r03",
+   "title": "入試形式の総合テスト（50分・100点）",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "listening": 16,
+    "practice": 7,
+    "reading": 31,
+    "writing": 18,
+    "speaking": 5,
+    "check": 8
+   },
+   "total": 85
   }
  ],
  "counts": {
-  "units": 15,
-  "cards": 353,
-  "ankiCards": 706,
-  "apkgMedia": 706,
-  "siteAudio": 90,
-  "siteAudioSeconds": 5537.3,
+  "units": 16,
+  "cards": 369,
+  "ankiCards": 738,
+  "apkgMedia": 738,
+  "siteAudio": 97,
+  "siteAudioSeconds": 6279.5,
   "diagrams": 34,
-  "listening_tracks": 44,
+  "listening_tracks": 47,
   "practice_basic": 174,
-  "practice_exam": 214,
-  "practice_items": 765,
+  "practice_exam": 225,
+  "practice_items": 799,
   "practice_standard": 132,
-  "reading_passages": 18,
-  "speaking_tracks": 30
+  "reading_passages": 21,
+  "speaking_tracks": 32
  },
  "audio": [
   {
@@ -577,6 +591,62 @@
    "duration": 84.94,
    "key": "7f22af18f5bc2df3d734da6b27cf7e9243362f13dd9916fec94e7eb7ce54e0da",
    "transcript": "When Mika was ten, her teacher at Midori Elementary School asked the class to write a letter to open five years later. The teacher who gave the class this idea put all the letters in a big box and saved them at the school. It was the letter written by Mika five years ago. Mika opened the letter she wrote at ten and laughed. She has been on the swimming team for three years, and she can swim fast now. She wishes she could tell the ten-year-old Mika that her dream came true."
+  },
+  {
+   "id": "r03-l1",
+   "file": "audio/r03-l1.mp3",
+   "kind": "listening",
+   "duration": 168.67,
+   "key": "807172fa161bcbd2d4be6e93c817636d417b316d15c2b63bca8b3cd3383da2f5",
+   "transcript": "Number one. Mika, what time does the graduation practice start tomorrow? It usually starts at 9:30, but tomorrow it starts at nine. At nine? OK. Thanks. And Ms. Green wants us to be in the gym fifteen minutes before it starts. Question. What time should Ken be in the gym tomorrow? Number two. Daniel, are you going to play tennis with Ken this Saturday? No. Ken has to study for a test, so I'm going to clean my room in the morning. Then let's go to Midori Library in the afternoon. I want to borrow some books. Good idea. Let's meet there at two. Question. What will Daniel do on Saturday afternoon? Number three. Mika, who made the poster in the hallway? Did you make it with Ken? No, Mr. Brown. Yuki made it for the art club. I only helped her with the English on it. It's wonderful. Please tell her that. Question. Who made the poster in the hallway? Number four. Good morning, Tom. You got up very early today. Are you OK? Yes, Mom. I got up at five. At five? Do you have a test today? No. I usually walk my dog in the morning, but Dad is walking him today. I wanted to finish my math homework before school. Question. Why did Tom get up at five? Number one. Mika, what time does the graduation practice start tomorrow? It usually starts at 9:30, but tomorrow it starts at nine. At nine? OK. Thanks. And Ms. Green wants us to be in the gym fifteen minutes before it starts. Question. What time should Ken be in the gym tomorrow? Number two. Daniel, are you going to play tennis with Ken this Saturday? No. Ken has to study for a test, so I'm going to clean my room in the morning. Then let's go to Midori Library in the afternoon. I want to borrow some books. Good idea. Let's meet there at two. Question. What will Daniel do on Saturday afternoon? Number three. Mika, who made the poster in the hallway? Did you make it with Ken? No, Mr. Brown. Yuki made it for the art club. I only helped her with the English on it. It's wonderful. Please tell her that. Question. Who made the poster in the hallway? Number four. Good morning, Tom. You got up very early today. Are you OK? Yes, Mom. I got up at five. At five? Do you have a test today? No. I usually walk my dog in the morning, but Dad is walking him today. I wanted to finish my math homework before school. Question. Why did Tom get up at five?"
+  },
+  {
+   "id": "r03-l2",
+   "file": "audio/r03-l2.mp3",
+   "kind": "listening",
+   "duration": 91.63,
+   "key": "ccc954f2f38b5a287bc9750f3eb4b1b9fa78b383d30ba8fb386498f0722dcbf4",
+   "transcript": "Hello. I asked the thirty students in our class about their favorite event in junior high school. The school trip was the most popular. Thirteen students liked it the best. Eight students liked sports day the best, and four students liked the school festival the best. Five students liked club activities the best. I liked them the best, too. I enjoyed playing tennis with my team every day. Ms. Green is going to put this table on the wall of our classroom, and she will put a big card under it. Please write your name and one sentence about your favorite event on the card by Friday. Thank you for answering my question. Hello. I asked the thirty students in our class about their favorite event in junior high school. The school trip was the most popular. Thirteen students liked it the best. Eight students liked sports day the best, and four students liked the school festival the best. Five students liked club activities the best. I liked them the best, too. I enjoyed playing tennis with my team every day. Ms. Green is going to put this table on the wall of our classroom, and she will put a big card under it. Please write your name and one sentence about your favorite event on the card by Friday. Thank you for answering my question."
+  },
+  {
+   "id": "r03-l3",
+   "file": "audio/r03-l3.mp3",
+   "kind": "listening",
+   "duration": 106.06,
+   "key": "314174758177f6e9516165b028e23a4540e8ca1ed30e308177e79bbbb64206c2",
+   "transcript": "Good morning, class. Today I'm going to tell you about my first year in Japan. When I came to Japan, I lived in Osaka and taught English at a junior high school there. One morning, I took the wrong bus at Osaka Station, and I didn't know where I was. My Japanese was not good then, so I was very nervous. Then a high school girl on the bus talked to me in English. She was shy, but she told me how to get to my school, and she walked with me to the right bus stop. Before she left, she told me that she wanted to be an English teacher someday. Last month, I got a letter from her. Now she teaches English at a junior high school in Osaka! Her English helped me a lot that morning. Your English can help people, too. You don't have to speak perfect English. Please use the English you know in high school, too. Good morning, class. Today I'm going to tell you about my first year in Japan. When I came to Japan, I lived in Osaka and taught English at a junior high school there. One morning, I took the wrong bus at Osaka Station, and I didn't know where I was. My Japanese was not good then, so I was very nervous. Then a high school girl on the bus talked to me in English. She was shy, but she told me how to get to my school, and she walked with me to the right bus stop. Before she left, she told me that she wanted to be an English teacher someday. Last month, I got a letter from her. Now she teaches English at a junior high school in Osaka! Her English helped me a lot that morning. Your English can help people, too. You don't have to speak perfect English. Please use the English you know in high school, too."
+  },
+  {
+   "id": "r03-r2",
+   "file": "audio/r03-r2.mp3",
+   "kind": "reading",
+   "duration": 127.68,
+   "key": "9e8d7e781c9e737c551919dc0bb8f103cfa83a55ddbff8a8133f571311d4c142",
+   "transcript": "Hi, Yuki. Hi, Daniel. Can you help me with something? Sure, Mr. Brown. What is it? Next Friday is my last English class with the third-year students before graduation. I want to make it special. Do you have any ideas? How about watching an American movie? I know a good one, and it's in easy English. That sounds fun, Daniel. But the movie is about two hours long, and our class is only fifty minutes. I see. You're right. Then how about a speech? We can tell the class about one thing we enjoyed in junior high school. I love that idea, Yuki. I want to hear your stories before you leave this school. But some students are shy. It isn't easy for them to talk to thirty students. We can talk in groups of four. Then it will be easier for them. Nice idea. Then I can talk about the tennis matches I played with Ken. Good. And I'll ask the students to write their speeches at home first, so they won't be nervous. At the end of the class, let's have a quiz. Mr. Brown, you often give us a quiz about America. Yes, I do. But I have a better idea. This time, you will make a quiz about Japan, and I will answer it. I'll be the student! That's fun. We'll make some difficult questions for you. Please make them easy for me! Don't worry. We'll make some easy ones, too. Mr. Brown, do you remember your first class with us? Of course. You were very quiet. I asked a lot of questions, but you didn't answer them. Now you ask me questions in English every day. That makes me very happy. We learned a lot from you. You always told us not to worry about mistakes. We learn from our mistakes. When I started learning Japanese, I made a lot of mistakes, too. We'll miss you, Mr. Brown. I'll miss you, too. Thank you for your help today. Please visit me at this school someday. We will. Let's make the last class wonderful!"
+  },
+  {
+   "id": "r03-r3",
+   "file": "audio/r03-r3.mp3",
+   "kind": "reading",
+   "duration": 123.05,
+   "key": "31e2fae40f9934c2a3566a9cc1e48d289960f97a11c161a9b513e2e5a6738e04",
+   "transcript": "Last April, a new first-year student came to the tennis team at Midori Junior High School. He was small and very shy, and he didn't talk much with the other members. Tennis was new to him, so he wasn't good at it. After his first practice, he looked very sad. Ken remembered his own first year on the team. He was not good at tennis then. A third-year member saw that, and he practiced with Ken for thirty minutes after practice every Friday. Ken never forgot those Fridays. So Ken decided to do the same thing for the new boy. Every Friday after practice, Ken and the boy practiced together. Ken showed him how to hold his racket and how to move his feet. At first, the boy didn't say much, but he came every Friday and never stopped trying. Little by little, his tennis got better. In July, the boy played in his first match. He lost, but he looked happy, and he said thank you to Ken after the match. A month before the match, he asked Ken why he practiced with him every Friday. Ken told him about the third-year member who helped him two years ago. The boy listened and didn't say anything. But he looked at Ken for a long time. Last week, Ken had his last practice with the team. He felt a little sad because it was his last day on the tennis court. After practice, the boy came to Ken with a small card. He wrote a message on it in English. It said that he wanted to help the new first-year members in April, like Ken. Ken read the card, and he was very happy. He thought about the third-year member and the Fridays two years ago. Now the boy is going to do the same thing for the new members. The Friday practice will not end with Ken. That evening, Ken walked home with the boy, and they talked about tennis. Now Ken is studying hard for the entrance exam. In high school, he wants to try a new sport. But the boy's card is on his desk, and Ken looks at it every night."
+  },
+  {
+   "id": "r03-s1",
+   "file": "audio/r03-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.1,
+   "key": "eda199ba528cd00a9fdf9ed2f0cec26ee812144c2d6730eb7cb29fc84944f1a1",
+   "transcript": "Last week, Ken had his last practice with the team. He felt a little sad because it was his last day on the tennis court. After practice, the boy came to Ken with a small card. He wrote a message on it in English. It said that he wanted to help the new first-year members in April, like Ken. Ken read the card, and he was very happy. He thought about the third-year member and the Fridays two years ago. Now the boy is going to do the same thing for the new members. The Friday practice will not end with Ken."
+  },
+  {
+   "id": "r03-s1-r",
+   "file": "audio/r03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 91.01,
+   "key": "f92e447d3871391664b5f3aae99d46a8900edfa4c634d752de56a3b196230340",
+   "transcript": "Last week, Ken had his last practice with the team. He felt a little sad because it was his last day on the tennis court. After practice, the boy came to Ken with a small card. He wrote a message on it in English. It said that he wanted to help the new first-year members in April, like Ken. Ken read the card, and he was very happy. He thought about the third-year member and the Fridays two years ago. Now the boy is going to do the same thing for the new members. The Friday practice will not end with Ken."
   },
   {
    "id": "u01-l1",
@@ -1055,6 +1125,19 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "イウエアエウイウイアウイエエアウアエ"
+  },
+  "source/units/r03.md": {
+   "items": 27,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 6
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アエウアウイエウイアアイアアイウウイエイアエイウエウエ"
   },
   "source/units/u01.md": {
    "items": 31,

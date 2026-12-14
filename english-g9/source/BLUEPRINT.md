@@ -469,3 +469,27 @@ Audio: card 015 is the phrase add a reason (a lone add was heard as That); one s
 reason.; asr-review entry eg9-e05-022-w (boy heard as body by small.en; medium.en exact); 764/796 exact, 0 unresolved.
 23 cards append the E05 subdeck (deck_offsets [..., e04, e05]); E04 now links on to E05.
 Next: R03 中3 入試形式の総合テスト (route above).
+
+## R03 入試形式の総合テスト (staged 2026-12-15)
+
+Learner prose: Gemini Neon Web Task from an item-by-item design by an Opus subagent (from the editor's brief), in which the
+design wrote every English line (scripts, passages, questions, options, answers, ALT lists, writing prompts, models, cards)
+and Gemini the Japanese; a subagent converted it, a fresh Opus read edited it, and the keys were placed with the seeded
+script (seed 2606: ア7 イ7 ウ7 エ6, plus F / T), then time, number, day and price options were put back in their natural
+order and the 3-1 table re-lettered. Shaped like a standard public entrance exam rather than a term test (50 + 35 minutes,
+100 points): 第1問 listening 24 (A four short dialogues with spoken questions, B a talk with a printed table, C Ms. Green's
+talk about her first morning in Osaka, D an English answer), 第2問 dialogue gaps and order 12, 第3問 a March programs
+notice with a printed dialogue and a price question 12, 第4問 a long dialogue (Mr. Brown's last class, voice: speakers) 18,
+第5問 a story (Ken and the shy first-year tennis member, 金曜日の練習) 18, 第6問 writing 16 (a message card to Mr. Brown
+and an opinion, both scored with the E05 rubric; the models and score lines sit in 3-2 after the 正答一覧, out of the test).
+3-4 誤答分析表: 36 rows, each naming the E page and the unit. 4. 次の計画 covers the weeks before the exam, the exam day and
+high school. 34 keyed items, 16 cards. Last page of 中3: no 次のページ; E05 now links on to R03.
+Editor changes after conversion: 第1問C key names Ms. Green's school, a 第2問A distractor that could fit replaced, ALT lists
+widened (第1問D works at, 第4問 問6 , too, 第5問 問6 without new / like Ken did), Tom's fix says the cleaning time, two
+error-table rows corrected (E03 4.; 中2 U02・U07), 「公立高校の入試と同じ」 → 「入試と同じ」.
+Blind solve (fresh Sonnet, test cut at 3. 採点と復習): 29/29 keys; applied from its flags: 第4問 問1 names the bold **That**,
+the card condition says 最後の自分の名前, the 第1問B table label names 第1問B. The 3-5 read-aloud is now story paragraphs 5–6
+in one piece (the converted excerpt skipped the line that brings in the card, so It said had nothing to point to).
+Audio: small.en heard boy as buy / body (card 013, the read-aloud and its repeat) and there at two as there, too (第1問A);
+medium.en exact; 799/835 exact, 0 unresolved. 16 cards append the R03 subdeck (deck_offsets [..., e05, r03]).
+Grade 9 is complete: U01–U08, R01, R02, E01–E05, R03.
