@@ -193,23 +193,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "e04",
+   "title": "入試の長文読解",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "explain": 10,
+    "practice": 5,
+    "reading": 30,
+    "listening": 4,
+    "writing": 6,
+    "speaking": 3,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 13,
-  "cards": 306,
-  "ankiCards": 612,
-  "apkgMedia": 612,
-  "siteAudio": 82,
-  "siteAudioSeconds": 5001.1,
-  "diagrams": 32,
-  "listening_tracks": 42,
-  "practice_basic": 158,
-  "practice_exam": 195,
-  "practice_items": 695,
-  "practice_standard": 124,
-  "reading_passages": 15,
-  "speaking_tracks": 26
+  "units": 14,
+  "cards": 330,
+  "ankiCards": 660,
+  "apkgMedia": 660,
+  "siteAudio": 87,
+  "siteAudioSeconds": 5367.0,
+  "diagrams": 33,
+  "listening_tracks": 43,
+  "practice_basic": 166,
+  "practice_exam": 207,
+  "practice_items": 739,
+  "practice_standard": 128,
+  "reading_passages": 18,
+  "speaking_tracks": 28
  },
  "audio": [
   {
@@ -371,6 +386,46 @@
    "duration": 64.49,
    "key": "d25256916d6fea67cb8bc8aaeba920a99843417638908b6485f952e3742ce0ea",
    "transcript": "Hello, this is Ken. Hi, Ken. It's Emma. Can you help me with my math homework tomorrow? Sure. Where shall we meet? At Midori Library, at half past one. Sorry? Could you say that again? At Midori Library, at half past one. You mean 1:30? So we meet at the library at 1:30 tomorrow, right? Right. Thank you, Ken. See you tomorrow!"
+  },
+  {
+   "id": "e04-l1",
+   "file": "audio/e04-l1.mp3",
+   "kind": "listening",
+   "duration": 55.97,
+   "key": "1c804952f9c4dfeab5bf56d5675c97a36346e2b264017a0f9c9f52f2d58f0b2c",
+   "transcript": "Mika, I liked your report about the morning reading time. What book are you reading now? A book about animals in the sea. I borrowed it from the school library last week. Is it difficult? A little, but it's very interesting. I read thirteen pages every morning. Can I read it after you? Sure. I'll finish it on Friday, so I'll give it to you on Monday. Great. Thanks, Mika! Mika, I liked your report about the morning reading time. What book are you reading now? A book about animals in the sea. I borrowed it from the school library last week. Is it difficult? A little, but it's very interesting. I read thirteen pages every morning. Can I read it after you? Sure. I'll finish it on Friday, so I'll give it to you on Monday. Great. Thanks, Mika!"
+  },
+  {
+   "id": "e04-r1",
+   "file": "audio/e04-r1.mp3",
+   "kind": "reading",
+   "duration": 98.83,
+   "key": "5de0d1ae6ec9c2ff8446a721ed2837a020c651e5c13f7283f3c7afd57bc3ded4",
+   "transcript": "Hi, Emma. Hi, Mika. Ms. Green asked our class to make an English program for the school radio. It will be at lunchtime next Thursday. That sounds exciting! How long will the program be? Ten minutes. Ms. Green asked the three of us to plan it. Then let's make the program in three parts. I'll do the first part, and I'd like to read the school news in English. For example, I can tell the students about the new books in our school library. Nice. I'll do the second part. I want to teach some easy English words. Some first-year students told me that English is hard, so I want to make it fun for them. Good. I'll do the last part. I'll give an English quiz about our school. I have already written ten questions for it. Ten questions? The program is only ten minutes long. If your quiz is long, we won't have time for the news and Emma's words. You're right. I'll choose the three best questions. I think so, too, Ken. Three questions will be fine. And how about playing some music after the quiz? That sounds nice, but we don't have time for music. Maybe next time. OK. Let's practice our parts together before Thursday. How about Tuesday after school in the music room? Sorry, I have tennis practice on Tuesday. Can we practice on Wednesday? Sure. Wednesday is fine with me. Emma? Me, too. I hope many students will listen to our program and enjoy it."
+  },
+  {
+   "id": "e04-r3",
+   "file": "audio/e04-r3.mp3",
+   "kind": "reading",
+   "duration": 85.94,
+   "key": "b3ab101837a1115505c069e2e097bc96d4e11a4d0f4ae47e1def5e23a2b9f3ed",
+   "transcript": "It was a cold evening in January. Yuki was in her room. She was studying for the entrance exam, and she was very tired. After dinner, her older brother helped her with math. He did that every night, and it helped her a lot. At about nine, her little brother came to her room with some cards. He asked her to play a card game with him. Yuki was busy, so she got angry. She told him to leave her room. He looked sad and left the room. The next morning, Yuki did not talk to him at breakfast. The next day, Yuki came home from school at four. When she opened the door of her room, she found a small card on her desk. On the card, her little brother wrote, \"Good luck on your exam, Yuki!\" There was also a picture of Yuki with a big pencil. Yuki looked at the card for a long time. Then her mother came in. She told Yuki that he made the card that night after he left her room. Yuki felt sorry. Her little brother was kind to her, but she was not kind to him. She went to his room and said sorry to him. Then they played the card game together for twenty minutes. He was very happy, and Yuki laughed a lot. Finally, Yuki went back to her desk and studied again. She did not feel tired, and she studied hard for two more hours. Now the card is on the wall by her desk. When she feels tired, she looks at it. It always makes her happy."
+  },
+  {
+   "id": "e04-s1",
+   "file": "audio/e04-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.66,
+   "key": "92b0f3b157682009a29054904558ed389487184a9a69741a163409e0680817b1",
+   "transcript": "Ken, did Yuki tell you about her little brother and his card? Yes. First, he asked her to play a card game, but she was busy and got angry. After that, he made a good luck card for her exam, and she found it on her desk. Why do you think he made the card? I think he made it because he wanted to help his sister. You're right. He was sad, but he was kind to her. Yuki said sorry to him, and they played the card game together. That's a nice story. I'll make a card for my sister before her next test."
+  },
+  {
+   "id": "e04-s1-r",
+   "file": "audio/e04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 90.48,
+   "key": "4e236e2dabb20d53607b2428d21c52c72609e52e7a22c7e010be7c134e0f48f3",
+   "transcript": "Ken, did Yuki tell you about her little brother and his card? Yes. First, he asked her to play a card game, but she was busy and got angry. After that, he made a good luck card for her exam, and she found it on her desk. Why do you think he made the card? I think he made it because he wanted to help his sister. You're right. He was sad, but he was kind to her. Yuki said sorry to him, and they played the card game together. That's a nice story. I'll make a card for my sister before her next test."
   },
   {
    "id": "r01-l1",
@@ -909,6 +964,19 @@
    "limit": 0.39,
    "longestRun": 3,
    "sequence": "アエウウイウアイアアイウアウイアウエエエイエイエアイアウアイイウ"
+  },
+  "source/units/e04.md": {
+   "items": 32,
+   "keys": {
+    "ア": 9,
+    "イ": 11,
+    "ウ": 8,
+    "エ": 4
+   },
+   "maxShare": 0.34,
+   "limit": 0.37,
+   "longestRun": 3,
+   "sequence": "アイアウエイアイウエイウウエアアウエイアアウイウイイイウイアイア"
   },
   "source/units/r01.md": {
    "items": 18,

@@ -77,6 +77,30 @@ g9-e03-019	What time does the game start?	試合は何時に始まりますか�
 g9-e03-020	Because I wanted to see my friend.	友だちに会いたかったからです。	Because I needed to buy a new eraser.	新しい消しゴムを買う必要があったからです。	B で始まる7語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
 g9-e03-021	She went to the library after school.	彼女は放課後に図書館へ行きました。	He went to the park after lunch.	彼は昼食のあとに公園へ行きました。	S で始まる7語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
 g9-e03-022	That&#x27;s all for today.	今日はこれで終わりです。	That&#x27;s all for my speech.	私のスピーチはこれで終わりです。	T で始まる4語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e04-001	First, we cleaned our classroom.	まず、私たちは教室をそうじしました。	First, I read the questions.	まず、私は設問を読みました。	F で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-002	Then we had lunch together.	それから、私たちはいっしょに昼食を食べました。	Then I opened a new notebook.	それから、私は新しいノートを開きました。	T で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-003	After that, we went home.	そのあと、私たちは家に帰りました。	After that, he walked his dog.	そのあと、彼は犬の散歩をしました。	A で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-004	Finally, I finished my report.	最後に、私はレポートを書き終えました。	Finally, they arrived at the park.	最後に、彼らは公園に着きました。	F で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-005	for example	たとえば	I like fruit. For example, I eat apples every day.	私は果物が好きです。たとえば、毎日りんごを食べます。	f で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-006	I&#x27;m tired because I got up early.	早く起きたので、私はつかれています。	He is sleepy because he went to bed late.	遅く寝たので、彼は眠いです。	I で始まる7語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-007	the next day	次の日	We visited my uncle on Saturday, and we came home the next day.	私たちは土曜日におじさんを訪ね、次の日に家に帰りました。	t で始まる3語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-008	at first	最初は	At first, the math homework was difficult for me.	最初は、数学の宿題は私にとってむずかしかったです。	a で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-009	We have the same bag.	私たちは同じかばんを持っています。	Ken and Tom are in the same club.	ケンとトムは同じ部活に入っています。	W で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-010	different	ちがう、異なる	My sister and I like different seasons.	私の姉（妹）と私はちがう季節が好きです。	d で始まる9文字		E04 入試の長文読解	english-g9::e04 english-g9::word
+g9-e04-011	program	番組	I watched a funny TV program last night.	昨夜、私はおもしろいテレビ番組を見ました。	p で始まる7文字		E04 入試の長文読解	english-g9::e04 english-g9::word
+g9-e04-012	school radio	校内放送	We listened to music on the school radio at lunch.	昼休みに校内放送で音楽を聞きました。	s で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-013	table	表	This table shows the favorite sports of our class.	この表は私たちのクラスの好きなスポーツを示しています。	t で始まる5文字		E04 入試の長文読解	english-g9::e04 english-g9::word
+g9-e04-014	habit	習慣	Walking in the morning is a good habit for me.	朝歩くことは私にとってよい習慣です。	h で始まる5文字		E04 入試の長文読解	english-g9::e04 english-g9::word
+g9-e04-015	card game	カードゲーム	My cousins and I played a fun card game on Sunday.	日曜日にいとこたちと楽しいカードゲームをしました。	c で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-016	say sorry	あやまる	I was late, so I said sorry to my friend.	遅れたので、私は友だちにあやまりました。	s で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-017	good luck	がんばって（うまくいくようにいのることば）	Good luck in your tennis match tomorrow!	明日のテニスの試合、がんばって！	g で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::phrase
+g9-e04-018	You&#x27;re right.	あなたの言うとおりです。	You&#x27;re right, Dad. It&#x27;s very cold today.	お父さんの言うとおりだね。今日はとても寒いね。	Y で始まる2語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-019	Yes, I think so, too.	はい、私もそう思います。	I think so, too, Lisa. That movie was very good.	私もそう思うよ、リサ。あの映画はとてもよかったね。	Y で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-020	That sounds nice, but we don&#x27;t have time.	いいね、でも時間がないよ。	That sounds nice, but I have to help my mother.	いいね、でも母を手伝わないといけないんだ。	T で始まる8語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-021	It was snowing, so we stayed home.	雪が降っていたので、私たちは家にいました。	The shop was closed, so we went home.	その店は閉まっていたので、私たちは家に帰りました。	I で始まる7語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-022	Before I went to bed, I finished my homework.	寝る前に、宿題を終えました。	Before she went out, she took her umbrella.	出かける前に、彼女はかさを持っていきました。	B で始まる9語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-023	Why did he feel sad?	彼はなぜ悲しく感じたのですか。	Why did she look surprised?	彼女はなぜ驚いたように見えたのですか。	W で始まる5語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
+g9-e04-024	Which is the best title for this story?	この物語に最もよい題名はどれですか。	Which is the best color for my new room?	私の新しい部屋に最もよい色はどれですか。	W で始まる8語		E04 入試の長文読解	english-g9::e04 english-g9::sentence
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence

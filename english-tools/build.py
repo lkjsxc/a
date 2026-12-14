@@ -501,8 +501,16 @@ class Compiler:
         out = [f'<div class="reading"><p class="audio-title">読解 {esc(rid.upper())}：{inline(block.get("title", ""))}</p>']
         if block.get("audio", True):
             voice = block.get("voice", "Narrator")
-            segs = [(CAST[voice], p, 0.8) for p in paras]
-            rel = self.rel(page, self.audio.add(rid, segs, " ".join(paras), "reading", float(block.get("speed", 0.9))))
+            if voice == "speakers":  # a dialogue passage: every paragraph is "Name: line", voiced by that cast member
+                segs = []
+                for p in paras:
+                    name, sep, line = p.partition(": ")
+                    if not sep or name not in CAST:
+                        raise ContentError(f"{where}: voice: speakers needs every paragraph as 'Name: line' with a cast name, got {p[:40]!r}")
+                    segs.append((CAST[name], line, 0.8))
+            else:
+                segs = [(CAST[voice], p, 0.8) for p in paras]
+            rel = self.rel(page, self.audio.add(rid, segs, " ".join(s[1] for s in segs), "reading", float(block.get("speed", 0.9))))
             out.append(audio_tag(rel, "本文の音声"))
         out.append('<div class="passage" lang="en">' + passage_html(paras) + "</div>")
         for p in paras:

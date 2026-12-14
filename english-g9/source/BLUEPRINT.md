@@ -412,3 +412,36 @@ Audio: small.en writes Miss Green and 740 / 730 in the first play of L1; medium.
 reviewed.
 22 cards append the E03 subdeck (deck_offsets [..., e02, e03]); E02 now links on to E03.
 Next: E04 入試の長文読解 (route above).
+
+## E04 入試の長文読解 (staged 2026-12-15)
+
+Learner prose: Gemini Neon Web Task from the editor's item-by-item design, in which the design wrote every passage,
+question, option and answer in English (Gemini wrote the Japanese explanations, notes, chunks' Japanese, translations and
+card examples); a subagent converted it, a fresh Opus read edited it, and the keys were placed with the seeded script
+(seed 2604), then order options (A→B→C→D) and number options were put back in their natural order. A reading page:
+three explanation sections (reading the questions first and the signal words; what it / they / that / one point back to
+and options that say the text in other words; the question types), a 9-row 問題の型マップ, an 8-row traps table, and three
+readings: a long dialogue (Ken, Emma and Mika plan an English program for the school radio; voiced per speaker with the new
+reading field `voice: speakers`), Mika's report on the morning reading time with a September / December table (printed,
+audio: false), and a story (Yuki, tired before the exam, sends her little brother away and finds his good-luck card).
+Question types: pronoun reference (the marked word in bold), reason, what a speaker agrees with, true / false, events A–D
+in order, table plus sentence, main point, feeling, best title, an English answer with a fixed start. One listening track
+continues the report; the writing gives an opinion on the story in 20–30 words. No new grammar; 44 items, 24 cards.
+Key rules: every choice / tf item decided by one or two printed lines (or the table with a line) and its note quotes them
+first; wrong options reuse the text's words; the four 'true in the text but not the reason' options are intended and their
+notes say so; each order item has one order the text supports (the story tells C before B); each pronoun one antecedent.
+Editor changes after conversion: retrieval (3) says late yesterday (with this morning, is was right as well as was), R2 (3) offers
+The books that the students read. (cannot fit) in place of a September option that could, R2 (4) main-point option
+rewritten as How many books her classmates read before and after the morning reading time started., the English-answer
+ALT lists widened (to some first-year students, in the morning, the card / that night), the transfer drops in their
+classroom (no unit puts Daniel in Ken's class).
+Blind solve (fresh Sonnet): 38/38 keys; applied from its flags: the transfer reason item says メモの英語を使って and the last
+item says it / him は名詞にもどして, and the story's English answer accepts a good luck card. ask / tell ＋ 人 ＋ to ～ in the
+passages is 中3 U03.
+Audio: small.en first heard lunch time as lunchtime (the passage now says lunchtime) and swallowed -ed before the / my in
+two card sentences (card 001 is now First, we cleaned our classroom.; card 002's example Then I opened a new notebook.);
+then 716/747 exact, 0 unresolved.
+Shared code: english-tools/build.py reading `voice: speakers` (each `Name: line` paragraph in that speaker's voice; opt-in,
+so G7, G8 and the adult course rebuild byte-identical); AUTHORING.md documents it.
+24 cards append the E04 subdeck (deck_offsets [..., e03, e04]); E03 now links on to E04.
+Next: E05 入試の英作文 (route above).
