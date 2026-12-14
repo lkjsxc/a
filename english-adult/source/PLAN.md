@@ -128,7 +128,12 @@ speaking silences in the track), and a four-question interview whose turns fit a
 recorded separately and never converted. T01 and T02 route to K01; K01 routes back to G03/G04/G06/F01/F03 sections. K01's rubrics were then calibrated: two blind raters scored 40 simulated answers, the criteria where the wording did
 not decide a score were rewritten as countable rules (6-word copied runs, silence seconds, error and reason counts),
 and a second pair of raters checked the revision on the same answers plus 8 held-out ones; each task gained scoring steps,
-and a scoring-practice section has six practice answers with hidden reference scores.
+and a scoring-practice section has six practice answers with hidden reference scores. Fresh raters then re-scored the 8 held-out answers on the final wording (32/32 criteria agree);
+their two shared doubts (a lone 7-second silence; a late start counted twice) became countable rules. K02 is the second
+performance set: the same four task types, times, limits and rubrics with new material (a summary of an article on
+monthly repair cafes at a town library, an essay on a four-day week of longer days, a narration about a surprise farewell
+party that has to move, and a four-question interview), three samples per task scored by those rules, and a record
+table that compares each task and criterion with K01.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

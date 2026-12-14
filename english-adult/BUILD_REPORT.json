@@ -613,21 +613,33 @@
     "check": 30
    },
    "total": 87
+  },
+  {
+   "id": "k02",
+   "title": "話す・書く実技セット2（要約・意見文・説明・質疑）",
+   "group": "試験形式の練習",
+   "minutes": {
+    "explain": 5,
+    "writing": 40,
+    "speaking": 12,
+    "check": 25
+   },
+   "total": 82
   }
  ],
  "counts": {
-  "units": 42,
+  "units": 43,
   "cards": 477,
   "ankiCards": 954,
   "apkgMedia": 954,
-  "siteAudio": 266,
-  "siteAudioSeconds": 24135.3,
+  "siteAudio": 268,
+  "siteAudioSeconds": 24463.7,
   "diagrams": 46,
-  "listening_tracks": 202,
+  "listening_tracks": 204,
   "practice_basic": 399,
-  "practice_items": 1586,
+  "practice_items": 1589,
   "practice_standard": 324,
-  "reading_passages": 61,
+  "reading_passages": 62,
   "speaking_tracks": 62
  },
  "audio": [
@@ -2470,6 +2482,22 @@
    "duration": 124.27,
    "key": "7adf705bd01faf7048d4fed24b82c49da9993c96f4cacb428f8cbf2b3b1c4fcf",
    "transcript": "Please look at the fourth step. If you were Ms. Ellis, what would you be thinking? Now I'd like to ask you a few more questions. Do you think local governments should spend more money on parks and public spaces? Why do you think so? Some people say that working near home in shared offices will become more common in the future. What do you think about that? These days, some shops and banks are reducing face-to-face service and moving it online. Do you think that's a good idea? Thank you. That is the end of the interview."
+  },
+  {
+   "id": "k02-n1",
+   "file": "audio/k02-n1.mp3",
+   "kind": "listening",
+   "duration": 186.46,
+   "key": "294109bdb18945a9b08aaf4796bf190e8460fc8add22e561b4c99bda840031a4",
+   "transcript": "You have one minute to prepare. Please begin your narration. Thank you. That is the end of the narration."
+  },
+  {
+   "id": "k02-rp",
+   "file": "audio/k02-rp.mp3",
+   "kind": "listening",
+   "duration": 141.91,
+   "key": "d49cf6f58f99b37918878ccf4b27ece177783e9ba0a3b8781f1836b317f27f40",
+   "transcript": "Please look at the fourth step. If you were Mr. Novak, what would you do? Now I'd like to ask you a few more questions. Do you think companies should spend more money on events for their employees, such as parties and trips? Why do you think so? Some people say that people will change jobs more often in the future than they do now. What do you think about that? Some shops no longer accept cash and take only card or phone payments. Do you think that's a good idea? Thank you. That is the end of the interview."
   },
   {
    "id": "p00-l1",
