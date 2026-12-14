@@ -119,8 +119,13 @@ exam-name-free): 66 items in about 55 minutes (about 11 minutes of audio), each 
 so: quick replies 10, four conversations 12 (one three-person, one with a table), three talks 9 (one with a table),
 incomplete sentences 12 tagged by lesson, two text-completion texts 8, single and double passages 15), static
 target times (the site has no JavaScript), raw scores per part with a review routine and routing back to the G and C05
-sections; no score conversion or prediction. C05's pass and skip rows link T01. Planned: K01 (speaking and writing
-performance set with rubrics; Eiken Pre-1 only as a broad reference) and T02 (second unseen set).
+sections; no score conversion or prediction. C05's pass and skip rows link T01. T02 is the second unseen set in the
+same layout (new scenes and names; the record compares with T01). K01 is the speaking and writing performance set
+(no exam named; a broad reference only for its task types): a 60-70 word summary of a 230-260 word article, a
+120-150 word opinion essay using two of four given points, a two-minute narration from four written steps (prep and
+speaking silences in the track), and a four-question interview whose turns fit any answer; each task has its own
+4-criterion rubric (0-2 each, 8 points), three samples at the three levels and reusable frames; the four results are
+recorded separately and never converted. T01 and T02 route to K01; K01 routes back to G03/G04/G06/F01/F03 sections.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

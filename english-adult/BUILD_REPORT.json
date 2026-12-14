@@ -589,21 +589,45 @@
     "check": 4
    },
    "total": 60
+  },
+  {
+   "id": "t02",
+   "title": "時間を計って解く練習セット2（聞く・読む）",
+   "group": "試験形式の練習",
+   "minutes": {
+    "explain": 3,
+    "listening": 16,
+    "reading": 37,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
+   "id": "k01",
+   "title": "話す・書く実技セット1（要約・意見文・説明・質疑）",
+   "group": "試験形式の練習",
+   "minutes": {
+    "explain": 5,
+    "writing": 40,
+    "speaking": 12,
+    "check": 18
+   },
+   "total": 75
   }
  ],
  "counts": {
-  "units": 40,
+  "units": 42,
   "cards": 477,
   "ankiCards": 954,
   "apkgMedia": 954,
-  "siteAudio": 256,
-  "siteAudioSeconds": 23102.0,
+  "siteAudio": 266,
+  "siteAudioSeconds": 24135.3,
   "diagrams": 46,
-  "listening_tracks": 192,
+  "listening_tracks": 202,
   "practice_basic": 399,
-  "practice_items": 1511,
+  "practice_items": 1580,
   "practice_standard": 324,
-  "reading_passages": 53,
+  "reading_passages": 61,
   "speaking_tracks": 62
  },
  "audio": [
@@ -2432,6 +2456,22 @@
    "transcript": "Online bookings have tripled, and calls about changing a booking have fallen by half. Overall, I think the launch was a success. If we had tested the booking page on phones earlier, we would have fixed the speed problem before the launch. I also wish we had moved the old records sooner. If we had started in October, we wouldn't have needed test data for the training. That's a fair point. On the other hand, some front desk staff told me they felt less confident with real customers at first. I wish we had a simple checklist for testing. I suggest that we write one before the hotel project starts. Sure. And to be fair, if Nora's team hadn't worked so hard in November, we wouldn't have launched on time."
   },
   {
+   "id": "k01-n1",
+   "file": "audio/k01-n1.mp3",
+   "kind": "listening",
+   "duration": 186.46,
+   "key": "294109bdb18945a9b08aaf4796bf190e8460fc8add22e561b4c99bda840031a4",
+   "transcript": "You have one minute to prepare. Please begin your narration. Thank you. That is the end of the narration."
+  },
+  {
+   "id": "k01-rp",
+   "file": "audio/k01-rp.mp3",
+   "kind": "listening",
+   "duration": 124.27,
+   "key": "7adf705bd01faf7048d4fed24b82c49da9993c96f4cacb428f8cbf2b3b1c4fcf",
+   "transcript": "Please look at the fourth step. If you were Ms. Ellis, what would you be thinking? Now I'd like to ask you a few more questions. Do you think local governments should spend more money on parks and public spaces? Why do you think so? Some people say that working near home in shared offices will become more common in the future. What do you think about that? These days, some shops and banks are reducing face-to-face service and moving it online. Do you think that's a good idea? Thank you. That is the end of the interview."
+  },
+  {
    "id": "p00-l1",
    "file": "audio/p00-l1.mp3",
    "kind": "listening",
@@ -2654,6 +2694,70 @@
    "duration": 82.66,
    "key": "39496309f61de7bb59384a769339b1703a76a184573fde7ed7ae9da2b6786ba2",
    "transcript": "Good morning, and welcome to Lakeview Community Center's annual small business day. Thank you all for coming out on this rainy Saturday morning. Before our panel discussion begins, I have one quick change to the printed schedule you received at the door. Because more than sixty people signed up for this afternoon's session on digital marketing, we've had to move it out of its original room. That workshop will now take place in the Auditorium, so that everyone has a comfortable seat. All other sessions, including the networking lunch, will stay in the rooms listed on your schedule. Also, if you haven't picked up your printed resource packet yet, please stop by the registration table during lunch. Finally, after the workshop ends at three, Ms. Hayes from Northgate Office Supplies will be in the Main Hall to answer questions about grants for local businesses."
+  },
+  {
+   "id": "t02-l1",
+   "file": "audio/t02-l1.mp3",
+   "kind": "listening",
+   "duration": 232.73,
+   "key": "2c429cd4a2002ddea473fde81f630fa8fec791d2d9d2778c311a53f6d62ce341",
+   "transcript": "Number one. Where are we having the farewell lunch for Ethan on Friday? A. No, he's been here for about six years. B. Ryan is still calling a few restaurants. C. I usually have lunch at my desk. Number two. Have you been working on the Stonebridge sales report all morning? A. I only started on it after the ten o'clock call. B. Yes, the morning train to Stonebridge leaves at eight. C. She works on the fourth floor, near the stairs. Number three. Mr. Cole said the client inspection might have been postponed. A. I bought a new coat for the rainy season. B. Yes, the client lives in Clearwater. C. Really? Let me check his last message before we cancel the meeting room. Number four. Why don't we ask Lantern Design Studio to redo the front cover of the catalog? A. Because the studio opens at nine thirty. B. That might work, as long as they can finish it by Friday. C. No, I didn't cover the desk with plastic. Number five. When is Ms. Patel going to sign the lease at Parkview Apartments? A. The sign by the entrance was painted last week. B. Please leave the keys at the reception desk. C. Her assistant told me she wouldn't be free until Thursday afternoon. Number six. Should we hold the welcome dinner at the hotel or at a restaurant downtown? A. Let's ask the clients which they'd prefer. B. Yes, the dinner went very well. C. I took a short rest after lunch. Number seven. Didn't Ryan send the invoice to Northwind Engineering? A. Yes, his voice sounds much better today. B. Northwind Engineering moved to a bigger office. C. Actually, he asked me to double-check the tax figures first. Number eight. Who's going to review the job applications we received this week? A. We received thirty-six applications by Tuesday. B. Ms. Grant hasn't chosen anyone for that yet. C. The review takes about fifteen minutes per person. Number nine. Have you ordered the flowers for the lobby from Hillside Garden Center? A. They're sold out until next week. B. Yes, the floors were cleaned this morning. C. The garden is open until six. Number ten. I wish we had reserved a larger booth for the Clearwater trade fair. A. The bus fare went up by fifty cents this year. B. I reserved a table for two at seven thirty. C. Me too. There's barely enough room for our display tables."
+  },
+  {
+   "id": "t02-l2",
+   "file": "audio/t02-l2.mp3",
+   "kind": "listening",
+   "duration": 56.35,
+   "key": "180299dd7e96ac54adac2173b3fda30fb900f6d69c823ad7dd2f91e9b7b977dd",
+   "transcript": "Oakridge Dental Clinic, front desk. How can I help you? Hi, this is Sophie. I got a bill from you yesterday, and I think I've been charged twice for the same cleaning. I'm sorry about that. Let me check. Your last visit was on March eighth, right? Yes. But the bill shows two charges of eighty-five dollars for that day. The second charge must have been entered by mistake when we switched to our new billing software last week. So I only need to pay for one cleaning? That's right. I'll remove the extra charge today, and we'll e-mail you a corrected bill this afternoon. Thanks. Can I pay it online? Yes, there's a payment link at the bottom of the e-mail. And since this was our mistake, we'll take fifteen percent off your next checkup. That's very kind of you. Thank you."
+  },
+  {
+   "id": "t02-l3",
+   "file": "audio/t02-l3.mp3",
+   "kind": "listening",
+   "duration": 71.76,
+   "key": "79e9e93391766d3c6ebc4d721a3d6d03ba6747bdc10674d3632ff3a24805254f",
+   "transcript": "Marcus, Jacob, our client from Clearwater is visiting on Thursday to review the new water sensor. Let's make sure everything's ready. Hi, Hannah. I've been testing the main unit since Monday, and the battery readings are much more stable than last month. That's good to hear, Marcus. I finished the performance charts yesterday, but the handouts haven't been printed yet. Actually, Jacob, before you print them, could you check whether they include the figures from Marcus's latest test? Good point. My charts only cover the data up to last Friday. I'll send you the updated spreadsheet right after this meeting. Perfect. Once I update the charts, I'll send the file to the print shop downstairs. Great. In the meantime, I'll confirm the meeting room and order coffee from Bluewater Catering. Should we practice the presentation once on Wednesday afternoon? Yes, let's say three o'clock."
+  },
+  {
+   "id": "t02-l4",
+   "file": "audio/t02-l4.mp3",
+   "kind": "listening",
+   "duration": 78.79,
+   "key": "9e97d50d9e29ad939b80c05b2c5046140dfe9936a9f9bf8ad8ecd19b970003f2",
+   "transcript": "Ethan, I've been comparing hotels for our Stonebridge conference next month. Silverline Travel sent me two options. Is either one within our budget? Well, there's a quiet hotel about twenty minutes outside downtown that costs only one hundred ten dollars a night. If we stayed there, we'd save about four hundred dollars for the whole team. Have you looked at the morning traffic on the bridge? Oh, right. I forgot that the bridge has been down to one lane since the repairs started. Exactly. We'd risk being late every morning. What about the one two blocks from the convention hall? That one is one hundred forty-five dollars a night, but breakfast is included, and we wouldn't need taxis. Once you add the taxi fares, the total cost is probably about the same. True. I'll call Silverline Travel this afternoon and ask them to hold six rooms at the downtown hotel."
+  },
+  {
+   "id": "t02-l5",
+   "file": "audio/t02-l5.mp3",
+   "kind": "listening",
+   "duration": 53.71,
+   "key": "3cccfc68b260e4a8e2c9351748f6496a64a266626aabb8b5a02dad56112650e9",
+   "transcript": "Good afternoon. Welcome to Stonebridge Plaza. Can I help you find an office? Yes, thank you. I'm Olivia Grant. I have a two o'clock appointment with Ms. Patel to look at some brochure layouts. Ah, then you're visiting Lantern Design Studio. Let me print a visitor pass for you first. Thanks. I was here last year for a food tasting on the second floor, so I wasn't sure which way to go this time. No problem. Just take the main elevators behind this desk and turn left when you get out. Should I let Ms. Patel know I'm on my way up, or will you call her? I'll call their front desk right now, so she can meet you at the elevator. That's very kind of you. Thank you."
+  },
+  {
+   "id": "t02-l6",
+   "file": "audio/t02-l6.mp3",
+   "kind": "listening",
+   "duration": 88.03,
+   "key": "784b32691a6c2357d0d0e89f71894d7f3865d4c47c462f0eb7dae86190b75ca2",
+   "transcript": "Good morning, shoppers, and welcome to Hillside Garden Center. In twenty minutes, our free workshop on balcony herb gardens will begin at eleven fifteen in the Greenhouse Room. Our head gardener, Nina, will show you how to grow basil, mint, and rosemary in small pots that fit on narrow apartment balconies. You don't need to sign up in advance, but seats are limited, so please come early. Everyone who attends will receive a coupon for ten dollars off any ceramic pot you buy today. Also, if you're buying heavy bags of soil or large planters, we offer free delivery anywhere in Clearwater on orders over seventy-five dollars. To arrange a delivery for Monday morning, just leave your receipt and address at the customer service desk near the main exit before four o'clock this afternoon. Thank you for shopping with us, and enjoy your weekend."
+  },
+  {
+   "id": "t02-l7",
+   "file": "audio/t02-l7.mp3",
+   "kind": "listening",
+   "duration": 55.13,
+   "key": "1f8dc7627aab6ed3ff35b14c64dfd9cd6bcbc0ca5e666d66e57973cf792b620b",
+   "transcript": "Hello, Olivia. This is Mr. Wells from the Parkview Apartments management office. I'm calling everyone on the third floor about some work this week. Our maintenance team will be replacing the hallway carpet on your floor this Tuesday, starting at nine o'clock in the morning. The work should take about five hours, so until two o'clock there will be some noise, and you'll need to use the back stairs. Before Tuesday morning, please make sure that all shoes, umbrellas, and bicycles have been removed from the hallway outside your door. Last spring, a few residents left their bikes outside, and the crew couldn't reach the storage doors. We'd like to finish on schedule this time, so the hallway can open again in the afternoon. You don't need to be at home during the work, because the crew won't be entering any apartments. If you need help moving something heavy, please call the office before five thirty on Monday."
+  },
+  {
+   "id": "t02-l8",
+   "file": "audio/t02-l8.mp3",
+   "kind": "listening",
+   "duration": 86.11,
+   "key": "66d32b3429c855db4b6e905c0e877bd807b7c98296ff9805d351d20d2504876f",
+   "transcript": "May I have your attention, please? I have an update about this afternoon's airport shuttle, which Silverline Travel has arranged for conference guests. Our closing panel discussion has been extended by thirty minutes, so it will now end at two ten instead of one forty. If you're staying until the end of the panel and you need to get off at Stonebridge Station, you'll miss the earlier local bus. In that case, please take the next local shuttle after the panel finishes. Express buses go directly to Clearwater Airport for nineteen dollars, while local buses cost thirteen dollars. If you haven't bought a ticket yet, you can buy one at the Silverline Travel desk in the main lobby by credit card or with your phone. Please remember that drivers can't accept cash on the bus. All shuttles leave from the west entrance, and boarding begins ten minutes before each departure."
   }
  ],
  "spellingUnknown": [],
@@ -3134,6 +3238,19 @@
    "limit": 0.36,
    "longestRun": 1,
    "sequence": "イアウアウイウアイアイエアエウアイエアイウエイアウエイアエイウアエイウアエイアウエイアウイエアイウエアエイアエイウアイエウアエウイア"
+  },
+  "source/units/t02.md": {
+   "items": 66,
+   "keys": {
+    "ア": 17,
+    "イ": 18,
+    "ウ": 17,
+    "エ": 14
+   },
+   "maxShare": 0.27,
+   "limit": 0.36,
+   "longestRun": 2,
+   "sequence": "イアウイウアウイアウエアウイエアウイエアウイイエアウアエイウアウイエアウエイアエウアイイエウアエイウアウイエアイエアウイイエアウイエ"
   }
  },
  "tts": {
