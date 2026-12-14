@@ -113,6 +113,14 @@ lesson and some tagged by the B1 or A2 lesson they also lean on: three-person di
 statements among the prompts, a talk with a table, three linked documents and an article read in 15 minutes, error
 correction and word forms; an unscripted one-minute explanation with a challenge; a 150-200 word report with a
 proposal; routing back to the weak lessons, and a skip row for G01-G06). The B2 stage is complete.
+The exam-format stage (試験形式の練習) has started after C05 with T01, the first timed set of original
+listening and reading items in the TOEIC L&R part layout (named once, with a non-affiliation line; titles stay
+exam-name-free): 66 items in about 55 minutes (about 11 minutes of audio), each track played once (Part 1 photos omitted in this version and said
+so: quick replies 10, four conversations 12 (one three-person, one with a table), three talks 9 (one with a table),
+incomplete sentences 12 tagged by lesson, two text-completion texts 8, single and double passages 15), static
+target times (the site has no JavaScript), raw scores per part with a review routine and routing back to the G and C05
+sections; no score conversion or prediction. C05's pass and skip rows link T01. Planned: K01 (speaking and writing
+performance set with rubrics; Eiken Pre-1 only as a broad reference) and T02 (second unseen set).
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

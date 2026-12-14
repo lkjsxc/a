@@ -577,21 +577,33 @@
     "check": 2
    },
    "total": 60
+  },
+  {
+   "id": "t01",
+   "title": "時間を計って解く練習セット1（聞く・読む）",
+   "group": "試験形式の練習",
+   "minutes": {
+    "explain": 3,
+    "listening": 16,
+    "reading": 37,
+    "check": 4
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 39,
+  "units": 40,
   "cards": 477,
   "ankiCards": 954,
   "apkgMedia": 954,
-  "siteAudio": 248,
-  "siteAudioSeconds": 22432.4,
+  "siteAudio": 256,
+  "siteAudioSeconds": 23102.0,
   "diagrams": 46,
-  "listening_tracks": 184,
+  "listening_tracks": 192,
   "practice_basic": 399,
-  "practice_items": 1445,
+  "practice_items": 1511,
   "practice_standard": 324,
-  "reading_passages": 46,
+  "reading_passages": 53,
   "speaking_tracks": 62
  },
  "audio": [
@@ -2578,6 +2590,70 @@
    "duration": 34.8,
    "key": "cde0af24e09ab4f0cc5ad974b7d7d5fb2873fa32c4dda795550cd0350ae905c4",
    "transcript": "hotel, coffee, menu, banana tomato, camera, computer, elevator a cup of coffee bread and butter Can I have a latte? For here or to go? Two tickets, please."
+  },
+  {
+   "id": "t01-l1",
+   "file": "audio/t01-l1.mp3",
+   "kind": "listening",
+   "duration": 216.65,
+   "key": "3d0f6b129ea0eced995c488828ee3ce9aca4725a929fac8a596ffad1e712410e",
+   "transcript": "Number one. When does the shipment from Brightwell Logistics arrive? A. By truck from Eastfield. B. The supplier hasn't sent a confirmation yet. C. Yes, we shipped it on Monday. Number two. Did Ms. Hayes approve the budget for the Harborview conference? A. She asked me to revise the travel estimate first. B. In the Garden Room at two. C. We stayed at a budget hotel near the station. Number three. The printer on the third floor has been jamming all morning. A. I'll pick up some jam for the break room. B. Yes, the floor was cleaned yesterday. C. Let's use the one near the reception desk instead. Number four. Where should I store the extra boxes from Northgate Office Supplies? A. There's plenty of space in the basement closet. B. At the stationery store down the street. C. Tomorrow afternoon, if you have time. Number five. Could you review the contract before Mr. Ortiz arrives? A. The view from his office is wonderful. B. Yes, the new arrivals are on the top shelf. C. I'll look it over as soon as I finish this call. Number six. Would you like to book the train to Eastfield or rent a car? A. Yes, I booked the hotel last week. B. Whichever gets us there before noon. C. The training session starts at nine. Number seven. Who is leading the orientation for the new hires on Monday? A. We're hiring three people for the sales team. B. Because the old manual was out of date. C. Priya offered to do it. Number eight. Didn't Daniel say the client meeting was moved to Thursday? A. Actually, his latest e-mail says it's staying on Wednesday. B. He moved to Pine Hill last spring. C. No, I haven't met the new client yet. Number nine. Have you heard whether Summit Software fixed the login issue? A. No, I'll log my hours at the end of the day. B. Megan said she was able to sign in a few minutes ago. C. The latest issue of the magazine is in the lobby. Number ten. I'm afraid we're running low on pastries from Cedar Lane Bakery. A. I can pick up another tray on my way back from lunch. B. I usually go running before work. C. The lowest shelf is for paper cups."
+  },
+  {
+   "id": "t01-l2",
+   "file": "audio/t01-l2.mp3",
+   "kind": "listening",
+   "duration": 62.57,
+   "key": "2b70bd5f0370135071042bdf2275b07ccd59d516abe19cb3f29e054479710a3a",
+   "transcript": "Hello, I'm calling about a seminar my company booked at Harbor Point Hotel for next Tuesday. Certainly. May I have the name on the reservation? Yes, it's under Brightwell Logistics. We reserved the Garden Room for forty people, but fifty-five have registered. Let me check our schedule. The Garden Room holds forty-five at most, so you'll need a larger space. Do you have anything else available on Tuesday? The Harbor Room is open, and it seats up to seventy. However, the rental fee is two hundred dollars higher. That's fine. Could we also have a projector and two microphones? Of course. Just let us know exactly what equipment you need by Friday afternoon. Will do. Could you e-mail me the updated invoice once the change is made? I'll send that over within the hour."
+  },
+  {
+   "id": "t01-l3",
+   "file": "audio/t01-l3.mp3",
+   "kind": "listening",
+   "duration": 63.79,
+   "key": "0e5a9421487d609c03be89a196aa0c118f51e39d66e558b016325337e0241ad1",
+   "transcript": "Tom, Kevin, do you have a minute? The brochures we ordered from Greenfield Printing still haven't arrived. Really, Laura? I thought they were supposed to be delivered this morning. Actually, I spoke with Ms. Chen at Greenfield Printing twenty minutes ago. They had to redo the color proof yesterday, which slowed things down. I see. When will we get them? Our trade show in Harborview starts tomorrow at noon. Ms. Chen promised that the courier would drop them off here by ten thirty tomorrow morning. That's cutting it close, but we can drive them straight to the venue once they get here. Good idea. Tom, could you load the display stands and tablecloths into the van today? Sure, I'll take care of that right after lunch. And I'll check online this afternoon to make sure the boxes have left the print shop."
+  },
+  {
+   "id": "t01-l4",
+   "file": "audio/t01-l4.mp3",
+   "kind": "listening",
+   "duration": 53.66,
+   "key": "d97d0de7de760295e54afe18e141cd7e4d3500a63796903b7b53a2b6c58b98b1",
+   "transcript": "Maple Street Clinic. How may I help you? Hi, this is Daniel. I have a physical therapy appointment with Mr. Brooks on Thursday at three, and I need to reschedule it. No problem, Daniel. Let me see when Mr. Brooks is free. Could you come in on Friday morning at nine fifteen? I'll be on the train back from Eastfield until ten on Friday. I understand. How about Monday afternoon at three thirty? That works for me. Let's book that. All set for Monday at three thirty. Also, since it's a new calendar year, please remember to bring your updated insurance card. Thanks for the reminder. I'll make sure I have it with me."
+  },
+  {
+   "id": "t01-l5",
+   "file": "audio/t01-l5.mp3",
+   "kind": "listening",
+   "duration": 53.78,
+   "key": "a436a35a6951f4819ff2a9eda16bcbd330687ec858b16866169fb97b729989f4",
+   "transcript": "Have you finalized the headcount for Friday's client workshop at Lakeview Community Center? Yes. Thirty-two guests have confirmed, and three of our staff members will be there too. Then let's order food from Cedar Lane Bakery for everyone, including our own staff. Right. On their catering list, one package serves exactly that number, and it fits comfortably within our budget. Does it include coffee? No, coffee is an extra twenty-five dollars, but that's still very reasonable. Let's add the coffee as well. When do we need to place the order? If we order by Wednesday afternoon, they won't charge us for delivery. Great. I'll call the bakery right before lunch to confirm everything."
+  },
+  {
+   "id": "t01-l6",
+   "file": "audio/t01-l6.mp3",
+   "kind": "listening",
+   "duration": 81.77,
+   "key": "3d8be11e4cd03369e770f4582f456bc7145ca81dfde0130cefcb73721c0d4dad",
+   "transcript": "Hello, Victor, this is Grace calling from the human resources department at Summit Software. Thank you again for sending us your portfolio for the project coordinator position. Our hiring team was very impressed by your recent work, and we'd like to invite you for a second interview next Tuesday at two o'clock. The interview will be held at our Harborview office, and you'll be meeting with Mr. Ortiz and Megan from our design team for about forty-five minutes. Please note that our main lobby is being renovated at the moment, so the front doors are closed. Instead, please use the north entrance on Pine Hill Avenue and check in at the security desk there. I've also sent these details to your e-mail address. Please call me back or reply to my e-mail by Thursday at five to let us know if that time works for you."
+  },
+  {
+   "id": "t01-l7",
+   "file": "audio/t01-l7.mp3",
+   "kind": "listening",
+   "duration": 54.67,
+   "key": "6ea448edf4f03cd3ae6c3baa4c4ecd232e9d10466d034b6c58705708dd5eba2c",
+   "transcript": "Good morning, everyone. Before we finish today's staff meeting, I have an update about parking here at Brightwell Logistics. Since our Eastfield warehouse expanded earlier this year, the west parking lot has been filling up before eight thirty every morning. Last week, two delivery trucks had to wait twenty minutes just to reach the loading dock. Because of this, we're introducing a new parking policy starting on the first of next month. Employees who drive to work alone will be asked to park in the south lot, where we've rented sixty more spaces. A free shuttle bus will run between the south lot and the main building every ten minutes during busy hours. Staff members who share a ride with at least one coworker may still use the west lot, as long as they register their license plate at reception by this Friday. Full details have been posted on the company website for staff."
+  },
+  {
+   "id": "t01-l8",
+   "file": "audio/t01-l8.mp3",
+   "kind": "listening",
+   "duration": 82.66,
+   "key": "39496309f61de7bb59384a769339b1703a76a184573fde7ed7ae9da2b6786ba2",
+   "transcript": "Good morning, and welcome to Lakeview Community Center's annual small business day. Thank you all for coming out on this rainy Saturday morning. Before our panel discussion begins, I have one quick change to the printed schedule you received at the door. Because more than sixty people signed up for this afternoon's session on digital marketing, we've had to move it out of its original room. That workshop will now take place in the Auditorium, so that everyone has a comfortable seat. All other sessions, including the networking lunch, will stay in the rooms listed on your schedule. Also, if you haven't picked up your printed resource packet yet, please stop by the registration table during lunch. Finally, after the workshop ends at three, Ms. Hayes from Northgate Office Supplies will be in the Main Hall to answer questions about grants for local businesses."
   }
  ],
  "spellingUnknown": [],
@@ -3045,6 +3121,19 @@
    "limit": 0.47,
    "longestRun": 3,
    "sequence": "アウアイウイウイアイイアイウアアアイウウイイ"
+  },
+  "source/units/t01.md": {
+   "items": 66,
+   "keys": {
+    "ア": 19,
+    "イ": 18,
+    "ウ": 14,
+    "エ": 15
+   },
+   "maxShare": 0.29,
+   "limit": 0.36,
+   "longestRun": 1,
+   "sequence": "イアウアウイウアイアイエアエウアイエアイウエイアウエイアエイウアエイウアエイアウエイアウイエアイウエアエイアエイウアイエウアエウイア"
   }
  },
  "tts": {
