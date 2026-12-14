@@ -54,10 +54,18 @@ relative pronouns in Term 2, the subjunctive last (December), then cumulative re
 | U08 | 仮定法　I wish ～・If I were ～, I would ～ (63 min) | 中3 第2部 | I wish I had / could / were ～, If I were / had ～, I would / could ～, real if (中2 U02) versus imagined if, were for every subject | 中2 U02, U05 | SS P7 Dec; NH-type U6 |
 | R02 | 中3 2学期のまとめテスト (85 min) | 中3 第2部 | cumulative U05–U08 plus U01–U04 and Grade 8 | all | end of Term 2 |
 
-Then **中3 第3部 入試に向けて** (designed after R02, outline only): E01 3年間の文法の総整理 (verb-form map: tense,
-modals, to不定詞・動名詞・分詞, relatives, word order), E02 入試のリスニング (charts, dialogues, talks, note-taking),
-E03 入試の長文読解 (dialogue, explanation, story; question types), E04 入試の英作文 (conditioned and free writing,
-25–50 words, rubric), then R03 入試形式の総合テスト in the standard tier first (CURRICULUM_MAP §4: upper tiers later).
+Then **中3 第3部 入試に向けて** (group 中3 第3部 入試に向けて; route decided 2026-12-14 after R02, Opus). The grammar map
+is split in two, because one 63-minute page cannot hold three years of forms with enough mixed practice:
+
+| Id | Title (working) | Main content | Builds on | Placement |
+|---|---|---|---|---|
+| E01 | 3年間の文法の総整理①　動詞の形 (63 min) | choosing the verb form from the sentence: time words and tense (present / past / progressive / will / be going to / present perfect and perfect progressive), modals ＋ 原形 (would / could only as Would you like / Could you and the U08 imagined forms, not as the past of will / can), passive be ＋ 過去分詞, the form after a verb (to ～ / ～ing / 原形 after want / enjoy / finish / stop / decide / let / make / help, want ＋ 人 ＋ to ～), the verb inside a long subject; a one-page verb-form map | all | Jan |
+| E02 | 3年間の文法の総整理②　文の形と名詞を説明する形 (63 min) | word order and sentence patterns (SVC look ＋ adj, SVOO, SVOC call / make, There is), questions and indirect questions, a noun explained from behind (to ～, ～ing / 過去分詞, who / which / that, the contact clause), comparison, It is ～ for ～ to ～, conjunctions; joining and rewriting | E01 | Jan |
+| E03 | 入試のリスニング (63 min) | exam-type tracks: pictures and charts, short dialogues with a question, a talk with notes to complete, answering in English; how to read the choices before the audio | all | Jan–Feb |
+| E04 | 入試の長文読解 (63 min) | a long dialogue, an explanation with a chart, a story; question types (pronoun reference, order, true / false, reason, English answer) | all | Jan–Feb |
+| E05 | 入試の英作文 (63 min) | conditioned writing (e-mail reply, picture description) and free opinion writing 25–50 words with a reason, the rubric, rewriting a weak answer | all | Feb |
+| R03 | 中3 入試形式の総合テスト (85 min) | the standard tier first: unseen listening, a data task, a long dialogue, a story, free writing; error-analysis table pointing back to E01–E05 and the units | all | Feb |
+
 Kept out of junior high: present perfect passive, past perfect, relative what / whose, so ～ that.
 
 ## Every Grade 9 unit
@@ -325,4 +333,28 @@ adds it from extra), and story 問2 asks なぜだと考えられますか (the 
 covered: that for who and from / at the library are in ALT; have been ～ing is taught in U02.
 Audio: small.en drops America at the start of America was third in R1; medium.en (word timings) hears it, reviewed.
 12 cards append the R02 subdeck (deck_offsets [u01, u02, u03, u04, r01, u05, u06, u07, u08, r02]).
-Next: Term 3 (U09 and the Grade 9 final test) and entrance-exam practice; route in the Grade 9 plan above.
+Next: E01 3年間の文法の総整理①　動詞の形 (中3 第3部 入試に向けて; route above).
+
+## E01 3年間の文法の総整理①　動詞の形 (staged 2026-12-14)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's item-by-item design (an Opus subagent drafted it in the
+U08 shape: 22 sections, 58 items, 26 cards); a subagent converted it, Opus edited it and placed the keys with the seeded
+script (seed 9: ア9 イ8 ウ8 エ6). No new grammar: one habit, 空所のまわりから手がかりを探して形を決める, in three
+explanation sections (time words and tense; modals, passive and the subject; the form after a verb) and a 12-row
+動詞の形マップ with the verb write in every row. Option-list rules: present perfect against past only with a finished-time
+word or since ＋ a state verb (have been living never offered); will and be going to never together; one be-tense per
+passive list; would / could only as Would you like / Could you and the U08 imagined forms, never as the past of will / can;
+like / love / start / begin / try / remember / forget / need never before a to-or-ing blank; E02 grammar (indirect
+questions, comparison, It is ～ for ～ to ～, relatives except inside a long subject) never tested.
+World facts checked before Gemini: Yuki's older brother lives at home (U03: he helps her study every night), so the exam
+e-mail goes to her aunt in Tokyo; Yuki also has a little brother (中2 U06); she joined the art club in the spring of her
+second year (U02 card), so the reading is My Two Years in the Art Club and the answer is about two years.
+Editor changes after conversion: correction (4) became Look! The girls who live near my house is running in the park.
+(plays → played also repaired the old sentence), Ken visits his uncle in Kyoto (R01 puts his grandparents near the sea),
+listening 3 no longer accepts She has been dancing since she was ten (an inference), the reading write item accepts ～ now.
+Blind solve (fresh Sonnet): 33/33 keys; applied from its flags: fill 4 says （助動詞を使って） (had better go also fits),
+the map row says If の文の後半は would / could, Ken's model translation reads みんな、きみたちのことは. Already covered:
+taught / been teaching and lived / been living are in ALT.
+Audio: small.en writes lunchtime, Juki and a letter in three clips; medium.en (word timings) hears them, reviewed.
+26 cards append the E01 subdeck (deck_offsets [..., r02, e01]); R02 4. 次の計画 now names E01–E05 and R03 and links on.
+Next: E02 3年間の文法の総整理②　文の形と名詞を説明する形 (route above).

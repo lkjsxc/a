@@ -1,8 +1,34 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 526,
- "exact": 501,
+ "files": 584,
+ "exact": 556,
  "reviewed": {
+  "e01-l2": {
+   "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
+   "heard": "Number one Tom. Have you finished the English homework? Not yet. I started it after dinner, but my mother asked me to wash the dishes Then let's do it together at lunchtime Question what did Tom's mother ask him to do? number two Mr.. Brown, this is a beautiful picture of a mountain. Did you take it? No, it was taken by my father. He has climbed that mountain many times Wow, I want to climb it someday. Question, who took the picture of the mountain? Number three. Yuki, your sister is a high school student, right? Yes, she studied in Australia for two weeks last summer. I hope to go there too when I'm a high school student. That's great. Question, what does Yuki hope to do? Number one. Tom, have you finished the English homework? Not yet. I started it after dinner. but my mother asked me to wash the dishes. Then let's do it together at lunch time. Question, what did Tom's mother ask him to do? Number two. Mr. Brown, this is a beautiful picture of a mountain. Did you take it? No, it was taken by my father. He has climbed that mountain many times. Wow, I want to climb it someday. Question, who took the picture of the mountain? Number three. Yuki, your sister is a high school student, right? Yes, she studied in Australia for two weeks last summer. I hope to go there too when I'm a high school student. That's great. Question, what does Yuki hope to do?",
+   "errors": 2,
+   "words": 256,
+   "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    2,
+    0
+   ],
+   "review": "Listening track played twice, 256 words. small.en writes \"lunchtime\" as one word in the first play (the same sounds as \"lunch time\") and the second play has \"lunch time\"; medium.en (recheck 2026-12-14, word timings) hears every word of both plays, with lunchtime at 11.44 s and 63.58 s (2026-12-14)."
+  },
+  "e01-s1": {
+   "expected": "yuki what are you reading it is a book of practice tests for the entrance exam i've been reading it since monday have you finished the english part yes i finished it last night now i am studying math math is hard for me let me help you with math i enjoy teaching it thanks can we study together after school tomorrow sure let's meet in the library at four",
+   "heard": "Juki, what are you reading? It's a book of practice tests for the entrance exam. I've been reading it since Monday. Have you finished the English part? Yes, I finished it last night. Now I'm studying math. Math is hard for me. Let me help you with math. I enjoy teaching it. Thanks. Can we study together after school tomorrow? Sure. Let's meet in the library at four.",
+   "errors": 1,
+   "words": 70,
+   "review": "Speaking dialogue, 70 words. small.en writes \"Juki\" for the name Yuki in the first word; medium.en (recheck 2026-12-14, word timings 0.00-0.76 s) hears \"Yuki\" and every other word is exact."
+  },
+  "eg9-e01-008-w": {
+   "expected": "have you written the letter to emma yet",
+   "heard": "Have you written a letter to Emma yet?",
+   "errors": 1,
+   "words": 8,
+   "review": "Card sentence, 8 words. small.en hears \"a letter\" for \"the letter\"; medium.en (recheck 2026-12-14, word timings 0.80-0.98 s) hears \"the letter\" and every word is exact."
+  },
   "eg9-u01-016-w": {
    "expected": "ever",
    "heard": "Never",

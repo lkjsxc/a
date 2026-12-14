@@ -148,25 +148,88 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "e01",
+   "title": "3年間の文法の総整理①　動詞の形",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 9,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 10,
-  "cards": 232,
-  "ankiCards": 464,
-  "apkgMedia": 464,
-  "siteAudio": 62,
-  "siteAudioSeconds": 3717.1,
-  "diagrams": 26,
-  "listening_tracks": 30,
-  "practice_basic": 120,
-  "practice_exam": 160,
-  "practice_items": 534,
-  "practice_standard": 96,
-  "reading_passages": 12,
-  "speaking_tracks": 20
+  "units": 11,
+  "cards": 258,
+  "ankiCards": 516,
+  "apkgMedia": 516,
+  "siteAudio": 68,
+  "siteAudioSeconds": 4078.2,
+  "diagrams": 29,
+  "listening_tracks": 33,
+  "practice_basic": 135,
+  "practice_exam": 175,
+  "practice_items": 592,
+  "practice_standard": 108,
+  "reading_passages": 13,
+  "speaking_tracks": 22
  },
  "audio": [
+  {
+   "id": "e01-l1",
+   "file": "audio/e01-l1.mp3",
+   "kind": "listening",
+   "duration": 37.9,
+   "key": "058f02eaf6f5cdfc6a601c2b05259970ab2ca0f75ff707544f811d9d0c321d5d",
+   "transcript": "Hi, Ken! Happy New Year! Did you have a nice winter vacation? Happy New Year, Mika! Yes. I went to my uncle's house in Kyoto on January 2nd. That's nice. What did you do in Kyoto? We visited a big temple. But I studied every night, too. Me, too. I have been studying for the entrance exam since the end of December. How many practice tests have you finished? I've finished three. Wow. I've finished only one. Let's study together at Midori Library this Saturday. Good idea. I'll bring my math notebook."
+  },
+  {
+   "id": "e01-l2",
+   "file": "audio/e01-l2.mp3",
+   "kind": "listening",
+   "duration": 102.46,
+   "key": "466ce9b5046526023dce8309a4455fab8996805140e4d5611d6dc391af99a318",
+   "transcript": "Number one. Tom, have you finished the English homework? Not yet. I started it after dinner, but my mother asked me to wash the dishes. Then let's do it together at lunch time. Question. What did Tom's mother ask him to do? Number two. Mr. Brown, this is a beautiful picture of a mountain. Did you take it? No. It was taken by my father. He has climbed that mountain many times. Wow. I want to climb it someday. Question. Who took the picture of the mountain? Number three. Yuki, your sister is a high school student, right? Yes. She studied in Australia for two weeks last summer. I hope to go there, too, when I'm a high school student. That's great. Question. What does Yuki hope to do? Number one. Tom, have you finished the English homework? Not yet. I started it after dinner, but my mother asked me to wash the dishes. Then let's do it together at lunch time. Question. What did Tom's mother ask him to do? Number two. Mr. Brown, this is a beautiful picture of a mountain. Did you take it? No. It was taken by my father. He has climbed that mountain many times. Wow. I want to climb it someday. Question. Who took the picture of the mountain? Number three. Yuki, your sister is a high school student, right? Yes. She studied in Australia for two weeks last summer. I hope to go there, too, when I'm a high school student. That's great. Question. What does Yuki hope to do?"
+  },
+  {
+   "id": "e01-l3",
+   "file": "audio/e01-l3.mp3",
+   "kind": "listening",
+   "duration": 76.22,
+   "key": "9ed154387bf6670354544d678b9065b4c80d275adcc0e27978c8ee20857a9995",
+   "transcript": "Lisa, I saw you in the gym after school. Were you dancing? Yes. I have been taking dance lessons since I was ten. Wow. Do you practice every day? Yes, I practice for an hour every day. That's great. Next Sunday, my dance school is going to have a show at the town hall. I'm going to dance on the stage. That sounds exciting. Are you nervous? A little. But I enjoy dancing with my friends. I'll come and watch it! Question one. How long has Lisa been taking dance lessons? Question two. What is Lisa going to do next Sunday? Lisa, I saw you in the gym after school. Were you dancing? Yes. I have been taking dance lessons since I was ten. Wow. Do you practice every day? Yes, I practice for an hour every day. That's great. Next Sunday, my dance school is going to have a show at the town hall. I'm going to dance on the stage. That sounds exciting. Are you nervous? A little. But I enjoy dancing with my friends. I'll come and watch it! Question one. How long has Lisa been taking dance lessons? Question two. What is Lisa going to do next Sunday?"
+  },
+  {
+   "id": "e01-r1",
+   "file": "audio/e01-r1.mp3",
+   "kind": "reading",
+   "duration": 49.13,
+   "key": "95adcfeed9b4eb897a2f95de466c94398e53f67e460c25855fab9694dca253c9",
+   "transcript": "When I was a first-year student, I was not in any club. I was not good at painting, but I liked looking at pictures, so in the spring of my second year I decided to become a member of the art club. At first, I painted only small pictures of flowers. I have been in the art club for about two years now. The older members helped me paint big pictures. Last fall, our club painted a big picture for Midori Hospital. Now it is on the wall of the hospital's waiting room, and many people who visit the hospital look at it. I will graduate in March. I have decided to study art at high school. I hope the younger members will paint a picture for the hospital next fall, too. I wish I could stay in this club for one more year, but I am excited about my new life."
+  },
+  {
+   "id": "e01-s1",
+   "file": "audio/e01-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.07,
+   "key": "c6133e2e44365f9496237438d261d1452a0925cdf336c01405aa48c9a4fa0a31",
+   "transcript": "Yuki, what are you reading? It's a book of practice tests for the entrance exam. I've been reading it since Monday. Have you finished the English part? Yes, I finished it last night. Now I'm studying math. Math is hard for me. Let me help you with math. I enjoy teaching it. Thanks! Can we study together after school tomorrow? Sure. Let's meet in the library at four."
+  },
+  {
+   "id": "e01-s1-r",
+   "file": "audio/e01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 68.4,
+   "key": "6689cd55e28c9c4484446a05a86440cf84b2da1340c07a4ce0bea15bdaacf698",
+   "transcript": "Yuki, what are you reading? It's a book of practice tests for the entrance exam. I've been reading it since Monday. Have you finished the English part? Yes, I finished it last night. Now I'm studying math. Math is hard for me. Let me help you with math. I enjoy teaching it. Thanks! Can we study together after school tomorrow? Sure. Let's meet in the library at four."
+  },
   {
    "id": "r01-l1",
    "file": "audio/r01-l1.mp3",
@@ -666,6 +729,19 @@
  ],
  "spellingUnknown": [],
  "choiceKeyBalance": {
+  "source/units/e01.md": {
+   "items": 31,
+   "keys": {
+    "ア": 9,
+    "イ": 8,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.29,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "エウエウアイイエイアイエウアイエアアウアイウエアイウアイウアウ"
+  },
   "source/units/r01.md": {
    "items": 18,
    "keys": {
