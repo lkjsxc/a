@@ -386,3 +386,29 @@ Audio: small.en writes Miss Green, like for liked, Meeker for Mika and The girls
 timings) hears them except Meeker in "will Mika read" (the name runs into read; not needed for any answer), reviewed.
 26 cards append the E02 subdeck (deck_offsets [..., e01, e02]); E01 now links on to E02.
 Next: E03 入試のリスニング (route above).
+
+## E03 入試のリスニング (staged 2026-12-15)
+
+Learner prose: Gemini Neon Web Task ("Neon" Task) from the editor's item-by-item design, in which every audio line was
+written by the design (Gemini wrote the Japanese, notes and card examples); a subagent converted it, a fresh Opus read
+edited it, and the keys were placed with the seeded script (seed 303: ア9 イ9 ウ8 エ6). A listening page, so the shape
+differs from E01 / E02: three explanation sections (先読み and the two playings; numbers, times, days and charts; answer
+frames and choosing a reply), a 9-row 問題の型マップ, a traps table (a heard word in a false option, a changed plan,
+not / no, -teen / -ty, the other speaker, past vs future, a simple sum, a polite reply that does not answer) in place of
+よくある間違い, and six tracks: numbers and times (6 items), a printed schedule whose plan moves (3), short dialogues with
+the question only in the audio (3), choosing the reply to the last line (3), an announcement by Mr. Brown with a printed
+memo (3 written blanks and a main-point choice), and answering in English (2). The reading is a printed notice with a
+table (audio: false); the writing answers a spoken-style question in 15–30 words. No new grammar; 45 items, 22 cards.
+Key rules: every choice decided by one spoken line (L1 (6), the two-cup sum, by two) and its note quotes it first; wrong
+options use heard words but are clearly false; no two true options and no two natural replies; numbers aloud at or
+below 100, times as 7:40, prices in words; Tom's grandparents (Hokkaido, 中3 R01) never named in audio.
+Editor changes after conversion: L1 (5) asks what time Mika suggests (nobody accepts her offer), L3 (2) no longer offers
+After tennis practice. (false only by joining two lines), written ALT widened (L6 accepts He went to the park., the
+standard and transfer items accept the optional book / tomorrow words), three Japanese notes corrected.
+Blind solve (fresh Sonnet): 32/32 keys; applied from its flags: the transfer item accepts told us (that) we must / have to /
+should come (中3 U04), and the memo tip no longer says to rewrite tomorrow (no item needs it). Already covered: 30 people /
+thirty people and he / Ken in ALT; told us to ～ is 中3 U03.
+Audio: small.en writes Miss Green and 740 / 730 in the first play of L1; medium.en (word timings) hears both plays exactly,
+reviewed.
+22 cards append the E03 subdeck (deck_offsets [..., e02, e03]); E02 now links on to E03.
+Next: E04 入試の長文読解 (route above).

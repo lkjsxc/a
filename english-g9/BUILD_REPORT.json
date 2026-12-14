@@ -178,23 +178,38 @@
     "check": 5
    },
    "total": 63
+  },
+  {
+   "id": "e03",
+   "title": "入試のリスニング",
+   "group": "中3 第3部 入試に向けて",
+   "minutes": {
+    "explain": 12,
+    "practice": 5,
+    "listening": 26,
+    "reading": 5,
+    "writing": 6,
+    "speaking": 4,
+    "check": 5
+   },
+   "total": 63
   }
  ],
  "counts": {
-  "units": 12,
-  "cards": 284,
-  "ankiCards": 568,
-  "apkgMedia": 568,
-  "siteAudio": 74,
-  "siteAudioSeconds": 4428.0,
-  "diagrams": 31,
-  "listening_tracks": 36,
-  "practice_basic": 150,
-  "practice_exam": 190,
-  "practice_items": 650,
-  "practice_standard": 120,
-  "reading_passages": 14,
-  "speaking_tracks": 24
+  "units": 13,
+  "cards": 306,
+  "ankiCards": 612,
+  "apkgMedia": 612,
+  "siteAudio": 82,
+  "siteAudioSeconds": 5001.1,
+  "diagrams": 32,
+  "listening_tracks": 42,
+  "practice_basic": 158,
+  "practice_exam": 195,
+  "practice_items": 695,
+  "practice_standard": 124,
+  "reading_passages": 15,
+  "speaking_tracks": 26
  },
  "audio": [
   {
@@ -292,6 +307,70 @@
    "duration": 65.04,
    "key": "12e93b3730c3afa4851e84bbf5cd45d9dae5bf7dbfd8c50c9c86af663fc23936",
    "transcript": "Hello. Are you looking for something? Yes. I want to buy a cap for my father. How about this blue one? It's the most popular cap in our shop. It looks nice, but do you have a bigger one? Yes. This black one is bigger than the blue one. Do you know what color your father likes? Yes. He likes black the best. Then I think he will like this one. Great. I'll take it."
+  },
+  {
+   "id": "e03-l1",
+   "file": "audio/e03-l1.mp3",
+   "kind": "listening",
+   "duration": 100.42,
+   "key": "7a9fd8f0b05cd87bdec3bb39680d271b26695b87c91fc830e9b30924f5c9cd16",
+   "transcript": "Number one. Yuki, how many students are in the music room now? Thirteen. They're singing together. Number two. Ms. Green, how long is tomorrow's English test? It's fifty minutes long. Please don't be late. Number three. Dad, what time does the first bus to Midori Station leave tomorrow? It leaves at 7:40. Let's leave home at 7:30. Number four. Ken, is our next practice test on Tuesday? No, it's on Thursday. We have a math test on Tuesday. Number five. Mika, what time shall we meet tomorrow? How about half past four at the park? Number six. Two cups of orange juice, please. Sure. One cup is fifty yen. Number one. Yuki, how many students are in the music room now? Thirteen. They're singing together. Number two. Ms. Green, how long is tomorrow's English test? It's fifty minutes long. Please don't be late. Number three. Dad, what time does the first bus to Midori Station leave tomorrow? It leaves at 7:40. Let's leave home at 7:30. Number four. Ken, is our next practice test on Tuesday? No, it's on Thursday. We have a math test on Tuesday. Number five. Mika, what time shall we meet tomorrow? How about half past four at the park? Number six. Two cups of orange juice, please. Sure. One cup is fifty yen."
+  },
+  {
+   "id": "e03-l2",
+   "file": "audio/e03-l2.mp3",
+   "kind": "listening",
+   "duration": 64.37,
+   "key": "789a553daa7ffdc8c48c1db12a9eea6c53991927eba0a7ddfa95ef81ccc282f7",
+   "transcript": "Ms. Green, I want to practice speaking English before the entrance exam. Great. You can come to the English Room after school. Is the speaking practice on Monday? Usually, yes. But this week it's on Thursday, because I have a meeting on Monday. OK, Thursday. Does it start at the same time? Yes, the same time. You can come to the writing practice on Friday, too. Thanks. Should I bring a dictionary? No, you don't need one. Just bring your English notebook. Ms. Green, I want to practice speaking English before the entrance exam. Great. You can come to the English Room after school. Is the speaking practice on Monday? Usually, yes. But this week it's on Thursday, because I have a meeting on Monday. OK, Thursday. Does it start at the same time? Yes, the same time. You can come to the writing practice on Friday, too. Thanks. Should I bring a dictionary? No, you don't need one. Just bring your English notebook."
+  },
+  {
+   "id": "e03-l3",
+   "file": "audio/e03-l3.mp3",
+   "kind": "listening",
+   "duration": 105.58,
+   "key": "52a54abd4dc39b8a6f0923ff10b5caa58f1f6eecafd39baa8ffe4108ae858017",
+   "transcript": "Number one. Mom, I can't find my blue umbrella. Is it by the door? No, it isn't there. I saw it in your room this morning. In my room? Where? It was under your desk. Question. Where was Yuki's umbrella? Number two. Lisa, let's go to Midori Zoo tomorrow. Sorry, I have to help my mother tomorrow. How about the day after tomorrow? Saturday? OK. I have tennis practice on Sunday, so Saturday is good. Question. When will Lisa and Daniel go to Midori Zoo? Number three. Ken, what are your plans for this weekend? I'm going to practice tennis with Daniel. And what about you, Emma? I'm going to make cookies with Lisa at her house. Sounds nice. Question. What is Emma going to do this weekend? Number one. Mom, I can't find my blue umbrella. Is it by the door? No, it isn't there. I saw it in your room this morning. In my room? Where? It was under your desk. Question. Where was Yuki's umbrella? Number two. Lisa, let's go to Midori Zoo tomorrow. Sorry, I have to help my mother tomorrow. How about the day after tomorrow? Saturday? OK. I have tennis practice on Sunday, so Saturday is good. Question. When will Lisa and Daniel go to Midori Zoo? Number three. Ken, what are your plans for this weekend? I'm going to practice tennis with Daniel. And what about you, Emma? I'm going to make cookies with Lisa at her house. Sounds nice. Question. What is Emma going to do this weekend?"
+  },
+  {
+   "id": "e03-l4",
+   "file": "audio/e03-l4.mp3",
+   "kind": "listening",
+   "duration": 65.4,
+   "key": "9655035d04172c4deffe35e513ec7715107ec9a6b87d2d54c617a3f310c04174",
+   "transcript": "Number one. Ken, are you free this Sunday? Yes. Why? There is a basketball game at the city gym. Do you want to watch it with me? Sounds fun! Great. What time shall we meet? Number two. Dad, what are those boxes? There are a lot of old books in them. They're very heavy. Can you help me carry them to the car? Number three. Hello. What would you like? One orange juice, please. Sure. Small or large? Number one. Ken, are you free this Sunday? Yes. Why? There is a basketball game at the city gym. Do you want to watch it with me? Sounds fun! Great. What time shall we meet? Number two. Dad, what are those boxes? There are a lot of old books in them. They're very heavy. Can you help me carry them to the car? Number three. Hello. What would you like? One orange juice, please. Sure. Small or large?"
+  },
+  {
+   "id": "e03-l5",
+   "file": "audio/e03-l5.mp3",
+   "kind": "listening",
+   "duration": 74.3,
+   "key": "49c86c2f4b881061270e858660ab904f590acb9a739566909d86a906ed1c7d1b",
+   "transcript": "Good morning, students. This is Mr. Brown. I have some news for the third-year students. Next month, the third-year students will play volleyball with the teachers in the gym. The game will be on Friday, February 20th. It will start at 1:30, after lunch. Every class will make a team of ten students, so please choose your members by next Wednesday. On the day of the game, please bring your gym shoes and something to drink. The teachers are practicing hard every evening, so please practice hard, too. I hope you will enjoy the game. Thank you. Good morning, students. This is Mr. Brown. I have some news for the third-year students. Next month, the third-year students will play volleyball with the teachers in the gym. The game will be on Friday, February 20th. It will start at 1:30, after lunch. Every class will make a team of ten students, so please choose your members by next Wednesday. On the day of the game, please bring your gym shoes and something to drink. The teachers are practicing hard every evening, so please practice hard, too. I hope you will enjoy the game. Thank you."
+  },
+  {
+   "id": "e03-l6",
+   "file": "audio/e03-l6.mp3",
+   "kind": "listening",
+   "duration": 70.97,
+   "key": "2ac79147e929a1b9ebd242bfb146be94ecc87ea5cced877d6bd217b6db1bca8f",
+   "transcript": "Hi, Tom. Did you go out last weekend? Yes, I did. I went to Midori Park with my father and my dog. That's nice. Why did you choose Midori Park? Because my dog loves running in the big park. How long did you stay? About two hours. My dog was very happy, and I was tired! It's good for you to rest after studying so hard. Thank you. I'll take my dog there again after the entrance exam. Question one. What did Tom do last weekend? Question two. Why did Tom go to Midori Park? Hi, Tom. Did you go out last weekend? Yes, I did. I went to Midori Park with my father and my dog. That's nice. Why did you choose Midori Park? Because my dog loves running in the big park. How long did you stay? About two hours. My dog was very happy, and I was tired! It's good for you to rest after studying so hard. Thank you. I'll take my dog there again after the entrance exam. Question one. What did Tom do last weekend? Question two. Why did Tom go to Midori Park?"
+  },
+  {
+   "id": "e03-s1",
+   "file": "audio/e03-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.6,
+   "key": "4eac63c33c6c0e8ef02ba3a1710405e1180d58ab01d505cf22d67ee7f1a78900",
+   "transcript": "Hello, this is Ken. Hi, Ken. It's Emma. Can you help me with my math homework tomorrow? Sure. Where shall we meet? At Midori Library, at half past one. Sorry? Could you say that again? At Midori Library, at half past one. You mean 1:30? So we meet at the library at 1:30 tomorrow, right? Right. Thank you, Ken. See you tomorrow!"
+  },
+  {
+   "id": "e03-s1-r",
+   "file": "audio/e03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 64.49,
+   "key": "d25256916d6fea67cb8bc8aaeba920a99843417638908b6485f952e3742ce0ea",
+   "transcript": "Hello, this is Ken. Hi, Ken. It's Emma. Can you help me with my math homework tomorrow? Sure. Where shall we meet? At Midori Library, at half past one. Sorry? Could you say that again? At Midori Library, at half past one. You mean 1:30? So we meet at the library at 1:30 tomorrow, right? Right. Thank you, Ken. See you tomorrow!"
   },
   {
    "id": "r01-l1",
@@ -817,6 +896,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "エエアアウイウイウイエアウイアイアウアアエエイエウイアイウイア"
+  },
+  "source/units/e03.md": {
+   "items": 32,
+   "keys": {
+    "ア": 9,
+    "イ": 9,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.28,
+   "limit": 0.39,
+   "longestRun": 3,
+   "sequence": "アエウウイウアイアアイウアウイアウエエエイエイエアイアウアイイウ"
   },
   "source/units/r01.md": {
    "items": 18,

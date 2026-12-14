@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 642,
- "exact": 612,
+ "files": 694,
+ "exact": 663,
  "reviewed": {
   "e01-l2": {
    "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
@@ -32,6 +32,18 @@
     5
    ],
    "review": "Listening track played twice, 260 words. small.en writes \"Miss Green\" for \"Ms. Green\" (as in u04-l2 and u06-l2), \"like\" for \"liked\" in the first play, \"Meeker\" for \"Mika\" in both questions, and splits \"the desk. I bought\"; medium.en (recheck 2026-12-14, word timings) hears every word of both plays exactly, \"liked\" and \"Ms. Green\" included, except \"Meeker\" for \"Mika\" at 46.02-46.20 s and 95.36-95.58 s; the name's final schwa runs into \"read\" (\"will Mika read\"), which both models write as the surname Meeker; Mika is not needed for any answer (the options are The red one. / The blue one. / The shorter one. / A book from Daniel.)."
+  },
+  "e03-l1": {
+   "expected": "one yuki how many students are in the music room now thirteen they are singing together two ms green how long is tomorrow's english test it is fifty minutes long please do not be late three dad what time does the first bus to midori station leave tomorrow it leaves at seven forty let's leave home at seven thirty four ken is our next practice test on tuesday no it is on thursday we have a math test on tuesday five mika what time shall we meet tomorrow how about half past four at the park six two cups of orange juice please sure one cup is fifty yen one yuki how many students are in the music room now thirteen they are singing together two ms green how long is tomorrow's english test it is fifty minutes long please do not be late three dad what time does the first bus to midori station leave tomorrow it leaves at seven forty let's leave home at seven thirty four ken is our next practice test on tuesday no it is on thursday we have a math test on tuesday five mika what time shall we meet tomorrow how about half past four at the park six two cups of orange juice please sure one cup is fifty yen",
+   "heard": "Number one Yuki, how many students are in the music room now 13 they're singing together number two Miss green how long is tomorrow's English test? It's 50 minutes long. Please don't be late number three Dad, what time does the first bus to Midori station leave tomorrow? It leaves at 740. Let's leave home at 730 Number four. Ken is our next practice test on Tuesday. No, it's on Thursday. We have a math test on Tuesday. Number five. Mika, what time shall we meet tomorrow? How about half past four at the park? Number six. Two cups of orange juice, please. Sure, one cup is 50 yen. 1. Yuki, how many students are in the music room now? 13. They're singing together. 2. Ms. Green, how long is tomorrow's English test? It's 50 minutes long. Please don't be late. 3. Dad, what time does the first bus to Midori station leave tomorrow? It leaves at 7.40. Let's leave home at 7.30. number four Ken is our next practice test on Tuesday no it's on Thursday we have a math test on Tuesday number five Mika what time shall we meet tomorrow how about half past four at the park number six two cups of orange juice please sure one cup is 50 yen",
+   "errors": 1,
+   "words": 218,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "errorsByPass": [
+    1,
+    0
+   ],
+   "review": "Listening track played twice, 218 words. In the first play only, small.en writes \"Miss Green\" for \"Ms. Green\" (as in u04-l2, u06-l2 and e02-l2) and \"740\" / \"730\" for 7:40 / 7:30 (the digits canonicalise); the second play is exact. medium.en (recheck 2026-12-15, word timings) hears \"Ms.\" at 9.30-9.48 s and 60.44-60.62 s and every other word of both plays exactly, the numbers 13, 50, 7:40, 7:30 and 50 yen included."
   },
   "eg9-e01-008-w": {
    "expected": "have you written the letter to emma yet",

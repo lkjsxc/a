@@ -55,6 +55,28 @@ g9-e02-023	It is important for us to sleep well.	よく眠ることは私たち�
 g9-e02-024	I stayed home because I had a cold.	かぜをひいていたので家にいました。	I was happy because I saw an old friend.	昔の友だちに会えたのでうれしかったです。	I で始まる8語		E02 3年間の文法の総整理②　文の形と名詞を説明する形	english-g9::e02 english-g9::sentence
 g9-e02-025	album	アルバム	My grandmother showed me her old album.	祖母は私に古いアルバムを見せてくれました。	a で始まる5文字		E02 3年間の文法の総整理②　文の形と名詞を説明する形	english-g9::e02 english-g9::word
 g9-e02-026	graduation	卒業	Our graduation is in March.	私たちの卒業は3月です。	g で始まる10文字		E02 3年間の文法の総整理②　文の形と名詞を説明する形	english-g9::e02 english-g9::word
+g9-e03-001	thirteen	13	My brother is thirteen years old.	弟は13歳です。	t で始まる8文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-002	thirty	30	We waited for thirty minutes at the bus stop.	私たちはバス停で30分待ちました。	t で始まる6文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-003	fifteen	15	I walk for fifteen minutes every morning.	私は毎朝15分歩きます。	f で始まる7文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-004	fifty	50	My father read fifty pages of that book.	父はその本を50ページ読みました。	f で始まる5文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-005	Tuesday	火曜日	The new shop opens next Tuesday.	その新しい店は次の火曜日に開店します。	T で始まる7文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-006	Thursday	木曜日	My sister plays the piano every Thursday.	姉は毎週木曜日にピアノをひきます。	T で始まる8文字		E03 入試のリスニング	english-g9::e03 english-g9::word
+g9-e03-007	the day after tomorrow	あさって	Our family will visit Kyoto the day after tomorrow.	私たちの家族はあさって京都を訪れます。	t で始まる4語		E03 入試のリスニング	english-g9::e03 english-g9::phrase
+g9-e03-008	half past seven	7時半	Dinner will be ready at half past seven.	夕食は7時半にできます。	h で始まる3語		E03 入試のリスニング	english-g9::e03 english-g9::phrase
+g9-e03-009	Could you say that again?	もう一度言っていただけませんか。	Could you say your name again?	お名前をもう一度言っていただけませんか。	C で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-010	You mean the red one?	赤いほうのことですか。	You mean the boy by the window?	窓のそばの男の子のことですか。	Y で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-011	So we meet at the station at ten, right?	じゃあ、10時に駅で会うんだね。	So we start the meeting at three, right?	じゃあ、3時に会議を始めるんだね。	S で始まる9語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-012	I&#x27;m busy on Tuesday, but I&#x27;m free on Thursday.	火曜日はいそがしいけれど、木曜日はひまです。	I&#x27;m busy on Monday, but I&#x27;m free on Wednesday.	月曜日はいそがしいけれど、水曜日はひまです。	I で始まる9語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-013	The bus leaves at 7:40.	バスは7時40分に出ます。	The train arrives at 8:20.	電車は8時20分に着きます。	T で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-014	Let&#x27;s meet at half past four.	4時半に会いましょう。	Let&#x27;s eat lunch at half past twelve.	12時半にお昼ごはんを食べましょう。	L で始まる6語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-015	I&#x27;ll see you the day after tomorrow.	あさって会いましょう。	I&#x27;ll call you the day after tomorrow.	あさって電話しますね。	I で始まる7語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-016	One ticket is fifty yen.	チケットは1枚50円です。	One postcard is eighty yen.	はがきは1枚80円です。	O で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-017	Two cups of tea, please.	お茶を2杯お願いします。	Three tickets for the museum, please.	博物館のチケットを3枚お願いします。	T で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-018	Please bring something to drink.	何か飲み物を持ってきてください。	Please bring something to eat on the trip.	旅行には何か食べるものを持ってきてください。	P で始まる5語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-019	What time does the game start?	試合は何時に始まりますか。	What time does the concert begin?	コンサートは何時に始まりますか。	W で始まる6語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-020	Because I wanted to see my friend.	友だちに会いたかったからです。	Because I needed to buy a new eraser.	新しい消しゴムを買う必要があったからです。	B で始まる7語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-021	She went to the library after school.	彼女は放課後に図書館へ行きました。	He went to the park after lunch.	彼は昼食のあとに公園へ行きました。	S で始まる7語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
+g9-e03-022	That&#x27;s all for today.	今日はこれで終わりです。	That&#x27;s all for my speech.	私のスピーチはこれで終わりです。	T で始まる4語		E03 入試のリスニング	english-g9::e03 english-g9::sentence
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
