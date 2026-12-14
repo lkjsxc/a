@@ -721,12 +721,40 @@
    "total": 60
   },
   {
+   "id": "v07",
+   "title": "機器とサポート（ITと顧客対応の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v08",
+   "title": "地域と暮らし（行政・健康・環境の語彙）",
+   "group": "B2+ 語彙を広げる",
+   "minutes": {
+    "explain": 8,
+    "practice": 14,
+    "listening": 8,
+    "reading": 18,
+    "writing": 6,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
    "id": "c06",
    "title": "語彙のまとめチェック",
    "group": "B2+ 語彙を広げる",
    "minutes": {
-    "explain": 3,
-    "practice": 17,
+    "explain": 2,
+    "practice": 18,
     "reading": 8,
     "check": 2
    },
@@ -734,19 +762,19 @@
   }
  ],
  "counts": {
-  "units": 51,
-  "cards": 657,
-  "ankiCards": 1314,
-  "apkgMedia": 1314,
-  "siteAudio": 292,
-  "siteAudioSeconds": 28025.0,
+  "units": 53,
+  "cards": 717,
+  "ankiCards": 1434,
+  "apkgMedia": 1434,
+  "siteAudio": 300,
+  "siteAudioSeconds": 29277.2,
   "diagrams": 46,
-  "listening_tracks": 210,
-  "practice_basic": 489,
-  "practice_items": 1943,
-  "practice_standard": 396,
-  "reading_passages": 75,
-  "speaking_tracks": 74
+  "listening_tracks": 212,
+  "practice_basic": 519,
+  "practice_items": 2055,
+  "practice_standard": 420,
+  "reading_passages": 79,
+  "speaking_tracks": 78
  },
  "audio": [
   {
@@ -3084,6 +3112,70 @@
    "duration": 96.96,
    "key": "c441976f206634ff0b8cb29314c999cc40a0ddb18820a9236025fba0268dd75c",
    "transcript": "We signed a five-year lease for this building. Our sales team occupies the third floor. Several departments will relocate temporarily next month. The renovation work begins on Monday morning. A licensed electrician will install the new lights. Please report any water leak to the facilities team. The city carries out a safety inspection every year. The utilities will be shut off on Saturday. Employees need an access card at the entrance. Everyone must evacuate the building during a fire drill."
+  },
+  {
+   "id": "v07-l1",
+   "file": "audio/v07-l1.mp3",
+   "kind": "listening",
+   "duration": 298.08,
+   "key": "7e75fc2cc16d4e595014470694554457e7f5ca85c7840decf8a5d4417c291ca2",
+   "transcript": "Harbor Point Supplies support, Sophie Morgan speaking. Hi, this is Nathan Cruz at Bayside Dental. The printer at our front desk has been freezing since a software update last week. Sorry to hear that. Before we troubleshoot it, I need to verify your account. What's your account number? Sure. It's four five seven two. Thanks. I can see the printer, and your warranty is still valid until the end of next month. Good. Every time we print a receipt, the screen freezes and an error message appears. Could you read the error message to me? The message will help me diagnose the malfunction. It says, \"Memory error. Restart the device.\" I've restarted it twice, but it froze again. Let's reset it to the default settings. Hold down the power button for ten seconds. Okay. The screen has gone dark, and the wireless light is blinking. Good. Now try printing a test page. The same error message came back right away, and the printer software on my computer crashed. Then a part inside may be faulty. I'll book a technician visit to resolve this. How soon can someone come? Tomorrow morning is very busy for us. A technician can come tomorrow at two fifteen. Because the printer is under warranty, the visit is free. Two fifteen works well. Should I do anything before the technician arrives? Please back up the patient forms on that computer, just in case. Then we can restore anything that gets lost. I'll do that. Is there anything else? Yes. Your warranty expires at the end of next month. If you sign up for HarborCare before then, there's no gap in coverage, and you just renew the subscription each year. Could you e-mail me the plan details? Sure. I'll send them this afternoon with a confirmation of tomorrow's visit. Harbor Point Supplies support, Sophie Morgan speaking. Hi, this is Nathan Cruz at Bayside Dental. The printer at our front desk has been freezing since a software update last week. Sorry to hear that. Before we troubleshoot it, I need to verify your account. What's your account number? Sure. It's four five seven two. Thanks. I can see the printer, and your warranty is still valid until the end of next month. Good. Every time we print a receipt, the screen freezes and an error message appears. Could you read the error message to me? The message will help me diagnose the malfunction. It says, \"Memory error. Restart the device.\" I've restarted it twice, but it froze again. Let's reset it to the default settings. Hold down the power button for ten seconds. Okay. The screen has gone dark, and the wireless light is blinking. Good. Now try printing a test page. The same error message came back right away, and the printer software on my computer crashed. Then a part inside may be faulty. I'll book a technician visit to resolve this. How soon can someone come? Tomorrow morning is very busy for us. A technician can come tomorrow at two fifteen. Because the printer is under warranty, the visit is free. Two fifteen works well. Should I do anything before the technician arrives? Please back up the patient forms on that computer, just in case. Then we can restore anything that gets lost. I'll do that. Is there anything else? Yes. Your warranty expires at the end of next month. If you sign up for HarborCare before then, there's no gap in coverage, and you just renew the subscription each year. Could you e-mail me the plan details? Sure. I'll send them this afternoon with a confirmation of tomorrow's visit."
+  },
+  {
+   "id": "v07-r1",
+   "file": "audio/v07-r1.mp3",
+   "kind": "reading",
+   "duration": 146.95,
+   "key": "03fd806fef898e21afea8847c91fc7b14c95b2aa1893edb9a62f264c3fcfa9e7",
+   "transcript": "Next month, Harbor Point Supplies will complete a major upgrade of the staff laptops at its Maple Avenue head office and its warehouse on the east side of town. Over the past three years, many of the older machines have started to malfunction. Staff have reported that screens freeze during video calls and that programs crash when large spreadsheets are open. The new devices are lighter, faster and much more user-friendly than the current models, and they are truly portable, with a battery that lasts a full working day. Each laptop also has a wireless docking feature, so employees can connect to their desk monitors without extra cables. Before the IT team begins to configure the new machines, IT support manager Marcus Brown is asking every employee to back up their work files to the company server. \"Please don't wait until the last day,\" Brown said. \"If a power outage or a system crash happens during the transfer, we can restore your data quickly only if a recent backup exists.\" He also asked staff to check whether the programs they use every day are compatible with the new operating system, and to send an inquiry to the help desk if an error message appears. Alongside the internal upgrade, Harbor Point Supplies is launching HarborCare, a yearly support subscription for small businesses in Lakeview. Many local clinics, shops and offices buy printers and tablets from the company, but few of them have their own technician to troubleshoot everyday problems. Under HarborCare, the support team can diagnose a faulty device remotely, guide staff through a reset to the default settings, or send a technician on site within one business day. Every HarborCare subscription extends the standard product warranty and remains valid for twelve months from the date of sign-up. Customers receive a reminder thirty days before their plan is due to expire, so they can renew it without a gap in coverage. When a customer calls, a support representative first verifies the account and then works to resolve the problem as quickly as possible. \"A small business can't afford to lose a full day of work because one printer stops working,\" Brown explained. \"The full terms and conditions are on our website, and our team is happy to answer any questions.\""
+  },
+  {
+   "id": "v07-s1",
+   "file": "audio/v07-s1.mp3",
+   "kind": "speaking",
+   "duration": 42.65,
+   "key": "98771d5debfb1cd9fa2f2afd38e5c75f6dbfbe6c9cfde9d68c4d4d97239e9440",
+   "transcript": "Please back up your files before you leave today. Is this charger compatible with our older laptops? The screen froze right after I opened the report. We called a technician to diagnose the problem. A power outage stopped our office network for an hour. Our customers say the new app is very user-friendly. Your printer is still under warranty until May. Don't forget to renew our yearly subscription. A representative will verify your account first. We hope to resolve this issue before noon tomorrow."
+  },
+  {
+   "id": "v07-s1-r",
+   "file": "audio/v07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 98.88,
+   "key": "3406655f619270a5950a66982a7f0d0dd59c2775d3017aff18acd6f679e8eaf5",
+   "transcript": "Please back up your files before you leave today. Is this charger compatible with our older laptops? The screen froze right after I opened the report. We called a technician to diagnose the problem. A power outage stopped our office network for an hour. Our customers say the new app is very user-friendly. Your printer is still under warranty until May. Don't forget to renew our yearly subscription. A representative will verify your account first. We hope to resolve this issue before noon tomorrow."
+  },
+  {
+   "id": "v08-l1",
+   "file": "audio/v08-l1.mp3",
+   "kind": "listening",
+   "duration": 354.12,
+   "key": "379173b21191244d3657f56411613fb1b9bd432ee4cd761f4dc9748806071fd2",
+   "transcript": "Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster, and I am the environment officer for the town. Tonight I would like to explain three changes that begin on the first of next month, and then tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin and plastic and metal in another, and put food scraps in a third. The town council made these rules because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the east-side recycling center from Tuesday through Saturday, between nine and four. Small items are free, but large appliances cost ten dollars each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form on the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution, so that Lakeview stays a sustainable town. Speaking of the river, our river cleanup will take place next Saturday morning, starting at nine thirty. Anna Silva's neighborhood association is organizing the volunteers, and Harbor Point Supplies has kindly made a donation of two thousand dollars for gloves, bags and tools. Before you leave tonight, please take a sorting guide from the table at the back, and if you can join us on Saturday, please sign the volunteer sheet. Thank you, and I am happy to answer any questions now. Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster, and I am the environment officer for the town. Tonight I would like to explain three changes that begin on the first of next month, and then tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin and plastic and metal in another, and put food scraps in a third. The town council made these rules because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the east-side recycling center from Tuesday through Saturday, between nine and four. Small items are free, but large appliances cost ten dollars each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form on the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution, so that Lakeview stays a sustainable town. Speaking of the river, our river cleanup will take place next Saturday morning, starting at nine thirty. Anna Silva's neighborhood association is organizing the volunteers, and Harbor Point Supplies has kindly made a donation of two thousand dollars for gloves, bags and tools. Before you leave tonight, please take a sorting guide from the table at the back, and if you can join us on Saturday, please sign the volunteer sheet. Thank you, and I am happy to answer any questions now."
+  },
+  {
+   "id": "v08-r1",
+   "file": "audio/v08-r1.mp3",
+   "kind": "reading",
+   "duration": 151.03,
+   "key": "4c07541d6f18c18d7e35a4ee9877ac8ae398f9e927b81ca5aea739a8187f1a2f",
+   "transcript": "Lakeview's town council has approved a five-year environmental plan aimed at cutting local pollution and extending the life of the town's landfill, which is expected to be full within four years. Starting next month, new municipal regulations will require every resident and business to sort household and office waste into four groups: paper, plastic and metal, food scraps, and general trash. Emily Foster, the environment officer at Lakeview City Hall, said the local authorities see the changes as a necessary step toward a more sustainable town. Under the updated rules, collection crews will pick up sorted materials from the curb twice a week, while residents must dispose of large appliances and old electronics at the east-side recycling center. City Hall will notify every household by mail before any collection schedule changes. In addition, community groups that plan outdoor events in Riverside Park must now apply for an event permit and submit a cleanup plan to keep litter out of the river. Reducing vehicle emissions is another major goal of the plan. To encourage people to leave their cars at home, the town is adding early morning buses and covered bicycle racks near Maple Avenue. Residents who commute by bus or bicycle at least three days a week are eligible for a discounted transit pass. Health officials also say that cleaner air could ease breathing symptoms for older adults and children who live near busy roads. Local companies have been asked to comply with the new waste rules and to conserve energy and water. Harbor Point Supplies, which employs about 120 people at its Maple Avenue head office and its east-side warehouse, has already begun to recycle cardboard packaging and to use reusable shipping crates. Businesses that meet the town's targets for twelve months will receive a green business certificate from the council. Public reaction has been mostly positive, although some small shop owners worry about the extra time needed to sort waste. To support neighborhood efforts, Harbor Point Supplies recently made a donation of two thousand dollars to the river cleanup organized by Anna Silva's neighborhood association. Silva said that cooperation between City Hall, local employers and residents will make the new rules easier for everyone to follow."
+  },
+  {
+   "id": "v08-s1",
+   "file": "audio/v08-s1.mp3",
+   "kind": "speaking",
+   "duration": 47.71,
+   "key": "2ef3158ffec43fed1725eb00912d8e5935178ecad60f35b4959898be14c20602",
+   "transcript": "Every local resident received the new sorting guide by mail. All businesses must comply with the new municipal regulations. You need a parking permit to park near City Hall. Please notify the office of any change in your address. I stopped by the local pharmacy to pick up a prescription. The new plan offers good coverage for a low monthly premium. It took me about a week to recover from the flu. Many people in Lakeview commute by bus to reduce emissions. Our office tries to conserve water and recycle paper every day. Harbor Point Supplies made a donation to the river cleanup."
+  },
+  {
+   "id": "v08-s1-r",
+   "file": "audio/v08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 112.75,
+   "key": "95d690faf0dbb09465f36fd803df77b126377c0ab4634a228ee2c096e8e4a298",
+   "transcript": "Every local resident received the new sorting guide by mail. All businesses must comply with the new municipal regulations. You need a parking permit to park near City Hall. Please notify the office of any change in your address. I stopped by the local pharmacy to pick up a prescription. The new plan offers good coverage for a low monthly premium. It took me about a week to recover from the flu. Many people in Lakeview commute by bus to reduce emissions. Our office tries to conserve water and recycle paper every day. Harbor Point Supplies made a donation to the river cleanup."
   }
  ],
  "spellingUnknown": [],
@@ -3223,17 +3315,17 @@
    "sequence": "イウアウイアウアイウアイウアイウエアイアウエイウアウイウアイ"
   },
   "source/units/c06.md": {
-   "items": 42,
+   "items": 50,
    "keys": {
-    "ア": 10,
-    "イ": 11,
-    "ウ": 11,
-    "エ": 10
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13,
+    "エ": 12
    },
    "maxShare": 0.26,
    "limit": 0.35,
    "longestRun": 2,
-   "sequence": "ウウエアウエアウイウエエイイウイイアウアウイエイエウウイエイアアイエイアアウエアアエ"
+   "sequence": "アエイエアエアエイウイエウエウエイエアイイエイウアウイイアウエアアウイアエイアイウウエウウアウイアウ"
   },
   "source/units/d01.md": {
    "items": 22,
@@ -3668,6 +3760,32 @@
    "limit": 0.35,
    "longestRun": 1,
    "sequence": "ウアエイエアウアイエウイウアエアウイエアウイアエイウエイウアウアエイエアイウ"
+  },
+  "source/units/v07.md": {
+   "items": 38,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 9,
+    "エ": 9
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "イイアイウエウアイアエエウウエエアアイアイウイイエエイエウアウアエウイアウア"
+  },
+  "source/units/v08.md": {
+   "items": 38,
+   "keys": {
+    "ア": 8,
+    "イ": 12,
+    "ウ": 8,
+    "エ": 10
+   },
+   "maxShare": 0.32,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアエイエアウエイウエアイウエアイエイウイアイエイウアイイエウアイエイウアエ"
   }
  },
  "tts": {

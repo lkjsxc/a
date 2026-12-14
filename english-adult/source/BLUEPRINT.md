@@ -47,9 +47,9 @@ so names and places recur across units; new staff names per unit.
 | V06 | 建物と設備（施設管理の語彙） | renovation, tenant, landlord, lease, facility, utilities, inspection, contractor, install, access, temporarily | 60 |
 | V07 | 機器とサポート（ITと顧客対応の語彙） | upgrade, device, subscription, warranty, compatible, feature, inquiry, troubleshoot, technician, malfunction, valid | 60 |
 | V08 | 地域と暮らし（行政・健康・環境の語彙） | resident, regulation, permit, donation, insurance, prescription, emission, recycle, commute, pollution | 60 |
-| C06 | 語彙のまとめチェック | cumulative: built 2026-12-15 on V01-V06 as 36 receptive items, 6 per unit (2 meaning in context, 2 word form, 2 collocation), plus one 360-400 word newsletter article read under time with 6 items; routing back to the weak units; no cards, no audio. V07 and V08 each add 4 items and the routing rows when they are built | 30 |
+| C06 | 語彙のまとめチェック | cumulative: built 2026-12-15 on V01-V06 (36 receptive items, 6 per unit: 2 meaning in context, 2 word form, 2 collocation, plus one 360-400 word newsletter article read under time with 6 items), then extended the same day to V01-V08: V07 and V08 add 4 items each (2 meaning, 1 form, 1 collocation), 50 items in all; routing back to the weak units; no cards, no audio | 30 |
 
-First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Built 2026-12-15: V01-V03, V04-V06 and C06 on V01-V06 (the check comes before V07-V08 so the first six units are measured as a block; M01's last routing row and a T01/T02 row for unknown words link V01). Targets are checked before drafting:
+First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Built 2026-12-15: V01-V03, V04-V06, C06 on V01-V06 (the check came before V07-V08 so the first six units were measured as a block), then V07-V08 and C06 on V01-V08 (V06 → V07 → V08 → C06; M01's last routing row and a T01/T02 row for unknown words link V01). Targets are checked before drafting:
 no card's headword repeats an existing adult card (no duplicate `en`); at least 20 of a unit's 30 card headwords are CEFR-J
 B1/B2 entries or topic words outside CEFR-J that business and service texts use often (invoice, warehouse, itinerary);
 A1/A2 words appear only as members of a word family. A word that already occurs once in a T01/T02/K passage still counts as new:
