@@ -25,6 +25,54 @@ editorial integration and educational QA; lead decides publication.
   check, `npm run verify`, `npm run test:browser`, a page-turn walkthrough with screenshots, a site diff showing only
   english-adult and the shared index files changed.
 
+## V 語彙を広げる — route (mapped 2026-12-14, Opus; lead mail-57a6e044 item 2)
+
+Why this stage: grammar, the four skill chains and both exam formats are covered through B2 (G01-G06, C05, T01/T02,
+K01/K02, M01), but the vocabulary is not. Measured against CEFR-J Wordlist 1.5 (single-word headwords, inflections folded;
+the list is a measuring stick only and is not copied): of the B1 entries, 385 / 2,120 appear in adult lesson text and 79 are
+on cards; of the B2 entries, 176 / 2,454 appear and 26 are on cards (A2: 500 / 1,229, 138 on cards). The owner's goal needs
+broad B1-B2 vocabulary in the business and daily-service topics of PLAN's Vocabulary chain, taught as words with their
+families and collocations and recycled by spaced review. Group `B2+ 語彙を広げる`, after M01 in course order; it can also run
+alongside T01-K02 (their routing rows for incomplete sentences and slow reading will link V01 once built). No new grammar,
+no exam names, no score claims. Setting: one company, Harbor Point Supplies (an office-supply firm), and its town, Lakeview,
+so names and places recur across units; new staff names per unit.
+
+| Id | Title (working) | Topic and sample targets (not yet on any adult card) | Minutes |
+|---|---|---|---|
+| V01 | 人を採用する（求人・応募・研修の語彙） | applicant, candidate, qualification, vacancy, recruit, reference, temporary, contract, supervisor, personnel, evaluate, trainee, orientation | 60 |
+| V02 | お金を払う・請求する（経理の語彙） | expense, reimburse, transfer, estimate, revenue, profit, overdue, deposit, annual / quarterly | 60 |
+| V03 | 注文と配送（物流の語彙） | shipment, inventory, stock, supplier, dispatch, tracking, fragile, quantity, bulk, assemble, manufacture | 60 |
+| V04 | 宣伝して売る（販売とマーケティングの語彙） | advertise, campaign, promotion, competitor, demand, retail, wholesale, brand, figure, feedback, target, region, consumer | 60 |
+| V05 | 出張と会議・行事（予定と手配の語彙） | itinerary, accommodation, venue, registration, attendee, reception, postpone, keynote, refreshments, transportation | 60 |
+| V06 | 建物と設備（施設管理の語彙） | renovation, tenant, landlord, lease, facility, utilities, inspection, contractor, install, access, temporarily | 60 |
+| V07 | 機器とサポート（ITと顧客対応の語彙） | upgrade, device, subscription, warranty, compatible, feature, inquiry, troubleshoot, technician, malfunction, valid | 60 |
+| V08 | 地域と暮らし（行政・健康・環境の語彙） | resident, regulation, permit, donation, insurance, prescription, emission, recycle, commute, pollution | 60 |
+| C06 | 語彙のまとめチェック | cumulative V01-V08: about 40 receptive items tagged by unit (meaning in context, word form, collocation), one article read under time; routing back to the weak units; no cards | 30 |
+
+First increment: this map + V01, V02, V03. Second: V04-V06. Third: V07, V08, C06. Targets are checked before drafting:
+no card's headword repeats an existing adult card (no duplicate `en`); at least 20 of a unit's 30 card headwords are CEFR-J
+B1/B2 entries or topic words outside CEFR-J that business and service texts use often (invoice, warehouse, itinerary);
+A1/A2 words appear only as members of a word family. A word that already occurs once in a T01/T02/K passage still counts as new:
+it was met there, not taught. The coverage is re-measured after each increment (`coverage.py` in the seat's work dir; the
+sample targets above were checked: about half occur somewhere in T01-K02 text; 16 that were already on a card, as a word or
+inside a phrase card, were taken out of the list).
+
+### The V unit (60 minutes: explain 8, practice 14, listening 8, reading 18, writing 6, check 6)
+
+Sections: 1 ふりかえり (3 retrieval items on the previous V unit, or on G03/G05 words for V01), 2 語を知る (30 targets in three
+tables of 10 by sub-topic: word, part of speech, Japanese, one collocation; a `speak` track s1 of 10 collocations in short
+sentences for repeat-after-me), 3 語の形 (a word-family table of 8 families, noun / verb / adjective / adverb, and one
+Japanese-speaker trap, e.g. *the applicants' qualify*), 4 いっしょに使う語 (8 collocations with a verb, e.g. meet a deadline,
+submit an application, with one *do / make* style trap), 5 練習 (24 items: 基本 8 choice meaning-in-context + 4 fill
+collocations; 標準 6 word-form choice with four forms of one family in a business sentence, 3 `correct` (wrong form or
+collocation), 3 translate), 6 読む1 (an article of 330-400 words using at least 20 of the 30 targets, target time 5 minutes,
+words-per-minute recorded, 5 questions with four options), 7 読む2 (two linked documents, 200-260 words, one a table or
+form, 4 questions, 4 minutes), 8 聞く (`l1`, a two-person conversation or a one-speaker talk of 1.5-2 minutes using at least 12
+targets, `repeat: 2`, 4 questions read first), 9 使ってみる (4 `write` items: sentences about the learner's own work or town
+with given words; model answers and accepted alternatives), 10 確認 (8 items, unseen sentences, receptive only), 11 次に進む,
+12 語のカード (30 cards: the word with a collocation-bearing example; `kind: word` or `phrase`). Receptive scores only; no
+rubric-scored production in V (K01/K02/M01 carry that).
+
 ## B2 仕事と社会で使う — route
 
 Owner Post 233400: the path aims at TOEIC L&R 800 and practical four skills. B2 builds the skills that goal rests on
