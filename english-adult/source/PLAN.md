@@ -125,7 +125,10 @@ same layout (new scenes and names; the record compares with T01). K01 is the spe
 120-150 word opinion essay using two of four given points, a two-minute narration from four written steps (prep and
 speaking silences in the track), and a four-question interview whose turns fit any answer; each task has its own
 4-criterion rubric (0-2 each, 8 points), three samples at the three levels and reusable frames; the four results are
-recorded separately and never converted. T01 and T02 route to K01; K01 routes back to G03/G04/G06/F01/F03 sections.
+recorded separately and never converted. T01 and T02 route to K01; K01 routes back to G03/G04/G06/F01/F03 sections. K01's rubrics were then calibrated: two blind raters scored 40 simulated answers, the criteria where the wording did
+not decide a score were rewritten as countable rules (6-word copied runs, silence seconds, error and reason counts),
+and a second pair of raters checked the revision on the same answers plus 8 held-out ones; each task gained scoring steps,
+and a scoring-practice section has six practice answers with hidden reference scores.
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

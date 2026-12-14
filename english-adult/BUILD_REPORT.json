@@ -610,9 +610,9 @@
     "explain": 5,
     "writing": 40,
     "speaking": 12,
-    "check": 18
+    "check": 30
    },
-   "total": 75
+   "total": 87
   }
  ],
  "counts": {
@@ -625,7 +625,7 @@
   "diagrams": 46,
   "listening_tracks": 202,
   "practice_basic": 399,
-  "practice_items": 1580,
+  "practice_items": 1586,
   "practice_standard": 324,
   "reading_passages": 61,
   "speaking_tracks": 62
