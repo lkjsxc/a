@@ -73,6 +73,29 @@ with given words; model answers and accepted alternatives), 10 確認 (8 items, 
 12 語のカード (30 cards: the word with a collocation-bearing example; `kind: word` or `phrase`). Receptive scores only; no
 rubric-scored production in V (K01/K02/M01 carry that).
 
+## R 長い文を読む — route (built 2026-12-15, Opus; lead mail-83331408)
+
+Why: after V01-V08 and C06 the words are known, but a 35-45 word sentence still loses learners when its subject is a clause,
+its condition has no if, or it says who had something done; they take the first verb they meet as the sentence's verb and
+misread who does what. Three B2 forms no adult unit taught (grep-checked 2026-12-15): (a) a clause as subject (What / Whether /
+That ~ + a singular verb), (b) conditions without if (Should you ~, please ~ / Had we known ~, we would have ~ / Were ~ to, the
+last for reading only), (c) causatives (have + thing + past participle, have + person + base verb, get + person + to ~). Each is
+contrasted with the form it is confused with: F05 relative clauses in the subject, G06 if + had, G05 participles after a noun.
+One procedure runs through the page: 1 find the one verb of the whole sentence, 2 bracket the rest ([ ] describes a noun,
+{ } a clause used as a noun, ( ) time, place, reason or condition), 3 say the skeleton, 4 restate as two short sentences.
+Group `B2+ 長い文を読む`, after C06 (C06's all-targets row links R01); R = reading-procedure pages. Setting: the Harbor Fix
+repair-service trial at Harbor Point Supplies (V names recur). No exam names, no score claims.
+
+| Id | Title | Main content | Builds on | Minutes |
+|---|---|---|---|---|
+| R01 | 長い文の骨組みをつかむ（主語になる節・Should / Had で始まる条件・have ＋もの＋過去分詞） | the four steps with a worked sentence; the three forms with pattern tables, a 12-row form table and one Japanese-speaker trap each; 24 practice items (8 main-verb choices whose options are verbs from the sentence, fills, orders, form choices, corrections, translations); 4 rewrites into two short sentences; a 340-400 word newsletter article with 9+ sentences of 30+ words; a recorded phone message (l1, `repeat: 2`); s1 of 8 long sentences; a 6-item check; 16 cards | F05, G05, G06, C06 | 60 |
+
+Sections: 1 ふりかえり (F05 / G05 / G06), 2 長い文を読む4つの手順, 3 主語になる節, 4 if を使わない条件, 5 人にしてもらう,
+6 形のまとめ, 7 声に出して繰り返す, 8 練習, 9 2つの短い文にする, 10 読む, 11 聞く, 12 確認, 13 次に進む, 14 表現のカード.
+Minutes: explain 12, practice 16, listening 8, reading 14, writing 6, check 4. Receptive scores only.
+Checks beyond the shared ones: independent learner readers mark the main verb of long sentences in each form (page sentences
+and unseen ones, no key in their packet), scored per form; an item that a careful reader parses two ways is rewritten.
+
 ## B2 仕事と社会で使う — route
 
 Owner Post 233400: the path aims at TOEIC L&R 800 and practical four skills. B2 builds the skills that goal rests on

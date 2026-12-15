@@ -759,22 +759,36 @@
     "check": 2
    },
    "total": 30
+  },
+  {
+   "id": "r01",
+   "title": "長い文の骨組みをつかむ（主語になる節・Should / Had で始まる条件・have ＋もの＋過去分詞）",
+   "group": "B2+ 長い文を読む",
+   "minutes": {
+    "explain": 12,
+    "practice": 16,
+    "listening": 8,
+    "reading": 14,
+    "writing": 6,
+    "check": 4
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 53,
-  "cards": 717,
-  "ankiCards": 1434,
-  "apkgMedia": 1434,
-  "siteAudio": 300,
-  "siteAudioSeconds": 29277.2,
-  "diagrams": 46,
-  "listening_tracks": 212,
-  "practice_basic": 519,
-  "practice_items": 2055,
-  "practice_standard": 420,
-  "reading_passages": 79,
-  "speaking_tracks": 78
+  "units": 54,
+  "cards": 733,
+  "ankiCards": 1466,
+  "apkgMedia": 1466,
+  "siteAudio": 304,
+  "siteAudioSeconds": 29998.7,
+  "diagrams": 50,
+  "listening_tracks": 213,
+  "practice_basic": 534,
+  "practice_items": 2101,
+  "practice_standard": 432,
+  "reading_passages": 80,
+  "speaking_tracks": 80
  },
  "audio": [
   {
@@ -2650,6 +2664,38 @@
    "transcript": "Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom? Number one. How much is this bag? Number two. What time does the library open? Number three. Could I have some water, please? Number four. Excuse me, where is the restroom?"
   },
   {
+   "id": "r01-l1",
+   "file": "audio/r01-l1.mp3",
+   "kind": "listening",
+   "duration": 300.22,
+   "key": "65d141b5e5b02fed9abf264755a8c4d90f24106cd41fdbc2f099be714a8f488d",
+   "transcript": "Hi, Nathan, this is Sophie Morgan from customer support at Harbor Point Supplies, calling about the printer and the two waiting-room chairs we're repairing for Bayside Dental. What I wanted to tell you first is that your front desk printer is fixed and ready to go back. On Tuesday, Marcus Reid, our IT support manager, checked its network connection from our office and didn't find any problem with the settings. So we had the paper roller replaced at our workshop, and the printer passed all its tests yesterday afternoon. As for the chairs, Greg Walker, who runs our workshop, got the parts supplier to send the right wheels a few days early. Had we waited for the regular delivery next Monday, the chairs wouldn't have been ready within five working days. They're finished now, too. I'll have Greg send one of his technicians over with the printer and both chairs tomorrow afternoon, between two and three thirty. The technician will also pick up the loan printer you've been using in the meantime. What you'll need to do before then is clear a little space near your front desk, so the chairs can go straight in. Whether the fee of seventy-five dollars for each item shows up on this month's invoice or next month's depends on your billing date. Should that time not work for you, please call me back before nine tomorrow morning, and I'll find another time. And should you have any questions about the invoice, feel free to email me at any time. Thanks again for being part of the Harbor Fix trial, Nathan. Have a good afternoon. Hi, Nathan, this is Sophie Morgan from customer support at Harbor Point Supplies, calling about the printer and the two waiting-room chairs we're repairing for Bayside Dental. What I wanted to tell you first is that your front desk printer is fixed and ready to go back. On Tuesday, Marcus Reid, our IT support manager, checked its network connection from our office and didn't find any problem with the settings. So we had the paper roller replaced at our workshop, and the printer passed all its tests yesterday afternoon. As for the chairs, Greg Walker, who runs our workshop, got the parts supplier to send the right wheels a few days early. Had we waited for the regular delivery next Monday, the chairs wouldn't have been ready within five working days. They're finished now, too. I'll have Greg send one of his technicians over with the printer and both chairs tomorrow afternoon, between two and three thirty. The technician will also pick up the loan printer you've been using in the meantime. What you'll need to do before then is clear a little space near your front desk, so the chairs can go straight in. Whether the fee of seventy-five dollars for each item shows up on this month's invoice or next month's depends on your billing date. Should that time not work for you, please call me back before nine tomorrow morning, and I'll find another time. And should you have any questions about the invoice, feel free to email me at any time. Thanks again for being part of the Harbor Fix trial, Nathan. Have a good afternoon."
+  },
+  {
+   "id": "r01-r1",
+   "file": "audio/r01-r1.mp3",
+   "kind": "reading",
+   "duration": 145.61,
+   "key": "5e9e8748af097502e8de1878508da983c18c25add0d15bffb288163fa657e8e8",
+   "transcript": "What led Harbor Point Supplies to start the Harbor Fix trial in April was a clear message from small business customers across Lakeview, who told us that they wanted to spend less on new equipment and throw away fewer broken items. For a fee of seventy-five dollars per item, a business in the three-month trial can have office chairs, desks and printers collected by one of our technicians, repaired at the workshop in our east-side warehouse and returned within five working days. In the meantime, the customer uses a loan item. That forty businesses signed up within the first two weeks of the trial shows how many local offices would rather repair the furniture and machines they already own than buy new ones. In April alone, the workshop repaired sixty-three items: thirty-eight chairs, fourteen printers and eleven desks. The average repair took four working days. Had we expected so many chairs with broken wheels and worn-out seats, we would have hired a third technician before the trial began, instead of asking a workshop team of only two to work late several evenings in a row. Greg Walker, our facilities manager, also got our main parts supplier to ship extra chair wheels a week ahead of schedule, so that no customer had to wait more than five working days. Operations director Hannah Price is pleased with the start. \"Our customers are saving money, and far fewer chairs are ending up in the landfill,\" she told staff at Friday's briefing. Starting in May, Price will have Greg Walker train a third technician, so that the workshop can handle the growing number of broken chairs without anyone having to work late. Should a customer need a loan item urgently, for example before an important meeting, Sophie Morgan at our Maple Avenue support desk can now arrange a same-day delivery at no extra cost. Whether Harbor Fix will continue after the trial ends in June remains unclear, because Price first wants to compare the full cost of each repair with the results of a customer survey that goes out in late May. Were the company to offer the service to every business in Lakeview next year, it would need a larger workshop, a second van for pickups and at least two more technicians. A final decision is expected in July."
+  },
+  {
+   "id": "r01-s1",
+   "file": "audio/r01-s1.mp3",
+   "kind": "speaking",
+   "duration": 82.22,
+   "key": "475cac8cd1120291ce17b7a5a6660341f23fc30d4d692e68d94a03fa3cd6fa90",
+   "transcript": "What most of the forty businesses in the Harbor Fix trial want is a quick repair that keeps their daily work moving. Whether Harbor Fix will pay for itself by the end of June remains an open question for our operations director, Hannah Price. What surprised our team in April was the number of customers who asked us to repair old chairs instead of throwing them away. Should you need a loan printer while our technicians work on your machine, please call Sophie Morgan at our Maple Avenue office. Had we known that so many waiting-room chairs would need new wheels, we would have ordered extra parts in March. Should the repair take longer than five working days, we will call you and leave the loan item at your office at no extra cost. This week, Nathan Cruz is having the front desk printer and two waiting-room chairs repaired at our east-side workshop under Harbor Fix. After two phone calls, Greg Walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule."
+  },
+  {
+   "id": "r01-s1-r",
+   "file": "audio/r01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 193.39,
+   "key": "031e9a35ff406e556cba270f6590e8a966a7483c1490c6449d13b71e0bf726df",
+   "transcript": "What most of the forty businesses in the Harbor Fix trial want is a quick repair that keeps their daily work moving. Whether Harbor Fix will pay for itself by the end of June remains an open question for our operations director, Hannah Price. What surprised our team in April was the number of customers who asked us to repair old chairs instead of throwing them away. Should you need a loan printer while our technicians work on your machine, please call Sophie Morgan at our Maple Avenue office. Had we known that so many waiting-room chairs would need new wheels, we would have ordered extra parts in March. Should the repair take longer than five working days, we will call you and leave the loan item at your office at no extra cost. This week, Nathan Cruz is having the front desk printer and two waiting-room chairs repaired at our east-side workshop under Harbor Fix. After two phone calls, Greg Walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule."
+  },
+  {
    "id": "s01-l1",
    "file": "audio/s01-l1.mp3",
    "kind": "listening",
@@ -3620,6 +3666,19 @@
    "limit": 0.49,
    "longestRun": 1,
    "sequence": "イアイアウアイウイアウ"
+  },
+  "source/units/r01.md": {
+   "items": 30,
+   "keys": {
+    "ア": 8,
+    "イ": 7,
+    "ウ": 9,
+    "エ": 6
+   },
+   "maxShare": 0.3,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イアウウアエイエウアイイウアウエイアウエイエウアウアエイアウ"
   },
   "source/units/s01.md": {
    "items": 19,
