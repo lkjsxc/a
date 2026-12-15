@@ -49,7 +49,11 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
     The build fails when a page's keys lean on one letter: with 8 or more choice items, the most common letter may exceed its share under an even key (from each item's option count; a trailing わからない does not count) by 10 points at most, and no letter may be the answer 4 times in a row. Move the key by swapping options; keep options in their natural order where one exists (numbers, times, syllable stress, frequency scales, わからない last).
   - `order`: `words`; `a` must use exactly those words (case-insensitive); set `extra: 1` if one word is unused.
   - `correct`: `q` has exactly one error; `a` is the corrected sentence. If the error is a misspelling, list it in `misspelled: [word]` so the spelling check skips only that word.
-  - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Contraction variants (I'm/I am, don't/do not…) are added automatically. Set `strict: "理由"` if only one form may be accepted.
+  - `translate` / `write`: `a` is the model answer; `alt` lists other fully correct answers. Do not write contraction variants (I'm/I am, don't/do not…) as `alt`:
+    for `translate`, `write`, `short` and `correct` the answer shows one line naming the pairs that may be written either way, each independently
+    (`contraction_forms` in build.py; `english-tools/test_contractions.py`), and drops an `alt` that differs from an earlier answer only by contractions.
+    A subject + be / will / have form at the end of a clause stays long (`Yes, I am.`, `what time it is?`), and the answer says so.
+    Set `strict: "理由"` if only one form may be accepted.
   - `tf`: `a` is T or F. `short`: free short answer (Japanese or English).
   - Inline markup in `q`, options and notes: `**bold**`, `` `code` ``, `___` (a blank), and `<span lang="en">…</span>` for an English phrase quoted inside a Japanese question (all other HTML is escaped).
 - `listen`: `id` `<unit>-l1`…, `title`, `task`, `lines` [{s: speaker, en, ja}], optional `repeat: 2`, `questions` (a practice block), `after`.

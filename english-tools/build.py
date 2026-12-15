@@ -93,7 +93,7 @@ CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she
                 ("it's", "it is"), ("we're", "we are"), ("they're", "they are"), ("that's", "that is"),
                 ("what's", "what is"), ("who's", "who is"), ("where's", "where is"), ("how's", "how is"),
                 ("isn't", "is not"), ("aren't", "are not"), ("don't", "do not"), ("doesn't", "does not"),
-                ("can't", "cannot"), ("I'm not", "I am not"),
+                ("can't", "cannot"),
                 # will (english-g8 U01 on): no Grade 7 or S00 source contains these, so their pages do not change
                 ("I'll", "I will"), ("you'll", "you will"), ("he'll", "he will"), ("she'll", "she will"),
                 ("it'll", "it will"), ("we'll", "we will"), ("they'll", "they will"), ("won't", "will not"),
@@ -102,6 +102,8 @@ CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she
 # I've / you've / we've / they've stand for have only as a helping verb: "I have a dog" never becomes "I've a dog",
 # so the full form is shortened only before never / ever / been or a past participle (-ed or one listed here).
 PERFECT_SHORT = [("I've", "I have"), ("you've", "you have"), ("we've", "we have"), ("they've", "they have")]
+# he's / she's / it's ... also stand for has, written short only before "been" in the courses (She's been there twice).
+HAS_SHORT = [(f"{w}'s", f"{w} has") for w in ("he", "she", "it", "that", "what", "who", "where")]
 PARTICIPLE = re.compile(r"(?:never|ever|been|[a-z]{2,}ed|eaten|seen|taken|given|written|spoken|sung|swum|ridden|met|heard|"
                         r"read|made|bought|found|taught|told|built|sent|left|lost|brought|caught|had|done|gone|known)(?![A-Za-z'])", re.I)
 
@@ -144,28 +146,57 @@ def norm_words(text: str) -> list[str]:
     return [w.strip("'") for w in text.split() if w.strip("'")]
 
 
-def variants(sentence: str) -> list[str]:
-    """Contraction / full-form variants that must be accepted as alternative answers."""
-    found = {sentence}
+# A subject + be / will / have contraction cannot end a clause: "Yes, I am." never becomes "Yes, I'm.", nor "what time
+# it is?" "what time it's?" (answers-checklist). Negatives can: "No, I don't."
+CLAUSE_END = r"(?=\s*(?:[.,!?;:—]|$))"
+BEFORE_PARTICIPLE = r"(?= " + PARTICIPLE.pattern + ")"
+
+
+def _cased(word: str, like: str) -> str:
+    return word[0].upper() + word[1:] if like[0].isupper() else (word if word.startswith("I") else word.lower())
+
+
+def contraction_sites(sentence: str) -> tuple[list[tuple[str, tuple[str, str]]], list[str]]:
+    """Every single contraction toggle in a sentence as (new sentence, (short, full)), and the full forms that stay
+    long because they end a clause."""
+    out, kept_long = [], []
+
+    def toggle(short, full, both=r"", full_only=r"", not_after=r""):
+        subject_verb = not short.endswith("n't")
+        for a, b in ((short, full), (full, short)):
+            ahead = both + (full_only if a == full else "")
+            behind = not_after if a == full else ""
+            for m in re.finditer(r"(?<![A-Za-z'])" + behind + re.escape(a) + r"(?![A-Za-z'])" + ahead, sentence, re.I):
+                if a == full and subject_verb and re.match(CLAUSE_END, sentence[m.end():]):
+                    kept_long.append(full)
+                    continue
+                out.append((sentence[:m.start()] + _cased(b, m.group(0)) + sentence[m.end():], (short, full)))
+
     for short, full in CONTRACTIONS:
-        for s in list(found):
-            for a, b in ((short, full), (full, short)):
-                pattern = re.compile(r"(?<![A-Za-z'])" + re.escape(a) + r"(?![A-Za-z'])", re.I)
-                if pattern.search(s):
-                    def repl(m, b=b):
-                        w = m.group(0)
-                        return b[0].upper() + b[1:] if w[0].isupper() else (b if b.startswith("I") else b.lower())
-                    found.add(pattern.sub(repl, s, count=1))
+        # he's / it's / what's ... before "been" is has (She's been there twice), never "is been"
+        toggle(short, full, both=r"(?! been\b)" if short.endswith("'s") else "")
     for short, full in PERFECT_SHORT:
-        for s in list(found):
-            m = re.search(r"(?<![A-Za-z'])" + re.escape(short) + r"(?![A-Za-z'])", s, re.I)
-            if m:
-                found.add(s[:m.start()] + (full[0].upper() + full[1:] if m.group(0)[0].isupper() else full) + s[m.end():])
-            m = re.search(r"(?<![A-Za-z'])(?<!and )" + re.escape(full) + r" (?=" + PARTICIPLE.pattern + ")", s, re.I)  # not "Ken and I've"
-            if m:
-                w = short[0].upper() + short[1:] if m.group(0)[0].isupper() else short
-                found.add(s[:m.start()] + w + " " + s[m.end():])
-    return sorted(found - {sentence})
+        toggle(short, full, full_only=BEFORE_PARTICIPLE, not_after=r"(?<!and )")  # not "Ken and I've"
+    for short, full in HAS_SHORT:
+        toggle(short, full, both=r"(?= been\b)")
+    return out, kept_long
+
+
+def contraction_forms(sentence: str) -> tuple[set[str], list[tuple[str, str]], list[str]]:
+    """Every sentence reachable by toggling contractions (the sentence itself included), the (short, full) pairs that
+    apply and the full forms that must stay long. Each listed pair may be written either way, independently."""
+    seen, todo, pairs, kept_long = {sentence}, [sentence], [], []
+    while todo:
+        sites, long_ = contraction_sites(todo.pop())
+        kept_long += [x for x in long_ if x not in kept_long]
+        for s, pair in sites:
+            if pair not in pairs:
+                pairs.append(pair)
+            if s not in seen:
+                seen.add(s)
+                todo.append(s)
+    order = CONTRACTIONS + PERFECT_SHORT + HAS_SHORT
+    return seen, sorted(pairs, key=order.index), kept_long
 
 
 # --------------------------------------------------------------------------- audio jobs
@@ -399,17 +430,36 @@ class Compiler:
                 shown = en(a) if re.search(r"[A-Za-z]", str(a)) and not re.search(r"[ぁ-んァ-ヶ一-龠]", str(a)) else inline(a)
             if kind in ("translate", "write", "order", "correct") or (kind == "short" and not re.search(r"[ぁ-んァ-ヶ一-龠]", str(a))):
                 self.english.append((loc, str(a)))
-            alts = list(item.get("alt") or [])
-            if kind in ("translate", "write", "short", "correct") and not item.get("strict"):
-                for base in [str(a)] + list(alts):
-                    for v in variants(base):
-                        if v not in alts and v != a:
-                            alts.append(v)
-            for x in item.get("alt") or []:
+            alts = [str(x) for x in item.get("alt") or []]
+            for x in alts:
                 self.english.append((loc, x))
             extra = ""
+            if kind in ("translate", "write", "short", "correct") and not item.get("strict"):
+                # Contractions are not listed as separate answers: one line names the pairs that may be written either
+                # way, each independently (a seven-sentence answer otherwise listed every combination, up to 36,000
+                # characters). An alt that differs from the answer or an earlier alt only by contractions is dropped.
+                covered, pairs, long_ = set(), [], []
+                kept = []
+                for base in [str(a)] + alts:
+                    if base in covered:
+                        continue
+                    forms, p, l = contraction_forms(base)
+                    covered |= forms
+                    pairs += [x for x in p if x not in pairs]
+                    long_ += [x for x in l if x not in long_]
+                    kept.append(base)
+                alts = kept[1:]
+                pairs.sort(key=(CONTRACTIONS + PERFECT_SHORT + HAS_SHORT).index)
+            else:
+                pairs, long_ = [], []
             if alts:
                 extra += f'<br><span class="alt">別解：{"／".join(en(x) for x in alts)}</span>'
+            if pairs:
+                extra += ('<br><span class="alt">短縮形と元の形は、どちらで書いても正解です：'
+                          + "、".join(f"{en(s)}／{en(f)}" for s, f in pairs) + "</span>")
+            if long_:
+                extra += ('<br><span class="alt">文の終わりや「,」の前に来る ' + "、".join(en(f) for f in long_)
+                          + " は、短縮形にしません。</span>")
             if item.get("strict"):
                 extra += f'<br><span class="alt">{inline(item["strict"]) if isinstance(item["strict"], str) else "この問題は指定の形だけを正解とします。"}</span>'
             note = f'<br>{inline(item["note"])}'
