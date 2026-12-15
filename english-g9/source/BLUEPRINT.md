@@ -408,6 +408,12 @@ standard and transfer items accept the optional book / tomorrow words), three Ja
 Blind solve (fresh Sonnet): 32/32 keys; applied from its flags: the transfer item accepts told us (that) we must / have to /
 should come (中3 U04), and the memo tip no longer says to rewrite tomorrow (no item needs it). Already covered: 30 people /
 thirty people and he / Ken in ALT; told us to ～ is 中3 U03.
+Added 2026-12-15 (Duet 49 assessment): L2 (4), a printed condition (Tom's library duty on Wednesday and Thursday until
+4:30) that needs the table and the spoken move of Speaking to Thursday together; key 書く練習（Writing）, Speaking (Monday in
+the table) is the trap. A deliberate exception to the one-line rule: higher-tier exams ask the listener to combine facts,
+and no other G9 listening item does. Existing recording unchanged; one 型マップ row (条件に合うものを選ぶ) teaches it first;
+L2 task now says 4つの質問. Learner prose (q, note, row) by Gemini Neon Web Task from this design; key placed at ウ by hand
+(ア9 イ9 ウ9 エ6). Blind solve (fresh Sonnet): 4/4 L2 keys, exactly one defensible option each. 46 items.
 Audio: small.en writes Miss Green and 740 / 730 in the first play of L1; medium.en (word timings) hears both plays exactly,
 reviewed.
 22 cards append the E03 subdeck (deck_offsets [..., e02, e03]); E02 now links on to E03.

@@ -250,7 +250,7 @@
   "listening_tracks": 47,
   "practice_basic": 174,
   "practice_exam": 225,
-  "practice_items": 799,
+  "practice_items": 800,
   "practice_standard": 132,
   "reading_passages": 21,
   "speaking_tracks": 32
@@ -1062,17 +1062,17 @@
    "sequence": "エエアアウイウイウイエアウイアイアウアアエエイエウイアイウイア"
   },
   "source/units/e03.md": {
-   "items": 32,
+   "items": 33,
    "keys": {
     "ア": 9,
     "イ": 9,
-    "ウ": 8,
+    "ウ": 9,
     "エ": 6
    },
-   "maxShare": 0.28,
+   "maxShare": 0.27,
    "limit": 0.39,
    "longestRun": 3,
-   "sequence": "アエウウイウアイアアイウアウイアウエエエイエイエアイアウアイイウ"
+   "sequence": "アエウウイウアイアアイウアウイアウウエエエイエイエアイアウアイイウ"
   },
   "source/units/e04.md": {
    "items": 32,
