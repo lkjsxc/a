@@ -89,6 +89,7 @@ repair-service trial at Harbor Point Supplies (V names recur). No exam names, no
 | Id | Title | Main content | Builds on | Minutes |
 |---|---|---|---|---|
 | R01 | 長い文の骨組みをつかむ（主語になる節・Should / Had で始まる条件・have ＋もの＋過去分詞） | the four steps with a worked sentence; the three forms with pattern tables, a 12-row form table and one Japanese-speaker trap each; 24 practice items (8 main-verb choices whose options are verbs from the sentence, fills, orders, form choices, corrections, translations); 4 rewrites into two short sentences; a 340-400 word newsletter article with 9+ sentences of 30+ words; a recorded phone message (l1, `repeat: 2`); s1 of 8 long sentences; a 6-item check; 16 cards | F05, G05, G06, C06 | 60 |
+| R02 | 長い主語を読む（名詞のあとの過去分詞・名詞＋主語＋動詞・the decision to ~ / the fact that ~） | R01's steps plus the head noun of a long subject (3 steps, 3 examples, a worked sentence); three noun-phrase forms with pattern tables and a trap each (participle after a noun vs past-tense verb, noun + subject + verb with that left out, content to ~ / that ~ vs relative that); a 12-row form table; 24 practice items in R01's shape; 4 rewrites; a 340-400 word newsletter article on the decision to keep Harbor Fix; Greg Walker's first-day talk to new technicians (l1, `repeat: 2`); s1 of 8; a 6-item check in other Lakeview settings; 16 cards | R01, F05, G05 | 60 |
 
 Sections: 1 ふりかえり (F05 / G05 / G06), 2 長い文を読む4つの手順, 3 主語になる節, 4 if を使わない条件, 5 人にしてもらう,
 6 形のまとめ, 7 声に出して繰り返す, 8 練習, 9 2つの短い文にする, 10 読む, 11 聞く, 12 確認, 13 次に進む, 14 表現のカード.

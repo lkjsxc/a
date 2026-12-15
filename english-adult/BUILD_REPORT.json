@@ -773,22 +773,36 @@
     "check": 4
    },
    "total": 60
+  },
+  {
+   "id": "r02",
+   "title": "長い主語を読む（名詞のあとの過去分詞・名詞＋主語＋動詞・the decision to ~ / the fact that ~）",
+   "group": "B2+ 長い文を読む",
+   "minutes": {
+    "explain": 12,
+    "practice": 16,
+    "listening": 8,
+    "reading": 14,
+    "writing": 6,
+    "check": 4
+   },
+   "total": 60
   }
  ],
  "counts": {
-  "units": 54,
-  "cards": 733,
-  "ankiCards": 1466,
-  "apkgMedia": 1466,
-  "siteAudio": 304,
-  "siteAudioSeconds": 29998.7,
-  "diagrams": 50,
-  "listening_tracks": 213,
-  "practice_basic": 534,
-  "practice_items": 2101,
-  "practice_standard": 432,
-  "reading_passages": 80,
-  "speaking_tracks": 80
+  "units": 55,
+  "cards": 749,
+  "ankiCards": 1498,
+  "apkgMedia": 1498,
+  "siteAudio": 308,
+  "siteAudioSeconds": 30620.6,
+  "diagrams": 54,
+  "listening_tracks": 214,
+  "practice_basic": 549,
+  "practice_items": 2147,
+  "practice_standard": 444,
+  "reading_passages": 81,
+  "speaking_tracks": 82
  },
  "audio": [
   {
@@ -2696,6 +2710,38 @@
    "transcript": "What most of the forty businesses in the Harbor Fix trial want is a quick repair that keeps their daily work moving. Whether Harbor Fix will pay for itself by the end of June remains an open question for our operations director, Hannah Price. What surprised our team in April was the number of customers who asked us to repair old chairs instead of throwing them away. Should you need a loan printer while our technicians work on your machine, please call Sophie Morgan at our Maple Avenue office. Had we known that so many waiting-room chairs would need new wheels, we would have ordered extra parts in March. Should the repair take longer than five working days, we will call you and leave the loan item at your office at no extra cost. This week, Nathan Cruz is having the front desk printer and two waiting-room chairs repaired at our east-side workshop under Harbor Fix. After two phone calls, Greg Walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule."
   },
   {
+   "id": "r02-l1",
+   "file": "audio/r02-l1.mp3",
+   "kind": "listening",
+   "duration": 183.58,
+   "key": "a56fb8ee019aef99b6c5c7b208bdf62c47135da738a43cb3bbce61459fc3d9b2",
+   "transcript": "Good morning, both of you, and welcome to the workshop. I'm Greg Walker, and I run this place. We're still moving into this room on the north side of the warehouse, so please excuse the boxes. Let me walk you through how an item moves through the workshop. Every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door. We check it in there and write down the problem on a yellow card. The chairs and desks we can repair the same day stay on this side of the room, near the workbenches. Any printer waiting for a part from our overseas supplier goes on the gray shelf at the back, with the order date on its card. The printer parts we use most often are kept in stock in these blue boxes, so most printers never have to go on that shelf. The parts our regular supplier sends every Tuesday arrive at the north entrance at about nine, and one of you will unpack them. Now, the most important thing. The rule that every item must pass a full test before it goes back to the customer applies to everyone, including me. Items repaired and tested go on the green shelf by the door, ready for the van. If you're not sure about something, ask Paul Turner, who joined us in May, or come and find me. The decision to open Harbor Fix to every business in Lakeview means we'll be a lot busier from October first. And the promise to return each item within five working days still stands, so let's get started. Good morning, both of you, and welcome to the workshop. I'm Greg Walker, and I run this place. We're still moving into this room on the north side of the warehouse, so please excuse the boxes. Let me walk you through how an item moves through the workshop. Every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door. We check it in there and write down the problem on a yellow card. The chairs and desks we can repair the same day stay on this side of the room, near the workbenches. Any printer waiting for a part from our overseas supplier goes on the gray shelf at the back, with the order date on its card. The printer parts we use most often are kept in stock in these blue boxes, so most printers never have to go on that shelf. The parts our regular supplier sends every Tuesday arrive at the north entrance at about nine, and one of you will unpack them. Now, the most important thing. The rule that every item must pass a full test before it goes back to the customer applies to everyone, including me. Items repaired and tested go on the green shelf by the door, ready for the van. If you're not sure about something, ask Paul Turner, who joined us in May, or come and find me. The decision to open Harbor Fix to every business in Lakeview means we'll be a lot busier from October first. And the promise to return each item within five working days still stands, so let's get started."
+  },
+  {
+   "id": "r02-r1",
+   "file": "audio/r02-r1.mp3",
+   "kind": "reading",
+   "duration": 149.93,
+   "key": "2c308c4f4b632835ca45dbe9c1e24dd32392ea2e35cf09b0069d6e29d5428230",
+   "transcript": "The decision to keep Harbor Fix as a regular service for every business in Lakeview from October first was announced by Hannah Price at the staff meeting on July fourteenth. The fee will stay at seventy-five dollars per item. The two hundred twelve items repaired at the workshop between April first and June thirtieth included one hundred eighteen chairs, fifty-three printers and forty-one desks, with the monthly total rising from sixty-three in April to seventy in May and seventy-nine in June. The average repair time our technicians recorded in June was three working days, one day shorter than in April, thanks partly to Paul Turner, who joined the workshop as its third technician in May. The printers sent to the workshop with faults that needed parts from an overseas supplier took the longest, up to eight working days, which is why Greg Walker now keeps the most common printer parts in stock. The survey our customer support team sent to all forty businesses in late May received answers from thirty-six of them, with thirty-three saying that they would keep using the service. The fact that a repair cost the company sixty-one dollars on average in parts and staff time, against a fee of seventy-five dollars, showed that the service can pay for itself. Several changes will come before October first. The plan to move the workshop in September to the old storage room on the north side of the east-side warehouse will give the team much more space for repairs and loan items. A second van arriving in August and two new technicians starting on September first will help the workshop handle the larger number of pickups expected from businesses across Lakeview this fall. The number of loan chairs kept for customers waiting for a repair will grow from twenty to fifty, so that no business has to go without a chair while its own is at the workshop. From September fifteenth, Sophie Morgan's team will take bookings online as well as by phone. Bayside Dental, which used the service for four waiting-room chairs and a printer during the trial, has already signed up. \"The chairs and the printer your team repaired for us look as good as new,\" says office manager Nathan Cruz. \"The idea that a small office should repair a good chair instead of throwing it away is something our customers clearly share,\" says Price."
+  },
+  {
+   "id": "r02-s1",
+   "file": "audio/r02-s1.mp3",
+   "kind": "speaking",
+   "duration": 85.61,
+   "key": "a9cd7e3529477fd0dcd14af90444b6f92f601a63ac99207fc9c9476c37626834",
+   "transcript": "The office chairs collected from small businesses across Lakeview during the trial were the most common repair, with one hundred eighteen in three months. Every printer repaired at the workshop in the east-side warehouse gets a full test before our van takes it back to the customer. The customer survey sent to every business in the trial in late May received answers from thirty-six of the forty companies. The four waiting-room chairs our technicians repaired for Bayside Dental during the trial still look almost new in the clinic today. The printer parts Greg Walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs. The parts supplier we order chair wheels and seat covers from also supplies most of the printer parts we keep in stock. The decision to make Harbor Fix a regular service for every business in Lakeview was announced by Hannah Price on July fourteenth. The fact that a repair cost us sixty-one dollars on average, against a fee of seventy-five dollars, shows that the service can pay for itself."
+  },
+  {
+   "id": "r02-s1-r",
+   "file": "audio/r02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 202.8,
+   "key": "cbeb72b7eb53ab54f086844183fdc26dccd3b8e09a99a305f63ec8e3cef04b6f",
+   "transcript": "The office chairs collected from small businesses across Lakeview during the trial were the most common repair, with one hundred eighteen in three months. Every printer repaired at the workshop in the east-side warehouse gets a full test before our van takes it back to the customer. The customer survey sent to every business in the trial in late May received answers from thirty-six of the forty companies. The four waiting-room chairs our technicians repaired for Bayside Dental during the trial still look almost new in the clinic today. The printer parts Greg Walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs. The parts supplier we order chair wheels and seat covers from also supplies most of the printer parts we keep in stock. The decision to make Harbor Fix a regular service for every business in Lakeview was announced by Hannah Price on July fourteenth. The fact that a repair cost us sixty-one dollars on average, against a fee of seventy-five dollars, shows that the service can pay for itself."
+  },
+  {
    "id": "s01-l1",
    "file": "audio/s01-l1.mp3",
    "kind": "listening",
@@ -3679,6 +3725,19 @@
    "limit": 0.37,
    "longestRun": 2,
    "sequence": "イアウウアエイエウアイイウアウエイアウエイエウアウアエイアウ"
+  },
+  "source/units/r02.md": {
+   "items": 30,
+   "keys": {
+    "ア": 9,
+    "イ": 7,
+    "ウ": 8,
+    "エ": 6
+   },
+   "maxShare": 0.3,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "イアウイエアウイアエウアウイウウアエイアイエアウウアエイエア"
   },
   "source/units/s01.md": {
    "items": 19,

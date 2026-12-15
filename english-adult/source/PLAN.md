@@ -56,7 +56,7 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |
 | B2 Work and public life | Follow three-person discussions and two-minute talks, read articles and three linked documents under time, speak for a minute and defend a view, write 150–200 word reports, complaints and proposals | B1 | none |
 | B2+ Vocabulary breadth (V01-V08, C06; mapped 2026-12-14, V01-V08 and C06 built 2026-12-15) | Recognise and use about 240 more B1-B2 work and public-life words with their families and collocations, read 330-400 word articles in about 5 minutes | B2 | none |
-| B2+ Long sentences (R01; built 2026-12-15) | Find the main verb and skeleton of 30-45 word sentences, including clause subjects, conditions without if and causatives, and restate them in short sentences | B2+ vocabulary (C06) | none |
+| B2+ Long sentences (R01-R02; built 2026-12-15) | Find the main verb and skeleton of 30-45 word sentences, including clause subjects, conditions without if, causatives and long subjects (participles after nouns, contact clauses, the decision to ~ / the fact that ~), and restate them in short sentences | B2+ vocabulary (C06) | none |
 | TOEIC L&R preparation | Timed original Part 1–7 sets, review routines, unseen progress checks | B2 | none |
 | Broader reference (Eiken Pre-1 level skills) | Opinion essays and summaries, an interview with follow-up questions, wider vocabulary | B2, running alongside TOEIC preparation | none |
 
@@ -153,6 +153,9 @@ insurance and the environment (V08); C06 then grows to cover V01-V08 and follows
 R01 (B2+ 長い文を読む, BLUEPRINT.md section R) follows C06: a four-step procedure for long sentences (main verb first, brackets,
 skeleton, two short sentences) and three forms not taught before (What / Whether ~ as subject, Should / Had conditions without
 if, have / get causatives), set in the Harbor Fix repair-service trial; C06's all-targets row links R01.
-Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06, V01-V08, R01.
+R02 follows R01: the same steps plus finding the head noun of a long subject, and three noun-phrase forms (a past participle
+after a noun read apart from a past-tense verb, noun + subject + verb with that left out, the decision to ~ / the fact that ~
+apart from a relative that), set in July-September after the trial; R01's pass and last routing rows link R02.
+Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06, V01-V08, R01, R02.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.
