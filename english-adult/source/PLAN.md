@@ -156,6 +156,7 @@ if, have / get causatives), set in the Harbor Fix repair-service trial; C06's al
 R02 follows R01: the same steps plus finding the head noun of a long subject, and three noun-phrase forms (a past participle
 after a noun read apart from a past-tense verb, noun + subject + verb with that left out, the decision to ~ / the fact that ~
 apart from a relative that), set in July-September after the trial; R01's pass and last routing rows link R02.
+T01/T02 slow reading caused by rereading long sentences routes to R01 then R02 (a row above their slow-reading row).
 Deck 大人の英語: subdecks A01, A01B, S01, S02, S03, A01C, A01D, A01E, A01F, D01-D05, E01-E06, F01-F06, G01-G06, V01-V08, R01, R02.
 Next: a native-speaker listening sample across the published audio, then calibration with real learners. Lead decides
 publication scope.

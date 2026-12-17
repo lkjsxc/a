@@ -33,7 +33,7 @@ the list is a measuring stick only and is not copied): of the B1 entries, 385 / 
 on cards; of the B2 entries, 176 / 2,454 appear and 26 are on cards (A2: 500 / 1,229, 138 on cards). The owner's goal needs
 broad B1-B2 vocabulary in the business and daily-service topics of PLAN's Vocabulary chain, taught as words with their
 families and collocations and recycled by spaced review. Group `B2+ 語彙を広げる`, after M01 in course order; it can also run
-alongside T01-K02 (their routing rows for incomplete sentences and slow reading will link V01 once built). No new grammar,
+alongside T01-K02 (the T01/T02 routing row for unknown words links V01). No new grammar,
 no exam names, no score claims. Setting: one company, Harbor Point Supplies (an office-supply firm), and its town, Lakeview,
 so names and places recur across units; new staff names per unit.
 
@@ -83,7 +83,10 @@ last for reading only), (c) causatives (have + thing + past participle, have + p
 contrasted with the form it is confused with: F05 relative clauses in the subject, G06 if + had, G05 participles after a noun.
 One procedure runs through the page: 1 find the one verb of the whole sentence, 2 bracket the rest ([ ] describes a noun,
 { } a clause used as a noun, ( ) time, place, reason or condition), 3 say the skeleton, 4 restate as two short sentences.
-Group `B2+ 長い文を読む`, after C06 (C06's all-targets row links R01); R = reading-procedure pages. Setting: the Harbor Fix
+Group `B2+ 長い文を読む`, after C06 (C06's all-targets row links R01); R = reading-procedure pages. T01 and T02 also
+route here: their review notes whether over-time reading went on searching or on rereading one long sentence, and a row
+above the slow-reading row sends rereading to R01 then R02 and back to the over-time passages; R02's pass row returns such
+learners to that set for review and keeps progress for an unseen set. Setting: the Harbor Fix
 repair-service trial at Harbor Point Supplies (V names recur). No exam names, no score claims.
 
 | Id | Title | Main content | Builds on | Minutes |
