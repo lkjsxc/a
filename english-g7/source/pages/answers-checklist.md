@@ -28,6 +28,7 @@ title: 答え合わせのルール
 |he's / she's / it's|he is / she is / it is|
 |that's / what's / who's / where's|that is / what is / who is / where is|
 |isn't / aren't|is not / are not|
+|wasn't / weren't|was not / were not|
 |don't / doesn't / didn't|do not / does not / did not|
 |can't|cannot（can not と離して書く形も使われますが、ふつうは cannot）|
 

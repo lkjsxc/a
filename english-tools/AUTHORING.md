@@ -53,6 +53,7 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
     for `translate`, `write`, `short` and `correct` the answer shows one line naming the pairs that may be written either way, each independently
     (`contraction_forms` in build.py; `english-tools/test_contractions.py`), and drops an `alt` that differs from an earlier answer only by contractions.
     A subject + be / will / have form at the end of a clause stays long (`Yes, I am.`, `what time it is?`), and the answer says so.
+    Negatives (don't, didn't, wasn't, couldn't, mustn't, hadn't…) may end a clause (`No, I didn't.`) but stay short before their subject (`Didn't you go?`).
     Set `strict: "理由"` if only one form may be accepted.
   - `tf`: `a` is T or F. `short`: free short answer (Japanese or English).
   - Inline markup in `q`, options and notes: `**bold**`, `` `code` ``, `___` (a blank), and `<span lang="en">…</span>` for an English phrase quoted inside a Japanese question (all other HTML is escaped).

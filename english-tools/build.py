@@ -98,12 +98,19 @@ CONTRACTIONS = [("I'm", "I am"), ("you're", "you are"), ("he's", "he is"), ("she
                 ("I'll", "I will"), ("you'll", "you will"), ("he'll", "he will"), ("she'll", "she will"),
                 ("it'll", "it will"), ("we'll", "we will"), ("they'll", "they will"), ("won't", "will not"),
                 # present perfect (english-g9 U01 on): "have not" / "has not" occur only before a past participle in the courses
-                ("haven't", "have not"), ("hasn't", "has not")]
+                ("haven't", "have not"), ("hasn't", "has not"),
+                # past and modal negatives (english-g7 U17 on): didn't, wasn't / weren't, couldn't, would / should / must not.
+                # Not in the ASR word folding below, so audio checks stay unchanged.
+                ("didn't", "did not"), ("wasn't", "was not"), ("weren't", "were not"), ("couldn't", "could not"),
+                ("wouldn't", "would not"), ("shouldn't", "should not"), ("mustn't", "must not")]
+ASR_CONTRACTIONS = CONTRACTIONS[:CONTRACTIONS.index(("didn't", "did not"))]
 # I've / you've / we've / they've stand for have only as a helping verb: "I have a dog" never becomes "I've a dog",
 # so the full form is shortened only before never / ever / been or a past participle (-ed or one listed here).
 PERFECT_SHORT = [("I've", "I have"), ("you've", "you have"), ("we've", "we have"), ("they've", "they have")]
 # he's / she's / it's ... also stand for has, written short only before "been" in the courses (She's been there twice).
 HAS_SHORT = [(f"{w}'s", f"{w} has") for w in ("he", "she", "it", "that", "what", "who", "where")]
+# hadn't stands for had not only before a past participle in the courses (I hadn't checked the weather).
+HAD_SHORT = [("hadn't", "had not")]
 PARTICIPLE = re.compile(r"(?:never|ever|been|[a-z]{2,}ed|eaten|seen|taken|given|written|spoken|sung|swum|ridden|met|heard|"
                         r"read|made|bought|found|taught|told|built|sent|left|lost|brought|caught|had|done|gone|known)(?![A-Za-z'])", re.I)
 
@@ -150,6 +157,7 @@ def norm_words(text: str) -> list[str]:
 # it is?" "what time it's?" (answers-checklist). Negatives can: "No, I don't."
 CLAUSE_END = r"(?=\s*(?:[.,!?;:—]|$))"
 BEFORE_PARTICIPLE = r"(?= " + PARTICIPLE.pattern + ")"
+INVERTED = r"(?! (?:I|you|he|she|it|we|they)\b)"  # not "there": Ken wasn't there.
 
 
 def _cased(word: str, like: str) -> str:
@@ -173,12 +181,16 @@ def contraction_sites(sentence: str) -> tuple[list[tuple[str, tuple[str, str]]],
                 out.append((sentence[:m.start()] + _cased(b, m.group(0)) + sentence[m.end():], (short, full)))
 
     for short, full in CONTRACTIONS:
-        # he's / it's / what's ... before "been" is has (She's been there twice), never "is been"
-        toggle(short, full, both=r"(?! been\b)" if short.endswith("'s") else "")
+        # he's / it's / what's ... before "been" is has (She's been there twice), never "is been".
+        # A negative before its subject (Didn't you go? / ..., isn't it?) cannot be written "Did not you".
+        ahead = r"(?! been\b)" if short.endswith("'s") else INVERTED if short.endswith("n't") else ""
+        toggle(short, full, both=ahead)
     for short, full in PERFECT_SHORT:
         toggle(short, full, full_only=BEFORE_PARTICIPLE, not_after=r"(?<!and )")  # not "Ken and I've"
     for short, full in HAS_SHORT:
         toggle(short, full, both=r"(?= been\b)")
+    for short, full in HAD_SHORT:
+        toggle(short, full, both=INVERTED + BEFORE_PARTICIPLE)
     return out, kept_long
 
 
@@ -195,7 +207,7 @@ def contraction_forms(sentence: str) -> tuple[set[str], list[tuple[str, str]], l
             if s not in seen:
                 seen.add(s)
                 todo.append(s)
-    order = CONTRACTIONS + PERFECT_SHORT + HAS_SHORT
+    order = CONTRACTIONS + PERFECT_SHORT + HAS_SHORT + HAD_SHORT
     return seen, sorted(pairs, key=order.index), kept_long
 
 
@@ -449,7 +461,7 @@ class Compiler:
                     long_ += [x for x in l if x not in long_]
                     kept.append(base)
                 alts = kept[1:]
-                pairs.sort(key=(CONTRACTIONS + PERFECT_SHORT + HAS_SHORT).index)
+                pairs.sort(key=(CONTRACTIONS + PERFECT_SHORT + HAS_SHORT + HAD_SHORT).index)
             else:
                 pairs, long_ = [], []
             if alts:
@@ -920,7 +932,7 @@ def asr_canon(text: str, digits: bool = False) -> list[str]:
         text = re.sub(r"\d+", lambda m: num2words(int(m.group(0))), text)
     text = text.replace("-", " ")
     s = " " + " ".join(norm_words(text)) + " "
-    for full, short in CONTRACTIONS:
+    for full, short in ASR_CONTRACTIONS:
         s = s.replace(f" {full.lower()} ", f" {short.lower()} ")
     s = s.replace(" mister ", " mr ").replace(" miz ", " ms ")
     for a, b in ASR_SPELLING.items():

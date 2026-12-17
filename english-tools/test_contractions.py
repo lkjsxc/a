@@ -19,11 +19,23 @@ class ContractionTest(unittest.TestCase):
         self.assertIn("I've been to Kyoto.", forms("I have been to Kyoto."))
         self.assertIn("She has been there twice.", forms("She's been there twice."))
 
+    def test_past_and_modal_negatives(self):
+        for answer, other in (("Did you read the book? — No, I didn't.", "Did you read the book? — No, I did not."),
+                              ("There weren't any cats. There wasn't a dog.", "There were not any cats. There was not a dog."),
+                              ("Because Ken was not there.", "Because Ken wasn't there."),
+                              ("He couldn't have read my e-mail.", "He could not have read my e-mail."),
+                              ("They must not use their phones.", "They mustn't use their phones."),
+                              ("I wish we hadn't canceled the meeting.", "I wish we had not canceled the meeting.")):
+            with self.subTest(answer=answer):
+                self.assertIn(other, forms(answer))
+
     def test_wrong_forms_are_not_accepted(self):
         for answer, wrong in (("Yes, I am.", "Yes, I'm."), ("Is Tom swimming? — Yes, he is.", "Is Tom swimming? — Yes, he's."),
                               ("Can you tell me what time it is?", "Can you tell me what time it's?"),
                               ("I have a dog.", "I've a dog."), ("Ken and I have been friends.", "Ken and I've been friends."),
-                              ("It's been a long day.", "It is been a long day.")):
+                              ("It's been a long day.", "It is been a long day."),
+                              ("Didn't you go?", "Did not you go?"), ("It's cold, isn't it?", "It's cold, is not it?"),
+                              ("I didn't play tennis.", "I did not played tennis.")):
             with self.subTest(answer=answer):
                 self.assertNotIn(wrong, forms(answer))
         self.assertEqual(build.contraction_forms("Yes, I am.")[2], ["I am"])
