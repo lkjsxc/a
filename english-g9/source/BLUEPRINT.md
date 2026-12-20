@@ -68,6 +68,17 @@ is split in two, because one 63-minute page cannot hold three years of forms wit
 
 Kept out of junior high: present perfect passive, past perfect, relative what / whose, so ～ that.
 
+Then **中3 第4部 上位校の入試に向けて（発展）** (route decided 2026-12-20 after R03, Opus; Post 233400 asks for challenging
+upper-end practice, and CURRICULUM_MAP § advanced stage names the upper tiers). R03 is the standard tier; upper-tier exams
+add long expository and opinion essays, questions written all in English, sentence insertion, paragraph roles and summary
+completion, and no G7–G9 page taught However, / On the other hand, / In addition, / As a result, / Instead, / That is why /
+In this way (0 occurrences in every G7–G9 source on 25ccebc). The skills page comes before any upper-tier timed set, so a
+set can test what a page taught; R03 stays the last test of the standard path and its plan sends upper-tier candidates on.
+
+| Id | Title (working) | Main content | Builds on | Placement |
+|---|---|---|---|---|
+| E06 | 上位校の長文　説明文・意見文を読む (67 min) | essay structure (topic → claim → reasons / examples → an opposite opinion and the answer → summary), the eight essay signal words, sentence insertion and the sentence that does not fit, summary completion with one word from the text, questions written all in English, a 40–60-word opinion that answers the other side (Some people may say ～. However, ～.) | E04, E05 | Feb, optional |
+
 ## Every Grade 9 unit
 
 - **Retrieval opener** (3–4 items, written fresh) from the Grade 8 forms in the carry-over table, keyed to 中2 R03's
@@ -499,3 +510,33 @@ in one piece (the converted excerpt skipped the line that brings in the card, so
 Audio: small.en heard boy as buy / body (card 013, the read-aloud and its repeat) and there at two as there, too (第1問A);
 medium.en exact; 799/835 exact, 0 unresolved. 16 cards append the R03 subdeck (deck_offsets [..., e05, r03]).
 Grade 9 is complete: U01–U08, R01, R02, E01–E05, R03.
+
+## E06 上位校の長文　説明文・意見文を読む (staged 2026-12-20)
+
+Learner prose: Gemini Neon on AI Studio (run ask-7fv46g9d: app studio, active_model neon, thinking high, parent
+school-opus-1220; Web Task timed out on every run 12-16 to 12-20, so AI Studio was the working route). The editor wrote the
+page as a complete source skeleton with every English line, answer, key and ALT filled and each Japanese slot marked with
+the reasoning its note must give; Gemini filled the Japanese, chunks and translations in one pass (64 KB in, 3 minutes), so
+no separate conversion step. A structural diff (every YAML field outside the Japanese slots, every `<p lang="en">` line and
+every table cell) found 0 English changes, and both readings' chunks rebuild their passages exactly. Keys placed by script
+(seed 2606): slot options (ア)–(エ), ①–④ and durations kept in natural order, the rest balanced: ア10 イ10 ウ9 エ8, longest
+run 2. A reading page past R03 in a new group 中3 第4部 上位校の入試に向けて（発展）: the essay order 話題 → 主張 → 理由・例 →
+反対の意見と答え → まとめ, the eight signal words (However, / On the other hand, / In addition, / As a result, / Instead, /
+That is why / In this way, / Some people say ～.), sentence insertion and the sentence that does not fit (a worked example
+with In this way,), summary completion with one unchanged word from the text, an 8-row table of English question phrases,
+an 8-row traps table; practice on signal words (8), main sentence / insertion / odd sentence (5) and a bus-service summary
+(3); Ken's speech (One Evening Without My Phone, voice Ken, 205 words) with Japanese questions and T / F; an article (A Library
+of Things, 377 words, audio: false because of the slot markers) with every question in English: insertion keyed by At these
+events (the trap at (ウ) shares broken), These = the two worries, the role of paragraph 4, why the drill example, true by
+paraphrase, main idea, a three-blank summary and an English answer with the passive; Mr. Brown's tent talk (repeat 2) with
+English questions and an English answer; a 40–60-word opinion that answers the other side with Some people may say ～.
+However, ～. (two 8-point models, a 6-point answer and its 41-word fix, scored with E05 4.); Emma's school-lunch transfer with
+an insertion, a title and an English answer; a 5-item check; 19 cards. No new grammar; 49 keyed items.
+Editor changes after Gemini: R03 stays 中学英語の最後のテスト in the preface, the writing intro no longer claims how exams
+score answers, the 8-point model translates should as あるとよい, the article's works like a usual library is 同じしくみ, and
+three chunk and translation wordings.
+Blind solve (fresh Sonnet, packet with keys, notes and translations removed, listening as transcript): 49/49 keys; applied
+from its flags: the check's On the other hand, pair is now quiet and relaxing / not easy to go shopping (As a result was
+arguable with not many stores). Kept: the tomato insertion (them cannot be the plants in made a salad with) and by bus
+(by takes no -s; the note says so).
+R03 plan ① sends upper-tier candidates to E06 and R03 links on to E06; E06 is the last page of 中3.

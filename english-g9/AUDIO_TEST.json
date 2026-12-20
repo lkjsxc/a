@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 835,
- "exact": 799,
+ "files": 877,
+ "exact": 840,
  "reviewed": {
   "e01-l2": {
    "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
@@ -65,6 +65,13 @@
    "errors": 1,
    "words": 8,
    "review": "small.en writes \"body\" for \"boy\" (synthesized /bˈɔɪ/, phonemes reviewed, no final /d/ or second vowel); medium.en (recheck 2026-12-15, word timings boy@0.40-0.68) hears the sentence exactly, and every other word is exact."
+  },
+  "eg9-e06-009-w": {
+   "expected": "lend",
+   "heard": "Land",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context. Synthesized as /lˈɛnd/ (phonemes reviewed, /ɛ/ not /æ/); small.en writes \"Land\", medium.en (recheck 2026-12-20, with and without VAD) hears \"Lend\" exactly. The example-sentence clip (eg9-e06-009-s) is heard exactly."
   },
   "eg9-r03-013-w": {
    "expected": "ken decided to do the same thing for the new boy",

@@ -237,23 +237,38 @@
     "check": 8
    },
    "total": 85
+  },
+  {
+   "id": "e06",
+   "title": "上位校の長文　説明文・意見文を読む",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "explain": 12,
+    "practice": 8,
+    "reading": 28,
+    "listening": 5,
+    "writing": 7,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 67
   }
  ],
  "counts": {
-  "units": 16,
-  "cards": 369,
-  "ankiCards": 738,
-  "apkgMedia": 738,
-  "siteAudio": 97,
-  "siteAudioSeconds": 6279.5,
+  "units": 17,
+  "cards": 388,
+  "ankiCards": 776,
+  "apkgMedia": 776,
+  "siteAudio": 101,
+  "siteAudioSeconds": 6593.2,
   "diagrams": 34,
-  "listening_tracks": 47,
-  "practice_basic": 174,
-  "practice_exam": 225,
-  "practice_items": 800,
-  "practice_standard": 132,
-  "reading_passages": 21,
-  "speaking_tracks": 32
+  "listening_tracks": 48,
+  "practice_basic": 186,
+  "practice_exam": 239,
+  "practice_items": 849,
+  "practice_standard": 137,
+  "reading_passages": 23,
+  "speaking_tracks": 34
  },
  "audio": [
   {
@@ -479,6 +494,38 @@
    "duration": 88.18,
    "key": "c9dbad8fa52e42aadbb4d2f9a87a72964651bcd587bacd367d365ae6e21e1daf",
    "transcript": "Ken, can you check my answer to Ms. Green's question? Sure. Your first sentence answers the question, and your reason is clear. Thanks. How can I make it better? You gave only one reason. You need to write one more reason. I see. I'll add a sentence about the big libraries in the city. Can I read your answer now? Of course. Here you are. Your two reasons are good. How about adding an example for your second reason? Good idea. I'll write about the vegetables I want to grow."
+  },
+  {
+   "id": "e06-l1",
+   "file": "audio/e06-l1.mp3",
+   "kind": "listening",
+   "duration": 89.5,
+   "key": "a609ac57e096f9248197e0831e82fd614d591416f906f9bc06630223840fe734",
+   "transcript": "Today I want to tell you about something from my hometown in America. When I was a high school student, I wanted to go camping, but I didn't have a tent. A new tent was very expensive. However, the library in my town lent tents to its members. So I borrowed one for a weekend and went camping with two friends. We had a great time. In addition, I learned something important. I didn't need my own tent. I only needed to use one for two days. Now, before I buy something, I always think about one question. Will I use it many times? If the answer is no, I try to borrow it first. That is why I don't have many things in my house. Today I want to tell you about something from my hometown in America. When I was a high school student, I wanted to go camping, but I didn't have a tent. A new tent was very expensive. However, the library in my town lent tents to its members. So I borrowed one for a weekend and went camping with two friends. We had a great time. In addition, I learned something important. I didn't need my own tent. I only needed to use one for two days. Now, before I buy something, I always think about one question. Will I use it many times? If the answer is no, I try to borrow it first. That is why I don't have many things in my house."
+  },
+  {
+   "id": "e06-r1",
+   "file": "audio/e06-r1.mp3",
+   "kind": "reading",
+   "duration": 78.43,
+   "key": "cd42344d4c243da51a3d4bc18ace3989e1fa8617787a6e2ed5db5fbdd8b106bd",
+   "transcript": "Do you use your phone every evening? I did. After dinner, I often watched videos for two or three hours, and I went to bed late. Last month, I decided to try something new. Every Wednesday, I put my phone in the living room after dinner and did not touch it until the next morning. I think a phone-free evening once a week is a good idea for junior high school students. I have two reasons. First, I can sleep well. On Wednesdays, I go to bed an hour earlier, so I feel better the next day. Second, I have more time for other things. For example, I started reading a book about space, and I talk with my family more at dinner. Some people say that phones are useful for studying. That is true. I often use my phone to check English words, too. However, when a message comes, I usually stop studying and read it. On Wednesday evenings, I use a paper dictionary instead. As a result, I can study for a long time without stopping. Of course, I still use my phone on the other days. But one evening without it has changed my week. How about trying a phone-free evening, too?"
+  },
+  {
+   "id": "e06-s1",
+   "file": "audio/e06-s1.mp3",
+   "kind": "speaking",
+   "duration": 41.54,
+   "key": "9b4bdf7a34763bb13206640d3a3ba5ad4418c2c2eac21ddf60566748694de964",
+   "transcript": "Ken, what was the article about? It was about a library of things. It lends things, not books. What good points did the writer give? First, people can save money. Second, it is good for the environment. In addition, it brings people together. Did the writer write about other opinions, too? Yes. Some people worry that things will get broken. However, many libraries have rules to protect their things. So what is the main idea? Before we buy something new, we should think about how often we will use it. I agree. Let's look for a library of things in our town."
+  },
+  {
+   "id": "e06-s1-r",
+   "file": "audio/e06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 104.28,
+   "key": "335c971b499028c6d33a85fc300102dfc9beceb5d8f14d7618101ffaafc4fe36",
+   "transcript": "Ken, what was the article about? It was about a library of things. It lends things, not books. What good points did the writer give? First, people can save money. Second, it is good for the environment. In addition, it brings people together. Did the writer write about other opinions, too? Yes. Some people worry that things will get broken. However, many libraries have rules to protect their things. So what is the main idea? Before we buy something new, we should think about how often we will use it. I agree. Let's look for a library of things in our town."
   },
   {
    "id": "r01-l1",
@@ -1099,6 +1146,19 @@
    "limit": 0.38,
    "longestRun": 2,
    "sequence": "アイアイエウイアウエイアウアウウアウ"
+  },
+  "source/units/e06.md": {
+   "items": 37,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 9,
+    "エ": 8
+   },
+   "maxShare": 0.27,
+   "limit": 0.36,
+   "longestRun": 2,
+   "sequence": "アアエエウアイウアエアウエイイエウイウアエイアイエウアイイウウエイウアイア"
   },
   "source/units/r01.md": {
    "items": 18,

@@ -124,6 +124,25 @@ g9-e05-020	How about going together?	いっしょに行くのはどうですか�
 g9-e05-021	There are three boys by the river.	川のそばに男の子が3人います。	There are five birds in the tall tree.	背の高い木に鳥が5羽います。	T で始まる7語		E05 入試の英作文	english-g9::e05 english-g9::sentence
 g9-e05-022	The boy sitting by the window is Tom.	窓のそばに座っている男の子はトムです。	The boy running with a ball is my brother.	ボールを持って走っている男の子は私の兄（弟）です。	T で始まる8語		E05 入試の英作文	english-g9::e05 english-g9::sentence
 g9-e05-023	The table shows that soccer is popular.	その表は、サッカーが人気があることを示しています。	The table shows that ten students have a dog.	その表は、10人の生徒が犬を飼っていることを示しています。	T で始まる7語		E05 入試の英作文	english-g9::e05 english-g9::sentence
+g9-e06-001	however	しかし	The bag was nice. However, it was too expensive for me.	そのかばんはすてきでした。しかし、私には高すぎました。	h で始まる7文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-002	on the other hand	一方で	City life is convenient. On the other hand, it is often noisy.	都会の暮らしは便利です。一方で、うるさいことも多いです。	o で始まる4語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-003	in addition	さらに、そのうえ	This park is large. In addition, it has a nice pond.	この公園は広いです。さらに、すてきな池があります。	i で始まる2語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-004	as a result	その結果	Tom studied hard. As a result, he passed the test.	トムは一生懸命勉強しました。その結果、テストに合格しました。	a で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-005	instead	そのかわりに	We didn&#x27;t go out. Instead, we watched a movie at home.	私たちは出かけませんでした。そのかわりに、家で映画を見ました。	i で始まる7文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-006	That is why I like it.	だから私はそれが好きです。	The store is near my house. That is why I often go there.	その店は私の家の近くにあります。だから私はよくそこへ行きます。	T で始まる6語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::sentence
+g9-e06-007	in this way	このようにして	We read our notes every day. In this way, we remember new words.	私たちは毎日ノートを読みます。このようにして、新しい単語を覚えます。	i で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-008	Some people say that it is a good idea.	それはよい考えだと言う人もいます。	Some people say that winter is the best season.	冬がいちばんよい季節だと言う人もいます。	S で始まる9語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::sentence
+g9-e06-009	lend	貸す	Can you lend me your pen?	ペンを貸してくれますか。	l で始まる4文字	過去形は lent。borrow（借りる）と区別して覚える。	E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-010	share	共有する、分け合う	I share a room with my brother.	私は兄（弟）と部屋を共有しています。	s で始まる5文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-011	save money	お金を節約する	We can save money if we cook at home.	家で料理をすれば、お金を節約できます。	s で始まる2語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-012	the environment	環境	Riding a bike is good for the environment.	自転車に乗ることは環境によいです。	t で始まる2語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-013	throw away	捨てる	Please don&#x27;t throw away this box. We can use it again.	この箱を捨てないでください。また使えます。	t で始まる2語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-014	repair	修理する	My father repaired my bike last Sunday.	父は先週の日曜日に私の自転車を修理してくれました。	r で始まる6文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-015	according to the article	記事によると	According to the article, some towns have a library of things.	記事によると、物の図書館がある町がいくつかあります。	a で始まる4語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-016	the main idea	主題、いちばん伝えたいこと	What is the main idea of this paragraph?	この段落の主題は何ですか。	t で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e06-017	paragraph	段落	Please read the second paragraph again.	第2段落をもう一度読んでください。	p で始まる9文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-018	rule	きまり、ルール	Our school has a rule about phones.	私たちの学校には電話についてのきまりがあります。	r で始まる4文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
+g9-e06-019	bring people together	人々を結びつける	Sports can bring people together.	スポーツは人々を結びつけることができます。	b で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence

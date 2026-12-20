@@ -62,6 +62,7 @@ Fenced blocks (YAML inside; quote any string containing `? : # — [ ] { }` or s
   Barista, Customer, Staff, Visitor, Woman, Man, and Woman 2 / Man 2 for the third speaker of a B2 three-person discussion. A line's optional `pause` (seconds) is the silence after it, kept also after the last line:
   an unscripted role-play track leaves about 6 seconds (9 in an easier retry) for the learner's own answer. Optional `speed` (default 0.9) slows a track.
 - `reading`: `id` `<unit>-r1`, `title`, `voice`, `text` (paragraph list), `glossary`, `questions`, `chunks` [[en, ja]], `translation`. Consecutive `text` lines containing ` | ` render as a table inside the passage (first line = header row), e.g. a status table in a multi-document reading; such a reading needs `audio: false`.
+  `text` is plain: `**bold**` is printed as asterisks and voiced as "asterisk", so name a word a question asks about by quoting its sentence in the question (中3 E06).
   `voice: speakers` voices a dialogue passage: every paragraph is `Name: line` with a cast name, read in that speaker's voice
   (pick speakers whose voices differ; Lisa / Yuki / Mom share one, Ms. Green shares the Narrator's).
 - `speak`: `id` `<unit>-s1`, `title`, `lines` [{s, en, ja}], `tip`. Produces a full track and a repeat-after-me track.

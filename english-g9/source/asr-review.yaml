@@ -108,3 +108,6 @@ r03-s1:
 r03-s1-r:
   heard: "Last week, Ken had his last practice with the team. He felt a little sad, because it was his last day on the tennis court. After practice, the boy came to Ken with a small card. He wrote a message on it in English. It said that he wanted to help the new first year members in April, like Ken. Ken read the card, and he was very happy. He thought about the third year member, and the Fridays two years ago. Now the body is going to do the same thing for the new members. The Friday practice will not end with Ken."
   reason: Repeat track of r03-s1, 104 words. small.en writes "body" for "boy" in "Now the boy is going" and is otherwise exact; medium.en (recheck 2026-12-15, word timings boy@72.90-73.10) hears "boy" (it writes "It's said" where small.en hears "It said" exactly).
+eg9-e06-009-w:
+  heard: Land
+  reason: Isolated word with no context. Synthesized as /lˈɛnd/ (phonemes reviewed, /ɛ/ not /æ/); small.en writes "Land", medium.en (recheck 2026-12-20, with and without VAD) hears "Lend" exactly. The example-sentence clip (eg9-e06-009-s) is heard exactly.
