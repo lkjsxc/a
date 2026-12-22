@@ -575,3 +575,47 @@ Learner prose: Gemini Neon on AI Studio from the editor's skeleton (every Englis
 0 English changes by structural comparison. Blind solve (fresh Sonnet, keys removed): 24/24 choice keys and every written
 answer; applied from its flags: the group discount now says the total price of each bike, and the full-day option is worded
 as a sentence about paying. Keys balanced ア6 イ6 ウ6 エ6.
+
+## U08A–U08D 入試によく出る文法の補い (staged 2026-12-23)
+
+Four lessons of about 65 minutes in the usual unit shape (recall, four explanation sections with pattern diagrams, wrong / right
+table, 5 practice sets, two listening tracks, a passage, writing with a model and a 4-point rubric, speaking, a 5-item check,
+18–19 cards) for the forms the walk found nowhere in the course: U08A too ～ to / enough to / so ～ that / It takes, U08B joining
+words, U08C ～self, few / little, another / the other, tag and negative questions, U08D one of the ＋ superlative, than any
+other, twice as, as ～ as possible, be able to, keep / leave / find ＋ O ＋ C, used to, if = whether. They sit after R02 in their
+own group, because schools' Term 2 tests do not use all of them, and before E01, so every exam page may assume them. Their
+subdecks are appended at the end of deck_offsets.
+Learner prose: Gemini Neon on AI Studio from the editor's skeletons; 0 English changes by structural comparison.
+Blind solve (fresh Sonnet, keys removed): 150 of 150 items agree with the key or are correct variants now listed. Applied from
+its flags: the it rule of the so ～ that rewriting is limited to subjects that receive the action, each of the ＋ plural noun and
+as many ＋ noun ＋ as possible are explained, whether and Some … some are named as correct answers, fewer is glossed.
+Editor changes: movie house → movie theater (with a card), two alt lists widened, durations back in natural order.
+
+## M02 上位校レベルの模試② (staged 2026-12-23)
+
+Same shape, times and points as M01, and every part now also tests U08A–U08D forms: 第1問 listening 24 (three dialogues, one
+turning on Yes after a tag question; Ms. Green's one-line diary; Daniel's voice message), 第2問 grammar 20 (enough to, as soon
+as ＋ present, one of the ＋ plural, participle, tag question; too ～ to, than any other, if ＝ whether; not only ～ but also,
+how many days it will take), 第3問 a workshop table with an e-mail (a price with two conditions) 12, 第4問 an opinion essay (Do
+Photos Help Us Remember?, on Henkel 2014, Psychological Science 25(2): students remembered museum objects they photographed
+less well than objects they only looked at, but not when they photographed one part) 18, 第5問 a story (Page 120: who wrote the
+cards is never said directly) 18, 第6問 an opinion on students cleaning classrooms 8. The error table points first to E pages and
+U08A–U08D and asks the learner to compare the marks with M01.
+Learner prose: Gemini Neon on AI Studio from the editor's skeleton, with the shared test rules, rubric notes and time table
+taken unchanged from M01 (reports mock.py). 0 English changes by structural comparison. Keys balanced ア6 イ6 ウ6 エ6. Notes may not
+name an option by its position, because the keys move after the notes are written: ordinals in M02, U08A and U08C were replaced.
+Blind solve (fresh Sonnet, keys removed): 34/34 items; applied from its flags: the notice says that everything is paid at the
+museum, the e-mail gives the girls' age and says that all of them show bus tickets, and the inserted sentence is The questions
+were about both kinds of things.
+
+## M03 上位校レベルの模試③ (staged 2026-12-23)
+
+Same times and points as M01 and M02 with two new question types: 第3問 a survey table with blank row names and Daniel's report
+(300 students, each row and column adds up) 12, and 第4問 an explanatory text instead of an opinion essay (Do Crows Use Cars?) 18.
+The text sets Cristol et al. 1997 (The Auk 114(2): crows in Davis, California, dropped walnuts no more often when a car was
+coming) against Nihei 1995 and Nihei and Higuchi 2001 (carrion crows in Sendai putting walnuts in front of cars stopped at a
+signal); the driving-school origin is worded as what some people think. 第1問 listening 24 (a negative question answered with
+No; Yuki reading to children; Ms. Green's message), 第2問 grammar 20 (leave open, used to, the other, participle, though; spend
+～ing, three times as, enough to; the best ～ I have ever, ask if), 第5問 a story (The Seat on the Bench: feelings are shown by
+actions) 18, 第6問 city or country 8. U08D now teaches 最上級 ＋ 名詞 ＋ I have ever ～, which U01's rule on ever had left out.
+Learner prose: Gemini Neon on AI Studio from the editor's skeleton; 0 English changes by structural comparison. Keys ア6 イ6 ウ6 エ6.

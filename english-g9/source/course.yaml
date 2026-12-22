@@ -9,7 +9,7 @@ anki:  # separate note type and deck: importing Grade 9 never touches the Grade 
   media_prefix: eg9
   note_prefix: g9-  # NoteID / TSV GUID column: keeps g9-u01-001 apart from the Grade 7 u01-001 and Grade 8 g8-u01-001
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder.
-  deck_offsets: [u01, u02, u03, u04, r01, u05, u06, u07, u08, r02, e01, e02, e03, e04, e05, r03, e06, m01]
+  deck_offsets: [u01, u02, u03, u04, r01, u05, u06, u07, u08, r02, e01, e02, e03, e04, e05, r03, e06, m01, u08a, u08b, u08c, u08d, m02, m03]
 units:
   - {id: u01, group: 中3 第1部 1学期の文法}
   - {id: u02, group: 中3 第1部 1学期の文法}
@@ -21,6 +21,10 @@ units:
   - {id: u07, group: 中3 第2部 2学期の文法}
   - {id: u08, group: 中3 第2部 2学期の文法}
   - {id: r02, group: 中3 第2部 2学期の文法}
+  - {id: u08a, group: 中3 第2部の補い　入試によく出る文法}
+  - {id: u08b, group: 中3 第2部の補い　入試によく出る文法}
+  - {id: u08c, group: 中3 第2部の補い　入試によく出る文法}
+  - {id: u08d, group: 中3 第2部の補い　入試によく出る文法}
   - {id: e01, group: 中3 第3部 入試に向けて}
   - {id: e02, group: 中3 第3部 入試に向けて}
   - {id: e03, group: 中3 第3部 入試に向けて}
@@ -29,3 +33,5 @@ units:
   - {id: r03, group: 中3 第3部 入試に向けて}
   - {id: e06, group: 中3 第4部 上位校の入試に向けて（発展）}
   - {id: m01, group: 中3 第4部 上位校の入試に向けて（発展）}
+  - {id: m02, group: 中3 第4部 上位校の入試に向けて（発展）}
+  - {id: m03, group: 中3 第4部 上位校の入試に向けて（発展）}
