@@ -619,3 +619,4 @@ No; Yuki reading to children; Ms. Green's message), 第2問 grammar 20 (leave op
 ～ing, three times as, enough to; the best ～ I have ever, ask if), 第5問 a story (The Seat on the Bench: feelings are shown by
 actions) 18, 第6問 city or country 8. U08D now teaches 最上級 ＋ 名詞 ＋ I have ever ～, which U01's rule on ever had left out.
 Learner prose: Gemini Neon on AI Studio from the editor's skeleton; 0 English changes by structural comparison. Keys ア6 イ6 ウ6 エ6.
+Blind solve (fresh Sonnet, keys removed): 34/34 items; its only change is two more accepted wordings for 第5問 問6.
