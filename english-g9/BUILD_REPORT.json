@@ -150,6 +150,156 @@
    "total": 85
   },
   {
+   "id": "u08a",
+   "title": "程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～",
+   "group": "中3 第2部の補い　入試によく出る文法",
+   "minutes": {
+    "explain": 14,
+    "practice": 16,
+    "listening": 8,
+    "reading": 8,
+    "writing": 5,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 58
+  },
+  {
+   "id": "u08b",
+   "title": "文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～",
+   "group": "中3 第2部の補い　入試によく出る文法",
+   "minutes": {
+    "explain": 14,
+    "practice": 15,
+    "listening": 8,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 58
+  },
+  {
+   "id": "u08c",
+   "title": "代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn't it?",
+   "group": "中3 第2部の補い　入試によく出る文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 15,
+    "listening": 8,
+    "reading": 8,
+    "writing": 5,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 58
+  },
+  {
+   "id": "u08d",
+   "title": "比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don't know if ～",
+   "group": "中3 第2部の補い　入試によく出る文法",
+   "minutes": {
+    "explain": 15,
+    "practice": 16,
+    "listening": 8,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
+   "id": "v01",
+   "title": "入試の語彙①　気持ちと人がら（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v02",
+   "title": "入試の語彙②　家と町・旅（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v03",
+   "title": "入試の語彙③　体・健康・食べ物（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v04",
+   "title": "入試の語彙④　自然・災害・環境（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v05",
+   "title": "入試の語彙⑤　社会・仕事・世界（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
+   "id": "v06",
+   "title": "入試の語彙⑥　考える・伝える（40語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 12,
+    "practice": 18,
+    "listening": 6,
+    "reading": 9,
+    "writing": 5,
+    "speaking": 4,
+    "check": 6
+   },
+   "total": 60
+  },
+  {
    "id": "e01",
    "title": "3年間の文法の総整理①　動詞の形",
    "group": "中3 第3部 入試に向けて",
@@ -266,23 +416,51 @@
     "check": 7
    },
    "total": 100
+  },
+  {
+   "id": "m02",
+   "title": "上位校レベルの模試②（60分・100点）",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "listening": 18,
+    "practice": 14,
+    "reading": 43,
+    "writing": 15,
+    "speaking": 3,
+    "check": 7
+   },
+   "total": 100
+  },
+  {
+   "id": "m03",
+   "title": "上位校レベルの模試③（60分・100点）",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "listening": 18,
+    "practice": 14,
+    "reading": 43,
+    "writing": 15,
+    "speaking": 3,
+    "check": 7
+   },
+   "total": 100
   }
  ],
  "counts": {
-  "units": 18,
-  "cards": 404,
-  "ankiCards": 808,
-  "apkgMedia": 808,
-  "siteAudio": 107,
-  "siteAudioSeconds": 7105.7,
-  "diagrams": 34,
-  "listening_tracks": 51,
-  "practice_basic": 186,
-  "practice_exam": 252,
-  "practice_items": 883,
-  "practice_standard": 137,
-  "reading_passages": 26,
-  "speaking_tracks": 36
+  "units": 30,
+  "cards": 749,
+  "ankiCards": 1498,
+  "apkgMedia": 1498,
+  "siteAudio": 163,
+  "siteAudioSeconds": 10389.5,
+  "diagrams": 41,
+  "listening_tracks": 71,
+  "practice_basic": 273,
+  "practice_exam": 312,
+  "practice_items": 1293,
+  "practice_standard": 244,
+  "reading_passages": 42,
+  "speaking_tracks": 60
  },
  "audio": [
   {
@@ -588,6 +766,102 @@
    "duration": 62.66,
    "key": "ed0644c440c5dbe1b1f8c3f0a6b396c744aaea65737323a4900f565bf2861f26",
    "transcript": "Are you afraid of making mistakes in front of people? Mr. Mori thought about it. I make mistakes every day, but my wife will not count them. She will just be happy to hear my song. Yuki did not know what to say. She remembered the contest. That day, she thought only about her mistake. She did not think about the people who were listening to her."
+  },
+  {
+   "id": "m02-l1",
+   "file": "audio/m02-l1.mp3",
+   "kind": "listening",
+   "duration": 131.5,
+   "key": "4280b5c25bf8e7e666851acc59e1445063cea9323b0438d740462a0a1c4340d4",
+   "transcript": "Number one. Mika, do you want to go to the new cake shop after school? I want to, but I'm too busy to go today. I have to finish my report by tomorrow morning. Then how about Saturday? My grandparents are coming on Saturday. But I'm free on Sunday. Good. Let's go on Sunday. I'll ask Tom to come, too. Question. What will Mika do after school today? Number two. Tom, the concert starts at three. We need to be there fifteen minutes before it starts. OK. It takes thirty-five minutes to get there by bus. Let's go by train. It takes only twenty minutes. You're right. Let's take the train. Question. What time do they need to leave? Number three. Daniel, you don't like cats, do you? Yes, I do. I love them. Really? But you never touch my cat when you visit us. My eyes become red when I touch cats. So I just look at her. Oh, I didn't know that. Question. Why doesn't Daniel touch Yuki's cat? Number one. Mika, do you want to go to the new cake shop after school? I want to, but I'm too busy to go today. I have to finish my report by tomorrow morning. Then how about Saturday? My grandparents are coming on Saturday. But I'm free on Sunday. Good. Let's go on Sunday. I'll ask Tom to come, too. Question. What will Mika do after school today? Number two. Tom, the concert starts at three. We need to be there fifteen minutes before it starts. OK. It takes thirty-five minutes to get there by bus. Let's go by train. It takes only twenty minutes. You're right. Let's take the train. Question. What time do they need to leave? Number three. Daniel, you don't like cats, do you? Yes, I do. I love them. Really? But you never touch my cat when you visit us. My eyes become red when I touch cats. So I just look at her. Oh, I didn't know that. Question. Why doesn't Daniel touch Yuki's cat?"
+  },
+  {
+   "id": "m02-l2",
+   "file": "audio/m02-l2.mp3",
+   "kind": "listening",
+   "duration": 106.85,
+   "key": "58bad8509189363275e5bf18afd457dc46ab40861c1ce307023e8965639964d2",
+   "transcript": "When I was a student, I started a diary many times. But I always stopped after a few days because it took too much time. One summer, my grandmother showed me her diary. She wrote only one line a day, but she never missed a day for twenty years! One line said, It rained, so I listened to the rain. Another line said, The first tomato was so good that we all laughed. After that, I started to write one line before I go to bed. It takes only one minute, so I can do it on my busiest days, too. Last night, I opened my diary from my first year in Japan. One line said, A boy gave me an orange on the bus. I had only one line, but I was able to remember the boy's face and the smell of the orange. If something is too hard to do every day, don't stop. Just make it smaller. When I was a student, I started a diary many times. But I always stopped after a few days because it took too much time. One summer, my grandmother showed me her diary. She wrote only one line a day, but she never missed a day for twenty years! One line said, It rained, so I listened to the rain. Another line said, The first tomato was so good that we all laughed. After that, I started to write one line before I go to bed. It takes only one minute, so I can do it on my busiest days, too. Last night, I opened my diary from my first year in Japan. One line said, A boy gave me an orange on the bus. I had only one line, but I was able to remember the boy's face and the smell of the orange. If something is too hard to do every day, don't stop. Just make it smaller."
+  },
+  {
+   "id": "m02-l3",
+   "file": "audio/m02-l3.mp3",
+   "kind": "listening",
+   "duration": 48.5,
+   "key": "b0d9ce7e761f0e48c15a2bd36c16523c63899f1ed3ca3753d7531eb22bb5a2dc",
+   "transcript": "Hi, Ken. This is Daniel. I'm calling about our science homework. I left my textbook in the science room, and I can't get it today because the room is closed. I don't know if you have finished the homework, but I need your help. I want you to send me a picture of page thirty. I have soccer practice until five, so I'll start my homework after that. Thank you, Ken. Bye! Hi, Ken. This is Daniel. I'm calling about our science homework. I left my textbook in the science room, and I can't get it today because the room is closed. I don't know if you have finished the homework, but I need your help. I want you to send me a picture of page thirty. I have soccer practice until five, so I'll start my homework after that. Thank you, Ken. Bye!"
+  },
+  {
+   "id": "m02-r3",
+   "file": "audio/m02-r3.mp3",
+   "kind": "reading",
+   "duration": 136.82,
+   "key": "83c900a30b8b967bc5d15b579fa89bd03c618b5a2a3b9365eb17cfd7e25c43a0",
+   "transcript": "Mika liked books, but she did not like talking about them. When her teacher asked, \"What did you think about this story?\" she always said, \"It was interesting,\" and sat down. She had her own ideas, but she did not want her classmates to laugh at them. One day in October, Mika borrowed an old book from the town library. It was a story about a girl who lived alone on a small island. When she opened page 120, a small card fell from the book. Someone wrote these words on it by hand. \"I cried here, but I don't know why. Did you cry, too? From a reader, May 1994.\" Mika was surprised because she was crying, too. She thought for a long time. Then she took a new card and wrote, \"Yes, I did. I think the girl was happy because someone remembered her birthday. From another reader.\" She put both cards in the book and returned it. Two weeks later, Mika went to the library again and opened the book. There were three cards at page 120! The new one said, \"Thank you for your answer. I have waited for it for a long time. I was fifteen when I wrote my card, and I had no one to talk with about this story. From the first reader.\" Mika read it again and again. Then she took the book to Ms. Sato, a woman who worked at the library. \"Do you know who borrowed this book after me?\" she asked. \"No one,\" said Ms. Sato. \"It has been here since you returned it.\" Mika looked at the new card again. Then she saw a small sign on Ms. Sato's desk. It said, \"Please be quiet.\" The words on the sign and the words on the card looked the same. \"Ms. Sato,\" Mika asked, \"how old were you in 1994?\" Ms. Sato's face became red, and then she laughed. \"I was too shy to talk about books with my friends,\" she said. \"So I asked a book to help me.\" The next week, Mika's teacher asked the class about a new story. Mika was nervous, but she raised her hand. \"I don't think the boy was angry,\" she said. \"I think he was lonely.\" The classroom became quiet. Then a boy behind her said, \"I thought so, too.\" That evening, Mika went to the library with a new card in her bag. She put it in another old book and smiled."
+  },
+  {
+   "id": "m02-s1",
+   "file": "audio/m02-s1.mp3",
+   "kind": "speaking",
+   "duration": 24.02,
+   "key": "1d64db7418621f016b0996e5e0e710851fb85360ef1a7b954ee9de1855d803fe",
+   "transcript": "Mika looked at the new card again. Then she saw a small sign on Ms. Sato's desk. The words on the sign and the words on the card looked the same. Ms. Sato, how old were you in 1994? Ms. Sato's face became red, and then she laughed. I was too shy to talk about books with my friends, she said. So I asked a book to help me."
+  },
+  {
+   "id": "m02-s1-r",
+   "file": "audio/m02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 60.19,
+   "key": "a89cec5c6794e8736deb1a63a7d4a0add69908b2af898657ff0d03fe06996caf",
+   "transcript": "Mika looked at the new card again. Then she saw a small sign on Ms. Sato's desk. The words on the sign and the words on the card looked the same. Ms. Sato, how old were you in 1994? Ms. Sato's face became red, and then she laughed. I was too shy to talk about books with my friends, she said. So I asked a book to help me."
+  },
+  {
+   "id": "m03-l1",
+   "file": "audio/m03-l1.mp3",
+   "kind": "listening",
+   "duration": 129.82,
+   "key": "44c0365033da0d70969891e3ec94940cf035cc30ae49af3a8c693ca65d7b2e43",
+   "transcript": "Number one. Yuki, is this blue umbrella yours? No, mine is black. I think it's Mika's. She has been looking for it since this morning. Do you know where she is now? She's in the music room. She has practice until five. OK. It's going to rain soon, so I'll take it to her. Question. What will Tom do next? Number two. Mom, look at these T-shirts. They're one thousand six hundred yen each. They're nice. Oh, if we buy two, the second one is half the price. Great. Then I want this white one. Can we buy one for Ken, too? His birthday is next week. Sure. Let's buy two. Question. How much will they pay? Number three. Ken, aren't you coming to the pool with us today? No, I'm not. I have to take care of my little sister until my mother comes home at three. We'll be at the pool until six. Really? Then I can join you after three. Question. What will Ken do after his mother comes home? Number one. Yuki, is this blue umbrella yours? No, mine is black. I think it's Mika's. She has been looking for it since this morning. Do you know where she is now? She's in the music room. She has practice until five. OK. It's going to rain soon, so I'll take it to her. Question. What will Tom do next? Number two. Mom, look at these T-shirts. They're one thousand six hundred yen each. They're nice. Oh, if we buy two, the second one is half the price. Great. Then I want this white one. Can we buy one for Ken, too? His birthday is next week. Sure. Let's buy two. Question. How much will they pay? Number three. Ken, aren't you coming to the pool with us today? No, I'm not. I have to take care of my little sister until my mother comes home at three. We'll be at the pool until six. Really? Then I can join you after three. Question. What will Ken do after his mother comes home?"
+  },
+  {
+   "id": "m03-l2",
+   "file": "audio/m03-l2.mp3",
+   "kind": "listening",
+   "duration": 99.58,
+   "key": "52fe5605bc568e7a48d985008143280df537c1592eba30a77a2bf0758bac6003",
+   "transcript": "This summer, I read picture books to small children at the library every Wednesday. On the first day, I was so nervous that I read too fast. Some children walked around, and others started talking. That night, my grandfather gave me some advice. He said, Don't look only at the book. Look at the children, too. The next week, I stopped before each new page and asked the children, What will happen next? They came closer and gave me many answers. Their ideas were often more interesting than the story in the book. On the last day, a boy asked me to read the same book again. He was one of the children who walked around on the first day. I used to think that reading to people was only speaking. Now I know that it is also listening. This summer, I read picture books to small children at the library every Wednesday. On the first day, I was so nervous that I read too fast. Some children walked around, and others started talking. That night, my grandfather gave me some advice. He said, Don't look only at the book. Look at the children, too. The next week, I stopped before each new page and asked the children, What will happen next? They came closer and gave me many answers. Their ideas were often more interesting than the story in the book. On the last day, a boy asked me to read the same book again. He was one of the children who walked around on the first day. I used to think that reading to people was only speaking. Now I know that it is also listening."
+  },
+  {
+   "id": "m03-l3",
+   "file": "audio/m03-l3.mp3",
+   "kind": "listening",
+   "duration": 48.91,
+   "key": "5485fe0a24d37eb1fb5601160cd92a159b5c050f7618eeda2193f8952a05a3a6",
+   "transcript": "Hi, Emma. This is Ms. Green. I'm calling about the meeting for the English festival. We were going to have the meeting tomorrow, but Mr. Brown is sick today. So we will meet on Thursday. Please come to the library at four. I really like the poster that you made. I want to show it to the other members, so please bring it with you. See you on Thursday. Bye! Hi, Emma. This is Ms. Green. I'm calling about the meeting for the English festival. We were going to have the meeting tomorrow, but Mr. Brown is sick today. So we will meet on Thursday. Please come to the library at four. I really like the poster that you made. I want to show it to the other members, so please bring it with you. See you on Thursday. Bye!"
+  },
+  {
+   "id": "m03-r3",
+   "file": "audio/m03-r3.mp3",
+   "kind": "reading",
+   "duration": 121.66,
+   "key": "f131df3b99a2a8f9e250a94ce4ef600adbb6b9ffa64c18c933793f2fedbf33b2",
+   "transcript": "Ken joined the basketball team when he entered junior high school. He practiced as hard as he could, but he was not very fast, and he was not tall. In May of his third year, the coach read the names of the players for the last tournament. Ken's name was not one of them. \"Ken, I want you to sit next to me and write down the score,\" the coach said. Ken said, \"Yes,\" but he looked at the floor. For the first two weeks, Ken wrote only numbers in the notebook. It was boring. One day, Tom, the best player on the team, missed a lot of shots in a practice game. He was so angry that he did not talk to anyone. Ken looked at his notebook again. Then he found something. When Tom took a shot from the right, the ball almost always went in. When he took a shot from the left, he often missed. \"Should I tell him?\" Ken thought. \"He is a better player than me.\" After practice, Ken showed Tom the page. Tom looked at it for a long time and said nothing. Ken's heart was beating fast. Then Tom said, \"Why didn't you show me this before?\" \"I'm sorry,\" said Ken. \"No, no,\" Tom said and laughed. \"This is great! Can you do this for all of us?\" From that day, Ken watched every player carefully. He wrote not only their mistakes but also the good things that they did. In the last minute of the big game in July, Ken's team was losing by one point. The coach called the players to the bench. \"They will all run to Tom because he is on the right,\" Ken said. \"Daniel, wait on the left. You haven't missed from there today.\" Tom looked at Daniel and said, \"I'll pass the ball to you.\" Ten seconds later, Daniel's ball went in, and the game was over. The players did not run to Daniel. They ran to the bench. The next spring, Ken visited the gym in his high school uniform. A small boy was sitting on the bench with a notebook and looking at the floor. Ken sat down next to him and asked, \"Can I see your notebook?\" There were only numbers in it. Ken smiled. \"You're lucky,\" he said. \"This is the best seat in the gym.\""
+  },
+  {
+   "id": "m03-s1",
+   "file": "audio/m03-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.54,
+   "key": "c7ee72596489c0a9291a1ac9ae6c352247eaeb1215542d02bc7982ffb4c1d8e8",
+   "transcript": "In the last minute of the big game, Ken's team was losing by one point. The coach called the players to the bench. They will all run to Tom because he is on the right. Daniel, wait on the left. You haven't missed from there today. I'll pass the ball to you. Ten seconds later, Daniel's ball went in, and the game was over. The players did not run to Daniel. They ran to the bench."
+  },
+  {
+   "id": "m03-s1-r",
+   "file": "audio/m03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 69.1,
+   "key": "1e9679d93d6ebb094c2a11bebd4ae906b111c84c36fab219fbc37ec3eec1d196",
+   "transcript": "In the last minute of the big game, Ken's team was losing by one point. The coach called the players to the bench. They will all run to Tom because he is on the right. Daniel, wait on the left. You haven't missed from there today. I'll pass the ball to you. Ten seconds later, Daniel's ball went in, and the game was over. The players did not run to Daniel. They ran to the bench."
   },
   {
    "id": "r01-l1",
@@ -1140,6 +1414,358 @@
    "duration": 52.78,
    "key": "b2a8669886b130ab7a70744a775ce04229a39c3144ecf4ef007aba909a4fda2b",
    "transcript": "Mika, I have a problem. I forgot my English notebook at home. Oh, no. Did you do your homework in it? Yes, I did. What should I do? Don't worry. If I were you, I would tell Ms. Green before class. Will she be angry? No, she is kind. You're right. I'll tell her now. Good luck!"
+  },
+  {
+   "id": "u08a-l1",
+   "file": "audio/u08a-l1.mp3",
+   "kind": "listening",
+   "duration": 26.83,
+   "key": "55b6648a74928fc1f443492ad80e2d816d9c3f6fc1a2f23a2df588e94caa0ca2",
+   "transcript": "Emma, do you want to go to the lake on Saturday? Sounds good. How long does it take to get there? It takes forty minutes by bus. It takes two hours by bike. Two hours is too long for me. Let's take the bus. OK. Can we swim there? It's only May. The water isn't warm enough to swim in. How about having lunch by the lake? Great idea. I'll make some sandwiches."
+  },
+  {
+   "id": "u08a-l2",
+   "file": "audio/u08a-l2.mp3",
+   "kind": "listening",
+   "duration": 62.54,
+   "key": "fdcf5c484aaf062eb7a743e27b15033c0f1b3ea07a4922ef6526c8755c1147a5",
+   "transcript": "My first winter in Japan was in a small town in the north. One morning, I opened the door and saw so much snow that I couldn't find my bike. The snow was too deep to walk in with my shoes, so I called the school. Then my neighbor came. He was kind enough to give me his old boots. I usually walk to school in ten minutes, but that day it took me forty minutes. When I got to school, my students were making a big snowman. I was so happy that I joined them. My first winter in Japan was in a small town in the north. One morning, I opened the door and saw so much snow that I couldn't find my bike. The snow was too deep to walk in with my shoes, so I called the school. Then my neighbor came. He was kind enough to give me his old boots. I usually walk to school in ten minutes, but that day it took me forty minutes. When I got to school, my students were making a big snowman. I was so happy that I joined them."
+  },
+  {
+   "id": "u08a-r1",
+   "file": "audio/u08a-r1.mp3",
+   "kind": "reading",
+   "duration": 51.62,
+   "key": "a8236096730b1aea31832e50135c720d679303d5459893e188eeed1d4825a3db",
+   "transcript": "Last fall, my mother and I climbed a mountain near our town. The mountain is not very high, but it was my first time. My mother said, \"It takes about three hours to get to the top.\" I thought, \"That's easy.\" After one hour, my bag felt very heavy. I was so tired that I couldn't talk. I sat down and said, \"I'm too tired to walk. I want to go home.\" My mother did not get angry. She opened my bag and laughed. There were three big bottles of juice, two books, and a camera in it. \"This bag is heavy enough for two people,\" she said. She put the juice and the books in her own bag. After that, my bag was light enough for me to walk with, and we got to the top at noon. The air was so clear that we could see the sea. We spent an hour eating lunch and taking pictures there. Now I know one important thing. Before you climb a mountain, look in your bag and ask, \"Do I really need this?\""
+  },
+  {
+   "id": "u08a-s1",
+   "file": "audio/u08a-s1.mp3",
+   "kind": "speaking",
+   "duration": 17.35,
+   "key": "1377ddd4434b490f601d92086e0261c6d69577b85092839983744dc88262cb8c",
+   "transcript": "I'm too tired to walk. This box is too heavy for me to carry. This box is so heavy that I can't carry it. Tom is tall enough to play basketball well. How long does it take to get there? It takes ten minutes to walk there."
+  },
+  {
+   "id": "u08a-s1-r",
+   "file": "audio/u08a-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 42.31,
+   "key": "bddb884bbc27791d8df6e3d2c51de03789e63d684fefcd92b56c62d4ec7d6574",
+   "transcript": "I'm too tired to walk. This box is too heavy for me to carry. This box is so heavy that I can't carry it. Tom is tall enough to play basketball well. How long does it take to get there? It takes ten minutes to walk there."
+  },
+  {
+   "id": "u08b-l1",
+   "file": "audio/u08b-l1.mp3",
+   "kind": "listening",
+   "duration": 21.12,
+   "key": "b6e95d79abed7ba731b9ee25e8bb30def06deb1719ae2d0514ee34a275f7875e",
+   "transcript": "Mika, I'm going to the store. Can you take care of your brother until I come back? Sure. What time will you be back? Before five. While I'm out, please wash the rice, too. OK. Can I go to Emma's house after you come home? Yes, but come back before it gets dark. I will. I'll call you as soon as I get there."
+  },
+  {
+   "id": "u08b-l2",
+   "file": "audio/u08b-l2.mp3",
+   "kind": "listening",
+   "duration": 63.86,
+   "key": "601bac28f59183b33aee7d6b5339f4cba6e5cc2fb78b920d97e94e885f933c03",
+   "transcript": "Last month, I flew to Sapporo to see my friend. I got to the airport two hours before my plane left, so I had a lot of time. I sat near the gate and read a book. The book was so interesting that I didn't look at the clock. While I was reading, the gate was changed. I didn't know that until a man spoke to me. He said, Excuse me, are you going to Sapporo? As soon as I heard that, I ran to the new gate with him. Though we were the last two people on the plane, we were in time. Last month, I flew to Sapporo to see my friend. I got to the airport two hours before my plane left, so I had a lot of time. I sat near the gate and read a book. The book was so interesting that I didn't look at the clock. While I was reading, the gate was changed. I didn't know that until a man spoke to me. He said, Excuse me, are you going to Sapporo? As soon as I heard that, I ran to the new gate with him. Though we were the last two people on the plane, we were in time."
+  },
+  {
+   "id": "u08b-r1",
+   "file": "audio/u08b-r1.mp3",
+   "kind": "reading",
+   "duration": 63.53,
+   "key": "279419f8736f95b567077e93ffc07a408637b06375a8e2c1ed99d517f30ae35b",
+   "transcript": "On Saturday, I went to Kyoto by train with my class. Before we left the station, Mr. Brown said, \"Check your bags before you get off the train.\" I said yes, but I was not really listening because I was talking with Daniel. While we were on the train, I took out my camera and took pictures of the mountains. When we arrived at Kyoto Station, everyone got off quickly. As soon as the train left, I looked in my bag. My camera was not there! Though I was very sad, I didn't want to tell Mr. Brown about it. Daniel said, \"You should tell him now. The train won't wait until tomorrow.\" So I told Mr. Brown. He didn't get angry. He took me to the station office, and a woman there called the next station. We waited until she got an answer. After ten minutes, she smiled and said, \"They have found your camera.\" I got it back before we went home. That day, I took pictures of not only old temples but also the kind woman at the station. I learned two things. Check your bag, and ask for help as soon as you have a problem."
+  },
+  {
+   "id": "u08b-s1",
+   "file": "audio/u08b-s1.mp3",
+   "kind": "speaking",
+   "duration": 18.17,
+   "key": "749f1907454e82341efbca85a0611497071624c4fd8fb01ede46d1d2b0d03a25",
+   "transcript": "Wait here until I come back. I'll call you as soon as I get home. Let's go home before it gets dark. My phone rang while I was taking a bath. Though it was raining, we played soccer. She can speak not only English but also Chinese."
+  },
+  {
+   "id": "u08b-s1-r",
+   "file": "audio/u08b-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 44.23,
+   "key": "9031573fa5af677151ed8a26999432a1dbd52dc5d59e0581037e631d6246cc47",
+   "transcript": "Wait here until I come back. I'll call you as soon as I get home. Let's go home before it gets dark. My phone rang while I was taking a bath. Though it was raining, we played soccer. She can speak not only English but also Chinese."
+  },
+  {
+   "id": "u08c-l1",
+   "file": "audio/u08c-l1.mp3",
+   "kind": "listening",
+   "duration": 21.89,
+   "key": "7688eb4cf62f2e59f0bd2470f69c9fb01d26718cce8255f17df43d8e4e46810d",
+   "transcript": "You made these cakes, didn't you? Yes. I made the chocolate ones by myself. Mika made the others. They look great. Haven't you sold any yet? No, we haven't. Few people come here in the morning. Then I'll be the first. Can I have a chocolate one and another one for my sister? Sure. Please help yourself to some tea, too."
+  },
+  {
+   "id": "u08c-l2",
+   "file": "audio/u08c-l2.mp3",
+   "kind": "listening",
+   "duration": 62.33,
+   "key": "ce14440344fcb9143dbc68ec8efc67a9cd8198d34f56c248b2e1e5d0b17ba11b",
+   "transcript": "Good morning. This is the school news. Two clubs did something new last week. One is the cooking club, and the other is the science club. The members of the cooking club made lunch for a few old people who live near our school. Some members cooked, and others carried the food to their homes. The science club made a small robot by themselves. It can clean a desk in a few minutes. Each club will talk about its work in the gym this Friday. Please come and enjoy yourselves. Good morning. This is the school news. Two clubs did something new last week. One is the cooking club, and the other is the science club. The members of the cooking club made lunch for a few old people who live near our school. Some members cooked, and others carried the food to their homes. The science club made a small robot by themselves. It can clean a desk in a few minutes. Each club will talk about its work in the gym this Friday. Please come and enjoy yourselves."
+  },
+  {
+   "id": "u08c-r1",
+   "file": "audio/u08c-r1.mp3",
+   "kind": "reading",
+   "duration": 57.84,
+   "key": "fe0492754e6db7cdde65ebc4f4d54504161400c2f7df80dcefe030dce956715c",
+   "transcript": "Hi, Ken. I went to Nagoya by myself last weekend! My parents were worried, but I said to them, \"I'm fifteen. I can do it, can't I?\" I visited two museums there. One was a train museum, and the other was a science museum. Few people were in the train museum in the morning, so I could see everything well. There were a lot of children in the science museum. Some were playing with robots, and others were listening to a scientist. I had a little trouble at lunch time. I could not read the menu, and I had only a little money with me. A woman at the next table looked at me and asked in English, \"Don't you read Japanese?\" I answered, \"No, not very well.\" She read each line for me, and I found a good lunch for 600 yen. When I got home, my mother asked, \"You were lonely, weren't you?\" I said, \"No, I wasn't. I enjoyed myself.\" I want to go on another trip soon. Do you want to come with me next time, or do you want to travel by yourself, too? Daniel"
+  },
+  {
+   "id": "u08c-s1",
+   "file": "audio/u08c-s1.mp3",
+   "kind": "speaking",
+   "duration": 14.98,
+   "key": "a3c14b80d396b457edc901f8461e6b6fea2d6e080590a2ffb03154ac7c5030e7",
+   "transcript": "It's hot today, isn't it? Yes, it is. You didn't eat lunch, did you? No, I didn't. I had little time. Don't you want something to drink? Yes, I do. I'll get it by myself."
+  },
+  {
+   "id": "u08c-s1-r",
+   "file": "audio/u08c-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 34.32,
+   "key": "019106225e58fdfd2a71c3cc4ae9fadb1c058053ef2a2ac2d43b490240b5abca",
+   "transcript": "It's hot today, isn't it? Yes, it is. You didn't eat lunch, did you? No, I didn't. I had little time. Don't you want something to drink? Yes, I do. I'll get it by myself."
+  },
+  {
+   "id": "u08d-l1",
+   "file": "audio/u08d-l1.mp3",
+   "kind": "listening",
+   "duration": 25.06,
+   "key": "9725cbe7c764eb3e686e12605721be2cc745e5e45074bd0ee68108484a6bf3ad",
+   "transcript": "Yuki, do you know what this old building is? It used to be a movie theater. My grandmother says it was one of the most popular places in this town. It's twice as big as our gym! Can we go in? I don't know if it's open today. Let's ask that man. The door says, Please keep this door closed. Maybe we can't. Look, there is a small sign. We'll be able to go in on Sunday."
+  },
+  {
+   "id": "u08d-l2",
+   "file": "audio/u08d-l2.mp3",
+   "kind": "listening",
+   "duration": 65.95,
+   "key": "8606a48ae5a2d2042cd2ec5fc2f16b1ebb56dad5f4bb951a5b08156807686438",
+   "transcript": "I grew up near a river. When my father was a boy, he used to swim in it every summer. But when I was a child, the river was one of the dirtiest rivers in the country. People left bottles and old bikes in the water. Nobody was able to swim there. One day, a girl in my class asked our teacher if we could clean the river. We worked every Saturday, and we picked up as many bottles as possible. Now children swim there again. It was hard to clean the river, but it is harder to keep it clean. I grew up near a river. When my father was a boy, he used to swim in it every summer. But when I was a child, the river was one of the dirtiest rivers in the country. People left bottles and old bikes in the water. Nobody was able to swim there. One day, a girl in my class asked our teacher if we could clean the river. We worked every Saturday, and we picked up as many bottles as possible. Now children swim there again. It was hard to clean the river, but it is harder to keep it clean."
+  },
+  {
+   "id": "u08d-r1",
+   "file": "audio/u08d-r1.mp3",
+   "kind": "reading",
+   "duration": 57.05,
+   "key": "a8f3bcea9df7e70b94d91f5a8c596ab491092e32feb6e38ee8a1a8cf3ed8303e",
+   "transcript": "My grandfather used to have a small bread shop in our town. He got up at three every morning because he wanted people to eat warm bread for breakfast. My mother says that it was one of the busiest shops on the street. Ten years ago, a big supermarket opened near the station. Its bread was cheaper than any other bread in town, and fewer people came to my grandfather's shop. One day, I asked him if he was sad. He smiled and said, \"No, Mika. I will keep this door open as long as someone wants my bread.\" He was able to keep the shop open for five more years, but he closed it when he was seventy-five. Last month, he taught me how to make his bread. I tried as hard as I could, but my bread was only half as big as his, and it was hard. My grandfather ate it and said, \"I find this bread interesting.\" We laughed a lot. I don't know if I will be a baker, but I want to be able to make his bread by myself someday."
+  },
+  {
+   "id": "u08d-s1",
+   "file": "audio/u08d-s1.mp3",
+   "kind": "speaking",
+   "duration": 15.6,
+   "key": "f4872fdf3a303fec777f1a33ae68e555d0aa301d9a659e54171be177a49d08a2",
+   "transcript": "This is one of the oldest temples in Japan. Please call me as soon as possible. You will be able to swim soon. We must keep our classroom clean. My father used to play the guitar. I don't know if it will rain tomorrow."
+  },
+  {
+   "id": "u08d-s1-r",
+   "file": "audio/u08d-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 40.22,
+   "key": "7411d3fbbe5e4438b8b8e757f8218f314887ae278336b18801a2b54475191c54",
+   "transcript": "This is one of the oldest temples in Japan. Please call me as soon as possible. You will be able to swim soon. We must keep our classroom clean. My father used to play the guitar. I don't know if it will rain tomorrow."
+  },
+  {
+   "id": "v01-l1",
+   "file": "audio/v01-l1.mp3",
+   "kind": "listening",
+   "duration": 60.77,
+   "key": "a7c80055fd779cde1b6c7565abe308089d17f1dacc965c001a5bd5ddb7a96fbd",
+   "transcript": "Hi, Daniel. You look upset. What happened? We lost the game yesterday. I missed an easy shot in the last minute. Oh, no. Was your coach angry? No, he was very gentle. He said, I'm proud of your effort. He's right. You practiced hard every day. Thanks. But I feel uncomfortable when I see Ken. He passed the ball to me. Don't hide your feelings. Just talk to him. I'm sure he trusts you. You're right. I'll go to his classroom now. Hi, Daniel. You look upset. What happened? We lost the game yesterday. I missed an easy shot in the last minute. Oh, no. Was your coach angry? No, he was very gentle. He said, I'm proud of your effort. He's right. You practiced hard every day. Thanks. But I feel uncomfortable when I see Ken. He passed the ball to me. Don't hide your feelings. Just talk to him. I'm sure he trusts you. You're right. I'll go to his classroom now."
+  },
+  {
+   "id": "v01-r1",
+   "file": "audio/v01-r1.mp3",
+   "kind": "reading",
+   "duration": 76.42,
+   "key": "8808ee851e7df00360b870ead762fd48be5f183139b6d5845ef1810e60582afd",
+   "transcript": "When I came to Japan last year, I was a confident girl. I talked to everyone in a loud voice, and I always raised my hand first in class. I thought that this was a good attitude. But one day, I heard two classmates in the hall. \"Emma is energetic,\" one of them said, \"but she never waits for us.\" I was upset. I went home and cried. My host mother listened to me and gave me some tea. \"I admire your courage,\" she said in a gentle voice. \"But some people need more time before they speak. Can you be patient with them?\" I could not sleep that night. I realized that I enjoyed talking, but I did not enjoy listening. The next day, our group had to make a poster. I wanted to say my idea first, but I stayed calm and waited. After a long silence, Yuki said, \"How about drawing the town in the year 2100?\" It was the most creative idea of all. I was so excited that I hugged her. She looked surprised, and then she laughed. I still talk in a loud voice. I don't want to hide my personality. But now I count to five before I raise my hand. In those five seconds, I often hear a better idea than mine."
+  },
+  {
+   "id": "v01-s1",
+   "file": "audio/v01-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.2,
+   "key": "4053dc8dedacabc9add9cfa98bab9fcb159552542deb56c504d1f1ab9b40fe3a",
+   "transcript": "I was disappointed with my score. Stay calm when you hear the bell. My parents are proud of me. Are you satisfied with your answer? Our coach is patient with new members. She encouraged me to try again. You should apologize to Tom. I realized that I was wrong. He made a great effort to win. I had the courage to say no."
+  },
+  {
+   "id": "v01-s1-r",
+   "file": "audio/v01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 61.42,
+   "key": "d2c6a2f16e9a8c4f4f8f9b70cdf8e949199b65a77adc902e2a0057046bfb04c1",
+   "transcript": "I was disappointed with my score. Stay calm when you hear the bell. My parents are proud of me. Are you satisfied with your answer? Our coach is patient with new members. She encouraged me to try again. You should apologize to Tom. I realized that I was wrong. He made a great effort to win. I had the courage to say no."
+  },
+  {
+   "id": "v02-l1",
+   "file": "audio/v02-l1.mp3",
+   "kind": "listening",
+   "duration": 78.55,
+   "key": "afcd5b6c53dfa7884f70ba8a26a3dcf75c391331df1f6eb218ac705113fcdc19",
+   "transcript": "Excuse me. I want to go to the old tower. Is this the right direction? No, it's on the other side of the station. You can take the subway. It takes five minutes. How much is the fare? It's 210 yen. But if you have time, you should walk. Go through the park and across the bridge. You can see the tower straight ahead. How long does it take? Nearly half an hour. But the park is beautiful now. It sounds nice, but this suitcase is really heavy. I'll take the subway. I see. Then please take the elevator beside the shop. Excuse me. I want to go to the old tower. Is this the right direction? No, it's on the other side of the station. You can take the subway. It takes five minutes. How much is the fare? It's 210 yen. But if you have time, you should walk. Go through the park and across the bridge. You can see the tower straight ahead. How long does it take? Nearly half an hour. But the park is beautiful now. It sounds nice, but this suitcase is really heavy. I'll take the subway. I see. Then please take the elevator beside the shop."
+  },
+  {
+   "id": "v02-r1",
+   "file": "audio/v02-r1.mp3",
+   "kind": "reading",
+   "duration": 86.45,
+   "key": "3a03cff27307131a971e3fa00d4e37fa68d09e27e7ee50416b0e4d8f64178ded",
+   "transcript": "My grandfather lives in a small village in the mountains. When he was young, many people worked at a factory there, and the population was about three thousand. But the factory closed thirty years ago, and young families moved to the city. Now only four hundred people live in the village. Last summer, I took a train to visit him. There were only five passengers, and three of them were tourists from France. \"Why did you come here?\" I asked. \"We can see tall towers in any capital,\" one of them answered. \"We wanted to walk through old streets and stay in a traditional house.\" I was surprised because I always thought that there was nothing in the village. After we reached the station, I walked with them toward my grandfather's house. The path went across a small river and among tall trees. The tourists stopped many times and took pictures of old roofs, stone walls, and even a cat. My grandfather was working in the yard. He gave them cold tea and showed them the furniture that his father had made. That night, he said, \"They came from the other side of the world, and they took ten pictures of my drawer!\" We laughed a lot. I used to think that modern towns were better than old ones. Now I want to know more about the place that my family comes from."
+  },
+  {
+   "id": "v02-s1",
+   "file": "audio/v02-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.18,
+   "key": "b17a472bb14afdf6f65210e2e04169e5be3c8241ed0ec45301fa3388f4fa4573",
+   "transcript": "Our apartment is on the third floor. He ran up the stairs. There is some milk in the refrigerator. The population of this city is about 50,000. We were late because of heavy traffic. The bus fare is 220 yen. You are walking in the wrong direction. We reached the station before noon. We walked through the park. It took nearly an hour to get there."
+  },
+  {
+   "id": "v02-s1-r",
+   "file": "audio/v02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 67.46,
+   "key": "180f3e61228c28f547c7391e1419303181af13a91e8988adc7263ca90e1d97ab",
+   "transcript": "Our apartment is on the third floor. He ran up the stairs. There is some milk in the refrigerator. The population of this city is about 50,000. We were late because of heavy traffic. The bus fare is 220 yen. You are walking in the wrong direction. We reached the station before noon. We walked through the park. It took nearly an hour to get there."
+  },
+  {
+   "id": "v03-l1",
+   "file": "audio/v03-l1.mp3",
+   "kind": "listening",
+   "duration": 68.88,
+   "key": "120052a27c77c4fb877c18c1ebc68f909bf76ac333ccfd8d35931e48c64b2b3f",
+   "transcript": "Hi, Tom. You look weak today. What's wrong? My stomach hurts, and I feel cold. Let me take your temperature. Well, it's not high. Did you have breakfast? No. I only had a piece of bread last night, and I got up too late to eat this morning. Were you awake until late? Yes, until two. I was preparing for the science test. I see. You don't need medicine. You need regular meals and sleep. I'll give you some hot tea with honey. Then rest here until lunch. Thank you. I'll have a good lunch today. Hi, Tom. You look weak today. What's wrong? My stomach hurts, and I feel cold. Let me take your temperature. Well, it's not high. Did you have breakfast? No. I only had a piece of bread last night, and I got up too late to eat this morning. Were you awake until late? Yes, until two. I was preparing for the science test. I see. You don't need medicine. You need regular meals and sleep. I'll give you some hot tea with honey. Then rest here until lunch. Thank you. I'll have a good lunch today."
+  },
+  {
+   "id": "v03-r1",
+   "file": "audio/v03-r1.mp3",
+   "kind": "reading",
+   "duration": 81.89,
+   "key": "1608ef228e0860f8e56ef2323407dc2b65133e41164eac1156d9f2d7c8309c75",
+   "transcript": "How long do you sleep every night? Doctors say that teenagers need eight to ten hours. But many students sleep less than that. Some of them prepare for tests until midnight, and others use their phones in bed. They think that sleep is just rest, so they can cut it. Is that right? Some people believe that the brain stops when we are asleep. That is not true. The brain is only about two percent of our weight, but it uses about twenty percent of our energy, and it continues to work at night. While we are sleeping, it goes through the things that we learned during the day and helps us remember them. If you study all night, you may forget more than you learn. The body needs sleep, too. In a study in the United States, young athletes who slept less than eight hours were injured more often than athletes who slept longer. Hard training is not enough. Muscles and bones grow stronger when we rest. So what can you do tonight? First, avoid bright screens before you go to bed. Second, do not have a big meal late at night. Third, get up at the same time every morning, even on Sundays. A regular lifestyle is not exciting, but it improves both your health and your study. Sleep is not lost time. It is a part of your training."
+  },
+  {
+   "id": "v03-s1",
+   "file": "audio/v03-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.01,
+   "key": "fbf0d4746a6c4ea9663b305fbb363ccf1ca9859d37e5b524007af2d116ab3374",
+   "transcript": "I hurt my knee during practice. Breathe slowly and relax. Eat vegetables to stay healthy. The baby is asleep now. Two players were injured in the game. The nurse took my temperature. Can I have a piece of cake? He poured hot water into the cup. Avoid eating late at night. I could hardly walk after the race."
+  },
+  {
+   "id": "v03-s1-r",
+   "file": "audio/v03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 59.9,
+   "key": "2b9c936c4b80df17895f3634db8666360f5b17dd93b942af64e982b43c6ec209",
+   "transcript": "I hurt my knee during practice. Breathe slowly and relax. Eat vegetables to stay healthy. The baby is asleep now. Two players were injured in the game. The nurse took my temperature. Can I have a piece of cake? He poured hot water into the cup. Avoid eating late at night. I could hardly walk after the race."
+  },
+  {
+   "id": "v04-l1",
+   "file": "audio/v04-l1.mp3",
+   "kind": "listening",
+   "duration": 75.46,
+   "key": "7b7bb8fd3f964ef449975d38e1d7df237466fead41909711993748be385f68ae",
+   "transcript": "Yuki, how was the river cleaning last Saturday? It was great, Mr. Brown. Thirty students came. We picked up twenty bags of garbage in two hours. Twenty bags! Was it mostly plastic? Yes. We found some metal, too, but not much. We're going to recycle the metal. Good. When I came here ten years ago, there were no fish in that river. Really? We saw a lot of small fish, and even a wild duck. Then the river is gradually getting better. When is the next cleaning? It was going to be on May tenth, but a storm is coming. So we'll do it a week later. Yuki, how was the river cleaning last Saturday? It was great, Mr. Brown. Thirty students came. We picked up twenty bags of garbage in two hours. Twenty bags! Was it mostly plastic? Yes. We found some metal, too, but not much. We're going to recycle the metal. Good. When I came here ten years ago, there were no fish in that river. Really? We saw a lot of small fish, and even a wild duck. Then the river is gradually getting better. When is the next cleaning? It was going to be on May tenth, but a storm is coming. So we'll do it a week later."
+  },
+  {
+   "id": "v04-r1",
+   "file": "audio/v04-r1.mp3",
+   "kind": "reading",
+   "duration": 87.72,
+   "key": "7a1864294f3a0e3e1a5e4d3a025f38060dbe1c04553ea929f82a02e7d247dfaf",
+   "transcript": "There are forests in the sea, too. Along the west coast of North America, a kind of seaweed called kelp grows from the bottom of the sea toward the light. Some of it is more than thirty meters long. Fish and many other creatures eat, sleep, and hide in these forests. Three hundred years ago, a lot of sea otters lived there. But people wanted their warm fur, and hunters killed most of them. By the beginning of the 20th century, the otters had disappeared from almost every coast. Then something else happened. In many places, the kelp forests gradually disappeared, too. What was the cause? Sea otters eat sea urchins, and sea urchins eat kelp. When the otters were gone, the number of sea urchins increased. They ate the kelp from the bottom, and whole forests were destroyed. In 1911, some countries made a rule to stop the hunting, and the otters slowly came back. In the 1970s, scientists studied islands with otters and islands without them. Around the islands with otters, there was much more kelp. Humans did not cut the kelp. We only took one animal out of the sea, but the effect was much bigger than anyone imagined. When we protect one endangered animal, we may be protecting the home of many others."
+  },
+  {
+   "id": "v04-s1",
+   "file": "audio/v04-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.43,
+   "key": "9056fa778d5a6ebddbe73bb468d7534a801e2d3e8aa806827b5356458d56f044",
+   "transcript": "It hardly rains in the desert. Don't give food to wild animals. The storm lasted for two days. Many houses were destroyed by the storm. The birds disappeared from the island. Take out the garbage before eight. This box is made of metal. Heavy rain caused the flood. The number of tourists increased last year. It was 35 degrees at noon."
+  },
+  {
+   "id": "v04-s1-r",
+   "file": "audio/v04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 65.4,
+   "key": "3ee175bf739ce3e9e034d13396ed8942472868c9668730f22e5a29d0ccfcd918",
+   "transcript": "It hardly rains in the desert. Don't give food to wild animals. The storm lasted for two days. Many houses were destroyed by the storm. The birds disappeared from the island. Take out the garbage before eight. This box is made of metal. Heavy rain caused the flood. The number of tourists increased last year. It was 35 degrees at noon."
+  },
+  {
+   "id": "v05-l1",
+   "file": "audio/v05-l1.mp3",
+   "kind": "listening",
+   "duration": 67.44,
+   "key": "dffeac096b0762d008e62008a3aa55562ad212abf809e580d99234ef01d6af3e",
+   "transcript": "Daniel, is it true that your mother works overseas? Yes. She's an engineer. She is in Kenya now, and she makes machines that clean water. Wow. Was that her dream when she was a student? No. She wanted to be a musician. But in college, she had an opportunity to visit a village without clean water. And that changed her mind. Right. She says that the language was her biggest challenge. The technology was easier. When will she come home? Next month. She'll give a talk at the public library. Do you want to come? Daniel, is it true that your mother works overseas? Yes. She's an engineer. She is in Kenya now, and she makes machines that clean water. Wow. Was that her dream when she was a student? No. She wanted to be a musician. But in college, she had an opportunity to visit a village without clean water. And that changed her mind. Right. She says that the language was her biggest challenge. The technology was easier. When will she come home? Next month. She'll give a talk at the public library. Do you want to come?"
+  },
+  {
+   "id": "v05-r1",
+   "file": "audio/v05-r1.mp3",
+   "kind": "reading",
+   "duration": 85.68,
+   "key": "db75545102a2df67d9d27384f4a551a346f9d7a19592bc5d1b794ecd6646c5a6",
+   "transcript": "Every October, students at our school open a shop for one day. We choose a small company in our town and sell its products. This year, my group chose Ms. Sato's shop. She is seventy-two years old, and she makes bags from old kimonos. She is an expert, but most young people in our town did not know about her. First, we visited her. \"People overseas love my bags,\" she said, \"but the young generation in Japan doesn't buy them.\" Some of us said that the bags were too expensive. Ms. Sato shook her head. \"It takes two days to make one bag,\" she said. \"If I sell them for less, I can't earn enough, and nobody will want to learn this skill.\" So we did not change the price. Instead, we made an advertisement that showed how she worked. Ken was good at technology, so he made a short video. Emma put English words on it for foreign visitors. On the day of the shop, an elderly man bought a bag for his wife, and a high school girl watched Ms. Sato's hands for an hour. Our goal was to sell thirty bags, but we sold only eighteen. \"I'm sorry. We didn't achieve our goal,\" I told Ms. Sato after the event. She smiled. \"Do you remember that high school girl? She is coming to my shop next Saturday. She wants to learn. Until yesterday, I was the only person in this town who could make these bags. Soon there will be two.\" Then I understood that success is not always a number."
+  },
+  {
+   "id": "v05-s1",
+   "file": "audio/v05-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.48,
+   "key": "32f16fce582ff8aeebb2f16a18d2f0f107cd7dcd34d09101542a83696fb185d3",
+   "transcript": "Who is the author of this book? He is an expert on wild birds. A stranger helped me at the station. People eighteen and over can vote in Japan. This song is loved by every generation. I want to work overseas in the future. The quality of this bag is very high. He succeeded in making a new robot. They provide children with free meals. I had an opportunity to talk with the author."
+  },
+  {
+   "id": "v05-s1-r",
+   "file": "audio/v05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 73.39,
+   "key": "6c1aeef9301267880cae2afb909056c223ee001429c47eb7fab1fbae1746ae1f",
+   "transcript": "Who is the author of this book? He is an expert on wild birds. A stranger helped me at the station. People eighteen and over can vote in Japan. This song is loved by every generation. I want to work overseas in the future. The quality of this bag is very high. He succeeded in making a new robot. They provide children with free meals. I had an opportunity to talk with the author."
+  },
+  {
+   "id": "v06-l1",
+   "file": "audio/v06-l1.mp3",
+   "kind": "listening",
+   "duration": 74.09,
+   "key": "1adaa6a26ab851d9a0d77121f0d239a28c9bc554452b3a7f0a9cd7f8bc2ab637",
+   "transcript": "Ken, our presentation is quite long. We need to cut it by two minutes. How about the part on history? It has a lot of details. Actually, I like that part. Ms. Green said that it was unusual and interesting. Then what do you suggest? Let's cut the part that compares Japan with France. Two other groups will talk about similar things. That's fair. But can we keep the graph? I made it last night. Sure. We can show it at the end. Great. I'll write the new ending, and you can practice the history part. Ken, our presentation is quite long. We need to cut it by two minutes. How about the part on history? It has a lot of details. Actually, I like that part. Ms. Green said that it was unusual and interesting. Then what do you suggest? Let's cut the part that compares Japan with France. Two other groups will talk about similar things. That's fair. But can we keep the graph? I made it last night. Sure. We can show it at the end. Great. I'll write the new ending, and you can practice the history part."
+  },
+  {
+   "id": "v06-r1",
+   "file": "audio/v06-r1.mp3",
+   "kind": "reading",
+   "duration": 71.83,
+   "key": "408613238457cbbd7616664899efb96d5a9f15a71a6a2f34f2b898a893a253a3",
+   "transcript": "One evening in September, a message came to our class group. \"There is no school tomorrow because of the typhoon. My brother heard it from a teacher.\" Everyone was happy, and within ten minutes, more than twenty people had replied. Something was strange, though. I looked at our school's website, but it said nothing about the next day. So I wrote, \"Is that a fact? Which teacher said so?\" Nobody could answer exactly. \"Why do you always ask such questions?\" one of my friends complained. I did not want to argue, so I put my phone in my bag and prepared for the next day. In the morning, the sky was gray, but the school was open. Unfortunately, six students stayed home. Later, we discovered the truth. A teacher at another school had said, \"There will probably be no school on Friday.\" It was Wednesday that day. As the message went from one person to another, the word \"probably\" disappeared, and \"Friday\" became \"tomorrow.\" Nobody told a lie. Each person only left out or changed one small detail. After that, our class discussed the problem and made a basic rule. Before we send news to other people, we compare it with the website of the school or the city. It is not difficult. It takes only a minute, but one minute is enough to stop a false story."
+  },
+  {
+   "id": "v06-s1",
+   "file": "audio/v06-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.5,
+   "key": "1b9e497d32023f076529a39056193cf181fa866c984ad632a1180a448bd58ebb",
+   "transcript": "We discussed the problem for an hour. He always complains about the food. Compare your answer with your friend's. She replied to my message soon. Tell me about the trip in detail. I had difficulty finding the house. Your idea is similar to mine. It is unusual for him to be late. Unfortunately, the game was canceled. It will probably rain tomorrow."
+  },
+  {
+   "id": "v06-s1-r",
+   "file": "audio/v06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 66.91,
+   "key": "98be6333b3f1830af0e9cb49b52f1af8961c2b498604fd767f8776274394f078",
+   "transcript": "We discussed the problem for an hour. He always complains about the food. Compare your answer with your friend's. She replied to my message soon. Tell me about the trip in detail. I had difficulty finding the house. Your idea is similar to mine. It is unusual for him to be late. Unfortunately, the game was canceled. It will probably rain tomorrow."
   }
  ],
  "spellingUnknown": [],
@@ -1234,6 +1860,32 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "エアエウイエイアウイアウアエウウアエイエイイアウ"
+  },
+  "source/units/m02.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アイエウエアウアエウエイイアイイウエアアウウイエ"
+  },
+  "source/units/m03.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アウイアイエウイアイアエエウエウイアウイエエアウ"
   },
   "source/units/r01.md": {
    "items": 18,
@@ -1377,6 +2029,136 @@
    "limit": 0.37,
    "longestRun": 3,
    "sequence": "イウエアエウイウイアウイエエアウアイアイエエイエウアイアウウウ"
+  },
+  "source/units/u08a.md": {
+   "items": 21,
+   "keys": {
+    "ア": 5,
+    "イ": 7,
+    "ウ": 5,
+    "エ": 4
+   },
+   "maxShare": 0.33,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アイウウイエアイウイアエエアウイエイウアイ"
+  },
+  "source/units/u08b.md": {
+   "items": 22,
+   "keys": {
+    "ア": 5,
+    "イ": 6,
+    "ウ": 5,
+    "エ": 6
+   },
+   "maxShare": 0.27,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アエアウイエイエウアアエイウイウエアウエイイ"
+  },
+  "source/units/u08c.md": {
+   "items": 22,
+   "keys": {
+    "ア": 5,
+    "イ": 6,
+    "ウ": 5,
+    "エ": 6
+   },
+   "maxShare": 0.27,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "アウエウイエアイウエアエアウイエイイウアイエ"
+  },
+  "source/units/u08d.md": {
+   "items": 22,
+   "keys": {
+    "ア": 6,
+    "イ": 5,
+    "ウ": 5,
+    "エ": 6
+   },
+   "maxShare": 0.27,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "アイエウイエアウイエアウエウイアイウエアエア"
+  },
+  "source/units/v01.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウアイエイアエウアウイエアエイウアウイエエアウイ"
+  },
+  "source/units/v02.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "エウアイウイアエエウイアエイアウアウイエウエアイ"
+  },
+  "source/units/v03.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "イエアウイエウアイウアエウエイアウアイエアエイウ"
+  },
+  "source/units/v04.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "イエウアウアエイウエアイウアエイアイエウアエウイ"
+  },
+  "source/units/v05.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウイエアエイウアエイウウアエイアエアイウエイアウ"
+  },
+  "source/units/v06.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 1,
+   "sequence": "ウイエアウイエアエアイウイアエウエアイウイウエア"
   }
  },
  "tts": {

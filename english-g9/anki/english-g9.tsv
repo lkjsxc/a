@@ -159,6 +159,38 @@ g9-m01-013	in front of people	人の前で	He played the piano in front of peopl
 g9-m01-014	for free	無料で	You can use our helmets for free.	当店のヘルメットを無料で使えます。	You can use our helmets ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
 g9-m01-015	for the first time	初めて	He played the song to the end for the first time.	彼は初めてその曲を最後まで弾きました。	He played the song to the end ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
 g9-m01-016	I agree with this opinion.	私はこの意見に賛成です。	I agree with this opinion.	私はこの意見に賛成です。	＿＿＿		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::sentence
+g9-m02-001	diary	日記	My grandmother wrote her diary every day.	祖母は毎日日記を書いていました。	My grandmother wrote her d＿＿＿＿ every day.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-002	remember	覚えている、思い出す	I was able to remember the boy&#x27;s face.	私はその男の子の顔を思い出すことができました。	I was able to r＿＿＿＿＿＿＿ the boy&#x27;s face.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-003	carefully	注意深く	Look at the picture carefully.	その絵を注意深く見なさい。	Look at the picture c＿＿＿＿＿＿＿＿.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-004	scientist	科学者	The scientist gave the students a test.	その科学者は学生たちにテストをしました。	The s＿＿＿＿＿＿＿＿ gave the students a test.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-005	rule	決まり、ルール	I have made a small rule for myself.	私は自分のために小さなルールを作りました。	I have made a small r＿＿＿ for myself.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-006	moment	瞬間、少しの間	I want to remember this moment.	私はこの瞬間を覚えていたいです。	I want to remember this m＿＿＿＿＿.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-007	far away	遠くに	The bird was too far away.	その鳥は遠すぎました。	The bird was too ＿＿＿.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::phrase
+g9-m02-008	adult	大人	Children need an adult to join this workshop.	子どもがこの体験教室に参加するには大人が必要です。	Children need an a＿＿＿＿ to join this workshop.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-009	sign up	申し込む	Please sign up on our website.	ウェブサイトから申し込んでください。	Please ＿＿＿ on our website.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::phrase
+g9-m02-010	by hand	手で、手書きで	She wrote the card by hand.	彼女はそのカードを手書きで書きました。	She wrote the card ＿＿＿.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::phrase
+g9-m02-011	island	島	She lived alone on a small island.	彼女は小さな島でひとりで暮らしていました。	She lived alone on a small i＿＿＿＿＿.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-012	surprised	驚いた	I was surprised at the news.	私はその知らせに驚きました。	I was s＿＿＿＿＿＿＿＿ at the news.	`surprised` は「人が驚いている」、`surprising` は「物事が驚くような」という意味で使います。	M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-013	shy	はずかしがりの、内気な	He was too shy to talk to her.	彼ははずかしがりすぎて彼女に話しかけられませんでした。	He was too s＿＿ to talk to her.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-014	nervous	緊張した	Mika was nervous, but she raised her hand.	ミカは緊張していましたが、手を上げました。	Mika was n＿＿＿＿＿＿, but she raised her hand.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::word
+g9-m02-015	raise your hand	手を上げる	Please raise your hand if you know the answer.	答えがわかる人は手を上げてください。	Please ＿＿＿ if you know the answer.		M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::phrase
+g9-m02-016	It is true that photos are useful.	確かに、写真は役に立ちます。	It is true that photos are useful.	確かに、写真は役に立ちます。	＿＿＿	`However` や `But` の前に置いて、反対側の意見をいったん認めるときに使う表現です。	M02 上位校レベルの模試②（60分・100点）	english-g9::m02 english-g9::sentence
+g9-m03-001	half the price	半額	The second one is half the price.	2枚目は半額です。	The second one is ＿＿＿.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::phrase
+g9-m03-002	picture book	絵本	I read picture books to small children.	私は小さな子どもたちに絵本を読み聞かせます。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::phrase
+g9-m03-003	advice	助言、アドバイス	My grandfather gave me some advice.	祖父が私に助言をくれました。	My grandfather gave me some a＿＿＿＿＿.	数えない名詞なので `a` をつけず、複数形の `s` もつけない	M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-004	grade	学年、成績	Math is popular in the second grade.	2年生では数学が人気です。	Math is popular in the second g＿＿＿＿.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-005	surprise	驚かせる、驚き	The answer surprised me.	その答えは私を驚かせました。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-006	understand	理解する、わかる	I understood why he was sad.	なぜ彼が悲しかったのかわかりました。		活用：understand – understood – understood	M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-007	result	結果	They shared the results of the study.	彼らはその研究の結果を共有しました。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-008	by chance	偶然に	I met my old teacher by chance.	私は昔の先生に偶然会いました。	I met my old teacher ＿＿＿.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::phrase
+g9-m03-009	clever	かしこい	Crows are very clever birds.	カラスはとてもかしこい鳥です。	Crows are very c＿＿＿＿＿ birds.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-010	custom	習慣、慣習	Every country has its own customs.	どの国にもそれぞれの習慣があります。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-011	check	確かめる	Check your answers before you finish.	終える前に答えを確かめなさい。	C＿＿＿＿ your answers before you finish.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-012	fail	失敗する、（試験に）落ちる	I failed many times before I could do it.	できるようになる前に、私は何度も失敗しました。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-013	write down	書きとめる	Write down the score in this notebook.	このノートに得点を書きとめなさい。	＿＿＿ the score in this notebook.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::phrase
+g9-m03-014	enter	入る、入学する	She entered high school last spring.	彼女は昨年の春に高校に入学しました。			M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::word
+g9-m03-015	again and again	何度も何度も	The crows did it again and again.	カラスはそれを何度も何度もくり返しました。	The crows did it ＿＿＿.		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::phrase
+g9-m03-016	This is the best book I have ever read.	これは私が今までに読んだ中でいちばんよい本です。	This is the best book I have ever read.	これは私が今までに読んだ中でいちばんよい本です。	＿＿＿		M03 上位校レベルの模試③（60分・100点）	english-g9::m03 english-g9::sentence
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
@@ -407,3 +439,316 @@ g9-u08-023	If I were you, I would call her now.	もし私があなたなら、�
 g9-u08-024	I wish I had more free time.	もっと自由な時間があればいいのに。	I wish I had a bigger room.	もっと大きな部屋があればいいのに。	I で始まる7語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
 g9-u08-025	What would you do if you could fly?	もし空を飛べたら何をしますか。	What would you do if you had a big garden?	もし大きな庭があったら何をしますか。	W で始まる8語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
 g9-u08-026	If my uncle were here, he would help us.	もしおじがここにいたら、私たちを手伝ってくれるのに。	If my aunt were here, she would cook for us.	もしおばがここにいたら、私たちに料理を作ってくれるのに。	I で始まる9語		U08 もしも〜なら　仮定法 I wish ～・If I were ～, I would ～.	english-g9::u08 english-g9::sentence
+g9-u08a-001	too tired to walk	疲れすぎて歩けない	I&#x27;m too tired to walk.	私は疲れすぎて歩けません。	I&#x27;m ＿＿＿.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::phrase
+g9-u08a-002	old enough to drive	運転できる年齢の	I&#x27;m not old enough to drive a car.	私は車を運転できる年齢ではありません。	I&#x27;m not ＿＿＿ a car.	形容詞 ＋ enough	U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::phrase
+g9-u08a-003	enough time	十分な時間	I didn&#x27;t have enough time to finish my homework.	私には宿題を終えるのに十分な時間がありませんでした。	I didn&#x27;t have ＿＿＿ to finish my homework.	enough ＋ 名詞	U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::phrase
+g9-u08a-004	The box is so heavy that I can&#x27;t carry it.	その箱はとても重いので、私には運べません。	The box is so heavy that I can&#x27;t carry it.	その箱はとても重いので、私には運べません。	＿＿＿		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::sentence
+g9-u08a-005	It takes ten minutes.	10分かかります。	It takes ten minutes to walk to the station.	駅まで歩いて10分かかります。			U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::sentence
+g9-u08a-006	How long does it take?	どのくらい時間がかかりますか。	How long does it take to get to the airport?	空港に着くまでどのくらい時間がかかりますか。			U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::sentence
+g9-u08a-007	spend	（時間・お金を）使う、過ごす	I spent two hours cleaning my room.	私は部屋のそうじに2時間使いました。		過去形は spent（spend – spent）	U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-008	heavy	重い	This bag is too heavy for me.	このかばんは私には重すぎます。	This bag is too h＿＿＿＿ for me.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-009	light	軽い、明るい、光	My bag is light today.	今日は私のかばんが軽いです。	My bag is l＿＿＿＿ today.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-010	deep	深い	The snow was too deep to walk in.	雪が深すぎて中を歩けませんでした。	The snow was too d＿＿＿ to walk in.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-011	strong	強い、力がある	Daniel is strong enough to carry two big bags.	ダニエルは大きなかばんを2つ運べるくらい力があります。	Daniel is s＿＿＿＿＿ enough to carry two big bags.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-012	climb	登る	My mother and I climbed a mountain.	母と私は山に登りました。			U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-013	top	頂上、いちばん上	We got to the top at noon.	私たちは正午に頂上に着きました。	We got to the t＿＿ at noon.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-014	clear	すんだ、はっきりした	The air was so clear that we could see the sea.	空気がとてもすんでいたので、私たちは海を見ることができました。	The air was so c＿＿＿＿ that we could see the sea.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-015	airport	空港	It takes an hour to get to the airport.	空港に着くのに1時間かかります。	It takes an hour to get to the a＿＿＿＿＿＿.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-016	nobody	だれも〜ない	Nobody could answer the question.	だれもその質問に答えられませんでした。	N＿＿＿＿＿ could answer the question.	nobody の後ろに not は不要（単数扱い）	U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-017	neighbor	近所の人	My neighbor gave me his old boots.	近所の人が古い長ぐつを私にくれました。	My n＿＿＿＿＿＿＿ gave me his old boots.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08a-018	whole	全部の、まるまる	I spent the whole afternoon at home.	私は午後をまるまる家で過ごしました。	I spent the w＿＿＿＿ afternoon at home.		U08A 程度と結果を表す形　too ～ to ・ enough to ・ so ～ that ・ It takes ～	english-g9::u08a english-g9::word
+g9-u08b-001	before it gets dark	暗くなる前に	Let&#x27;s go home before it gets dark.	暗くなる前に帰りましょう。	Let&#x27;s go home ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-002	until I come back	私が戻るまで（ずっと）	Wait here until I come back.	私が戻ってくるまで、ここで待っていてください。	Wait here ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-003	while I was out	私が出かけている間に	Ken came while I was out.	私が出かけている間にケンが来ました。	Ken came ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-004	as soon as I get home	家に着いたらすぐに	I&#x27;ll call you as soon as I get home.	家に着いたらすぐに電話します。	I&#x27;ll call you ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-005	though it was raining	雨が降っていたけれども	Though it was raining, we played soccer.	雨が降っていたけれども、私たちはサッカーをしました。	＿＿＿, we played soccer.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-006	both Ken and Mika	ケンもミカも両方	Both Ken and Mika are in the art club.	ケンもミカも両方、美術部に入っています。	＿＿＿ are in the art club.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-007	not only English but also Chinese	英語だけでなく中国語も	She can speak not only English but also Chinese.	彼女は英語だけでなく中国語も話すことができます。	She can speak ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-008	because of the rain	雨のために	The game was stopped because of the rain.	その試合は雨のために中止になりました。	The game was stopped ＿＿＿.	because of ＋ 名詞	U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-009	during the summer	夏の間に	I worked on a farm during the summer.	私は夏の間に農場で働きました。	I worked on a farm ＿＿＿.	during ＋ 名詞、while ＋ 文	U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-010	by five	5時までに	Finish this by five.	5時までにこれを終えなさい。	Finish this ＿＿＿.	until five は「5時までずっと」	U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-011	arrive at ~	〜に着く	We arrived at Kyoto Station at noon.	私たちは正午に京都駅に着きました。			U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-012	get off the train	電車を降りる	Check your bags before you get off the train.	電車を降りる前にかばんを確認しなさい。	Check your bags before you ＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-013	take care of ~	〜の世話をする	Can you take care of your brother?	弟の世話をしてくれますか。			U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-014	be in time	間に合う	We were in time for the plane.	私たちは飛行機に間に合いました。			U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-015	quickly	すばやく、急いで	Everyone got off quickly.	みんな急いで降りました。	Everyone got off q＿＿＿＿＿＿.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::word
+g9-u08b-016	temple	寺	There are many old temples in Kyoto.	京都には古いお寺がたくさんあります。			U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::word
+g9-u08b-017	ask for help	助けを求める	Ask for help as soon as you have a problem.	困ったことがあったらすぐに助けを求めなさい。	＿＿＿ as soon as you have a problem.		U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::phrase
+g9-u08b-018	adult	大人	This book is popular with adults.	この本は大人に人気があります。			U08B 文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～	english-g9::u08b english-g9::word
+g9-u08c-001	by myself	ひとりで、自分の力で	I made this cake by myself.	私はひとりでこのケーキを作りました。	I made this cake ＿＿＿.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-002	enjoy myself	楽しく過ごす	I enjoyed myself at the party.	私はパーティーで楽しく過ごしました。		主語に合わせて形が変わる	U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-003	Help yourself.	自由に取って食べてください。	Help yourself to the cake.	ケーキを自由に取って食べてください。			U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::sentence
+g9-u08c-004	Let me introduce myself.	自己紹介をさせてください。	Let me introduce myself.	自己紹介をさせてください。	＿＿＿		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::sentence
+g9-u08c-005	a few friends	何人かの友だち	I have a few friends in Canada.	私にはカナダに何人かの友だちがいます。	I have ＿＿＿ in Canada.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-006	few people	ほとんど人が〜ない	Few people know this place.	この場所を知っている人はほとんどいません。	＿＿＿ know this place.	a がないと否定の意味	U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-007	a little water	少しの水	There is a little water in the bottle.	びんの中に水が少しあります。	There is ＿＿＿ in the bottle.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-008	little rain	ほとんど降らない雨、わずかな雨	We had little rain last month.	先月は雨がほとんど降りませんでした。	We had ＿＿＿ last month.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-009	another one	もう1つ、別の1つ	Can I have another one?	もう1ついただけますか。	Can I have ＿＿＿?		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-010	the other	（2つのうち）もう一方	One is white, and the other is black.	1つは白で、もう1つは黒です。	One is white, and ＿＿＿ is black.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-011	each student	それぞれの生徒	Each student has a different idea.	それぞれの生徒が違う考えを持っています。	＿＿＿ has a different idea.	each ＋ 単数	U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::phrase
+g9-u08c-012	It&#x27;s hot today, isn&#x27;t it?	今日は暑いですね。	It&#x27;s hot today, isn&#x27;t it?	今日は暑いですね。	＿＿＿		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::sentence
+g9-u08c-013	Don&#x27;t you like fish?	魚は好きではないのですか。	Don&#x27;t you like fish?	魚は好きではないのですか。	＿＿＿		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::sentence
+g9-u08c-014	mirror	鏡	I saw myself in the mirror.	私は鏡の中に自分自身を見ました。	I saw myself in the m＿＿＿＿＿.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::word
+g9-u08c-015	trouble	困ったこと、苦労	I had a little trouble with the menu.	私はメニューのことで少し困りました。	I had a little t＿＿＿＿＿＿ with the menu.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::word
+g9-u08c-016	lonely	さびしい	I wasn&#x27;t lonely on the trip.	旅行中、私はさびしくありませんでした。	I wasn&#x27;t l＿＿＿＿＿ on the trip.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::word
+g9-u08c-017	worried	心配して	My parents were worried about me.	両親は私のことを心配していました。	My parents were w＿＿＿＿＿＿ about me.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::word
+g9-u08c-018	nurse	看護師	My sister is a nurse.	私の姉（妹）は看護師です。	My sister is a n＿＿＿＿.		U08C 代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn&#x27;t it?	english-g9::u08c english-g9::word
+g9-u08d-001	one of the oldest temples	最も古い寺の1つ	This is one of the oldest temples in Japan.	これは日本で最も古い寺の1つです。	This is ＿＿＿ in Japan.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-002	higher than any other mountain	ほかのどの山よりも高い	Mt. Fuji is higher than any other mountain in Japan.	富士山は日本のほかのどの山よりも高いです。	Mt. Fuji is ＿＿＿ in Japan.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-003	twice as large as mine	私のものの2倍の大きさの	This room is twice as large as mine.	この部屋は私の部屋の2倍の広さです。	This room is ＿＿＿.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-004	as soon as possible	できるだけ早く	Please call me as soon as possible.	できるだけ早く私に電話してください。	Please call me ＿＿＿.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-005	be able to swim	泳ぐことができる	You will be able to swim soon.	あなたはすぐ泳げるようになるでしょう。	You will ＿＿＿ soon.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-006	keep the room clean	部屋をきれいにしておく	Please keep the room clean.	部屋をきれいにしておいてください。	Please ＿＿＿.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-007	leave the door open	ドアを開けたままにする	Don&#x27;t leave the door open.	ドアを開けたままにしないでください。	Don&#x27;t ＿＿＿.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-008	I found it interesting.	それはおもしろいとわかりました。	I read the book and found it interesting.	私はその本を読んで、おもしろいとわかりました。			U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::sentence
+g9-u08d-009	used to play	以前はよく（楽器やスポーツを）した	My father used to play the guitar.	父は以前、ギターをひいていました。	My father ＿＿＿ the guitar.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-010	I don&#x27;t know if it will rain.	雨が降るかどうかわかりません。	I don&#x27;t know if it will rain tomorrow.	明日雨が降るかどうかわかりません。			U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::sentence
+g9-u08d-011	language	言語、ことば	Emma can speak three languages.	エマは3つの言語を話すことができます。			U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-012	building	建物	This old building used to be a movie theater.	この古い建物は以前、映画館でした。	This old b＿＿＿＿＿＿＿ used to be a movie theater.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-019	movie theater	映画館	There used to be a movie theater in this town.	この町には以前、映画館がありました。	There used to be a ＿＿＿ in this town.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-013	closed	閉まっている	Please keep this door closed.	このドアは閉めたままにしておいてください。	Please keep this door c＿＿＿＿＿.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-014	grow up	成長する、育つ	I grew up near a river.	私は川の近くで育ちました。		活用は grow – grew – grown	U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-015	pick up	拾う	We picked up many bottles.	私たちはたくさんのびんを拾いました。			U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::phrase
+g9-u08d-016	supermarket	スーパーマーケット	A big supermarket opened near the station.	駅の近くに大きなスーパーマーケットが開店しました。	A big s＿＿＿＿＿＿＿＿＿＿ opened near the station.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-017	half	半分	I ate half of the cake.	私はそのケーキの半分を食べました。	I ate h＿＿＿ of the cake.		U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-u08d-018	someday	いつか	I want to go abroad someday.	いつか外国へ行きたいです。	I want to go abroad s＿＿＿＿＿＿.	abroad ＝ 外国へ	U08D 比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don&#x27;t know if ～	english-g9::u08d english-g9::word
+g9-v01-001	upset	動揺した、腹を立てた	She was upset about the test.	彼女はテストのことで動揺していました。	She was u＿＿＿＿ about the test.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-002	confused	混乱した、とまどった	He looked confused by the map.	彼はその地図を見てとまどった顔をしていました。	He looked c＿＿＿＿＿＿＿ by the map.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-003	disappointed	がっかりした	I was disappointed with my score.	私は自分の点数にがっかりしました。	I was d＿＿＿＿＿＿＿＿＿＿＿ with my score.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-004	comfortable	ここちよい、気楽な	I feel comfortable with my old friends.	昔の友だちといっしょだと気楽に感じます。	I feel c＿＿＿＿＿＿＿＿＿＿ with my old friends.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-005	uncomfortable	ここちよくない、落ち着かない	This chair is uncomfortable.	このいすはすわりごこちがよくありません。	This chair is u＿＿＿＿＿＿＿＿＿＿＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-006	calm	落ち着いた	Stay calm when you hear the bell.	ベルが聞こえたら落ち着いていてください。	Stay c＿＿＿ when you hear the bell.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-007	proud	誇りに思って	My parents are proud of me.	両親は私のことを誇りに思っています。	My parents are p＿＿＿＿ of me.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-008	frightened	こわがった、おびえた	The frightened dog ran under the bed.	おびえた犬はベッドの下に走り込みました。	The f＿＿＿＿＿＿＿＿＿ dog ran under the bed.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-009	satisfied	満足した	Are you satisfied with your answer?	あなたは自分の答えに満足していますか。	Are you s＿＿＿＿＿＿＿＿ with your answer?		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-010	relaxed	くつろいだ、ゆったりした	I felt relaxed after the bath.	お風呂のあと、くつろいだ気分になりました。	I felt r＿＿＿＿＿＿ after the bath.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-011	honest	正直な	Please be honest with me.	私に正直に話してください。	Please be h＿＿＿＿＿ with me.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-012	polite	ていねいな、礼儀正しい	He is polite to everyone.	彼はだれに対しても礼儀正しいです。	He is p＿＿＿＿＿ to everyone.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-013	rude	失礼な	It is rude to look at your phone now.	今スマートフォンを見るのは失礼です。	It is r＿＿＿ to look at your phone now.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-014	gentle	やさしい、おだやかな	Our nurse has a gentle voice.	私たちの看護師は声がおだやかです。	Our nurse has a g＿＿＿＿＿ voice.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-015	lazy	なまけた、不精な	My brother is lazy on weekends.	兄は週末になるとなまけています。	My brother is l＿＿＿ on weekends.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-016	creative	創造力のある	Your picture is very creative.	あなたの絵はとても独創的です。	Your picture is very c＿＿＿＿＿＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-017	brave	勇敢な	The brave girl helped the cat.	その勇敢な女の子はそのねこを助けました。	The b＿＿＿＿ girl helped the cat.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-018	confident	自信のある	I&#x27;m confident about my English.	私は自分の英語に自信があります。	I&#x27;m c＿＿＿＿＿＿＿＿ about my English.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-019	patient	がまん強い	Our coach is patient with new members.	私たちのコーチは新しい部員にがまん強く接します。	Our coach is p＿＿＿＿＿＿ with new members.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-020	energetic	元気いっぱいの	The children are energetic in the morning.	子どもたちは朝、元気いっぱいです。	The children are e＿＿＿＿＿＿＿＿ in the morning.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-021	trust	信頼する	Good friends trust each other.	よい友だちはたがいに信頼し合います。	Good friends t＿＿＿＿ each other.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-022	encourage	はげます、勇気づける	She encouraged me to try again.	彼女はもう一度挑戦するように私をはげましてくれました。			V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-023	cheer	応援する、元気づける	We cheered for our team.	私たちは自分たちのチームを応援しました。			V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-024	apologize	あやまる	You should apologize to Emma.	あなたはエマにあやまるべきです。	You should a＿＿＿＿＿＿＿＿ to Emma.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-025	forgive	許す	Please forgive me.	どうか私を許してください。	Please f＿＿＿＿＿＿ me.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-026	admire	すばらしいと思う、尊敬する	I admire people who never stop trying.	私はけっして挑戦をやめない人々を尊敬します。	I a＿＿＿＿＿ people who never stop trying.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-027	imagine	想像する	Imagine a world without music.	音楽のない世界を想像してみてください。	I＿＿＿＿＿＿ a world without music.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-028	realize	気づく、はっきりわかる	I realized that I was wrong.	私は自分がまちがっていたと気づきました。			V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-029	hide	かくす、かくれる	He couldn&#x27;t hide his joy.	彼は喜びをかくせませんでした。	He couldn&#x27;t h＿＿＿ his joy.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-030	hug	だきしめる	She hugged her grandmother at the station.	彼女は駅で祖母をだきしめました。			V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-031	effort	努力	He made a great effort to win.	彼は勝つために大きな努力をしました。	He made a great e＿＿＿＿＿ to win.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-032	attitude	態度、考え方	She has a good attitude in class.	彼女は授業中の態度がよいです。	She has a good a＿＿＿＿＿＿＿ in class.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-033	courage	勇気	I had the courage to say no.	私には断る勇気がありました。	I had the c＿＿＿＿＿＿ to say no.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-034	confidence	自信	Practice gives you confidence.	練習はあなたに自信を与えてくれます。	Practice gives you c＿＿＿＿＿＿＿＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-035	friendship	友情	Their friendship started at camp.	2人の友情はキャンプで始まりました。	Their f＿＿＿＿＿＿＿＿＿ started at camp.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-036	personality	性格、個性	He has a warm personality.	彼はあたたかい性格です。	He has a warm p＿＿＿＿＿＿＿＿＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-037	talent	才能	She has a talent for music.	彼女には音楽の才能があります。	She has a t＿＿＿＿＿ for music.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-038	hero	英雄、あこがれの人	My grandfather is my hero.	祖父は私のあこがれの人です。	My grandfather is my h＿＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-039	respect	尊敬、尊敬する	We should respect other people&#x27;s ideas.	私たちはほかの人の考えを尊重するべきです。	We should r＿＿＿＿＿＿ other people&#x27;s ideas.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v01-040	joy	喜び	They jumped with joy.	彼らは喜んで飛び上がりました。	They jumped with j＿＿.		V01 入試の語彙①　気持ちと人がら（40語）	english-g9::v01 english-g9::word
+g9-v02-001	apartment	アパート、マンションの部屋	Our apartment is on the third floor.	私たちのアパートは3階にあります。	Our a＿＿＿＿＿＿＿＿ is on the third floor.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-002	bedroom	寝室	I have a small desk in my bedroom.	私の寝室には小さな机があります。	I have a small desk in my b＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-003	furniture	家具（数えない）	This old furniture was made by my grandfather.	この古い家具は祖父によって作られました。	This old f＿＿＿＿＿＿＿＿ was made by my grandfather.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-004	drawer	引き出し	The key is in the top drawer.	かぎは一番上の引き出しにあります。	The key is in the top d＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-005	refrigerator	冷蔵庫	There is some milk in the refrigerator.	冷蔵庫の中に牛乳が少しあります。	There is some milk in the r＿＿＿＿＿＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-006	elevator	エレベーター	Let&#x27;s take the elevator to the fifth floor.	エレベーターで5階に行きましょう。	Let&#x27;s take the e＿＿＿＿＿＿＿ to the fifth floor.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-007	stairs	階段	He ran up the stairs.	彼は階段を駆け上がりました。	He ran up the s＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-008	roof	屋根	A cat is sleeping on the roof.	猫が屋根の上で眠っています。	A cat is sleeping on the r＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-009	yard	庭	The children are playing in the yard.	子どもたちが庭で遊んでいます。	The children are playing in the y＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-010	upstairs	上の階へ、上の階で	My room is upstairs.	私の部屋は上の階にあります。	My room is u＿＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-011	village	村	My grandparents live in a mountain village.	私の祖父母は山の村に住んでいます。	My grandparents live in a mountain v＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-012	countryside	いなか、田園地帯	I want to live in the countryside.	私はいなかに住みたいです。	I want to live in the c＿＿＿＿＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-013	factory	工場	My uncle works at a car factory.	私のおじは自動車工場で働いています。	My uncle works at a car f＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-014	tower	塔、タワー	We can see the tower from here.	ここからその塔が見えます。	We can see the t＿＿＿＿ from here.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-015	capital	首都	Paris is the capital of France.	パリはフランスの首都です。	Paris is the c＿＿＿＿＿＿ of France.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-016	path	小道	This path goes to the lake.	この小道は湖に続いています。	This p＿＿＿ goes to the lake.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-017	population	人口	The population of this city is about 50,000.	この市の人口は約5万人です。	The p＿＿＿＿＿＿＿＿＿ of this city is about 50,000.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-018	local	地元の、その土地の	We ate local food at the market.	私たちは市場で地元の料理を食べました。	We ate l＿＿＿＿ food at the market.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-019	traditional	伝統的な	They stayed in a traditional house.	彼らは伝統的な家に泊まりました。	They stayed in a t＿＿＿＿＿＿＿＿＿＿ house.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-020	modern	現代的な、近代的な	The new library is a modern building.	新しい図書館は現代的な建物です。	The new library is a m＿＿＿＿＿ building.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-021	journey	旅（長い移動）	It was a long journey by train.	電車での長い旅でした。	It was a long j＿＿＿＿＿＿ by train.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-022	flight	飛行機の便、空の旅	Our flight leaves at nine.	私たちの乗る便は9時に出発します。	Our f＿＿＿＿＿ leaves at nine.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-023	passenger	乗客	There were only five passengers on the bus.	バスには乗客が5人しかいませんでした。			V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-024	traffic	交通、交通量（数えない）	We were late because of heavy traffic.	交通量が多かったため、私たちは遅れました。	We were late because of heavy t＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-025	accident	事故	He had an accident on his bike.	彼は自転車で事故にあいました。	He had an a＿＿＿＿＿＿＿ on his bike.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-026	fare	運賃	The bus fare is 220 yen.	バスの運賃は220円です。	The bus f＿＿＿ is 220 yen.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-027	subway	地下鉄	I go to school by subway.	私は地下鉄で学校に通っています。	I go to school by s＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-028	suitcase	スーツケース	Her suitcase was very heavy.	彼女のスーツケースはとても重かったです。	Her s＿＿＿＿＿＿＿ was very heavy.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-029	tourist	観光客	Many tourists visit this temple in fall.	秋には多くの観光客がこの寺を訪れます。			V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-030	direction	方向	You are walking in the wrong direction.	あなたはまちがった方向に歩いています。	You are walking in the wrong d＿＿＿＿＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-031	reach	着く、とどく	We reached the station before noon.	私たちは正午前に駅に着きました。			V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-032	follow	ついて行く、従う	Please follow me.	私についてきてください。	Please f＿＿＿＿＿ me.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-033	continue	続ける、続く	They continued to walk in the rain.	彼らは雨の中を歩き続けました。			V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-034	across	〜を横切って	A dog ran across the street.	犬が通りを横切って走りました。	A dog ran a＿＿＿＿＿ the street.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-035	through	〜を通りぬけて	We walked through the park.	私たちは公園を通りぬけて歩きました。	We walked t＿＿＿＿＿＿ the park.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-036	toward	〜の方へ	She walked toward the door.	彼女はドアの方へ歩きました。	She walked t＿＿＿＿＿ the door.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-037	beside	〜のとなりに、そばに	He sat beside his sister.	彼は妹のそばに座りました。	He sat b＿＿＿＿＿ his sister.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-038	among	〜の間に（3つ以上の中に）	This song is popular among young people.	この歌は若い人たちの間で人気があります。	This song is popular a＿＿＿＿ young people.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-039	ahead	前方に、先に	Go straight ahead.	まっすぐ前に進んでください。	Go straight a＿＿＿＿.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v02-040	nearly	ほとんど、もう少しで	It took nearly an hour to get there.	そこに着くのに1時間近くかかりました。	It took n＿＿＿＿＿ an hour to get there.		V02 入試の語彙②　家と町・旅（40語）	english-g9::v02 english-g9::word
+g9-v03-001	arm	うで	He broke his arm last week.	彼は先週うでを骨折しました。	He broke his a＿＿ last week.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-002	shoulder	肩	She put her hand on my shoulder.	彼女は私の肩に手を置きました。	She put her hand on my s＿＿＿＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-003	knee	ひざ	I hurt my knee during practice.	練習中にひざを痛めました。	I hurt my k＿＿＿ during practice.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-004	stomach	胃、おなか	My stomach hurts.	おなかが痛いです。	My s＿＿＿＿＿＿ hurts.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-005	brain	脳	The brain needs sleep.	脳には睡眠が必要です。	The b＿＿＿＿ needs sleep.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-006	bone	骨	Milk is good for your bones.	牛乳は骨によいです。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-007	blood	血、血液（数えない）	There was some blood on his shirt.	彼のシャツに血が少しついていました。	There was some b＿＿＿＿ on his shirt.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-008	tear	なみだ	Her eyes were full of tears.	彼女の目はなみだでいっぱいでした。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-009	weight	体重、重さ	The dog lost weight in summer.	その犬は夏に体重が減りました。	The dog lost w＿＿＿＿＿ in summer.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-010	breathe	呼吸する、息をする	Breathe slowly and relax.	ゆっくり息をして、リラックスしてください。	B＿＿＿＿＿＿ slowly and relax.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-011	healthy	健康な、健康によい	Eat vegetables to stay healthy.	健康でいるために野菜を食べなさい。	Eat vegetables to stay h＿＿＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-012	ill	病気の	My grandmother was ill last month.	私の祖母は先月病気でした。	My grandmother was i＿＿ last month.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-013	weak	弱い	He was still weak after a week in bed.	1週間寝込んだあとも、彼はまだ弱っていました。	He was still w＿＿＿ after a week in bed.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-014	asleep	眠って	The baby is asleep now.	赤ちゃんは今眠っています。	The baby is a＿＿＿＿＿ now.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-015	awake	目が覚めて	I was awake until two.	私は2時まで起きていました。	I was a＿＿＿＿ until two.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-016	medical	医療の、医学の	She wants to join a medical team in Africa.	彼女はアフリカの医療チームに加わりたいと思っています。	She wants to join a m＿＿＿＿＿＿ team in Africa.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-017	injure	けがをさせる	Two players were injured in the game.	その試合で2人の選手がけがをしました。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-018	dentist	歯医者	I have to go to the dentist today.	今日は歯医者に行かなければなりません。	I have to go to the d＿＿＿＿＿＿ today.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-019	temperature	温度、体温	The nurse took my temperature.	看護師さんが私の体温を測りました。	The nurse took my t＿＿＿＿＿＿＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-020	emergency	緊急事態	Use this door in an emergency.	緊急のときはこのドアを使いなさい。	Use this door in an e＿＿＿＿＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-021	meal	食事	We have three meals a day.	私たちは1日に3回食事をとります。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-022	honey	はちみつ（数えない）	I like tea with honey.	私ははちみつ入りの紅茶が好きです。	I like tea with h＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-023	flour	小麦粉（数えない）	We need two cups of flour for this cake.	このケーキには小麦粉が2カップ必要です。	We need two cups of f＿＿＿＿ for this cake.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-024	piece	1つ、1切れ	Can I have a piece of cake?	ケーキを1切れいただけますか。	Can I have a p＿＿＿＿ of cake?		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-025	raw	生の	Some people don&#x27;t eat raw fish.	生の魚を食べない人もいます。	Some people don&#x27;t eat r＿＿ fish.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-026	boil	ゆでる、わかす	Boil the eggs for eight minutes.	卵を8分間ゆでなさい。	B＿＿＿ the eggs for eight minutes.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-027	mix	混ぜる	Mix the flour and the milk.	小麦粉と牛乳を混ぜなさい。	M＿＿ the flour and the milk.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-028	pour	注ぐ	He poured hot water into the cup.	彼はカップにお湯を注ぎました。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-029	prepare	準備する	She prepared lunch for us.	彼女は私たちのために昼食を準備してくれました。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-030	include	含む	This price includes breakfast.	この値段は朝食を含んでいます。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-031	shower	シャワー、にわか雨	I take a shower every morning.	私は毎朝シャワーを浴びます。	I take a s＿＿＿＿＿ every morning.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-032	training	訓練、トレーニング（数えない）	The training starts at seven.	トレーニングは7時に始まります。	The t＿＿＿＿＿＿＿ starts at seven.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-033	athlete	運動選手	Good athletes sleep well.	すぐれた運動選手はよく眠ります。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-034	strength	力、強さ	This training builds strength.	このトレーニングは力をつけます。	This training builds s＿＿＿＿＿＿＿.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-035	lifestyle	生活のしかた	He changed his lifestyle after he became ill.	彼は病気になったあと、生活のしかたを変えました。	He changed his l＿＿＿＿＿＿＿＿ after he became ill.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-036	avoid	避ける	Avoid eating late at night.	夜おそくに食べることは避けなさい。	A＿＿＿＿ eating late at night.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-037	improve	よくする、よくなる	Her health improved in a month.	彼女の健康は1か月でよくなりました。			V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-038	harmful	害のある	Too much sugar is harmful to your teeth.	砂糖のとりすぎは歯に害があります。	Too much sugar is h＿＿＿＿＿＿ to your teeth.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-039	regular	規則正しい、定期的な	Regular exercise is good for you.	規則正しい運動は体によいです。	R＿＿＿＿＿＿ exercise is good for you.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v03-040	hardly	ほとんど〜ない	I could hardly walk after the race.	そのレースのあと、私はほとんど歩けませんでした。	I could h＿＿＿＿＿ walk after the race.		V03 入試の語彙③　体・健康・食べ物（40語）	english-g9::v03 english-g9::word
+g9-v04-001	creature	生き物	Many creatures live in this lake.	多くの生き物がこの湖にすんでいます。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-002	forest	森、森林	They got lost in the forest.	彼らは森の中で道に迷いました。	They got lost in the f＿＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-003	desert	砂ばく	It hardly rains in the desert.	砂ばくではほとんど雨が降りません。	It hardly rains in the d＿＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-004	planet	惑星	The earth is a beautiful planet.	地球は美しい惑星です。	The earth is a beautiful p＿＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-005	coast	海岸、沿岸	The town is on the west coast.	その町は西海岸にあります。	The town is on the west c＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-006	ground	地面	The ground was wet after the rain.	雨のあと、地面はぬれていました。	The g＿＿＿＿＿ was wet after the rain.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-007	stone	石	This bridge is made of stone.	この橋は石でできています。	This bridge is made of s＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-008	grass	草、しばふ（ふつう数えない）	We sat on the grass and had lunch.	私たちは草の上に座って昼食を食べました。	We sat on the g＿＿＿＿ and had lunch.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-009	root	根、根もと	The roots of this tree are very long.	この木の根はとても長いです。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-010	wild	野生の	Don&#x27;t give food to wild animals.	野生動物に食べ物を与えてはいけません。	Don&#x27;t give food to w＿＿＿ animals.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-011	earthquake	地震	There was a big earthquake last night.	昨夜、大きな地震がありました。	There was a big e＿＿＿＿＿＿＿＿＿ last night.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-012	flood	洪水	The flood carried away the bridge.	その洪水が橋を押し流しました。	The f＿＿＿＿ carried away the bridge.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-013	storm	あらし	The storm lasted for two days.	そのあらしは2日間続きました。	The s＿＿＿＿ lasted for two days.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-014	wave	波	The waves are high today.	今日は波が高いです。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-015	heat	暑さ、熱（数えない）	The plants became weak in the heat.	植物はその暑さで弱りました。	The plants became weak in the h＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-016	dry	かわいた、雨の少ない	The air is dry in winter.	冬は空気がかわいています。	The air is d＿＿ in winter.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-017	shake	ゆれる、ふる	The house shook for a minute.	その家は1分間ゆれました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-018	destroy	破壊する	Many houses were destroyed by the storm.	多くの家がそのあらしによって破壊されました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-019	survive	生き残る	Only two trees survived the fire.	2本の木だけがその火事を生き残りました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-020	disappear	姿を消す、なくなる	The birds disappeared from the island.	その鳥たちは島から姿を消しました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-021	pollution	汚染（数えない）	Air pollution is a serious problem.	大気汚染は深刻な問題です。	Air p＿＿＿＿＿＿＿＿ is a serious problem.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-022	garbage	ごみ（数えない）	Take out the garbage before eight.	8時前にごみを出してください。	Take out the g＿＿＿＿＿＿ before eight.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-023	smoke	けむり（数えない）	Black smoke came out of the window.	黒いけむりが窓から出てきました。	Black s＿＿＿＿ came out of the window.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-024	oil	石油、油（ふつう数えない）	Plastic is made from oil.	プラスチックは石油から作られます。	Plastic is made from o＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-025	recycle	リサイクルする、再利用する	We recycle paper at school.	私たちは学校で紙をリサイクルしています。	We r＿＿＿＿＿＿ paper at school.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-026	endangered	絶滅の危機にある	This bird is an endangered animal.	この鳥は絶滅の危機にある動物です。	This bird is an e＿＿＿＿＿＿＿＿＿ animal.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-027	human	人間、人間の	Humans can&#x27;t live without water.	人間は水なしでは生きられません。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-028	natural	自然の、当然の	This room has a lot of natural light.	この部屋には自然の光がたくさん入ります。	This room has a lot of n＿＿＿＿＿＿ light.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-029	material	材料、素材	Wood is a good building material.	木はよい建築材料です。	Wood is a good building m＿＿＿＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-030	metal	金属	This box is made of metal.	この箱は金属でできています。	This box is made of m＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-031	increase	増える、増やす	The number of tourists increased last year.	観光客の数は昨年増えました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-032	cause	引き起こす、原因	Heavy rain caused the flood.	大雨がその洪水を引き起こしました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-033	effect	影響、効果	The heat had a bad effect on the rice.	その暑さが米に悪い影響を与えました。	The heat had a bad e＿＿＿＿＿ on the rice.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-034	prevent	防ぐ	These walls prevent floods.	これらのかべは洪水を防ぎます。	These walls p＿＿＿＿＿＿ floods.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-035	produce	生み出す、生産する	This factory produces paper.	この工場は紙を生産しています。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-036	gradually	しだいに、だんだん	The sky gradually became dark.	空はしだいに暗くなりました。	The sky g＿＿＿＿＿＿＿＿ became dark.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-037	discover	発見する	She discovered an old map in the library.	彼女は図書館で古い地図を発見しました。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-038	century	世紀、100年間	This temple was built in the 8th century.	この寺は8世紀に建てられました。	This temple was built in the 8th c＿＿＿＿＿＿.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-039	million	100万、100万の	About two million people live in this city.	約200万人がこの市に住んでいます。	About two m＿＿＿＿＿＿ people live in this city.		V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v04-040	degree	（温度・角度の）度	It was 35 degrees at noon.	正午の気温は35度でした。			V04 入試の語彙④　自然・災害・環境（40語）	english-g9::v04 english-g9::word
+g9-v05-001	engineer	技術者、エンジニア	My aunt is an engineer at a car company.	私のおばは自動車会社の技術者です。	My aunt is an e＿＿＿＿＿＿＿ at a car company.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-002	lawyer	弁護士	She studied hard to become a lawyer.	彼女は弁護士になるために一生懸命勉強しました。	She studied hard to become a l＿＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-003	author	著者、作家	Who is the author of this book?	この本の著者はだれですか。	Who is the a＿＿＿＿＿ of this book?		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-004	musician	音楽家	The musician played three songs for us.	その音楽家は私たちのために3曲演奏してくれました。	The m＿＿＿＿＿＿＿ played three songs for us.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-005	expert	専門家	He is an expert on wild birds.	彼は野鳥の専門家です。	He is an e＿＿＿＿＿ on wild birds.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-006	leader	指導者、リーダー	Mika is the leader of our group.	ミカは私たちのグループのリーダーです。	Mika is the l＿＿＿＿＿ of our group.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-007	citizen	市民、国民	Every citizen can use this library.	すべての市民がこの図書館を利用できます。	Every c＿＿＿＿＿＿ can use this library.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-008	stranger	知らない人	A stranger helped me at the station.	駅で知らない人が私を助けてくれました。	A s＿＿＿＿＿＿＿ helped me at the station.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-009	elderly	年配の	This bus is easy for elderly people to use.	このバスは高齢者にとって利用しやすいです。	This bus is easy for e＿＿＿＿＿＿ people to use.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-010	professional	プロの、専門的な	He became a professional soccer player.	彼はプロのサッカー選手になりました。	He became a p＿＿＿＿＿＿＿＿＿＿＿ soccer player.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-011	society	社会	Everyone has a role in society.	だれもが社会の中で役割を持っています。	Everyone has a role in s＿＿＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-012	government	政府	The government made a new plan.	政府は新しい計画を立てました。	The g＿＿＿＿＿＿＿＿＿ made a new plan.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-013	law	法律	A new law was made last year.	昨年、新しい法律が作られました。	A new l＿＿ was made last year.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-014	vote	投票する、投票	People eighteen and over can vote in Japan.	日本では18歳以上の人が投票できます。	People eighteen and over can v＿＿＿ in Japan.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-015	freedom	自由	They fought for their freedom.	彼らは自分たちの自由のために戦いました。	They fought for their f＿＿＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-016	peace	平和	We all hope for peace.	私たちはみな平和を願っています。	We all hope for p＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-017	war	戦争	The war ended in 1945.	その戦争は1945年に終わりました。	The w＿＿ ended in 1945.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-018	generation	世代	This song is loved by every generation.	この歌はあらゆる世代に愛されています。	This song is loved by every g＿＿＿＿＿＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-019	tradition	伝統	This festival is a long tradition in our town.	この祭りは私たちの町の長い伝統です。	This festival is a long t＿＿＿＿＿＿＿＿ in our town.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-020	public	公共の	Don&#x27;t talk loudly in public places.	公共の場所では大きな声で話してはいけません。	Don&#x27;t talk loudly in p＿＿＿＿＿ places.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-021	international	国際的な	They held an international meeting in Kyoto.	彼らは京都で国際会議を開きました。	They held an i＿＿＿＿＿＿＿＿＿＿＿＿ meeting in Kyoto.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-022	foreign	外国の	She can speak two foreign languages.	彼女は2つの外国語を話すことができます。	She can speak two f＿＿＿＿＿＿ languages.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-023	overseas	海外へ、海外で	I want to work overseas in the future.	私は将来、海外で働きたいです。	I want to work o＿＿＿＿＿＿＿ in the future.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-024	trade	貿易、取引	Trade between the two countries increased.	その2か国間の貿易は増えました。	T＿＿＿＿ between the two countries increased.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-025	product	製品	This company sells its products in Asia.	この会社はアジアで自社の製品を売っています。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-026	advertisement	広告	I saw an advertisement for a new game.	私は新しいゲームの広告を見ました。	I saw an a＿＿＿＿＿＿＿＿＿＿＿＿ for a new game.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-027	earn	（お金を）かせぐ	She earns money by teaching the piano.	彼女はピアノを教えてお金をかせいでいます。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-028	poor	貧しい、かわいそうな	He was born in a poor family.	彼は貧しい家庭に生まれました。	He was born in a p＿＿＿ family.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-029	rich	豊かな、金持ちの	This country is rich in oil.	この国は石油が豊かです。	This country is r＿＿＿ in oil.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-030	quality	質	The quality of this bag is very high.	このかばんの質はとても高いです。	The q＿＿＿＿＿＿ of this bag is very high.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-031	achieve	（目標を）達成する	She finally achieved her goal.	彼女はついに目標を達成しました。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-032	succeed	成功する	He succeeded in making a new robot.	彼は新しいロボットを作ることに成功しました。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-033	success	成功	The school festival was a big success.	文化祭は大成功でした。	The school festival was a big s＿＿＿＿＿＿.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-034	organize	計画して開く、まとめる	We organized a concert for elderly people.	私たちは高齢者のためのコンサートを計画して開きました。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-035	support	支える、支え	My family always supports me.	私の家族はいつも私を支えてくれます。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-036	provide	提供する	They provide children with free meals.	彼らは子どもたちに無料で食事を提供しています。	They p＿＿＿＿＿＿ children with free meals.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-037	skill	技能、技術	You need many skills for this job.	この仕事には多くの技能が必要です。			V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-038	technology	科学技術	Technology has changed our lives.	科学技術は私たちの生活を変えました。	T＿＿＿＿＿＿＿＿＿ has changed our lives.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-039	opportunity	機会	I had an opportunity to talk with the author.	私はその著者と話す機会がありました。	I had an o＿＿＿＿＿＿＿＿＿＿ to talk with the author.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v05-040	challenge	難しい課題、挑戦（する）	Living alone was a big challenge for me.	一人暮らしは私にとって大きな課題でした。	Living alone was a big c＿＿＿＿＿＿＿＿ for me.		V05 入試の語彙⑤　社会・仕事・世界（40語）	english-g9::v05 english-g9::word
+g9-v06-001	describe	（ようすを）説明する	Can you describe the man?	その男の人のようすを説明できますか。	Can you d＿＿＿＿＿＿＿ the man?		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-002	discuss	〜について話し合う	We discussed the problem for an hour.	私たちはその問題について1時間話し合いました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-003	suggest	提案する	She suggested a better plan.	彼女はよりよい計画を提案しました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-004	argue	言い争う、主張する	They argued about money.	彼らはお金のことで言い争いました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-005	complain	不満を言う	He always complains about the food.	彼はいつも食べ物の不満を言います。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-006	communicate	気持ちや考えを伝え合う	We can communicate in easy English.	私たちはやさしい英語で意思を伝え合えます。	We can c＿＿＿＿＿＿＿＿＿＿ in easy English.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-007	express	表現する	She expressed her feelings in a letter.	彼女は手紙で気持ちを表現しました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-008	compare	比べる	Compare your answer with your friend&#x27;s.	自分の答えを友だちの答えと比べなさい。	C＿＿＿＿＿＿ your answer with your friend&#x27;s.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-009	pretend	ふりをする	He pretended to be asleep.	彼は眠っているふりをしました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-010	reply	返事をする、返事	She replied to my message soon.	彼女はすぐに私のメッセージに返事をしました。			V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-011	fact	事実	That is a fact, not an opinion.	それは意見ではなく、事実です。	That is a f＿＿＿, not an opinion.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-012	truth	真実、本当のこと	Please tell me the truth.	どうか本当のことを教えてください。	Please tell me the t＿＿＿＿.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-013	knowledge	知識（数えない）	He has a lot of knowledge about space.	彼は宇宙についての知識がたくさんあります。	He has a lot of k＿＿＿＿＿＿＿＿ about space.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-014	purpose	目的	What is the purpose of your visit?	訪問の目的は何ですか。	What is the p＿＿＿＿＿＿ of your visit?		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-015	detail	細かい点、詳細	Tell me about the trip in detail.	その旅行についてくわしく教えてください。	Tell me about the trip in d＿＿＿＿＿.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-016	difficulty	難しさ、困難	I had difficulty finding the house.	私はその家を見つけるのに苦労しました。	I had d＿＿＿＿＿＿＿＿＿ finding the house.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-017	advantage	利点、有利な点	One advantage of this phone is its size.	この電話の利点の1つは大きさです。	One a＿＿＿＿＿＿＿＿ of this phone is its size.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-018	ability	能力	Dogs have the ability to find people.	犬には人を見つける能力があります。	Dogs have the a＿＿＿＿＿＿ to find people.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-019	situation	状況	She stayed calm in a difficult situation.	彼女は難しい状況でも落ち着いていました。	She stayed calm in a difficult s＿＿＿＿＿＿＿＿.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-020	solution	解決策	We need a solution to this problem.	この問題には解決策が必要です。	We need a s＿＿＿＿＿＿＿ to this problem.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-021	similar	よく似た	Your idea is similar to mine.	あなたの考えは私の考えに似ています。	Your idea is s＿＿＿＿＿＿ to mine.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-022	common	よくある、共通の	This is a common mistake among students.	これは生徒の間でよくあるまちがいです。	This is a c＿＿＿＿＿ mistake among students.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-023	certain	確かな、ある〜	I&#x27;m certain that he will come.	私は彼が来ると確信しています。	I&#x27;m c＿＿＿＿＿＿ that he will come.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-024	impossible	不可能な	It is impossible to finish this today.	これを今日終えるのは不可能です。	It is i＿＿＿＿＿＿＿＿＿ to finish this today.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-025	strange	奇妙な、変な	I heard a strange sound last night.	昨夜、奇妙な音を聞きました。	I heard a s＿＿＿＿＿＿ sound last night.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-026	unusual	ふつうでない、めずらしい	It is unusual for him to be late.	彼が遅刻するのはめずらしいことです。	It is u＿＿＿＿＿＿ for him to be late.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-027	familiar	よく知っている、見慣れた	I&#x27;m familiar with this area.	私はこの地域をよく知っています。	I&#x27;m f＿＿＿＿＿＿＿ with this area.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-028	fair	公平な	The teacher is fair to everyone.	その先生はだれに対しても公平です。	The teacher is f＿＿＿ to everyone.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-029	wise	賢い、賢明な	It was wise of you to ask for help.	助けを求めたのは賢い判断でした。	It was w＿＿＿ of you to ask for help.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-030	basic	基本的な	Learn the basic rules first.	まず基本的なルールを学びなさい。	Learn the b＿＿＿＿ rules first.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-031	actually	実は、実際に	Actually, I don&#x27;t like coffee.	実は、私はコーヒーが好きではありません。	A＿＿＿＿＿＿＿, I don&#x27;t like coffee.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-032	especially	特に	I like fruit, especially apples.	私は果物が好きで、特にりんごが好きです。	I like fruit, e＿＿＿＿＿＿＿＿＿ apples.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-033	exactly	正確に、ちょうど	We arrived at exactly ten o&#x27;clock.	私たちはちょうど10時に到着しました。	We arrived at e＿＿＿＿＿＿ ten o&#x27;clock.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-034	unfortunately	残念ながら	Unfortunately, the game was canceled.	残念ながら、その試合は中止になりました。	U＿＿＿＿＿＿＿＿＿＿＿＿, the game was canceled.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-035	therefore	したがって、それゆえ	I was ill. Therefore, I stayed home.	私は体調が悪かったです。したがって、家にいました。	I was ill. T＿＿＿＿＿＿＿＿, I stayed home.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-036	recently	最近	I have recently started running.	私は最近ランニングを始めました。	I have r＿＿＿＿＿＿＿ started running.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-037	quite	かなり、とても	The test was quite difficult.	そのテストはかなり難しかったです。	The test was q＿＿＿＿ difficult.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-038	perhaps	もしかすると、おそらく	Perhaps she forgot about the meeting.	もしかすると彼女は会議のことを忘れたのかもしれません。	P＿＿＿＿＿＿ she forgot about the meeting.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-039	probably	たぶん（かなり確か）	It will probably rain tomorrow.	明日はたぶん雨が降るでしょう。	It will p＿＿＿＿＿＿＿ rain tomorrow.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
+g9-v06-040	except	〜以外は、〜を除いて	The shop is open every day except Monday.	その店は月曜日以外は毎日開いています。	The shop is open every day e＿＿＿＿＿ Monday.		V06 入試の語彙⑥　考える・伝える（40語）	english-g9::v06 english-g9::word
