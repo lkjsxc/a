@@ -143,6 +143,22 @@ g9-e06-016	the main idea	主題、いちばん伝えたいこと	What is the mai
 g9-e06-017	paragraph	段落	Please read the second paragraph again.	第2段落をもう一度読んでください。	p で始まる9文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
 g9-e06-018	rule	きまり、ルール	Our school has a rule about phones.	私たちの学校には電話についてのきまりがあります。	r で始まる4文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
 g9-e06-019	bring people together	人々を結びつける	Sports can bring people together.	スポーツは人々を結びつけることができます。	b で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-m01-001	bored	退屈した	It is important for us to be bored sometimes.	私たちにとって、ときどき退屈することは大切です。	It is important for us to be b＿＿＿＿ sometimes.	`bored` は「人が退屈している」、`boring` は「物事が退屈な」を表します。	M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-002	boring	退屈な	They did a very boring job.	彼らはとても退屈な作業をしました。	They did a very b＿＿＿＿＿ job.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-003	believe	信じる、〜だと強く思う	I believe that free time is important.	私は自由な時間が大切だと強く思っています。	I b＿＿＿＿＿＿ that free time is important.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-004	information	情報	We get new information every day.	私たちは毎日新しい情報を得ています。	We get new i＿＿＿＿＿＿＿＿＿＿ every day.	`a` をつけず、複数形の `s` もつけません。	M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-005	memory	思い出、記憶	This picture brings back good memories.	この写真はよい思い出をよみがえらせます。			M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-006	mind	心、頭	Our mind needs time to rest.	私たちの頭には休む時間が必要です。	Our m＿＿＿ needs time to rest.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-007	a waste of time	時間のむだ	Being bored is not a waste of time.	退屈することは時間のむだではありません。	Being bored is not ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
+g9-m01-008	rest	休む、休み	You should rest your eyes every thirty minutes.	30分ごとに目を休めるべきです。	You should r＿＿＿ your eyes every thirty minutes.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-009	contest	コンクール、大会	She practiced hard for a big contest.	彼女は大きなコンクールに向けて一生懸命練習しました。	She practiced hard for a big c＿＿＿＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-010	finally	とうとう、ついに	On Friday, Yuki finally stopped.	金曜日、ユキはとうとう立ち止まりました。	On Friday, Yuki f＿＿＿＿＿＿ stopped.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-011	hospital	病院	She has been in the hospital since March.	彼女は3月から入院しています。	She has been in the h＿＿＿＿＿＿＿ since March.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
+g9-m01-012	be afraid of ~ing	〜するのをこわがる	Don&#x27;t be afraid of making mistakes.	まちがえるのをこわがらないでください。			M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
+g9-m01-013	in front of people	人の前で	He played the piano in front of people.	彼は人の前でピアノを弾きました。	He played the piano ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
+g9-m01-014	for free	無料で	You can use our helmets for free.	当店のヘルメットを無料で使えます。	You can use our helmets ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
+g9-m01-015	for the first time	初めて	He played the song to the end for the first time.	彼は初めてその曲を最後まで弾きました。	He played the song to the end ＿＿＿.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::phrase
+g9-m01-016	I agree with this opinion.	私はこの意見に賛成です。	I agree with this opinion.	私はこの意見に賛成です。	＿＿＿		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::sentence
 g9-r01-001	Ken&#x27;s father has been to Okinawa four times.	ケンのお父さんは4回沖縄に行ったことがあります。	My uncle has been to Osaka five times.	私のおじは5回大阪に行ったことがあります。	K で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-002	Tom has never ridden a bike to school.	トムは一度も自転車で学校へ行ったことがありません。	Lisa has never swum in the sea.	リサは一度も海で泳いだことがありません。	T で始まる8語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence
 g9-r01-003	Daniel hasn&#x27;t cleaned his room yet.	ダニエルはまだ自分の部屋をそうじしていません。	We haven&#x27;t had lunch yet.	私たちはまだ昼ごはんを食べていません。	D で始まる6語		R01 1学期のまとめテスト（50分・100点）	english-g9::r01 english-g9::sentence

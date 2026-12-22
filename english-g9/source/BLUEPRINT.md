@@ -540,3 +540,38 @@ from its flags: the check's On the other hand, pair is now quiet and relaxing / 
 arguable with not many stores). Kept: the tomato insertion (them cannot be the plants in made a salad with) and by bus
 (by takes no -s; the note says so).
 R03 plan ① sends upper-tier candidates to E06 and R03 links on to E06; E06 is the last page of 中3.
+
+## Walk from Grade 7 to E06: what was missing (measured 2026-12-23)
+
+Every unit source of the three grades was searched for the forms and words below (first use, number of units), and the
+Grade 9 pages were read as a learner who has only the earlier pages. Holes, in the order they are being closed:
+
+| Hole | Evidence before this work | Closed by |
+|---|---|---|
+| No second full paper after R03 and none at the E06 level | R03 is the only 50-minute exam-shaped paper; E06 has no timing | M01, then M02 and M03 |
+| Result and degree: too ～ to, enough to, so ～ that, It takes ～ to, spend ～ing | 0 uses of each pattern | U08A |
+| Joining words: while, though, as soon as, until / by, before / after ＋ clause, both ～ and, not only ～ but also, because of | 0 uses, or only unexplained uses in E04–E06 | U08B |
+| ～self, a few / few / a little / little as a set, another / the other, each, tag questions, negative questions and Yes / No | 0 uses, or glossed in E06 only | U08C |
+| one of the ＋ superlative, than any other, twice as, as ～ as possible, be able to, keep / leave / find ＋ O ＋ C, used to, if = whether | 0 uses of each | U08D |
+| Vocabulary: of the CEFR-J headwords, 216 of 1,063 A1 words and 947 of 1,241 A2 words appear nowhere even after the five pages above | headword count with regular and irregular forms folded | a themed vocabulary strand (not started) |
+
+The official word target for junior high is 1,600–1,800 new words on top of elementary school (see CURRICULUM_MAP), so
+vocabulary is the largest remaining hole. CEFR-J 1.5 is a measuring stick here, not a list to copy.
+Route: R02 → U08A–U08D (group 中3 第2部の補い, after the Term 2 test because school tests R01 / R02 do not use these
+forms) → E01 … R03 → E06 → M01 …. M01 uses no form of U08A–U08D; M02 and later may.
+
+## M01 上位校レベルの模試① (staged 2026-12-23)
+
+60-minute, 100-point paper plus 40 minutes of scoring and review: 第1問 listening 24 (three dialogues with spoken questions,
+Mr. Brown's paper map with printed English questions, Emma's voice message with two English answers), 第2問 grammar 20
+(choice, same-meaning rewriting, order), 第3問 a rental-bike price table with Tom's e-mail (a price calculation with four
+conditions) 12, 第4問 an opinion essay (Is It Bad to Be Bored?, 5 paragraphs: insertion, signal word, It, true statement,
+two-blank summary) 18, 第5問 a story (The Piano at the Station: reason, meaning of a line, event order told out of order,
+inference, title, English answer) 18, 第6問 a 40–60-word opinion that answers the other side 8 (E05 rubric; two 8-point
+models, a 5-point answer scored line by line and its rewrite). 3-3 sends every item to one E page and one unit; 3-4 turns
+the way the time ran out into a change for the next paper. The study in 第4問 is Mann and Cadman (2014), copying numbers
+from a phone book before thinking of uses for paper cups. No new grammar; words outside the course are glossed.
+Learner prose: Gemini Neon on AI Studio from the editor's skeleton (every English line, key and reason fixed first);
+0 English changes by structural comparison. Blind solve (fresh Sonnet, keys removed): 24/24 choice keys and every written
+answer; applied from its flags: the group discount now says the total price of each bike, and the full-day option is worded
+as a sentence about paying. Keys balanced ア6 イ6 ウ6 エ6.

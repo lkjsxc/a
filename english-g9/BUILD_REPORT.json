@@ -252,23 +252,37 @@
     "check": 4
    },
    "total": 67
+  },
+  {
+   "id": "m01",
+   "title": "上位校レベルの模試①（60分・100点）",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "listening": 18,
+    "practice": 14,
+    "reading": 43,
+    "writing": 15,
+    "speaking": 3,
+    "check": 7
+   },
+   "total": 100
   }
  ],
  "counts": {
-  "units": 17,
-  "cards": 388,
-  "ankiCards": 776,
-  "apkgMedia": 776,
-  "siteAudio": 101,
-  "siteAudioSeconds": 6593.2,
+  "units": 18,
+  "cards": 404,
+  "ankiCards": 808,
+  "apkgMedia": 808,
+  "siteAudio": 107,
+  "siteAudioSeconds": 7105.7,
   "diagrams": 34,
-  "listening_tracks": 48,
+  "listening_tracks": 51,
   "practice_basic": 186,
-  "practice_exam": 239,
-  "practice_items": 849,
+  "practice_exam": 252,
+  "practice_items": 883,
   "practice_standard": 137,
-  "reading_passages": 23,
-  "speaking_tracks": 34
+  "reading_passages": 26,
+  "speaking_tracks": 36
  },
  "audio": [
   {
@@ -526,6 +540,54 @@
    "duration": 104.28,
    "key": "335c971b499028c6d33a85fc300102dfc9beceb5d8f14d7618101ffaafc4fe36",
    "transcript": "Ken, what was the article about? It was about a library of things. It lends things, not books. What good points did the writer give? First, people can save money. Second, it is good for the environment. In addition, it brings people together. Did the writer write about other opinions, too? Yes. Some people worry that things will get broken. However, many libraries have rules to protect their things. So what is the main idea? Before we buy something new, we should think about how often we will use it. I agree. Let's look for a library of things in our town."
+  },
+  {
+   "id": "m01-l1",
+   "file": "audio/m01-l1.mp3",
+   "kind": "listening",
+   "duration": 134.14,
+   "key": "9308cc2234fe2f87d610f68daca46312be62a2c0ed05180eb9ef7908281fc7fc",
+   "transcript": "Number one. Emma, have you finished the poster for the music festival? Almost. I've already drawn the pictures, but I haven't written the date and the place yet. I can write them. You have worked on it for three days. Thanks! Then I'll go and ask Ms. Green to check our English. Question. What will Ken do? Number two. Dad, the movie starts at ten past two. The bus leaves at one fifteen and gets to the station at one fifty. I want to have lunch near the station before the movie. Is there an earlier bus? Yes. One leaves twenty minutes earlier. Good. Let's take that one. Question. What time will their bus leave? Number three. Yuki, who is the girl talking with Mr. Brown? She's my cousin. She has lived in Australia since she was six. Is she going to study at our school? No. She's staying with us for two weeks. She has never been to a Japanese school, so she asked me to show her our classes. Question. Why did Yuki's cousin come to the school today? Number one. Emma, have you finished the poster for the music festival? Almost. I've already drawn the pictures, but I haven't written the date and the place yet. I can write them. You have worked on it for three days. Thanks! Then I'll go and ask Ms. Green to check our English. Question. What will Ken do? Number two. Dad, the movie starts at ten past two. The bus leaves at one fifteen and gets to the station at one fifty. I want to have lunch near the station before the movie. Is there an earlier bus? Yes. One leaves twenty minutes earlier. Good. Let's take that one. Question. What time will their bus leave? Number three. Yuki, who is the girl talking with Mr. Brown? She's my cousin. She has lived in Australia since she was six. Is she going to study at our school? No. She's staying with us for two weeks. She has never been to a Japanese school, so she asked me to show her our classes. Question. Why did Yuki's cousin come to the school today?"
+  },
+  {
+   "id": "m01-l2",
+   "file": "audio/m01-l2.mp3",
+   "kind": "listening",
+   "duration": 102.94,
+   "key": "59ad0351596ae97ef10a2cc472d8a8ce426720285ba21e925553d22ef24d52be",
+   "transcript": "When I travel, I use my phone to find the way. It's fast and easy. However, I always carry a paper map, too. Last summer, I visited a small town in the north of Japan. I was walking to a famous garden when my phone stopped working. I opened my paper map and looked for the garden. Then I found a small lake on the map. My phone didn't show me that lake. It was near the road, so I decided to go there first. An old man was fishing by the lake. He told me that people in the town call it the Mirror because you can see the mountains in the water. I stayed there for three hours, and I didn't get to the garden that day. But I was very happy. A phone shows us the fastest way to a place. A paper map shows us places that we didn't know about. When I travel, I use my phone to find the way. It's fast and easy. However, I always carry a paper map, too. Last summer, I visited a small town in the north of Japan. I was walking to a famous garden when my phone stopped working. I opened my paper map and looked for the garden. Then I found a small lake on the map. My phone didn't show me that lake. It was near the road, so I decided to go there first. An old man was fishing by the lake. He told me that people in the town call it the Mirror because you can see the mountains in the water. I stayed there for three hours, and I didn't get to the garden that day. But I was very happy. A phone shows us the fastest way to a place. A paper map shows us places that we didn't know about."
+  },
+  {
+   "id": "m01-l3",
+   "file": "audio/m01-l3.mp3",
+   "kind": "listening",
+   "duration": 51.0,
+   "key": "1459b9ffa8f2963954b481446fd6f755e5fff2c5b3f5e982d79337695f4e898c",
+   "transcript": "Hi, Mika. This is Emma. I'm calling about Saturday. We were going to play tennis in the park, but it's going to rain all day. How about going to the art museum? My mother gave me two tickets, so we don't have to pay. Let's meet at the station at ten. We can draw pictures in the museum, so I want you to bring your sketchbook. Please call me tonight. Bye! Hi, Mika. This is Emma. I'm calling about Saturday. We were going to play tennis in the park, but it's going to rain all day. How about going to the art museum? My mother gave me two tickets, so we don't have to pay. Let's meet at the station at ten. We can draw pictures in the museum, so I want you to bring your sketchbook. Please call me tonight. Bye!"
+  },
+  {
+   "id": "m01-r3",
+   "file": "audio/m01-r3.mp3",
+   "kind": "reading",
+   "duration": 138.0,
+   "key": "d656479b649dc39e093491832ba5f20b66684ff0131148080415a53ad6e03e69",
+   "transcript": "In the fall of her second year of junior high school, Yuki stopped playing the piano. She practiced very hard for a big contest, but she made a mistake in the middle of her song and could not finish it. After that day, she did not want to touch the piano at home. \"I'm not good at it,\" she told her mother. Her mother did not say anything, but she looked sad. The next spring, an old piano was put in the station near Yuki's house. The words on it said, \"Please enjoy playing this piano.\" Yuki saw it every day on her way home, but she never stopped there. One rainy evening in May, she heard a slow song. An old man was playing the piano with one finger. He played the same part again and again, and he always made a mistake at the same place. Some people laughed, but he did not stop. The man was there the next day, and the day after that. On Friday, Yuki finally stopped. \"Excuse me,\" she said. \"I think you should use this finger here.\" She showed him how to play the part. The man tried it, and he played the song to the end for the first time. He smiled like a child. \"Thank you! My name is Mori. I'm seventy-two, and I started playing the piano only a month ago,\" he said. \"My wife loves this song. She has been in the hospital since March, and she is going to come home on her birthday in June. I want to play it for her.\" \"Are you afraid of making mistakes in front of people?\" Yuki asked. Mr. Mori thought about it and said, \"I make mistakes every day, but my wife will not count them. She will just be happy to hear my song.\" Yuki did not know what to say. She remembered the contest. That day, she thought only about her mistake. She did not think about the people who were listening to her. After that, Yuki taught Mr. Mori at the station every Friday. When she waited for him, she sometimes played a song, too. In June, he stopped coming. A few weeks later, Yuki found a card on the piano. \"To my young teacher,\" it said. \"I made two mistakes, and my wife cried and smiled. Then she asked me to play the song again. Thank you.\" Yuki read it twice. When she got home that evening, she went to the piano and sat down. Her mother was cooking in the kitchen. She stopped cooking and listened."
+  },
+  {
+   "id": "m01-s1",
+   "file": "audio/m01-s1.mp3",
+   "kind": "speaking",
+   "duration": 23.76,
+   "key": "99b109de36b130281a1f07a22877d8f2d1ea6c1a6b0894567e5cd95eef6f3369",
+   "transcript": "Are you afraid of making mistakes in front of people? Mr. Mori thought about it. I make mistakes every day, but my wife will not count them. She will just be happy to hear my song. Yuki did not know what to say. She remembered the contest. That day, she thought only about her mistake. She did not think about the people who were listening to her."
+  },
+  {
+   "id": "m01-s1-r",
+   "file": "audio/m01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 62.66,
+   "key": "ed0644c440c5dbe1b1f8c3f0a6b396c744aaea65737323a4900f565bf2861f26",
+   "transcript": "Are you afraid of making mistakes in front of people? Mr. Mori thought about it. I make mistakes every day, but my wife will not count them. She will just be happy to hear my song. Yuki did not know what to say. She remembered the contest. That day, she thought only about her mistake. She did not think about the people who were listening to her."
   },
   {
    "id": "r01-l1",
@@ -1159,6 +1221,19 @@
    "limit": 0.36,
    "longestRun": 2,
    "sequence": "アアエエウアイウアエアウエイイエウイウアエイアイエウアイイウウエイウアイア"
+  },
+  "source/units/m01.md": {
+   "items": 24,
+   "keys": {
+    "ア": 6,
+    "イ": 6,
+    "ウ": 6,
+    "エ": 6
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "エアエウイエイアウイアウアエウウアエイエイイアウ"
   },
   "source/units/r01.md": {
    "items": 18,
