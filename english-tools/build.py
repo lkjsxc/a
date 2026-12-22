@@ -246,6 +246,11 @@ PRONUNCIATION = [
     (r"\b[Cc]afe\b", "kæfˈeɪ", r"(p\d\d|a\d\d[a-z]?)-.*|ead-.*"),
     # eSpeak gives non-rhotic /ʃˈɜːt/ for "shirt" (small.en heard "shart"). english-adult audio only, so school audio stays byte-identical.
     (r"\b[Ss]hirt\b", "ʃˈɜɹt", r"(s\d\d|a\d\d[a-z]?)-.*|ead-.*"),
+    # U08D teaches used to as one word with a silent d; eSpeak voices /jˈuːzd tə/ (heard as "Use to"). None of these pages has the passive "is used to do".
+    (r"\b[Uu]sed to\b", "jˈuːstə", r"(eg9-)?(u08d|v\d\d|m0[23])-.*"),
+    # eSpeak gives non-rhotic /ˈɜːn/ for "earn" (heard as "Learn").
+    (r"\b[Ee]arn\b", "ˈɜɹn", r"(eg9-)?v05-.*"),
+    (r"\b[Ee]arns\b", "ˈɜɹnz", r"(eg9-)?v05-.*"),
 ]
 
 
