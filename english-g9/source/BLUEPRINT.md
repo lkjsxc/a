@@ -553,7 +553,7 @@ Grade 9 pages were read as a learner who has only the earlier pages. Holes, in t
 | Joining words: while, though, as soon as, until / by, before / after ＋ clause, both ～ and, not only ～ but also, because of | 0 uses, or only unexplained uses in E04–E06 | U08B |
 | ～self, a few / few / a little / little as a set, another / the other, each, tag questions, negative questions and Yes / No | 0 uses, or glossed in E06 only | U08C |
 | one of the ＋ superlative, than any other, twice as, as ～ as possible, be able to, keep / leave / find ＋ O ＋ C, used to, if = whether | 0 uses of each | U08D |
-| Vocabulary: of the CEFR-J headwords, 216 of 1,063 A1 words and 947 of 1,241 A2 words appear nowhere even after the five pages above | headword count with regular and irregular forms folded | a themed vocabulary strand (not started) |
+| Vocabulary: of the CEFR-J headwords, 216 of 1,063 A1 words and 947 of 1,241 A2 words appear nowhere even after the five pages above | headword count with regular and irregular forms folded | V01–V06 (240 words); after them 147 A1 and 713 A2 headwords are still absent |
 
 The official word target for junior high is 1,600–1,800 new words on top of elementary school (see CURRICULUM_MAP), so
 vocabulary is the largest remaining hole. CEFR-J 1.5 is a measuring stick here, not a list to copy.
@@ -575,6 +575,10 @@ Learner prose: Gemini Neon on AI Studio from the editor's skeleton (every Englis
 0 English changes by structural comparison. Blind solve (fresh Sonnet, keys removed): 24/24 choice keys and every written
 answer; applied from its flags: the group discount now says the total price of each bike, and the full-day option is worded
 as a sentence about paying. Keys balanced ア6 イ6 ウ6 エ6.
+
+Defect found on the rendered page: the 第3問 table of M01, M02 and M03 was one block scalar, and the build printed all of it as
+one header row. The blind solves read the source, so they could not see it. The build now splits the lines and refuses a lone
+header row; look at every table, picture and map on the built page as well as in the source.
 
 ## U08A–U08D 入試によく出る文法の補い (staged 2026-12-23)
 
