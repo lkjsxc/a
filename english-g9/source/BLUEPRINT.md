@@ -620,3 +620,20 @@ No; Yuki reading to children; Ms. Green's message), 第2問 grammar 20 (leave op
 actions) 18, 第6問 city or country 8. U08D now teaches 最上級 ＋ 名詞 ＋ I have ever ～, which U01's rule on ever had left out.
 Learner prose: Gemini Neon on AI Studio from the editor's skeleton; 0 English changes by structural comparison. Keys ア6 イ6 ウ6 エ6.
 Blind solve (fresh Sonnet, keys removed): 34/34 items; its only change is two more accepted wordings for 第5問 問6.
+
+## V01–V06 入試の語彙 (staged 2026-12-23)
+
+Six pages of about 60 minutes, 40 words each (240 words), for the words the walk found missing: CEFR-J A1/A2 headwords that no
+Grade 7–9 page had used. Themes: V01 feelings and character, V02 house, town and travel, V03 body, health and food, V04 nature,
+disasters and environment, V05 work and society, V06 thinking and telling. They sit after U08D in their own group, before E01.
+Every page has the same shape: four tables of ten words with a phrase, a ten-sentence speaking block, a table and four rules of
+form or use (hard / hardly, be made of / from, provide A with B, discuss without about), 8 meaning items, 5 form items,
+5 first-letter fills, 3 translations, a dialogue, a passage of about 200 words, a 3–4-sentence writing task, a 5-item check and
+40 cards. A page may use the words of the V pages before it; anything else outside the course is glossed.
+The V03 passage follows Milewski et al. 2014 (112 athletes; only the association is stated) and the V04 passage Estes and
+Palmisano 1974 (Aleutian islands with and without sea otters); both are listed in SOURCES.md with the M01–M03 studies.
+Learner prose: Gemini Neon on AI Studio from the editor's designs (reports vgen.py, vpage.py); 0 English changes by structural
+comparison, then the editor's own fixes: V03 cake is made from (V04 teaches of / from), V05 eighteen and over, V04 two million city.
+Keys ア6 イ6 ウ6 エ6 on every page. Blind solve (fresh Sonnet, keys removed): 192/192 items agree with
+the key or a listed variant. Applied from its flags: country and accomplished are accepted, four more translations are listed, the V06
+questions say the writer (the passage never names Yuki), and the V06 Actually item now has a clear contrast.

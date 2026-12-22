@@ -20,6 +20,16 @@ title: 出典・音声・検証（中3）
 
 中3で学ぶ文法の順番は、学校が公開している年間指導計画から読み取った事実情報をもとに決めています。教科書や学校によって順番は異なります。
 
+## 読解文であつかった研究
+
+次の読解文は、書き下ろしの英文の中で実際の研究にふれています。英文は中学生向けに短くまとめたもので、論文の訳ではありません。
+
+- 中3 M01 第4問：Mann and Cadman (2014), Creativity Research Journal 26(2)
+- 中3 M02 第4問：Henkel (2014), Psychological Science 25(2)
+- 中3 M03 第4問：Cristol et al. (1997), The Auk 114(2)、Nihei (1995)、Nihei and Higuchi (2001)
+- 中3 V03 の読解（睡眠とけが）：Milewski et al. (2014), Journal of Pediatric Orthopaedics 34(2) https://pubmed.ncbi.nlm.nih.gov/25028798/ 。112人の生徒へのアンケートで、睡眠とけがの関係を示したものです。睡眠不足がけがの原因だと証明したものではありません。
+- 中3 V04 の読解（ラッコとケルプ）：Estes and Palmisano (1974), Science 185 https://pubs.usgs.gov/publication/1007670
+
 ## 音声
 
 すべての音声は、英文から音声合成で生成しました。人の声の録音ではありません。合成の方法（Kokoro-82M v1.0、kokoro-onnx 0.6.1、アメリカ英語の合成音声、MP3・モノラル・24 kHz）は中1・中2と同じです。詳しくは[中1の出典・音声・検証](../english-g7/SOURCES.md)を見てください。
