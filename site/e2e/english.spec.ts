@@ -168,10 +168,10 @@ test('the English room links every unit in order and pages turn forward', async 
   await expect(page.locator('main h1')).toHaveText('中3 U08B　文をつなぐことば　until / while / before / after / as soon as / though ・ both A and B ・ because of ～');
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/u08c\.html$/);
-  await expect(page.locator('main h1')).toHaveText('中3 U08C　代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn't it?');
+  await expect(page.locator('main h1')).toHaveText("中3 U08C　代名詞と量のことば・確認の疑問文　myself ・ a few / few ・ another / the other ・ ～, isn't it?");
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/u08d\.html$/);
-  await expect(page.locator('main h1')).toHaveText('中3 U08D　比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don't know if ～');
+  await expect(page.locator('main h1')).toHaveText("中3 U08D　比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don't know if ～");
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/v01\.html$/);
   await expect(page.locator('main h1')).toHaveText('中3 V01　入試の語彙①　気持ちと人がら（40語）');

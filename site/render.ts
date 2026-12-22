@@ -86,6 +86,10 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     const heads = Array.from(table.querySelectorAll('thead th')).map(th => (th.textContent || '').trim());
     const cells = Array.from(table.querySelectorAll('tbody td'));
     const mean = cells.reduce((sum, td) => sum + (td.textContent || '').trim().length, 0) / Math.max(1, cells.length);
+    // Part-of-speech and question-number cells (形容詞, 第1問) otherwise wrap to one character per line on a phone.
+    if (source.startsWith('english-')) table.querySelectorAll('th, td').forEach(cell => {
+      if ((cell.textContent || '').trim().length <= 4) cell.classList.add('short');
+    });
     if (heads.length >= 4 && mean >= 18) {
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
       table.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role', 'rowgroup'));

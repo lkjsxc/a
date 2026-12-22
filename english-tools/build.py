@@ -558,7 +558,11 @@ class Compiler:
             raise ContentError(f"{where}: reading glossary must be a mapping")
         rid = block["id"]
         self.uid(rid, where)
-        paras = block["text"]
+        # Table rows may be separate list items or the lines of one block scalar.
+        paras = [line for p in block["text"] for line in (p.splitlines() if " | " in p else [p])]
+        for i, p in enumerate(paras):
+            if " | " in p and not (i and " | " in paras[i - 1]) and not (i + 1 < len(paras) and " | " in paras[i + 1]):
+                raise ContentError(f"{where}: a table in a reading needs a header row and at least one more row, got {p[:40]!r}")
         if block.get("audio", True) and any(" | " in p for p in paras):
             raise ContentError(f"{where}: table rows (' | ') in a reading need audio: false (the voice would read the bars)")
         out = [f'<div class="reading"><p class="audio-title">読解 {esc(rid.upper())}：{inline(block.get("title", ""))}</p>']
