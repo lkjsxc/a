@@ -553,7 +553,7 @@ Grade 9 pages were read as a learner who has only the earlier pages. Holes, in t
 | Joining words: while, though, as soon as, until / by, before / after ＋ clause, both ～ and, not only ～ but also, because of | 0 uses, or only unexplained uses in E04–E06 | U08B |
 | ～self, a few / few / a little / little as a set, another / the other, each, tag questions, negative questions and Yes / No | 0 uses, or glossed in E06 only | U08C |
 | one of the ＋ superlative, than any other, twice as, as ～ as possible, be able to, keep / leave / find ＋ O ＋ C, used to, if = whether | 0 uses of each | U08D |
-| Vocabulary: of the CEFR-J headwords, 216 of 1,063 A1 words and 947 of 1,241 A2 words appear nowhere even after the five pages above | headword count with regular and irregular forms folded | V01–V06 (240 words); after them 147 A1 and 713 A2 headwords are still absent |
+| Vocabulary: of the CEFR-J headwords, 216 of 1,063 A1 words and 947 of 1,241 A2 words appear nowhere even after the five pages above | headword count with regular and irregular forms folded | V01–V06 (240 words); after them 147 A1 and 713 A2 headwords are still absent. V07–V09 add the 72 that entrance papers use |
 
 The official word target for junior high is 1,600–1,800 new words on top of elementary school (see CURRICULUM_MAP), so
 vocabulary is the largest remaining hole. CEFR-J 1.5 is a measuring stick here, not a list to copy.
@@ -641,3 +641,29 @@ comparison, then the editor's own fixes: V03 cake is made from (V04 teaches of /
 Keys ア6 イ6 ウ6 エ6 on every page. Blind solve (fresh Sonnet, keys removed): 192/192 items agree with
 the key or a listed variant. Applied from its flags: country and accomplished are accepted, four more translations are listed, the V06
 questions say the writer (the passage never names Yuki), and the V06 Actually item now has a clear contrast.
+
+## V07–V09 語彙 from entrance papers (staged 2026-12-23)
+
+After V01–V06, 856 CEFR-J A1/A2 headwords were still absent from Grades 7–9. The words for these three pages (24 each, 72 in all) were
+chosen by use, not by list. All public papers that could be read as text were counted: 22 papers of seven prefectures (Tokyo R2–R8,
+11 papers; Kanagawa, Kyoto, Aomori, Nagano, Hiroshima, Mie), about 56,500 running English words. Tokyo weighs heavily. Of the 856
+words only 145 occur in any paper and 52 in two or more, so most missing words need no lesson.
+Group A: 48 words in two or more papers, all taught. Group B: 51 words in one paper and not glossed there; 24 were picked by theme.
+Names and senses special to one passage were dropped. The papers are used for counting only: nothing is quoted and none is stored
+here. No free word-level list of current junior-high textbooks was found, so "used in textbooks" is not measured.
+Page shape: a story with the words first (guess, then check), three tables, speaking, form and use, practice, a dialogue, a second
+passage that also reuses words of the V page before, writing, check, 24 cards. Meeting rule, counted by script on the text of the
+two passages and the dialogue (questions, tables and cards not counted): every word at least three times and in at least two of the
+three texts. All 72 words meet it.
+Learner prose: English, keys and design by the editor, Japanese by Gemini Neon; 0 English changes by structural comparison.
+Keys ア7 イ7 ウ7 エ7 on every page. Blind solve (three fresh Sonnet readers, keys removed): 108/108. Applied from their flags:
+questions say the writer (no passage names its narrator), the nine translations no longer repeat a table sentence, applied to a
+business for help, above the average for Japan, and the title The Car That Comes When You Call.
+
+## Two sittings of M02 (2026-12-23)
+
+A simulated weak and a simulated strong Grade 9 student (Sonnet, only the published page) sat M02: 75 and 100 of 100, self-marked.
+These are not real learners. Checked against the source, the defects were: 第1問C 2 (What does Daniel want Ken to do? also allowed
+help him; now How does Daniel want Ken to help him?), the point deductions for 第6問 stood only in E05 (now on M01–M03), the
+contraction count was not repeated, whether was accepted in the note but not in the answer table, and the 問4 note did not say why the
+first card is Ms. Sato's. Rejected: 要約(2) picture (the last sentence says a camera can keep a picture).
