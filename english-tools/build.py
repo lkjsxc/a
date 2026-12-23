@@ -81,7 +81,8 @@ CAST = {  # speaker label -> Kokoro voice. All characters are original to this c
     "Tom": "am_puck", "Lisa": "af_kore", "Clerk": "am_eric", "Daniel": "am_adam", "Yuki": "af_kore",
     # english-adult: role labels only (adult service situations, no school characters)
     "Barista": "af_sarah", "Customer": "am_michael", "Staff": "am_fenrir", "Visitor": "af_bella",
-    "Woman": "af_nicole", "Man": "am_adam",
+    # Woman is af_kore: af_nicole paused about 0.9 s inside sentences and spoke at 115 wpm against 168 (measured, t01-l2)
+    "Woman": "af_kore", "Man": "am_adam",
     # english-adult B2: the third speaker in a three-person discussion, a voice distinct from Woman and Man
     "Woman 2": "af_bella", "Man 2": "am_michael",
 }
