@@ -644,3 +644,114 @@ r02-s1:
 r02-s1-r:
   heard: The office chairs collected from small businesses across Lakeview during the trial were the most common repair, with one hundred eighteen in three months. Every printer repaired at the workshop in the east side warehouse gets a full test before our van takes it back to the customer. The customer survey sent to every business in the trial in late may received answers from 36 of the 40 companies. The four waiting room chairs our technicians repaired for Bayside Dental. During the trial still look almost new in the clinic today. The printer parts, Greg Walker, decided to keep in stock at the workshop, have cut the waiting time for many printer repairs. The parts supplier, we ordered chair wheels and seat covers from also supplies most of the printer parts we keep in stock. The decision to make Harbor Fix a regular service for every business in Lakeview was announced by Hannah Price on July 14th. The fact that a repair cost us $61 on average against a fee of $75 shows that the service can pay for itself.
   reason: Slowed copy of r02-s1. small.en writes "we ordered" for "we order" in "The parts supplier we order chair wheels ... from"; the normal-speed r02-s1 and medium.en (with and without VAD, 2026-12-15) hear "we order". Every other word is exact.
+b01-l1:
+  heard: Excuse me. I'm late. I'm sorry. Good evening. You're not late. I'm Kate Hill. I'm a teacher. Nice to meet you, Kate. I'm Ken Morey. Nice to meet you, too. Are you ready? Yes, I am. Thank you. Hello, Ken. I'm Rosa Diaz. I'm a nurse. Nice to meet you, Rosa. I'm from Japan. Nice to meet you, too. I'm from Mexico. Are you an engineer? here no I'm not I'm an office worker I'm new here
+  reason: small.en adds a stray "here"; medium.en hears every word exactly, with and without VAD (2026-12-24).
+b03-l1:
+  heard: Hello, Ken. This is my family. Very nice. Who's this? This is my husband, Louise. He's tall. Is he a doctor? No, he isn't. He's a driver. Who's this? Is she your sister? No, she's not. She's my daughter, Anna. She's very young. Is she a student? Yes, she is. And that's our dog. It's a big dog. Very nice.
+  reason: The only error is the name Luis, synthesized /luːˈiːs/ (phonemes reviewed) and spelled "Louise" by small.en; medium.en hears every word exactly, with and without VAD (2026-12-24).
+b03-r1:
+  heard: Hello, I'm Emmy Sato. I'm a student. This is my family. This is my mother. She's a good nurse. She's very kind. This is my father. He's an office worker. He's very tall. They're very nice. They're busy every day. That's my brother, June. He's an engineer. He's young and kind. And that's our cat. It's very small.
+  reason: The only error is the name Jun, synthesized /dʒˈuːn/ (phonemes reviewed), a homophone of June; medium.en writes the same (2026-12-24).
+b03-rp2:
+  heard: Excuse me, is this your umbrella? Okay, and what's that? A picture? Very nice. Who's this? Oh nice, a teacher, a student Very nice, thank you, see you You
+  reason: small.en adds a stray "You" in the silence after the last line; medium.en without VAD hears every scripted word and adds a stray "Thank you" there. With VAD it drops short lines between the long answer silences (2026-12-24).
+b04-r1:
+  heard: Room to rent in Lakeview. My name is Grace Cole. This is my house. It is clean and quiet The room is big. There is a bed and a desk. There are two chairs near the window. The kitchen is next to the bathroom There is a supermarket on the street and there is a bus stop near the house. There are many restaurants near the station
+  reason: '"on this street" is synthesized /ˌɔn ðɪs stɹˈiːt/ (phonemes reviewed); the final s of this runs into street, and both models write "the street". Every other word is exact and no question turns on it (2026-12-24).'
+b05-r1:
+  heard: Hello, class. Our lunch is on Saturday at the green table. It's from 1230 to 2 o'clock. The restaurant is near the station. It's 10 minutes by bus from the community center. We meet at the door at 1215. Why are we early? Because the restaurant is busy after 1230. How many people are there? There are five people now. Are your friends free on Saturday lunch is $20. See you on Saturday. Kate Hill.
+  reason: small.en drops the "too" that ends a question before the next sentence; medium.en hears every word, with and without VAD (2026-12-24).
+b05-rp:
+  heard: Hi, how are you today? I'm good today. What time do you finish on Friday? Okay, where do you live? I'm sorry. The lunch is on Sunday, not Saturday. Are you free? Okay. How about coffee tomorrow? What time are you free? You
+  reason: small.en adds a stray "You" in the silence after the last line; medium.en without VAD hears every word exactly (2026-12-24).
+b06-l2:
+  heard: Good morning, can I help you? Hello, could you call a taxi for me? Sure, what time do you need it? At five thirty, please. My train is at six o'clock. No problem, I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry you can't swim this morning. Oh, why? Because we opened the pool at two o'clock today, please come after lunch. Good morning, can I help you? Hello, could you call a taxi for me? Sure, what time do you need it? At five thirty, please. My train is at six o'clock. No problem, I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry, you can't swim this morning. Oh, why? Because we opened the pool at two o'clock today, Please come after lunch.
+  reason: '"open the pool" is synthesized /ˈoʊpən ðə pˈuːl/ (phonemes reviewed); before the, open and opened sound alike, and both models write "opened". medium.en also repeats "lunch" once at the end. No question turns on the tense (2026-12-24).'
+c00-rp2:
+  heard: Good morning. I'm Nora. What's your name? Nice to meet you. Where do you live? Okay, what do you do on the weekend? Oh, I'm sorry, the English class is on Monday now, not Sunday. Are you free on Monday? Okay, thank you. Can I help you with anything today?
+  reason: 'Slowed track with long answer silences: small.en skips "That''s nice."; medium.en hears that line and skips a different one ("on Monday"). Every line is heard by at least one decode (2026-12-24).'
+ead-b01-033-w:
+  heard: Is new
+  reason: Card clip "new" is synthesized /nˈuː/ (phonemes reviewed); small.en adds "is"; medium.en hears "new" (2026-12-24).
+ead-b01-035-w:
+  heard: to
+  reason: Card clip "too" is synthesized /tˈuː/ (phonemes reviewed); homophone of to / two; both models write one of those (2026-12-24).
+ead-b02-001-w:
+  heard: Has
+  reason: Card clip "have" is synthesized /hˈæv/ (phonemes reviewed); small.en writes "Has"; medium.en hears "have" (2026-12-24).
+ead-b02-005-w:
+  heard: 'No'
+  reason: Card clip "know" is synthesized /nˈoʊ/ (phonemes reviewed); small.en writes the homophone "No"; medium.en adds an s ("snow") (2026-12-24).
+ead-b02-008-w:
+  heard: Neat.
+  reason: Card clip "eat" is synthesized /ˈiːt/ (phonemes reviewed); both models add an n before the isolated vowel ("neat") (2026-12-24).
+ead-b02-016-w:
+  heard: Bye
+  reason: Card clip "buy" is synthesized /bˈaɪ/ (phonemes reviewed); homophone of bye; both models write "bye" (2026-12-24).
+ead-b02-020-w:
+  heard: See
+  reason: 'Card clip "tea" is synthesized /tˈiː/ (phonemes reviewed); homophone of the letter T, as in ead-s03-006-w: medium.en writes "T", small.en "See" (2026-12-24).'
+ead-b03-004-w:
+  heard: Sun
+  reason: Card clip "son" is synthesized /sˈʌn/ (phonemes reviewed); homophone of sun; both models write "sun" (2026-12-24).
+ead-b03-008-s:
+  heard: That's my brother, June.
+  reason: Card clip "that is my brother jun" is synthesized /ðæt ɪz maɪ bɹˈʌðɚ dʒˈʌn/ (phonemes reviewed); Jun is a homophone of June; both models write "June", every other word is exact (2026-12-24).
+ead-b03-009-w:
+  heard: Assistar
+  reason: Card clip "sister" is synthesized /sˈɪstɚ/ (phonemes reviewed); small.en adds a syllable; medium.en hears "sister" (2026-12-24).
+ead-b03-024-w:
+  heard: stall
+  reason: Card clip "tall" is synthesized /tˈɔːl/ (phonemes reviewed); both models add an s before the aspirated t ("stall") (2026-12-24).
+ead-b03-034-w:
+  heard: You're
+  reason: Card clip "your" is synthesized /jʊɹ/ (phonemes reviewed); homophone of you're; both models write "you're" (2026-12-24).
+ead-b03-037-w:
+  heard: Power
+  reason: Card clip "our" is synthesized /ˌaʊɚ/ (phonemes reviewed); both models add a p before the isolated vowel ("power") (2026-12-24).
+ead-b04-005-w:
+  heard: bad
+  reason: Card clip "bed" is synthesized /bˈɛd/ (phonemes reviewed); small.en writes "bad"; medium.en without VAD hears "bed" (2026-12-24).
+ead-b04-014-s:
+  heard: There's a small store on the street.
+  reason: Card clip "there's a small store on this street" is synthesized /ðɛɹz ɐ smˈɔːl stˈɔːɹ ˌɔn ðɪs stɹˈiːt/ (phonemes reviewed); the final s of this runs into street; both models write "the street", every other word is exact (2026-12-24).
+ead-b04-021-w:
+  heard: But stop
+  reason: Card clip "bus stop" is synthesized /bˈʌs stˈɑːp/ (phonemes reviewed); small.en merges the two s sounds ("But stop"); medium.en hears "bus stop" (2026-12-24).
+ead-b04-025-w:
+  heard: LUNDER
+  reason: Card clip "under" is synthesized /ˈʌndɚ/ (phonemes reviewed); both models add an l before the isolated vowel (2026-12-24).
+ead-b04-026-w:
+  heard: Zneer
+  reason: Card clip "near" is synthesized /nˈɪɹ/ (phonemes reviewed); small.en adds a z; medium.en hears "near" with "it's" before it (2026-12-24).
+ead-b04-027-w:
+  heard: next two
+  reason: Card clip "next to" is synthesized /nˈɛkst tuː/ (phonemes reviewed); small.en writes the homophone "two"; medium.en hears "next to" (2026-12-24).
+ead-b05-027-w:
+  heard: Power
+  reason: Card clip "hour" is synthesized /ˈaʊɚ/ (phonemes reviewed); both models add a consonant before the isolated vowel (small.en "Power", medium.en "Lauer") (2026-12-24).
+ead-b05-033-w:
+  heard: What?
+  reason: Card clip "at" is synthesized /æt/ (phonemes reviewed); both models add a w before the isolated vowel ("what") (2026-12-24).
+ead-b05-035-w:
+  heard: Laughter
+  reason: Card clip "after" is synthesized /ˈæftɚ/ (phonemes reviewed); both models add an l before the isolated vowel ("laughter") (2026-12-24).
+ead-b06-010-w:
+  heard: That's it.
+  reason: Card clip "sit" is synthesized /sˈɪt/ (phonemes reviewed); both models expand the one-syllable clip to "that's it" (2026-12-24).
+ead-b06-016-w:
+  heard: Nask
+  reason: Card clip "ask" is synthesized /ˈæsk/ (phonemes reviewed); both models add a nasal before the isolated vowel (small.en "Nask", medium.en "mask") (2026-12-24).
+ead-b06-018-w:
+  heard: Right.
+  reason: Card clip "write" is synthesized /ɹˈaɪt/ (phonemes reviewed); homophone of right; both models write "right" (2026-12-24).
+ead-b06-023-w:
+  heard: Vish
+  reason: Card clip "fish" is synthesized /fˈɪʃ/ (phonemes reviewed); both models voice the first sound ("Vish") (2026-12-24).
+ead-b06-025-w:
+  heard: Lord Earth
+  reason: Card clip "order" is synthesized /ˈɔːɹdɚ/ (phonemes reviewed); both models add an l before the isolated vowel ("Lord Earth") (2026-12-24).
+ead-b06-032-w:
+  heard: with me
+  reason: Card clip "me" is synthesized /mˈiː/ (phonemes reviewed); small.en adds "with"; medium.en hears "me" (2026-12-24).
