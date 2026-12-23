@@ -14,7 +14,7 @@ for (const route of pages) test(`English static document: ${route}`, async ({ pa
   expect(active).toEqual([]); expect(errors).toEqual([]);
 });
 
-test('the English room links every unit in order and pages turn forward', async ({ page, request }) => {
+test('the English room links every unit in order and pages turn forward through Grade 8', async ({ page, request }) => {
   const catalog = await (await request.get('catalog.json')).json() as { path: string; section: string; lesson: boolean }[];
   const units = catalog.filter(p => p.section === '英語' && p.lesson);
   expect(units).toHaveLength(72);
@@ -133,6 +133,10 @@ test('the English room links every unit in order and pages turn forward', async 
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g8\/units\/r03\.html$/);
   await expect(page.locator('main h1')).toHaveText('中2 R03　中2総まとめテスト（3学期・50分・100点）');
+});
+
+test('pages turn forward from the Grade 8 final test through Grade 9 grammar', async ({ page }) => {
+  await page.goto('english-g8/units/r03.html');
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/u01\.html$/);
   await expect(page.locator('main h1')).toHaveText('中3 U01　現在完了①　経験　have ＋ 過去分詞・ever / never');
@@ -175,6 +179,10 @@ test('the English room links every unit in order and pages turn forward', async 
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/u08d\.html$/);
   await expect(page.locator('main h1')).toHaveText("中3 U08D　比べる形の仕上げと書きかえ　one of the ＋ 最上級 ・ as ～ as possible ・ be able to ・ keep ～ clean ・ I don't know if ～");
+});
+
+test('pages turn forward from Grade 9 U08D through the vocabulary pages', async ({ page }) => {
+  await page.goto('english-g9/units/u08d.html');
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/v01\.html$/);
   await expect(page.locator('main h1')).toHaveText('中3 V01　入試の語彙①　気持ちと人がら（40語）');
@@ -202,6 +210,10 @@ test('the English room links every unit in order and pages turn forward', async 
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/v09\.html$/);
   await expect(page.locator('main h1')).toHaveText('中3 V09　入試の語彙⑨　旅・自然・食べ物（24語）');
+});
+
+test('pages turn forward from Grade 9 V09 to the last mock paper', async ({ page }) => {
+  await page.goto('english-g9/units/v09.html');
   await page.locator('.page-turn a').last().click();
   await expect(page).toHaveURL(/english-g9\/units\/e01\.html$/);
   await expect(page.locator('main h1')).toHaveText('中3 E01　3年間の文法の総整理①　動詞の形');
