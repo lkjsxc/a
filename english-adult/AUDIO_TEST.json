@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1806,
- "exact": 1654,
+ "files": 2418,
+ "exact": 2230,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -16,6 +16,74 @@
    "errors": 2,
    "words": 93,
    "review": "The staff line \"One way, or round trip?\" is synthesized /wˈʌn wˈeɪ, ɔːɹ ɹˈaʊnd tɹˈɪp/ (phonemes reviewed); small.en merges \"or round\" into \"around\". medium.en hears \"one way or round trip\" with and without VAD (2026-12-13). Prices and times are digit-matched; every other word is exact."
+  },
+  "b01-l1": {
+   "expected": "excuse me i am late i am sorry good evening you are not late i am kate hill i am a teacher nice to meet you kate i am ken mori nice to meet you too are you ready yes i am thank you hello ken i am rosa diaz i am a nurse nice to meet you rosa i am from japan nice to meet you too i am from mexico are you an engineer no i am not i am an office worker i am new here",
+   "heard": "Excuse me. I'm late. I'm sorry. Good evening. You're not late. I'm Kate Hill. I'm a teacher. Nice to meet you, Kate. I'm Ken Morey. Nice to meet you, too. Are you ready? Yes, I am. Thank you. Hello, Ken. I'm Rosa Diaz. I'm a nurse. Nice to meet you, Rosa. I'm from Japan. Nice to meet you, too. I'm from Mexico. Are you an engineer? here no I'm not I'm an office worker I'm new here",
+   "errors": 1,
+   "words": 89,
+   "review": "small.en adds a stray \"here\"; medium.en hears every word exactly, with and without VAD (2026-12-24)."
+  },
+  "b03-l1": {
+   "expected": "hello ken this is my family very nice who is this this is my husband luis he is tall is he a doctor no he is not he is a driver who is this is she your sister no she is not she is my daughter ana she is very young is she a student yes she is and that is our dog it is a big dog very nice",
+   "heard": "Hello, Ken. This is my family. Very nice. Who's this? This is my husband, Louise. He's tall. Is he a doctor? No, he isn't. He's a driver. Who's this? Is she your sister? No, she's not. She's my daughter, Anna. She's very young. Is she a student? Yes, she is. And that's our dog. It's a big dog. Very nice.",
+   "errors": 1,
+   "words": 70,
+   "review": "The only error is the name Luis, synthesized /luːˈiːs/ (phonemes reviewed) and spelled \"Louise\" by small.en; medium.en hears every word exactly, with and without VAD (2026-12-24)."
+  },
+  "b03-r1": {
+   "expected": "hello i am emi sato i am a student this is my family this is my mother she is a good nurse she is very kind this is my father he is an office worker he is very tall they are very nice they are busy every day that is my brother jun he is an engineer he is young and kind and that is our cat it is very small",
+   "heard": "Hello, I'm Emmy Sato. I'm a student. This is my family. This is my mother. She's a good nurse. She's very kind. This is my father. He's an office worker. He's very tall. They're very nice. They're busy every day. That's my brother, June. He's an engineer. He's young and kind. And that's our cat. It's very small.",
+   "errors": 1,
+   "words": 71,
+   "review": "The only error is the name Jun, synthesized /dʒˈuːn/ (phonemes reviewed), a homophone of June; medium.en writes the same (2026-12-24)."
+  },
+  "b03-rp2": {
+   "expected": "excuse me is this your umbrella okay and what is that a picture very nice who is this oh nice a teacher a student very nice thank you see you",
+   "heard": "Excuse me, is this your umbrella? Okay, and what's that? A picture? Very nice. Who's this? Oh nice, a teacher, a student Very nice, thank you, see you You",
+   "errors": 1,
+   "words": 30,
+   "review": "small.en adds a stray \"You\" in the silence after the last line; medium.en without VAD hears every scripted word and adds a stray \"Thank you\" there. With VAD it drops short lines between the long answer silences (2026-12-24)."
+  },
+  "b04-r1": {
+   "expected": "room to rent in lakeview my name is grace cole this is my house it is clean and quiet the room is big there is a bed and a desk there are two chairs near the window the kitchen is next to the bathroom there is a supermarket on this street and there is a bus stop near the house there are many restaurants near the station",
+   "heard": "Room to rent in Lakeview. My name is Grace Cole. This is my house. It is clean and quiet The room is big. There is a bed and a desk. There are two chairs near the window. The kitchen is next to the bathroom There is a supermarket on the street and there is a bus stop near the house. There are many restaurants near the station",
+   "errors": 1,
+   "words": 67,
+   "review": "\"on this street\" is synthesized /ˌɔn ðɪs stɹˈiːt/ (phonemes reviewed); the final s of this runs into street, and both models write \"the street\". Every other word is exact and no question turns on it (2026-12-24)."
+  },
+  "b05-r1": {
+   "expected": "hello class our lunch is on saturday at the green table it is from twelve thirty to two the restaurant is near the station it is ten minutes by bus from the community center we meet at the door at twelve fifteen why are we early because the restaurant is busy after twelve thirty how many people are there there are five people now are your friends free on saturday too lunch is twenty dollars see you on saturday kate hill",
+   "heard": "Hello, class. Our lunch is on Saturday at the green table. It's from 1230 to 2 o'clock. The restaurant is near the station. It's 10 minutes by bus from the community center. We meet at the door at 1215. Why are we early? Because the restaurant is busy after 1230. How many people are there? There are five people now. Are your friends free on Saturday lunch is $20. See you on Saturday. Kate Hill.",
+   "errors": 1,
+   "words": 81,
+   "note": "numbers compared as digit strings (Whisper writes spoken digits as numerals)",
+   "review": "small.en drops the \"too\" that ends a question before the next sentence; medium.en hears every word, with and without VAD (2026-12-24)."
+  },
+  "b05-rp": {
+   "expected": "hi how are you today i am good today what time do you finish on friday okay where do you live i am sorry the lunch is on sunday not saturday are you free okay how about coffee tomorrow what time are you free",
+   "heard": "Hi, how are you today? I'm good today. What time do you finish on Friday? Okay, where do you live? I'm sorry. The lunch is on Sunday, not Saturday. Are you free? Okay. How about coffee tomorrow? What time are you free? You",
+   "errors": 1,
+   "words": 44,
+   "review": "small.en adds a stray \"You\" in the silence after the last line; medium.en without VAD hears every word exactly (2026-12-24)."
+  },
+  "b06-l2": {
+   "expected": "good morning can i help you hello could you call a taxi for me sure what time do you need it at five thirty please my train is at six no problem i can call one now thank you can i swim in the pool this morning i am sorry you cannot swim this morning oh why because we open the pool at two today please come after lunch good morning can i help you hello could you call a taxi for me sure what time do you need it at five thirty please my train is at six no problem i can call one now thank you can i swim in the pool this morning i am sorry you cannot swim this morning oh why because we open the pool at two today please come after lunch",
+   "heard": "Good morning, can I help you? Hello, could you call a taxi for me? Sure, what time do you need it? At five thirty, please. My train is at six o'clock. No problem, I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry you can't swim this morning. Oh, why? Because we opened the pool at two o'clock today, please come after lunch. Good morning, can I help you? Hello, could you call a taxi for me? Sure, what time do you need it? At five thirty, please. My train is at six o'clock. No problem, I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry, you can't swim this morning. Oh, why? Because we opened the pool at two o'clock today, Please come after lunch.",
+   "errors": 2,
+   "words": 138,
+   "errorsByPass": [
+    1,
+    1
+   ],
+   "review": "\"open the pool\" is synthesized /ˈoʊpən ðə pˈuːl/ (phonemes reviewed); before the, open and opened sound alike, and both models write \"opened\". medium.en also repeats \"lunch\" once at the end. No question turns on the tense (2026-12-24)."
+  },
+  "c00-rp2": {
+   "expected": "good morning i am nora what is your name nice to meet you where do you live okay what do you do on the weekend that is nice oh i am sorry the english class is on monday now not sunday are you free on monday okay thank you can i help you with anything today",
+   "heard": "Good morning. I'm Nora. What's your name? Nice to meet you. Where do you live? Okay, what do you do on the weekend? Oh, I'm sorry, the English class is on Monday now, not Sunday. Are you free on Monday? Okay, thank you. Can I help you with anything today?",
+   "errors": 3,
+   "words": 56,
+   "review": "Slowed track with long answer silences: small.en skips \"That's nice.\"; medium.en hears that line and skips a different one (\"on Monday\"). Every line is heard by at least one decode (2026-12-24)."
   },
   "c02-l1": {
    "expected": "good morning greenfield hair salon how can i help you hello this is sam baker i have an appointment on tuesday at three can we move it to thursday at two thirty instead let me check yes thursday at two thirty is open great thursday at two thirty works for me could you spell your last name please sure it is b a k e r thank you and is your phone five five five oh one four eight yes that is right thank you good morning greenfield hair salon how can i help you hello this is sam baker i have an appointment on tuesday at three can we move it to thursday at two thirty instead let me check yes thursday at two thirty is open great thursday at two thirty works for me could you spell your last name please sure it is b a k e r thank you and is your phone five five five oh one four eight yes that is right thank you",
@@ -255,6 +323,202 @@
    "errors": 2,
    "words": 1,
    "review": "Card clip \"corner\" is synthesized /kˈɔːɹnɚ/ (phonemes reviewed); small.en and medium.en both split the isolated word into \"Corn earth\" (2026-12-13). The sentence clip \"Turn right at the second corner.\" and the a01e tracks with corner pass."
+  },
+  "ead-b01-033-w": {
+   "expected": "new",
+   "heard": "Is new",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"new\" is synthesized /nˈuː/ (phonemes reviewed); small.en adds \"is\"; medium.en hears \"new\" (2026-12-24)."
+  },
+  "ead-b01-035-w": {
+   "expected": "too",
+   "heard": "to",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"too\" is synthesized /tˈuː/ (phonemes reviewed); homophone of to / two; both models write one of those (2026-12-24)."
+  },
+  "ead-b02-001-w": {
+   "expected": "have",
+   "heard": "Has",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"have\" is synthesized /hˈæv/ (phonemes reviewed); small.en writes \"Has\"; medium.en hears \"have\" (2026-12-24)."
+  },
+  "ead-b02-005-w": {
+   "expected": "know",
+   "heard": "No",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"know\" is synthesized /nˈoʊ/ (phonemes reviewed); small.en writes the homophone \"No\"; medium.en adds an s (\"snow\") (2026-12-24)."
+  },
+  "ead-b02-008-w": {
+   "expected": "eat",
+   "heard": "Neat.",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"eat\" is synthesized /ˈiːt/ (phonemes reviewed); both models add an n before the isolated vowel (\"neat\") (2026-12-24)."
+  },
+  "ead-b02-016-w": {
+   "expected": "buy",
+   "heard": "Bye",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"buy\" is synthesized /bˈaɪ/ (phonemes reviewed); homophone of bye; both models write \"bye\" (2026-12-24)."
+  },
+  "ead-b02-020-w": {
+   "expected": "tea",
+   "heard": "See",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"tea\" is synthesized /tˈiː/ (phonemes reviewed); homophone of the letter T, as in ead-s03-006-w: medium.en writes \"T\", small.en \"See\" (2026-12-24)."
+  },
+  "ead-b03-004-w": {
+   "expected": "son",
+   "heard": "Sun",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"son\" is synthesized /sˈʌn/ (phonemes reviewed); homophone of sun; both models write \"sun\" (2026-12-24)."
+  },
+  "ead-b03-008-s": {
+   "expected": "that is my brother jun",
+   "heard": "That's my brother, June.",
+   "errors": 1,
+   "words": 5,
+   "review": "Card clip \"that is my brother jun\" is synthesized /ðæt ɪz maɪ bɹˈʌðɚ dʒˈʌn/ (phonemes reviewed); Jun is a homophone of June; both models write \"June\", every other word is exact (2026-12-24)."
+  },
+  "ead-b03-009-w": {
+   "expected": "sister",
+   "heard": "Assistar",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"sister\" is synthesized /sˈɪstɚ/ (phonemes reviewed); small.en adds a syllable; medium.en hears \"sister\" (2026-12-24)."
+  },
+  "ead-b03-024-w": {
+   "expected": "tall",
+   "heard": "stall",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"tall\" is synthesized /tˈɔːl/ (phonemes reviewed); both models add an s before the aspirated t (\"stall\") (2026-12-24)."
+  },
+  "ead-b03-034-w": {
+   "expected": "your",
+   "heard": "You're",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"your\" is synthesized /jʊɹ/ (phonemes reviewed); homophone of you're; both models write \"you're\" (2026-12-24)."
+  },
+  "ead-b03-037-w": {
+   "expected": "our",
+   "heard": "Power",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"our\" is synthesized /ˌaʊɚ/ (phonemes reviewed); both models add a p before the isolated vowel (\"power\") (2026-12-24)."
+  },
+  "ead-b04-005-w": {
+   "expected": "bed",
+   "heard": "bad",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"bed\" is synthesized /bˈɛd/ (phonemes reviewed); small.en writes \"bad\"; medium.en without VAD hears \"bed\" (2026-12-24)."
+  },
+  "ead-b04-014-s": {
+   "expected": "there's a small store on this street",
+   "heard": "There's a small store on the street.",
+   "errors": 1,
+   "words": 7,
+   "review": "Card clip \"there's a small store on this street\" is synthesized /ðɛɹz ɐ smˈɔːl stˈɔːɹ ˌɔn ðɪs stɹˈiːt/ (phonemes reviewed); the final s of this runs into street; both models write \"the street\", every other word is exact (2026-12-24)."
+  },
+  "ead-b04-021-w": {
+   "expected": "bus stop",
+   "heard": "But stop",
+   "errors": 1,
+   "words": 2,
+   "review": "Card clip \"bus stop\" is synthesized /bˈʌs stˈɑːp/ (phonemes reviewed); small.en merges the two s sounds (\"But stop\"); medium.en hears \"bus stop\" (2026-12-24)."
+  },
+  "ead-b04-025-w": {
+   "expected": "under",
+   "heard": "LUNDER",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"under\" is synthesized /ˈʌndɚ/ (phonemes reviewed); both models add an l before the isolated vowel (2026-12-24)."
+  },
+  "ead-b04-026-w": {
+   "expected": "near",
+   "heard": "Zneer",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"near\" is synthesized /nˈɪɹ/ (phonemes reviewed); small.en adds a z; medium.en hears \"near\" with \"it's\" before it (2026-12-24)."
+  },
+  "ead-b04-027-w": {
+   "expected": "next to",
+   "heard": "next two",
+   "errors": 1,
+   "words": 2,
+   "review": "Card clip \"next to\" is synthesized /nˈɛkst tuː/ (phonemes reviewed); small.en writes the homophone \"two\"; medium.en hears \"next to\" (2026-12-24)."
+  },
+  "ead-b05-027-w": {
+   "expected": "hour",
+   "heard": "Power",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"hour\" is synthesized /ˈaʊɚ/ (phonemes reviewed); both models add a consonant before the isolated vowel (small.en \"Power\", medium.en \"Lauer\") (2026-12-24)."
+  },
+  "ead-b05-033-w": {
+   "expected": "at",
+   "heard": "What?",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"at\" is synthesized /æt/ (phonemes reviewed); both models add a w before the isolated vowel (\"what\") (2026-12-24)."
+  },
+  "ead-b05-035-w": {
+   "expected": "after",
+   "heard": "Laughter",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"after\" is synthesized /ˈæftɚ/ (phonemes reviewed); both models add an l before the isolated vowel (\"laughter\") (2026-12-24)."
+  },
+  "ead-b06-010-w": {
+   "expected": "sit",
+   "heard": "That's it.",
+   "errors": 3,
+   "words": 1,
+   "review": "Card clip \"sit\" is synthesized /sˈɪt/ (phonemes reviewed); both models expand the one-syllable clip to \"that's it\" (2026-12-24)."
+  },
+  "ead-b06-016-w": {
+   "expected": "ask",
+   "heard": "Nask",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"ask\" is synthesized /ˈæsk/ (phonemes reviewed); both models add a nasal before the isolated vowel (small.en \"Nask\", medium.en \"mask\") (2026-12-24)."
+  },
+  "ead-b06-018-w": {
+   "expected": "write",
+   "heard": "Right.",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"write\" is synthesized /ɹˈaɪt/ (phonemes reviewed); homophone of right; both models write \"right\" (2026-12-24)."
+  },
+  "ead-b06-023-w": {
+   "expected": "fish",
+   "heard": "Vish",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"fish\" is synthesized /fˈɪʃ/ (phonemes reviewed); both models voice the first sound (\"Vish\") (2026-12-24)."
+  },
+  "ead-b06-025-w": {
+   "expected": "order",
+   "heard": "Lord Earth",
+   "errors": 2,
+   "words": 1,
+   "review": "Card clip \"order\" is synthesized /ˈɔːɹdɚ/ (phonemes reviewed); both models add an l before the isolated vowel (\"Lord Earth\") (2026-12-24)."
+  },
+  "ead-b06-032-w": {
+   "expected": "me",
+   "heard": "with me",
+   "errors": 1,
+   "words": 1,
+   "review": "Card clip \"me\" is synthesized /mˈiː/ (phonemes reviewed); small.en adds \"with\"; medium.en hears \"me\" (2026-12-24)."
   },
   "ead-d04-003-s": {
    "expected": "i'd like to make an appointment for a checkup",
@@ -1083,13 +1347,6 @@
    "words": 148,
    "review": "Harbor View written as one word by the recogniser; audio says Harbor View"
   },
-  "t01-l7": {
-   "expected": "good morning everyone before we finish today's staff meeting i have an update about parking here at brightwell logistics since our eastfield warehouse expanded earlier this year the west parking lot has been filling up before eight thirty every morning last week two delivery trucks had to wait twenty minutes just to reach the loading dock because of this we are introducing a new parking policy starting on the first of next month employees who drive to work alone will be asked to park in the south lot where we've rented sixty more spaces a free shuttle bus will run between the south lot and the main building every ten minutes during busy hours staff members who share a ride with at least one coworker may still use the west lot as long as they register their license plate at reception by this friday full details have been posted on the company website for staff",
-   "heard": "Good morning, everyone. Before we finish today's staff meeting, I have an update about parking here at Brightwell Logistics. Since our Eastfield warehouse expanded earlier this year, the west parking lot has been filling up before 8.30 every morning. Last week, two delivery trucks had to wait 20 minutes just to reach the loading dock. Because of this, we're introducing a new parking policy starting on the first of next month. Employees who drive to work alone will be asked to park in the South Lot, where we've rented 60 more spaces. A free shuttle bus will run between the South Lot and the main building every 10 minutes during busy hours. Staff members who share a ride with at least one co-worker may still use the West Lot, as long as they register their license plate at reception by this Friday. Full details have been posted on the company website for staff.",
-   "errors": 2,
-   "words": 155,
-   "review": "coworker split as co worker by the base model; medium.en hears every word except a dropped employees that the base model heard"
-  },
   "t01-l8": {
    "expected": "good morning and welcome to lakeview community center's annual small business day thank you all for coming out on this rainy saturday morning before our panel discussion begins i have one quick change to the printed schedule you received at the door because more than sixty people signed up for this afternoon's session on digital marketing we've had to move it out of its original room that workshop will now take place in the auditorium so that everyone has a comfortable seat all other sessions including the networking lunch will stay in the rooms listed on your schedule also if you have not picked up your printed resource packet yet please stop by the registration table during lunch finally after the workshop ends at three ms hayes from northgate office supplies will be in the main hall to answer questions about grants for local businesses",
    "heard": "Good morning, and welcome to Lakeview Community Center's annual Small Business Day. Thank you all for coming out on this rainy Saturday morning before our panel discussion begins. I have one quick change to the printed schedule you received at the door because more than 60 people signed up for this afternoon's session on digital marketing. We've had to move it out of its original room. That workshop will now take place in the auditorium so that everyone has a comfortable seat. All other sessions, including the networking lunch, will stay the rooms listed on your schedule. Also, if you haven't picked up your printed resource packet yet, please stop by the registration table during lunch. Finally, after the workshop ends at 3, Ms. Hayes from Northgate Office Supplies will be in the main hall to answer questions about grants for local businesses.",
@@ -1231,7 +1488,7 @@
    "review": "small.en writes the plan name HarborCare as two words \"harbor care\" in one playing (spelling variant); every other word is exact. medium.en also writes \"harbor care\" once and \"HarborCare\" once, with and without VAD (2026-12-15)."
   },
   "v08-l1": {
-   "expected": "good evening everyone and thank you for coming to tonight's information session here at lakeview city hall my name is emily foster and i am the environment officer for the town tonight i would like to explain three changes that begin on the first of next month and then tell you about an event where we need your help first under the new municipal regulations every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third the town council made these rules because our landfill is filling up much faster than expected second please do not leave large furniture or old electronics out with your regular trash instead you can dispose of them at the east side recycling center from tuesday through saturday between nine and four small items are free but large appliances cost ten dollars each for safe handling third if your group plans to hold an event in riverside park you will now need an event permit you can find the application form on the city hall website and the local authorities will process it within five business days these steps will help us all comply with the new rules reduce litter and protect the river from pollution so that lakeview stays a sustainable town speaking of the river our river cleanup will take place next saturday morning starting at nine thirty anna silva's neighborhood association is organizing the volunteers and harbor point supplies has kindly made a donation of two thousand dollars for gloves bags and tools before you leave tonight please take a sorting guide from the table at the back and if you can join us on saturday please sign the volunteer sheet thank you and i am happy to answer any questions now good evening everyone and thank you for coming to tonight's information session here at lakeview city hall my name is emily foster and i am the environment officer for the town tonight i would like to explain three changes that begin on the first of next month and then tell you about an event where we need your help first under the new municipal regulations every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third the town council made these rules because our landfill is filling up much faster than expected second please do not leave large furniture or old electronics out with your regular trash instead you can dispose of them at the east side recycling center from tuesday through saturday between nine and four small items are free but large appliances cost ten dollars each for safe handling third if your group plans to hold an event in riverside park you will now need an event permit you can find the application form on the city hall website and the local authorities will process it within five business days these steps will help us all comply with the new rules reduce litter and protect the river from pollution so that lakeview stays a sustainable town speaking of the river our river cleanup will take place next saturday morning starting at nine thirty anna silva's neighborhood association is organizing the volunteers and harbor point supplies has kindly made a donation of two thousand dollars for gloves bags and tools before you leave tonight please take a sorting guide from the table at the back and if you can join us on saturday please sign the volunteer sheet thank you and i am happy to answer any questions now",
+   "expected": "good evening everyone and thank you for coming to tonight's information session here at lakeview city hall my name is emily foster and i am the environment officer for the town tonight i would like to explain three changes that begin on the first of next month and then tell you about an event where we need your help first under the new municipal regulations every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third the town council made these rules because our landfill is filling up much faster than expected second please do not leave large furniture or old electronics out with your regular trash instead you can dispose of them at the east side recycling center from tuesday through saturday between nine and four small items are free but large appliances cost ten dollars each for safe handling third if your group plans to hold an event in riverside park you will now need an event permit you can find the application form on the city hall website and the local authorities will process it within five business days these steps will help us all comply with the new rules reduce litter and protect the river from pollution so that lakeview stays a sustainable town speaking of the river our river cleanup will take place next saturday morning starting at nine thirty ana silva's neighborhood association is organizing the volunteers and harbor point supplies has kindly made a donation of two thousand dollars for gloves bags and tools before you leave tonight please take a sorting guide from the table at the back and if you can join us on saturday please sign the volunteer sheet thank you and i am happy to answer any questions now good evening everyone and thank you for coming to tonight's information session here at lakeview city hall my name is emily foster and i am the environment officer for the town tonight i would like to explain three changes that begin on the first of next month and then tell you about an event where we need your help first under the new municipal regulations every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third the town council made these rules because our landfill is filling up much faster than expected second please do not leave large furniture or old electronics out with your regular trash instead you can dispose of them at the east side recycling center from tuesday through saturday between nine and four small items are free but large appliances cost ten dollars each for safe handling third if your group plans to hold an event in riverside park you will now need an event permit you can find the application form on the city hall website and the local authorities will process it within five business days these steps will help us all comply with the new rules reduce litter and protect the river from pollution so that lakeview stays a sustainable town speaking of the river our river cleanup will take place next saturday morning starting at nine thirty ana silva's neighborhood association is organizing the volunteers and harbor point supplies has kindly made a donation of two thousand dollars for gloves bags and tools before you leave tonight please take a sorting guide from the table at the back and if you can join us on saturday please sign the volunteer sheet thank you and i am happy to answer any questions now",
    "heard": "Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster, and I am the environment officer for the town. Tonight I would like to explain three changes that begin on the first of next month, and tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third. The town council made these rules because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the Eastside Recycling Center from Tuesday through Saturday. Between 9 and 4, small items are free, but large appliances cost $10 each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form on the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution, so that Lakeview stays a sustainable town. Speaking of the river, our river cleanup will take place next Saturday morning. Starting at 9.30, Anna Silva's Neighborhood Association is organizing the volunteers, and Harbor Point supplies has kindly made a donation of two thousand dollars for gloves, bags, and tools before you leave tonight. Please take a sorting guide from the table at the back, and if you can join us on Saturday, please sign the volunteer sheet. Thank you, and I am happy to answer any questions now. Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster, and I am the environment officer for the town. I would like to explain three changes that begin on the first of next month, and then tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin, and plastic and metal in another, and put food scraps in a third. The town council made these rules, because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the east side recycling Center from Tuesday through Saturday. Between 9 and 4 small items are free, but large appliances cost $10 each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form on the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution, so that Lakeview stays a sustainable town, speaking of the river. Our river cleanup will take place next Saturday morning. Starting at 9.30, Anna Silva's Neighborhood Association is organizing the volunteers. And Harbor Point Supplies has kindly made a donation of $2,000 for gloves, bags, and tools before you leave tonight. Please take a sorting guide from the table at the back. And if you can join us on Saturday, please sign the volunteer sheet. Thank you, and I am happy to answer any questions now.",
    "errors": 2,
    "words": 600,
@@ -1242,7 +1499,7 @@
    "review": "small.en drops \"then\" in \"and then tell you\" and \"Tonight\" after \"officer for the town\" in one decode each; medium.en hears \"and then tell you\" and \"Tonight, I would like to\" in both playings without VAD and in all but one spot with VAD (2026-12-15)."
   },
   "v08-r1": {
-   "expected": "lakeview's town council has approved a five year environmental plan aimed at cutting local pollution and extending the life of the town's landfill which is expected to be full within four years starting next month new municipal regulations will require every resident and business to sort household and office waste into four groups paper plastic and metal food scraps and general trash emily foster the environment officer at lakeview city hall said the local authorities see the changes as a necessary step toward a more sustainable town under the updated rules collection crews will pick up sorted materials from the curb twice a week while residents must dispose of large appliances and old electronics at the east side recycling center city hall will notify every household by mail before any collection schedule changes in addition community groups that plan outdoor events in riverside park must now apply for an event permit and submit a cleanup plan to keep litter out of the river reducing vehicle emissions is another major goal of the plan to encourage people to leave their cars at home the town is adding early morning buses and covered bicycle racks near maple avenue residents who commute by bus or bicycle at least three days a week are eligible for a discounted transit pass health officials also say that cleaner air could ease breathing symptoms for older adults and children who live near busy roads local companies have been asked to comply with the new waste rules and to conserve energy and water harbor point supplies which employs about one hundred and twenty people at its maple avenue head office and its east side warehouse has already begun to recycle cardboard packaging and to use reusable shipping crates businesses that meet the town's targets for twelve months will receive a green business certificate from the council public reaction has been mostly positive although some small shop owners worry about the extra time needed to sort waste to support neighborhood efforts harbor point supplies recently made a donation of two thousand dollars to the river cleanup organized by anna silva's neighborhood association silva said that cooperation between city hall local employers and residents will make the new rules easier for everyone to follow",
+   "expected": "lakeview's town council has approved a five year environmental plan aimed at cutting local pollution and extending the life of the town's landfill which is expected to be full within four years starting next month new municipal regulations will require every resident and business to sort household and office waste into four groups paper plastic and metal food scraps and general trash emily foster the environment officer at lakeview city hall said the local authorities see the changes as a necessary step toward a more sustainable town under the updated rules collection crews will pick up sorted materials from the curb twice a week while residents must dispose of large appliances and old electronics at the east side recycling center city hall will notify every household by mail before any collection schedule changes in addition community groups that plan outdoor events in riverside park must now apply for an event permit and submit a cleanup plan to keep litter out of the river reducing vehicle emissions is another major goal of the plan to encourage people to leave their cars at home the town is adding early morning buses and covered bicycle racks near maple avenue residents who commute by bus or bicycle at least three days a week are eligible for a discounted transit pass health officials also say that cleaner air could ease breathing symptoms for older adults and children who live near busy roads local companies have been asked to comply with the new waste rules and to conserve energy and water harbor point supplies which employs about one hundred and twenty people at its maple avenue head office and its east side warehouse has already begun to recycle cardboard packaging and to use reusable shipping crates businesses that meet the town's targets for twelve months will receive a green business certificate from the council public reaction has been mostly positive although some small shop owners worry about the extra time needed to sort waste to support neighborhood efforts harbor point supplies recently made a donation of two thousand dollars to the river cleanup organized by ana silva's neighborhood association silva said that cooperation between city hall local employers and residents will make the new rules easier for everyone to follow",
    "heard": "Lakeview's town council has approved a five-year environmental plan aimed at cutting local pollution and extending the life of the town's landfill, which is expected to be full within four years. Starting next month, new municipal regulations will require every resident and business to sort household and office waste into four groups—paper, plastic and metal, food scraps, and general trash. Emily Foster, the Environment Officer at Lakeview City Hall, said the local authorities see the changes as a necessary step toward a more sustainable town. Under the updated rules, collection crews will pick up sorted materials from the curb twice a week, while residents must dispose of large appliances and old electronics at the Eastside Recycling Center. City Hall will notify every household by mail before any collection schedule changes. In addition, community groups that plan outdoor events in Riverside Park must now apply for an event permit and submit a clean-up plan to keep litter out of the river. Reducing vehicle emissions is another major goal of the plan. To encourage people to leave their cars at home, the town is adding early morning buses and covered bicycle racks near Maple Avenue. Residents who commute by bus or bicycle at least three days a week are eligible for a discounted transit pass. Health officials also say that cleaner air could ease breathing symptoms for older adults and children who live near busy roads. Local companies have been asked to comply with the new waste rules and to conserve energy and water. Harbor Point Supplies, which employs about 120 people at its Maple Avenue head office and its east side warehouse, has already begun to recycle cardboard packaging and to use reusable shipping crates. Businesses that meet the town's targets for 12 months will receive a green business certificate from the council. Public reaction has been mostly positive, although some small shop owners worry about the extra time needed to sort waste. To support neighborhood efforts, Harbor Point supplies recently made a donation of $2,000 to the river cleanup organized by Anna Silva's Neighborhood Association. Silva said that cooperation between City Hall, local employers and residents will make the new rules easier for everyone to follow.",
    "errors": 2,
    "words": 374,

@@ -57,6 +57,111 @@
    "total": 34
   },
   {
+   "id": "b01",
+   "title": "自分のことを言う（I'm ~ / Are you ~?）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "b02",
+   "title": "すること・持っているものを言う（I have ~ / Do you ~?）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "b03",
+   "title": "人や物を紹介する（This is ~ / He's ~ / She's ~）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "b04",
+   "title": "どこに何があるかを言う（a / the / -s・There is ~）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "b05",
+   "title": "たずねる（What / Where / When / Who / Why / How）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "b06",
+   "title": "できること・お願いを言う（can・Please ~・Could you ~?）",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 10,
+    "practice": 12,
+    "listening": 8,
+    "reading": 5,
+    "writing": 5,
+    "speaking": 7,
+    "check": 3
+   },
+   "total": 50
+  },
+  {
+   "id": "c00",
+   "title": "土台のまとめチェック",
+   "group": "B 土台　文のしくみと最初の言葉",
+   "minutes": {
+    "explain": 3,
+    "listening": 8,
+    "reading": 4,
+    "practice": 6,
+    "speaking": 6,
+    "writing": 6,
+    "check": 2
+   },
+   "total": 35
+  },
+  {
    "id": "a01",
    "title": "カフェで注文する",
    "group": "A1 サービスの場面",
@@ -790,19 +895,19 @@
   }
  ],
  "counts": {
-  "units": 55,
-  "cards": 749,
-  "ankiCards": 1498,
-  "apkgMedia": 1498,
-  "siteAudio": 308,
-  "siteAudioSeconds": 30620.4,
-  "diagrams": 54,
-  "listening_tracks": 214,
-  "practice_basic": 549,
-  "practice_items": 2147,
-  "practice_standard": 444,
-  "reading_passages": 81,
-  "speaking_tracks": 82
+  "units": 62,
+  "cards": 1032,
+  "ankiCards": 2064,
+  "apkgMedia": 2064,
+  "siteAudio": 354,
+  "siteAudioSeconds": 32562.0,
+  "diagrams": 66,
+  "listening_tracks": 242,
+  "practice_basic": 651,
+  "practice_items": 2423,
+  "practice_standard": 522,
+  "reading_passages": 88,
+  "speaking_tracks": 94
  },
  "audio": [
   {
@@ -1084,6 +1189,374 @@
    "duration": 47.95,
    "key": "402d1f838a08dec71c4833e2ee7a990ebb2c7979f0b54bdf9ab11c75e203dd1e",
    "transcript": "Hi, Alex. This is Sam. I'm sorry, I'll be late. I'll be there at ten thirty. Sorry, could you say that again? Yes, that works for me. Where is the meeting? Room three-oh-five at eleven. Okay. Thank you. See you then."
+  },
+  {
+   "id": "b01-l1",
+   "file": "audio/b01-l1.mp3",
+   "kind": "listening",
+   "duration": 32.23,
+   "key": "192e2237de4afe4109baf404085dba0ac7f5df9fb74e20412ef7ba287f41746e",
+   "transcript": "Excuse me. I'm late. I'm sorry. Good evening. You're not late. I'm Kate Hill. I'm a teacher. Nice to meet you, Kate. I'm Ken Mori. Nice to meet you, too. Are you ready? Yes, I am. Thank you. Hello, Ken. I'm Rosa Diaz. I'm a nurse. Nice to meet you, Rosa. I'm from Japan. Nice to meet you, too. I'm from Mexico. Are you an engineer? No, I'm not. I'm an office worker. I'm new here."
+  },
+  {
+   "id": "b01-l2",
+   "file": "audio/b01-l2.mp3",
+   "kind": "listening",
+   "duration": 66.86,
+   "key": "4089e2b2fd6c6f92c478eebf9e9be07b1628c7b4ee06fdba48a074a82173d557",
+   "transcript": "Good evening. Excuse me. Are you Emi? Yes, I am. I'm Emi Sato. Hello, Emi. I'm David Park. I'm from Korea. Nice to meet you, David. Are you a doctor? No, I'm not. I'm a cook. And you? I'm a student. I'm very tired and hungry today. I'm tired, too. And I'm thirsty. Are you ready now? No, I'm not. I'm very tired. And you? Yes, I am. I'm new here, and I'm happy. Good evening. Excuse me. Are you Emi? Yes, I am. I'm Emi Sato. Hello, Emi. I'm David Park. I'm from Korea. Nice to meet you, David. Are you a doctor? No, I'm not. I'm a cook. And you? I'm a student. I'm very tired and hungry today. I'm tired, too. And I'm thirsty. Are you ready now? No, I'm not. I'm very tired. And you? Yes, I am. I'm new here, and I'm happy."
+  },
+  {
+   "id": "b01-r1",
+   "file": "audio/b01-r1.mp3",
+   "kind": "reading",
+   "duration": 17.35,
+   "key": "bc12a630be321ded9832d961d4ebc636968f91ae8ea6d525de6b1fb7a7fe2690",
+   "transcript": "I'm Ken Mori. I'm an office worker. I'm very busy today. I'm Rosa Diaz. I'm from Mexico. I'm a nurse. I'm David Park. I'm from Korea. I'm a cook. I'm Emi Sato. I'm a student. I'm new here. I'm happy today."
+  },
+  {
+   "id": "b01-rp",
+   "file": "audio/b01-rp.mp3",
+   "kind": "listening",
+   "duration": 42.24,
+   "key": "407c3665e6494107697a8ab277a9b1e974a7e2b40f2d8c7e04ecf1b1954befbb",
+   "transcript": "Good evening. I'm Emi. Nice to meet you. I'm from Japan. And you? You're a teacher, right? I'm a student. I'm new here today. Are you ready now?"
+  },
+  {
+   "id": "b01-rp2",
+   "file": "audio/b01-rp2.mp3",
+   "kind": "listening",
+   "duration": 59.52,
+   "key": "e26549affc0367da08d32563cef2aeb10519a066e901067d1b2bad17643723c4",
+   "transcript": "Good evening. I'm Emi. Nice to meet you. I'm from Japan. And you? You're a teacher, right? I'm a student. I'm new here today. Are you ready now?"
+  },
+  {
+   "id": "b01-s1",
+   "file": "audio/b01-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.25,
+   "key": "692dce7b0c4932151fc66dfdb80f2fb73d0487ef8f8749e022b805aaa737aa99",
+   "transcript": "Good morning. I'm Rosa. Good evening. I'm Ken Mori. Nice to meet you. I'm from Japan. I'm a nurse. I'm not a doctor. I'm at work now. I'm sorry. Are you ready? Yes, I am. Thank you. See you."
+  },
+  {
+   "id": "b01-s1-r",
+   "file": "audio/b01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 40.99,
+   "key": "85d59f835a152ac1a610f49fdb6e525d916fa46a7e6f85c0e498aca555126bfd",
+   "transcript": "Good morning. I'm Rosa. Good evening. I'm Ken Mori. Nice to meet you. I'm from Japan. I'm a nurse. I'm not a doctor. I'm at work now. I'm sorry. Are you ready? Yes, I am. Thank you. See you."
+  },
+  {
+   "id": "b02-l1",
+   "file": "audio/b02-l1.mp3",
+   "kind": "listening",
+   "duration": 31.37,
+   "key": "266828cd749ce12a399e04d71dac77b6ef0be90de8147389197d19f2aeee431f",
+   "transcript": "Good evening, David. Do you want coffee? No, thank you. I don't drink coffee. We have tea, too. Do you want tea? Yes, I do. Thank you. Here you are. I drink coffee every day. I work a lot. Are you tired? Yes, I am. But I walk every day. I have a dog. Really? I have a cat. Me, too! I have a dog and a cat."
+  },
+  {
+   "id": "b02-l2",
+   "file": "audio/b02-l2.mp3",
+   "kind": "listening",
+   "duration": 60.43,
+   "key": "a48517c93d94712c1041088c95c3df178ad4579ace6e2502d8954c29f94ce82c",
+   "transcript": "Good evening, Rosa. Are you hungry? Yes, I am. I don't eat dinner at work. I eat dinner at home. I like rice. Do you drink tea every day, Emi? Yes, I do. I don't drink coffee. I have a new phone. I watch movies every day. Really? I need a new phone. Do you have a car? No, I don't. I walk every day. Good evening, Rosa. Are you hungry? Yes, I am. I don't eat dinner at work. I eat dinner at home. I like rice. Do you drink tea every day, Emi? Yes, I do. I don't drink coffee. I have a new phone. I watch movies every day. Really? I need a new phone. Do you have a car? No, I don't. I walk every day."
+  },
+  {
+   "id": "b02-r1",
+   "file": "audio/b02-r1.mp3",
+   "kind": "reading",
+   "duration": 21.07,
+   "key": "51650dfdd419545a442ff5212022ef00c5a343a1eec904b4bc7f933bce5752ee",
+   "transcript": "I'm Ken Mori. I'm an office worker in Lakeview. I work a lot every day. I go home late. I don't have a car. I walk a lot. I eat breakfast at home every day, but I buy lunch. I read books every day, and I watch movies, too. I speak Japanese, and I study English here."
+  },
+  {
+   "id": "b02-rp",
+   "file": "audio/b02-rp.mp3",
+   "kind": "listening",
+   "duration": 37.94,
+   "key": "9c511169a3aa15dc15476a0e22eeb15afd08274b4ed2be04c8f7747af12e3aad",
+   "transcript": "Good evening. Are you hungry? Do you drink coffee? We have tea today. Do you want tea? Do you live in Lakeview? Do you like music?"
+  },
+  {
+   "id": "b02-rp2",
+   "file": "audio/b02-rp2.mp3",
+   "kind": "listening",
+   "duration": 54.26,
+   "key": "e2ba33b588cde081e2c2e5bfd55e1fbd6e34a17cd92730b91ea5a234893b6f18",
+   "transcript": "Good evening. Are you hungry? Do you drink coffee? We have tea today. Do you want tea? Do you live in Lakeview? Do you like music?"
+  },
+  {
+   "id": "b02-s1",
+   "file": "audio/b02-s1.mp3",
+   "kind": "speaking",
+   "duration": 16.54,
+   "key": "9d820a39cdc9cb67838486e86d8aa5fb76459f2faab87ec94811743c8834d15a",
+   "transcript": "I have a phone. I don't have a car. Do you speak Japanese? Yes, I do. I read books every day. I watch movies at home. I buy bread here. I go home late."
+  },
+  {
+   "id": "b02-s1-r",
+   "file": "audio/b02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 33.98,
+   "key": "fc4fc0d67915f4f4bb799ed69f6679803235a60bd97e85a13fe12257951d6362",
+   "transcript": "I have a phone. I don't have a car. Do you speak Japanese? Yes, I do. I read books every day. I watch movies at home. I buy bread here. I go home late."
+  },
+  {
+   "id": "b03-l1",
+   "file": "audio/b03-l1.mp3",
+   "kind": "listening",
+   "duration": 29.62,
+   "key": "eb684aafd89550f8289e6ce0ea136dcf45b01d0d6e044ac40f545b84db2dca27",
+   "transcript": "Hello, Ken. This is my family. Very nice. Who's this? This is my husband, Luis. He's tall. Is he a doctor? No, he isn't. He's a driver. Who's this? Is she your sister? No, she's not. She's my daughter, Ana. She's very young. Is she a student? Yes, she is. And that's our dog. It's a big dog. Very nice."
+  },
+  {
+   "id": "b03-l2",
+   "file": "audio/b03-l2.mp3",
+   "kind": "listening",
+   "duration": 64.32,
+   "key": "181e645a88bd551b2fd7faf97127518f1af3a6d201c02ed80f9f436e951c57fc",
+   "transcript": "Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Luis. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too. Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Luis. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too."
+  },
+  {
+   "id": "b03-r1",
+   "file": "audio/b03-r1.mp3",
+   "kind": "reading",
+   "duration": 24.7,
+   "key": "a8fa3a472b9c87e8bdb9c338e9705218f59fb94c5f8a8aebb7edd5bd69666542",
+   "transcript": "Hello, I'm Emi Sato. I'm a student. This is my family. This is my mother. She's a good nurse. She's very kind. This is my father. He's an office worker. He's very tall. They're very nice. They're busy every day. That's my brother, Jun. He's an engineer. He's young and kind. And that's our cat. It's very small."
+  },
+  {
+   "id": "b03-rp",
+   "file": "audio/b03-rp.mp3",
+   "kind": "listening",
+   "duration": 44.35,
+   "key": "2ba1c86dc76ecfbd1c7d7fd4552e9354f958a9968afc0a1ede94e72ab179e499",
+   "transcript": "Excuse me. Is this your umbrella? Okay. And what's that? A picture? Very nice. Who's this? Oh, nice. A teacher? A student? Very nice. Thank you. See you."
+  },
+  {
+   "id": "b03-rp2",
+   "file": "audio/b03-rp2.mp3",
+   "kind": "listening",
+   "duration": 61.68,
+   "key": "603c54748a8b3b71738f5ca5d205aab460b4cc97ad916b44fb6e4e356bf8b1a1",
+   "transcript": "Excuse me. Is this your umbrella? Okay. And what's that? A picture? Very nice. Who's this? Oh, nice. A teacher? A student? Very nice. Thank you. See you."
+  },
+  {
+   "id": "b03-s1",
+   "file": "audio/b03-s1.mp3",
+   "kind": "speaking",
+   "duration": 22.82,
+   "key": "2c562c8c3f302649a86912b42c545ff83d1d2cb0d611934e2f302bd89794ac47",
+   "transcript": "This is my friend, Ken. He's my coworker. He's very kind. That's my daughter. Her name is Ana. She's very young. Is she a student? What's this? It's my jacket. Is that your umbrella? Yes, it is. Oh, thank you. You're welcome. See you."
+  },
+  {
+   "id": "b03-s1-r",
+   "file": "audio/b03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 49.39,
+   "key": "7359c58497618cc261a8f56148d67646fb436c0962c3b375711551a16e5876de",
+   "transcript": "This is my friend, Ken. He's my coworker. He's very kind. That's my daughter. Her name is Ana. She's very young. Is she a student? What's this? It's my jacket. Is that your umbrella? Yes, it is. Oh, thank you. You're welcome. See you."
+  },
+  {
+   "id": "b04-l1",
+   "file": "audio/b04-l1.mp3",
+   "kind": "listening",
+   "duration": 27.96,
+   "key": "0b69ecc272706ca9897f35e7b5240675a3af3664af6d520fe4bb7cd6b950b285",
+   "transcript": "Come in, Emi. This is the room. Thank you, Grace. It's clean and quiet. There's a bed and a desk. The window is big. Where's the kitchen? It's next to the bathroom. Is there a supermarket near here? Yes, there is. It's on this street. And where's the station? Let me see. It's near the park. That's very good. Thank you."
+  },
+  {
+   "id": "b04-l2",
+   "file": "audio/b04-l2.mp3",
+   "kind": "listening",
+   "duration": 66.74,
+   "key": "8c6fc7b24b612c21c54706b76072b0d56468afe56b868f1c002288e54146eaa3",
+   "transcript": "Excuse me. Where's the hotel? Let me see. It's on this street. Is it near the station? Yes, it is. It's next to the bank. Thank you. Are there any restaurants near the hotel? Yes, there are. There are three restaurants. Is there a supermarket, too? No, there isn't. There are two small stores. Are the stores open now? Yes, they are. They're open every day. Excuse me. Where's the hotel? Let me see. It's on this street. Is it near the station? Yes, it is. It's next to the bank. Thank you. Are there any restaurants near the hotel? Yes, there are. There are three restaurants. Is there a supermarket, too? No, there isn't. There are two small stores. Are the stores open now? Yes, they are. They're open every day."
+  },
+  {
+   "id": "b04-r1",
+   "file": "audio/b04-r1.mp3",
+   "kind": "reading",
+   "duration": 22.56,
+   "key": "8d98f45aa17d82bcf53e80c75240a31686a9897b0c85be05656a07e6f42cc783",
+   "transcript": "Room to rent in Lakeview. My name is Grace Cole. This is my house. It is clean and quiet. The room is big. There is a bed and a desk. There are two chairs near the window. The kitchen is next to the bathroom. There is a supermarket on this street, and there is a bus stop near the house. There are many restaurants near the station."
+  },
+  {
+   "id": "b04-rp",
+   "file": "audio/b04-rp.mp3",
+   "kind": "listening",
+   "duration": 40.82,
+   "key": "207fe8cb74557b80a7498468e2454f283fd9b0cb0b15a213b95a8c5af80242fa",
+   "transcript": "Good morning. I live near the station. Is your house quiet? Is there a desk in your room? Is there a park near your house? Excuse me, where's your phone? Okay. Are there many restaurants on your street?"
+  },
+  {
+   "id": "b04-rp2",
+   "file": "audio/b04-rp2.mp3",
+   "kind": "listening",
+   "duration": 57.89,
+   "key": "939b01c3a52c9b1b507921aaa7f1efe63fb49f38c4ede2cf34f81d073d00f5bb",
+   "transcript": "Good morning. I live near the station. Is your house quiet? Is there a desk in your room? Is there a park near your house? Excuse me, where's your phone? Okay. Are there many restaurants on your street?"
+  },
+  {
+   "id": "b04-s1",
+   "file": "audio/b04-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.02,
+   "key": "0f737cea1acc188732ad63843a7b6a0b868ac4b09ee97df959c18c230bb70996",
+   "transcript": "There's a bed in the room. There are two chairs near the window. The door is open. There are some cups on the table. There's a box under the bed. Is there a bank near here? Where's the hospital? Let me see. It's next to the hotel."
+  },
+  {
+   "id": "b04-s1-r",
+   "file": "audio/b04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 46.15,
+   "key": "be1ac9a02bb0533b95a03d1488dafdd34c782e0ba7f75b2facde33285577f31f",
+   "transcript": "There's a bed in the room. There are two chairs near the window. The door is open. There are some cups on the table. There's a box under the bed. Is there a bank near here? Where's the hospital? Let me see. It's next to the hotel."
+  },
+  {
+   "id": "b05-l1",
+   "file": "audio/b05-l1.mp3",
+   "kind": "listening",
+   "duration": 34.73,
+   "key": "79a6e124843ea7615214295dd22f48c2d62c04268e5b66224cf1516dd8e5d0e3",
+   "transcript": "Hello. Our class lunch is this weekend. When are you free? I'm free on Saturday. How about you, Rosa? Saturday is good. What time is the lunch? Is 12:30 good? Sounds good. Where do we eat? At the Green Table. It's a restaurant near the station. Who's free on Saturday? Let me see. We're free, and Emi is free, too. How many people are there? There are five people. See you on Saturday."
+  },
+  {
+   "id": "b05-l2",
+   "file": "audio/b05-l2.mp3",
+   "kind": "listening",
+   "duration": 60.41,
+   "key": "ff1a627ba48e3b103e559645378ba513f0f9967b18d15a02fdff9c98477b5387",
+   "transcript": "Hi, David. Are you free tomorrow? Tomorrow is Thursday. Yes, I'm free. Good. How about a movie? Sounds good. What time is the movie? It's at 7:30 in the evening. How long is it? It's two hours, from 7:30 to 9:30. Okay. Where do we meet? At the restaurant near the station, at 6:00. At 6:00? Why? Because we eat before the movie. Hi, David. Are you free tomorrow? Tomorrow is Thursday. Yes, I'm free. Good. How about a movie? Sounds good. What time is the movie? It's at 7:30 in the evening. How long is it? It's two hours, from 7:30 to 9:30. Okay. Where do we meet? At the restaurant near the station, at 6:00. At 6:00? Why? Because we eat before the movie."
+  },
+  {
+   "id": "b05-r1",
+   "file": "audio/b05-r1.mp3",
+   "kind": "reading",
+   "duration": 30.67,
+   "key": "1510fbd8b397798c9dcf80be55965648a4e672fd080064586f0d3370753124ef",
+   "transcript": "Hello, class. Our lunch is on Saturday at the Green Table. It's from 12:30 to 2:00. The restaurant is near the station. It's ten minutes by bus from the community center. We meet at the door at 12:15. Why are we early? Because the restaurant is busy after 12:30. How many people are there? There are five people now. Are your friends free on Saturday, too? Lunch is twenty dollars. See you on Saturday. Kate Hill."
+  },
+  {
+   "id": "b05-rp",
+   "file": "audio/b05-rp.mp3",
+   "kind": "listening",
+   "duration": 50.16,
+   "key": "07e57ca7da26ee9a098cc508c206d9c50f500d750836cafaf3d29b9101e8b3b8",
+   "transcript": "Hi. How are you today? I'm good today. What time do you finish on Friday? Okay. Where do you live? I'm sorry. The lunch is on Sunday, not Saturday. Are you free? Okay. How about coffee tomorrow? What time are you free?"
+  },
+  {
+   "id": "b05-rp2",
+   "file": "audio/b05-rp2.mp3",
+   "kind": "listening",
+   "duration": 68.57,
+   "key": "202dc0f6435465569c9cf0c81e705ece243164ae9081eea0402f0280f1a8007d",
+   "transcript": "Hi. How are you today? I'm good today. What time do you finish on Friday? Okay. Where do you live? I'm sorry. The lunch is on Sunday, not Saturday. Are you free? Okay. How about coffee tomorrow? What time are you free?"
+  },
+  {
+   "id": "b05-s1",
+   "file": "audio/b05-s1.mp3",
+   "kind": "speaking",
+   "duration": 20.74,
+   "key": "7bc1820d0efcee02c3fe462869d0b165d20b10c33216bdfdcd9525564d764875",
+   "transcript": "What time do you start? We start at 9:00 in the morning. When is the meeting? It's on Wednesday afternoon. How long is the class? It's one hour, from 7:00 to 8:00. Why are you early today? Because I have a meeting before class."
+  },
+  {
+   "id": "b05-s1-r",
+   "file": "audio/b05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 46.54,
+   "key": "b97531c505da863b5b54aa419efb018050c5a7083e48478a8e875b2b6ffda3e1",
+   "transcript": "What time do you start? We start at 9:00 in the morning. When is the meeting? It's on Wednesday afternoon. How long is the class? It's one hour, from 7:00 to 8:00. Why are you early today? Because I have a meeting before class."
+  },
+  {
+   "id": "b06-l1",
+   "file": "audio/b06-l1.mp3",
+   "kind": "listening",
+   "duration": 25.78,
+   "key": "08ff3e5b51763d90432b13ba934236ab666ea270d6f0415acbda4567528878c3",
+   "transcript": "Good evening. Please wait here. Can we sit near the window? Sure. Please come with me. Could you bring us the menu? Just a minute. Here you go. I'd like fish and a glass of water. Can I have soup, please? I'm sorry. We don't have soup today. No problem. I'd like fish, too. And can we pay by card? Yes, you can."
+  },
+  {
+   "id": "b06-l2",
+   "file": "audio/b06-l2.mp3",
+   "kind": "listening",
+   "duration": 60.72,
+   "key": "404bfd6b0297096ae055b1bd394513fa52f7162b1d4e78f9b6773f7c4b73749e",
+   "transcript": "Good morning. Can I help you? Hello. Could you call a taxi for me? Sure. What time do you need it? At 5:30, please. My train is at 6:00. No problem. I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry. You can't swim this morning. Oh, why? Because we open the pool at 2:00 today. Please come after lunch. Good morning. Can I help you? Hello. Could you call a taxi for me? Sure. What time do you need it? At 5:30, please. My train is at 6:00. No problem. I can call one now. Thank you. Can I swim in the pool this morning? I'm sorry. You can't swim this morning. Oh, why? Because we open the pool at 2:00 today. Please come after lunch."
+  },
+  {
+   "id": "b06-r1",
+   "file": "audio/b06-r1.mp3",
+   "kind": "reading",
+   "duration": 24.0,
+   "key": "3dddf37852dd376c7f63e7e1c116e3811d49d8034e5a3e8f3111cb278b60779e",
+   "transcript": "Welcome to the Green Table. Please wait near the door. We can help you there. Our menu is in English. We can help you. Please ask us. Our cook is very good. We have fish and soup. Please don't bring your lunch from home. You can pay by card or in cash. We open at 11:00 and close at 9:00. Thank you, and please come again."
+  },
+  {
+   "id": "b06-rp",
+   "file": "audio/b06-rp.mp3",
+   "kind": "listening",
+   "duration": 44.16,
+   "key": "b2176a90e42276158b342b92a597b083e6fd7491df64391f68f09a1ec5f8937f",
+   "transcript": "Good evening. Welcome. Can I help you? Sure. Please sit here. I'm sorry. We don't have a menu in Japanese. It's in English. Is that okay? Okay. I can help you. Here you go. Can I take your order? No problem. Can I bring you some bread, too?"
+  },
+  {
+   "id": "b06-rp2",
+   "file": "audio/b06-rp2.mp3",
+   "kind": "listening",
+   "duration": 61.51,
+   "key": "94215c6ffa736d0209aa6591db70a0acf4c3b1042291c82d19050322a2509853",
+   "transcript": "Good evening. Welcome. Can I help you? Sure. Please sit here. I'm sorry. We don't have a menu in Japanese. It's in English. Is that okay? Okay. I can help you. Here you go. Can I take your order? No problem. Can I bring you some bread, too?"
+  },
+  {
+   "id": "b06-s1",
+   "file": "audio/b06-s1.mp3",
+   "kind": "speaking",
+   "duration": 17.54,
+   "key": "8396bda43be0bbba205bdaee4f58bd663e8e2e46ad21d59f79d9f03904d48627",
+   "transcript": "I can drive a car. She can't come today. Can you help me? Could you say that again? Could you give me a glass? Please open the door. Please don't stand near the door. Could you write your name here?"
+  },
+  {
+   "id": "b06-s1-r",
+   "file": "audio/b06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 40.15,
+   "key": "c8b9a76dda63b211076f615e24f04b902051389df4282f831b23d9072e7fcd9c",
+   "transcript": "I can drive a car. She can't come today. Can you help me? Could you say that again? Could you give me a glass? Please open the door. Please don't stand near the door. Could you write your name here?"
+  },
+  {
+   "id": "c00-l1",
+   "file": "audio/c00-l1.mp3",
+   "kind": "listening",
+   "duration": 63.74,
+   "key": "b7aa04c0dfa61e9e787d2f8fcc3d88c42c12ae0c033952c453ec8cf55f70ca47",
+   "transcript": "Good morning. I'm Nora. Is this your son? No, he isn't. He's my brother, Leo. I'm Tom. Nice to meet you, Tom. Are you a teacher? No, I'm not. I'm a driver, and Leo is a student. What do you do on the weekend? I play music at home. Do you have a music class? Yes, we do. It's on Wednesday, at 6:30 in the evening. Good. I'm free on Wednesday. Thank you. Good morning. I'm Nora. Is this your son? No, he isn't. He's my brother, Leo. I'm Tom. Nice to meet you, Tom. Are you a teacher? No, I'm not. I'm a driver, and Leo is a student. What do you do on the weekend? I play music at home. Do you have a music class? Yes, we do. It's on Wednesday, at 6:30 in the evening. Good. I'm free on Wednesday. Thank you."
+  },
+  {
+   "id": "c00-l2",
+   "file": "audio/c00-l2.mp3",
+   "kind": "listening",
+   "duration": 50.78,
+   "key": "953083dd45d3e50e96ddedd1c1b29f16a12342445829750d39f4b22eb21bb8d1",
+   "transcript": "Excuse me. Where's the English class? It's in the big room, next to the kitchen. Thank you. Are there any books in the room? Yes, there are. They're on the table near the window. Can I take a book home? I'm sorry, you can't. But you can read the books here. Okay. Can I sit here? Sure. And could you close the door, please? Excuse me. Where's the English class? It's in the big room, next to the kitchen. Thank you. Are there any books in the room? Yes, there are. They're on the table near the window. Can I take a book home? I'm sorry, you can't. But you can read the books here. Okay. Can I sit here? Sure. And could you close the door, please?"
+  },
+  {
+   "id": "c00-rp",
+   "file": "audio/c00-rp.mp3",
+   "kind": "listening",
+   "duration": 54.67,
+   "key": "fb053196f2d2293545372a4bdad5cd87460deee97bfcfb099e45e83f186617c5",
+   "transcript": "Good morning. I'm Nora. What's your name? Nice to meet you. Where do you live? Okay. What do you do on the weekend? That's nice. Oh, I'm sorry. The English class is on Monday now, not Sunday. Are you free on Monday? Okay, thank you. Can I help you with anything today?"
+  },
+  {
+   "id": "c00-rp2",
+   "file": "audio/c00-rp2.mp3",
+   "kind": "listening",
+   "duration": 73.63,
+   "key": "1c286845820095f50b23eb65bcabfd0f3436837a2609c7e6ca792bcd415abe46",
+   "transcript": "Good morning. I'm Nora. What's your name? Nice to meet you. Where do you live? Okay. What do you do on the weekend? That's nice. Oh, I'm sorry. The English class is on Monday now, not Sunday. Are you free on Monday? Okay, thank you. Can I help you with anything today?"
   },
   {
    "id": "c01-l1",
@@ -3344,6 +3817,90 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアウアアイイアウウイア"
+  },
+  "source/units/b01.md": {
+   "items": 25,
+   "keys": {
+    "ア": 8,
+    "イ": 9,
+    "ウ": 8
+   },
+   "maxShare": 0.36,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアウイウイアイアウアウイウイアアイウウアイイ"
+  },
+  "source/units/b02.md": {
+   "items": 31,
+   "keys": {
+    "ア": 11,
+    "イ": 10,
+    "ウ": 10
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウイアアウイアイウアウイウイアウイアイアウアイウアイウア"
+  },
+  "source/units/b03.md": {
+   "items": 31,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 11
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイアウイイウアウイアアイウウアイアウイイウアイウアアイウウ"
+  },
+  "source/units/b04.md": {
+   "items": 31,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 11
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウイアアイウウアイアイウウイアアイウイアウアウイウイアウ"
+  },
+  "source/units/b05.md": {
+   "items": 31,
+   "keys": {
+    "ア": 11,
+    "イ": 10,
+    "ウ": 10
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイウウイアイアウイウアアイウイアウアイウイアウウアイウアイア"
+  },
+  "source/units/b06.md": {
+   "items": 31,
+   "keys": {
+    "ア": 10,
+    "イ": 10,
+    "ウ": 11
+   },
+   "maxShare": 0.35,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアイアウイアウイアウアウイイアウアイウウイアウイアアイウウ"
+  },
+  "source/units/c00.md": {
+   "items": 18,
+   "keys": {
+    "ア": 7,
+    "イ": 6,
+    "ウ": 5
+   },
+   "maxShare": 0.39,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウイアウイアアウイアウイアウイア"
   },
   "source/units/c01.md": {
    "items": 21,

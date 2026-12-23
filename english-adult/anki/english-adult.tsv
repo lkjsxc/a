@@ -78,6 +78,289 @@ ad-a01f-009	meeting	会議、打ち合わせ	The team meeting is at two.	チー�
 ad-a01f-010	tomorrow	明日	Can we meet tomorrow?	明日会えますか。	Can we meet t＿＿＿＿＿＿＿?	予定を決めるときによく使う語です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
 ad-a01f-011	online	オンラインで	Can we meet online instead?	代わりにオンラインで話せますか。	Can we meet o＿＿＿＿＿ instead?	meet online で「オンラインで打ち合わせる」の意味になります。	A01F 職場で予定を伝える	english-adult::a01f english-adult::word
 ad-a01f-012	Thanks for calling back.	折り返しありがとうございます。	Hi, Sam. Thanks for calling back.	やあ、Sam。折り返しありがとう。	Hi, Sam. ＿＿＿	電話をかけ直してもらったときのお礼です。	A01F 職場で予定を伝える	english-adult::a01f english-adult::sentence
+ad-b01-001	hello	こんにちは	Hello, Ken.	こんにちは、ケンさん。	H＿＿＿＿, Ken.	いつでも使えるあいさつ	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-002	good morning	おはようございます	Good morning, Rosa.	おはようございます、ロサさん。	＿＿＿, Rosa.	朝のあいさつ	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-003	good evening	こんばんは	Good evening, Kate.	こんばんは、ケイトさん。	＿＿＿, Kate.	夕方から夜のあいさつ	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-004	nice to meet you	はじめまして	Nice to meet you, David.	はじめまして、デイビッドさん。	＿＿＿, David.	初対面で使う	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-005	thank you	ありがとうございます	Thank you, Kate.	ありがとうございます、ケイトさん。	＿＿＿, Kate.	お礼の表現	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-006	excuse me	すみません	Excuse me. Are you Emi?	すみません。エミさんですか。	＿＿＿. Are you Emi?	声をかけるときに使う	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-007	And you?	あなたはどうですか	I&#x27;m from Japan. And you?	日本出身です。あなたはどうですか。	I&#x27;m from Japan. ＿＿＿	同じことを聞き返すときに使う	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-008	see you	またね、ではまた	Thank you. See you.	ありがとうございます。ではまた。	Thank you. ＿＿＿.	別れのあいさつ	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-009	student	学生、生徒	I&#x27;m a student.	私は学生です。	I&#x27;m a s＿＿＿＿＿＿.	1人なら a student	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-010	teacher	教師、先生	I&#x27;m a teacher.	私は教師です。	I&#x27;m a t＿＿＿＿＿＿.	1人なら a teacher	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-011	nurse	看護師	I&#x27;m a nurse.	私は看護師です。	I&#x27;m a n＿＿＿＿.	1人なら a nurse	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-012	cook	料理人	I&#x27;m a cook.	私は料理人です。	I&#x27;m a c＿＿＿.	1人なら a cook	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-013	driver	運転手	Are you a driver?	あなたは運転手ですか。	Are you a d＿＿＿＿＿?	1人なら a driver	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-014	office worker	会社員	I&#x27;m an office worker.	私は会社員です。	I&#x27;m an ＿＿＿.	母音の音で始まるので an	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-015	engineer	技術者、エンジニア	I&#x27;m an engineer.	私はエンジニアです。	I&#x27;m an e＿＿＿＿＿＿＿.	母音の音で始まるので an	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-016	doctor	医者	I&#x27;m not a doctor.	私は医者ではありません。	I&#x27;m not a d＿＿＿＿＿.	1人なら a doctor	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-017	retired	退職した	I&#x27;m retired.	退職しています。	I&#x27;m r＿＿＿＿＿＿.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-018	happy	うれしい、幸せな	I&#x27;m very happy today.	今日はとてもうれしいです。	I&#x27;m very h＿＿＿＿ today.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-019	tired	疲れた	I&#x27;m tired now.	今、疲れています。	I&#x27;m t＿＿＿＿ now.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-020	hungry	おなかがすいた	Are you hungry?	おなかがすいていますか。	Are you h＿＿＿＿＿?	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-021	thirsty	喉が渇いた	I&#x27;m thirsty, too.	私も喉が渇いています。	I&#x27;m t＿＿＿＿＿＿, too.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-022	busy	忙しい	I&#x27;m very busy today.	今日はとても忙しいです。	I&#x27;m very b＿＿＿ today.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-023	free	あいている、時間がある	Are you free today?	今日はあいていますか。	Are you f＿＿＿ today?	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-024	sick	体調が悪い、病気の	I&#x27;m not sick.	私は体調が悪くありません。	I&#x27;m not s＿＿＿.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-025	ready	準備ができている	I&#x27;m ready now.	今、準備ができています。	I&#x27;m r＿＿＿＿ now.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-026	late	遅れた	You&#x27;re not late.	あなたは遅れていません。	You&#x27;re not l＿＿＿.	a はつけない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-027	sorry	すまないと思っている	I&#x27;m sorry.	すみません。	I&#x27;m s＿＿＿＿.	I&#x27;m sorry. で謝る	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-028	here	ここに	I&#x27;m here now.	今ここにいます。	I&#x27;m h＿＿＿ now.		B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-029	at home	家に	I&#x27;m at home today.	今日は家にいます。	I&#x27;m ＿＿＿ today.	home は「家」	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-030	at work	仕事中で、職場に	Are you at work now?	今、仕事中ですか。	Are you ＿＿＿ now?	work は「仕事・職場」	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::phrase
+ad-b01-031	now	今	I&#x27;m free now.	今あいています。	I&#x27;m free n＿＿.	文の最後に置くことが多い	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-032	today	今日	I&#x27;m busy today.	今日は忙しいです。	I&#x27;m busy t＿＿＿＿.	文の最後に置くことが多い	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-033	new	新しい、初めての	I&#x27;m new here.	ここは初めてです。	I&#x27;m n＿＿ here.		B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-034	very	とても	I&#x27;m very tired.	とても疲れています。	I&#x27;m v＿＿＿ tired.	状態の語の前で強める	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-035	too	〜もまた	Nice to meet you, too.	こちらこそはじめまして。	Nice to meet you, t＿＿.	文の最後に置く	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-036	and	〜と、〜で	I&#x27;m tired and hungry.	疲れていておなかがすいています。	I&#x27;m tired a＿＿ hungry.	2つの語をつなぐ	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-037	from	〜出身の	I&#x27;m from Korea.	私は韓国出身です。	I&#x27;m f＿＿＿ Korea.	後ろに国名などを置く	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::word
+ad-b01-038	I&#x27;m Ken.	私はケンです。	I&#x27;m Ken.	私はケンです。	＿＿＿	名前を言う基本の形	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-039	I&#x27;m from Japan.	私は日本出身です。	I&#x27;m from Japan.	私は日本出身です。	＿＿＿	出身地を言う基本の形	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-040	I&#x27;m an office worker.	私は会社員です。	I&#x27;m an office worker.	私は会社員です。	＿＿＿	母音の音で始まる職業は an	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-041	I&#x27;m not a student.	私は学生ではありません。	I&#x27;m not a student.	私は学生ではありません。	＿＿＿	not で打ち消す基本の形	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-042	Are you ready?	準備はいいですか。	Are you ready?	準備はいいですか。	＿＿＿	Are を先頭にしてたずねる	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-043	Yes, I am.	はい、そうです。	Yes, I am.	はい、そうです。	＿＿＿	短縮形 Yes, I&#x27;m. は使わない	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-044	No, I&#x27;m not.	いいえ、違います。	No, I&#x27;m not.	いいえ、違います。	＿＿＿	打ち消して短く答える形	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b01-045	I&#x27;m at work now.	今、仕事中です。	I&#x27;m at work now.	今、仕事中です。	＿＿＿	今いる場所を伝える形	B01 自分のことを言う（I&#x27;m ~ / Are you ~?）	english-adult::b01 english-adult::sentence
+ad-b02-001	have	持っている、飼っている	I have a dog.	私は犬を飼っています。	I h＿＿＿ a dog.	持ち物にもペットにも使います	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-002	like	好きだ	I like tea.	私はお茶が好きです。	I l＿＿＿ tea.	I&#x27;m like にはしません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-003	want	ほしい	I want water.	私は水がほしいです。	I w＿＿＿ water.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-004	need	必要とする	I need a new bag.	私は新しいバッグが必要です。	I n＿＿＿ a new bag.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-005	know	知っている	I know Ken.	私はケンを知っています。	I k＿＿＿ Ken.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-006	live	住んでいる	I live in Lakeview.	私はレイクビューに住んでいます。	I l＿＿＿ in Lakeview.	町や国の前に in を置きます	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-007	work	働く	I work in Lakeview.	私はレイクビューで働いています。	I w＿＿＿ in Lakeview.	動詞の work です	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-008	eat	食べる	I eat rice every day.	私は毎日ご飯を食べます。	I e＿＿ rice every day.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-009	drink	飲む	I drink coffee.	私はコーヒーを飲みます。	I d＿＿＿＿ coffee.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-010	read	読む	I read books.	私は本を読みます。	I r＿＿＿ books.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-011	speak	話す	I speak Japanese.	私は日本語を話します。	I s＿＿＿＿ Japanese.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-012	study	勉強する	I study English.	私は英語を勉強します。	I s＿＿＿＿ English.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-013	play	演奏する	I play music at home.	私は家で音楽を演奏します。	I p＿＿＿ music at home.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-014	go	行く、帰る	I go home late.	私は帰りが遅いです。	I g＿＿ home late.	go home で「家に帰る」	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-015	watch	見る	I watch movies.	私は映画を見ます。	I w＿＿＿＿ movies.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-016	buy	買う	I buy bread here.	私はここでパンを買います。	I b＿＿ bread here.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-017	use	使う	I use a phone at work.	私は職場で電話を使います。	I u＿＿ a phone at work.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-018	walk	歩く	I walk home every day.	私は毎日歩いて帰ります。	I w＿＿＿ home every day.		B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-019	coffee	コーヒー	I don&#x27;t drink coffee.	私はコーヒーを飲みません。	I don&#x27;t drink c＿＿＿＿＿.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-020	tea	お茶、紅茶	Do you want tea?	お茶はいりますか。	Do you want t＿＿?	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-021	water	水	We have water, too.	お水もあります。	We have w＿＿＿＿, too.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-022	bread	パン	I eat bread.	私はパンを食べます。	I eat b＿＿＿＿.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-023	rice	ご飯、米	I like rice.	私はご飯が好きです。	I like r＿＿＿.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-024	breakfast	朝ごはん	I eat breakfast at home.	私は家で朝ごはんを食べます。	I eat b＿＿＿＿＿＿＿＿ at home.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-025	lunch	昼ごはん	I buy lunch here.	私はここで昼ごはんを買います。	I buy l＿＿＿＿ here.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-026	dinner	夕ごはん	I eat dinner at home.	私は家で夕ごはんを食べます。	I eat d＿＿＿＿＿ at home.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-027	phone	電話、スマートフォン	I have a new phone.	私は新しい電話を持っています。	I have a new p＿＿＿＿.	1つなら a phone	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-028	car	車	I don&#x27;t have a car.	私は車を持っていません。	I don&#x27;t have a c＿＿.	1台なら a car	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-029	bag	バッグ、かばん	I need a new bag.	私は新しいバッグが必要です。	I need a new b＿＿.	1つなら a bag	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-030	dog	犬	I have a dog.	私は犬を飼っています。	I have a d＿＿.	1匹なら a dog	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-031	cat	猫	I have a cat at home.	私は家で猫を飼っています。	I have a c＿＿ at home.	1匹なら a cat	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-032	book	本	I have a book.	私は本を1冊持っています。	I have a b＿＿＿.	本全般は books	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-033	movie	映画	I watch movies at home.	私は家で映画を見ます。		映画全般は movies	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-034	music	音楽	I like music.	私は音楽が好きです。	I like m＿＿＿＿.	a はつけません	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-035	English	英語	I study English every day.	私は毎日英語を勉強します。	I study E＿＿＿＿＿＿ every day.	最初は大文字	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-036	Japanese	日本語	Do you speak Japanese?	あなたは日本語を話しますか。	Do you speak J＿＿＿＿＿＿＿?	最初は大文字	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-037	but	しかし、でも	I like tea, but I don&#x27;t drink coffee.	私はお茶が好きですが、コーヒーは飲みません。	I like tea, b＿＿ I don&#x27;t drink coffee.	2つの文をつなぎます	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::word
+ad-b02-038	every day	毎日	I walk every day.	私は毎日歩きます。	I walk ＿＿＿.	文の最後に置きます	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::phrase
+ad-b02-039	a lot	たくさん、よく	You work a lot.	あなたはたくさん働きますね。	You work ＿＿＿.	文の最後に置きます	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::phrase
+ad-b02-040	Me, too.	私もです。	I&#x27;m tired. Me, too.	疲れています。私もです。	I&#x27;m tired. ＿＿＿	そのまま覚える表現	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::phrase
+ad-b02-041	Really?	本当ですか。	I have a dog. Really?	犬を飼っています。本当ですか。	I have a dog. R＿＿＿＿＿＿	そのまま覚える表現	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::phrase
+ad-b02-042	Here you are.	はい、どうぞ。	Here you are. Thank you.	はい、どうぞ。ありがとう。	＿＿＿ Thank you.	ものを渡すときの表現	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::phrase
+ad-b02-043	I have a car.	私は車を持っています。	I have a car.	私は車を持っています。	＿＿＿	数えられる名詞の前に a	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-044	I don&#x27;t eat breakfast.	私は朝ごはんを食べません。	I don&#x27;t eat breakfast.	私は朝ごはんを食べません。	＿＿＿	動詞の前に don&#x27;t	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-045	Do you like music?	あなたは音楽が好きですか。	Do you like music?	あなたは音楽が好きですか。	＿＿＿	Do を前に置いて質問	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-046	Yes, I do.	はい、そうです。	Do you like music? Yes, I do.	音楽は好きですか。はい、好きです。	Do you like music? ＿＿＿	Do you への「はい」の答え	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-047	No, I don&#x27;t.	いいえ、違います。	Do you drink coffee? No, I don&#x27;t.	コーヒーを飲みますか。いいえ、飲みません。	Do you drink coffee? ＿＿＿	Do you への「いいえ」の答え	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-048	I live in Lakeview.	私はレイクビューに住んでいます。	I live in Lakeview.	私はレイクビューに住んでいます。	＿＿＿	町や国の前に in	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-049	I work every day.	私は毎日働きます。	I work every day.	私は毎日働きます。	＿＿＿	every day は文の最後	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b02-050	I like coffee, but I don&#x27;t drink a lot.	私はコーヒーが好きですが、たくさんは飲みません。	I like coffee, but I don&#x27;t drink a lot.	私はコーヒーが好きですが、たくさんは飲みません。	＿＿＿	but で2つの文をつなぐ	B02 すること・持っているものを言う（I have ~ / Do you ~?）	english-adult::b02 english-adult::sentence
+ad-b03-001	family	家族	This is my family.	こちらは私の家族です。	This is my f＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-002	husband	夫	This is my husband.	こちらは私の夫です。	This is my h＿＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-003	wife	妻	His wife is a nurse.	彼の妻は看護師です。	His w＿＿＿ is a nurse.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-004	son	息子	My son is a student.	私の息子は学生です。	My s＿＿ is a student.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-005	daughter	娘	Her daughter is young.	彼女の娘は若いです。	Her d＿＿＿＿＿＿＿ is young.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-006	mother	母	My mother is very kind.	私の母はとても親切です。	My m＿＿＿＿＿ is very kind.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-007	father	父	My father is tall.	私の父は背が高いです。	My f＿＿＿＿＿ is tall.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-008	brother	兄、弟	That&#x27;s my brother, Jun.	あちらは私の兄のジュンです。	That&#x27;s my b＿＿＿＿＿＿, Jun.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-009	sister	姉、妹	My sister is married.	私の姉は結婚しています。	My s＿＿＿＿＿ is married.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-010	children	子どもたち	They&#x27;re my children.	彼らは私の子どもたちです。	They&#x27;re my c＿＿＿＿＿＿＿.	この形のままで二人以上を表します。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-011	friend	友人	He&#x27;s a good friend.	彼はよい友人です。	He&#x27;s a good f＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-012	boss	上司	She&#x27;s my boss.	彼女は私の上司です。	She&#x27;s my b＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-013	coworker	同僚	Ken is my coworker.	ケンは私の同僚です。	Ken is my c＿＿＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-014	neighbor	近所の人	He&#x27;s our neighbor.	彼は私たちの近所の人です。	He&#x27;s our n＿＿＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-015	name	名前	Her name is Emi.	彼女の名前はエミです。	Her n＿＿＿ is Emi.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-016	key	かぎ	It&#x27;s my key.	それは私のかぎです。	It&#x27;s my k＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-017	umbrella	傘	Is this your umbrella?	これはあなたの傘ですか。	Is this your u＿＿＿＿＿＿＿?	a ではなく an umbrella にします。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-018	watch	腕時計	That&#x27;s a nice watch.	あれはすてきな腕時計ですね。	That&#x27;s a nice w＿＿＿＿.	名詞で「腕時計」の意味です。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-019	jacket	ジャケット、上着	My jacket is big.	私のジャケットは大きいです。	My j＿＿＿＿＿ is big.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-020	ticket	切符、チケット	Here you are. Your ticket.	どうぞ。あなたの切符です。	Here you are. Your t＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-021	picture	写真、絵	It&#x27;s an old picture.	それは古い写真です。	It&#x27;s an old p＿＿＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-022	old	古い、年をとった	My car is old.	私の車は古いです。	My car is o＿＿.	物にも人にも使えます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-023	young	若い	Ana is very young.	アナはとても若いです。	Ana is very y＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-024	tall	背が高い	Luis is very tall.	ルイスはとても背が高いです。	Luis is very t＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-025	kind	親切な	Kate is very kind.	ケイトはとても親切です。	Kate is very k＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-026	nice	よい、感じのよい	This is a nice bag.	これはよいかばんですね。	This is a n＿＿＿ bag.	人にも物にも使えます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-027	big	大きい	Our dog is big.	私たちの犬は大きいです。	Our dog is b＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-028	small	小さい	Her cat is small.	彼女の猫は小さいです。	Her cat is s＿＿＿＿.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-029	good	よい、上手な	David is a good cook.	デイビッドはよい料理人です。	David is a g＿＿＿ cook.		B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-030	married	結婚している	Are they married?	彼らは結婚していますか。	Are they m＿＿＿＿＿＿?	is や are のあとにそのまま置きます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-031	this	これ、こちら、この	This is my bag.	これは私のかばんです。	T＿＿＿ is my bag.	近くの物や人に使います。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-032	that	それ、あれ、あちら、その、あの	That&#x27;s a big dog.	あれは大きな犬です。		相手の近くや、遠くの物や人に使います。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-033	my	私の	My name is Ken.	私の名前はケンです。	M＿＿ name is Ken.	a と一緒には使いません。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-034	your	あなたの	Is this your phone?	これはあなたの電話ですか。	Is this y＿＿＿ phone?	a と一緒には使いません。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-035	his	彼の	His jacket is new.	彼のジャケットは新しいです。	H＿＿ jacket is new.	男性の持ち物や関係に使います。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-036	her	彼女の	Her bag is small.	彼女のかばんは小さいです。	H＿＿ bag is small.	女性の持ち物や関係に使います。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-037	our	私たちの	This is our teacher.	こちらは私たちの先生です。	This is o＿＿ teacher.	a と一緒には使いません。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::word
+ad-b03-038	This is my wife.	こちらは私の妻です。	This is my wife. Her name is Rosa.	こちらは私の妻です。名前はロサです。	＿＿＿ Her name is Rosa.	近くにいる人を紹介する定番の形です。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-039	He&#x27;s my boss.	彼は私の上司です。	That&#x27;s Ken. He&#x27;s my boss.	あちらはケンです。私の上司です。	That&#x27;s Ken. ＿＿＿	一度出た男性を He&#x27;s で受けます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-040	She&#x27;s not a doctor.	彼女は医者ではありません。	She&#x27;s not a doctor. She&#x27;s a nurse.	彼女は医者ではありません。看護師です。	＿＿＿ She&#x27;s a nurse.	She isn&#x27;t a doctor. とも言えます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-041	Is he your brother?	彼はあなたの兄（弟）ですか。	Is he your brother? Yes, he is.	彼はあなたのお兄さんですか。はい、そうです。	＿＿＿ Yes, he is.	Is を主語の前に出してたずねます。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-042	Who&#x27;s this?	こちらはどなたですか。	Who&#x27;s this? This is my son.	こちらはどなたですか。私の息子です。	＿＿＿ This is my son.	人についてたずねるかたまり表現です。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-043	What&#x27;s that?	あれは何ですか。	What&#x27;s that? It&#x27;s a key.	あれは何ですか。かぎです。	＿＿＿ It&#x27;s a key.	物についてたずねるかたまり表現です。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-044	It&#x27;s my umbrella.	私の傘です。	What&#x27;s this? It&#x27;s my umbrella.	これは何ですか。私の傘です。	What&#x27;s this? ＿＿＿	What&#x27;s this? の答えには It&#x27;s を使います。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b03-045	They&#x27;re my children.	彼らは私の子どもたちです。	They&#x27;re my children. They&#x27;re young.	彼らは私の子どもたちです。まだ小さいです。	＿＿＿ They&#x27;re young.	二人以上をまとめて They&#x27;re で表します。	B03 人や物を紹介する（This is ~ / He&#x27;s ~ / She&#x27;s ~）	english-adult::b03 english-adult::sentence
+ad-b04-001	house	家	This house is very quiet.	この家はとても静かです。	This h＿＿＿＿ is very quiet.	建物全体を指します。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-002	room	部屋	My room is small and clean.	私の部屋は小さくてきれいです。	My r＿＿＿ is small and clean.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-003	kitchen	台所	The kitchen is big.	台所は大きいです。	The k＿＿＿＿＿＿ is big.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-004	bathroom	バスルーム、トイレ	Where&#x27;s the bathroom?	トイレはどこですか。	Where&#x27;s the b＿＿＿＿＿＿＿?		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-005	bed	ベッド	There&#x27;s a bed in the room.	部屋にベッドがあります。	There&#x27;s a b＿＿ in the room.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-006	table	テーブル	The table is near the window.	テーブルは窓の近くです。	The t＿＿＿＿ is near the window.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-007	chair	いす	There are two chairs.	いすが2脚あります。			B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-008	desk	机	I have a new desk.	私は新しい机を持っています。	I have a new d＿＿＿.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-009	door	ドア	The door is open.	ドアが開いています。	The d＿＿＿ is open.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-010	window	窓	The window is very big.	その窓はとても大きいです。	The w＿＿＿＿＿ is very big.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-011	box	箱	There are two boxes under the desk.	机の下に箱が2つあります。		2つ以上は boxes です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-012	cup	カップ、コップ	There are some cups on the table.	テーブルの上にコップがいくつかあります。			B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-013	station	駅	Where&#x27;s the station?	駅はどこですか。	Where&#x27;s the s＿＿＿＿＿＿?		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-014	store	店	There&#x27;s a small store on this street.	この通りに小さい店があります。	There&#x27;s a small s＿＿＿＿ on this street.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-015	supermarket	スーパーマーケット	Is there a supermarket near here?	この近くにスーパーマーケットはありますか。	Is there a s＿＿＿＿＿＿＿＿＿＿ near here?		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-016	park	公園	The park is quiet today.	公園は今日静かです。	The p＿＿＿ is quiet today.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-017	bank	銀行	The bank is next to the hotel.	銀行はホテルの隣です。	The b＿＿＿ is next to the hotel.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-018	hospital	病院	The hospital is very big.	その病院はとても大きいです。	The h＿＿＿＿＿＿＿ is very big.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-019	restaurant	レストラン	There are three restaurants near the station.	駅の近くにレストランが3軒あります。			B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-020	hotel	ホテル	This hotel is clean.	このホテルはきれいです。	This h＿＿＿＿ is clean.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-021	bus stop	バス停	The bus stop is near my house.	バス停は私の家の近くです。	The ＿＿＿ is near my house.	2つ以上は bus stops です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::phrase
+ad-b04-022	street	通り、道	This street is quiet.	この通りは静かです。	This s＿＿＿＿＿ is quiet.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-023	in	〜の中に	My phone is in my bag.	私の電話はかばんの中にあります。	My phone is i＿＿ my bag.	場所の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-024	on	〜の上に	The book is on the table.	その本はテーブルの上にあります。	The book is o＿＿ the table.	場所の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-025	under	〜の下に	The cat is under the bed.	その猫はベッドの下にいます。	The cat is u＿＿＿＿ the bed.	場所の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-026	near	〜の近くに	My house is near the park.	私の家は公園の近くです。	My house is n＿＿＿ the park.	場所の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-027	next to	〜の隣に	The kitchen is next to the bathroom.	台所はバスルームの隣です。	The kitchen is ＿＿＿ the bathroom.	場所の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::phrase
+ad-b04-028	some	いくつかの	I have some books.	私は本を何冊か持っています。	I have s＿＿＿ books.	ふつうの文で使います。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-029	any	（質問で）いくつか、（打ち消しで）ひとつも	Are there any chairs?	いすはありますか。	Are there a＿＿ chairs?	質問や打ち消しの文で使います。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-030	many	たくさんの	There are many stores here.	ここにはお店がたくさんあります。	There are m＿＿＿ stores here.	2つ以上の名詞の前に置きます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-031	one	1、1つ	There is one big room.	大きい部屋が1つあります。	There is o＿＿ big room.	名詞の代わりにも使います。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-032	the	その、例の	The store is open.	その店は開いています。	T＿＿ store is open.	おたがいにわかっているものに付けます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-033	clean	きれいな、清潔な	This room is very clean.	この部屋はとてもきれいです。	This room is very c＿＿＿＿.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-034	quiet	静かな	My house is quiet.	私の家は静かです。	My house is q＿＿＿＿.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-035	open	開いている、営業している	The store is open now.	その店は今開いています。	The store is o＿＿＿ now.		B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::word
+ad-b04-036	Come in.	どうぞ入ってください。	Come in. This is my room.	どうぞ入ってください。ここが私の部屋です。	＿＿＿ This is my room.	人をむかえるときの表現	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::phrase
+ad-b04-037	Let me see.	ええと。	Let me see. It&#x27;s on the table.	ええと、テーブルの上にあります。	＿＿＿ It&#x27;s on the table.	答えを考えるときの表現	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::phrase
+ad-b04-038	There&#x27;s a bed in the room.	部屋にベッドが1つあります。	There&#x27;s a bed in the room.	部屋にベッドが1つあります。	＿＿＿	1つのものがあると言う基本の形です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-039	There are two chairs.	いすが2脚あります。	There are two chairs.	いすが2脚あります。	＿＿＿	2つ以上のものには There are と -s を使います。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-040	Is there a bank near here?	この近くに銀行はありますか。	Is there a bank near here?	この近くに銀行はありますか。	＿＿＿	1つあるか聞く質問です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-041	Yes, there is.	はい、あります。	Is there a bank near here? Yes, there is.	この近くに銀行はありますか。はい、あります。	Is there a bank near here? ＿＿＿	Is there の質問への答え方です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-042	No, there isn&#x27;t.	いいえ、ありません。	Is there a supermarket near here? No, there isn&#x27;t.	この近くにスーパーはありますか。いいえ、ありません。	Is there a supermarket near here? ＿＿＿	Is there の質問を打ち消す答え方です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-043	Where&#x27;s the station?	駅はどこですか。	Where&#x27;s the station?	駅はどこですか。	＿＿＿	1つの場所をたずねる形です。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-044	It&#x27;s next to the park.	公園の隣です。	Where&#x27;s the station? It&#x27;s next to the park.	駅はどこですか。公園の隣です。	Where&#x27;s the station? ＿＿＿	すでに話題に出たものの場所を答えます。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b04-045	I don&#x27;t have any cups.	私はコップを1つも持っていません。	I don&#x27;t have any cups.	私はコップを1つも持っていません。	＿＿＿	打ち消しの文では any を使います。	B04 どこに何があるかを言う（a / the / -s・There is ~）	english-adult::b04 english-adult::sentence
+ad-b05-001	what	何	What do you need?	何が必要ですか。	W＿＿＿ do you need?	ものやことをたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-002	where	どこ	Where do you live?	どこに住んでいますか。	W＿＿＿＿ do you live?	場所をたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-003	when	いつ	When is the class?	クラスはいつですか。	W＿＿＿ is the class?	日や時をたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-004	who	だれ	Who is your teacher?	あなたの先生はだれですか。	W＿＿ is your teacher?	人をたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-005	why	なぜ	Why are you early?	なぜ早いのですか。	W＿＿ are you early?	理由をたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-006	how	どうやって、どのくらい	How are you today?	今日の調子はどうですか。	H＿＿ are you today?	状態や値段、数などもたずねる	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-007	what time	何時	What time do you start?	何時に始めますか。	＿＿＿ do you start?	具体的な時刻をたずねるときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::phrase
+ad-b05-008	Monday	月曜日	I work on Monday.	私は月曜日に働きます。	I work on M＿＿＿＿＿.	曜日の前に on をつける	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-009	Tuesday	火曜日	The class is on Tuesday.	クラスは火曜日です。	The class is on T＿＿＿＿＿＿.	曜日の頭文字は大文字で書く	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-010	Wednesday	水曜日	We meet on Wednesday.	私たちは水曜日に会います。	We meet on W＿＿＿＿＿＿＿＿.	つづりと音の違いに注意する	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-011	Thursday	木曜日	I&#x27;m free on Thursday.	私は木曜日に空いています。	I&#x27;m free on T＿＿＿＿＿＿＿.	Tuesday と区別して覚える	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-012	Friday	金曜日	The meeting is on Friday.	会議は金曜日です。	The meeting is on F＿＿＿＿＿.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-013	Saturday	土曜日	Our lunch is on Saturday.	私たちの昼食は土曜日です。	Our lunch is on S＿＿＿＿＿＿＿.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-014	Sunday	日曜日	I&#x27;m free on Sunday.	私は日曜日に空いています。	I&#x27;m free on S＿＿＿＿＿.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-015	morning	朝	I study in the morning.	私は朝に勉強します。	I study in the m＿＿＿＿＿＿.	in the morning の形で使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-016	afternoon	午後	The class is in the afternoon.	クラスは午後です。	The class is in the a＿＿＿＿＿＿＿＿.	in the afternoon の形で使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-017	evening	夕方、夜のはじめ	We meet in the evening.	私たちは夕方に会います。	We meet in the e＿＿＿＿＿＿.	in the evening の形で使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-018	night	夜	I read at night.	私は夜に本を読みます。	I read at n＿＿＿＿.	at night の形で使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-019	tomorrow	明日	Are you free tomorrow?	明日は空いていますか。	Are you free t＿＿＿＿＿＿＿?	前に on や in はつけない	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-020	weekend	週末	I&#x27;m free on the weekend.	私は週末に空いています。	I&#x27;m free on the w＿＿＿＿＿＿.	on the weekend の形で使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-021	class	クラス、授業	The class is at 7:00.	クラスは7時です。	The c＿＿＿＿ is at 7:00.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-022	meeting	会議、打ち合わせ	When is the meeting?	会議はいつですか。	When is the m＿＿＿＿＿＿?		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-023	party	パーティー	Where is the party?	パーティーはどこですか。	Where is the p＿＿＿＿?		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-024	bus	バス	The bus is late today.	今日はバスが遅れています。	The b＿＿ is late today.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-025	train	電車	The train is at 8:30.	電車は8時30分です。	The t＿＿＿＿ is at 8:30.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-026	minute	分	The station is ten minutes from here.	駅はここから10分です。		2分以上は minutes にする	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-027	hour	時間	The class is one hour.	クラスは1時間です。	The class is one h＿＿＿.	2時間以上は hours にする	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-028	people	人々、人	There are five people.	5人います。	There are five p＿＿＿＿＿.	-s はつけない	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-029	start	始める、始まる	We start at 9:00.	私たちは9時に始めます。	We s＿＿＿＿ at 9:00.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-030	finish	終える、終わる	We finish at 5:00.	私たちは5時に終わります。	We f＿＿＿＿＿ at 5:00.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-031	meet	会う、待ち合わせる	Where do we meet?	どこで会いますか。	Where do we m＿＿＿?		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-032	because	なぜなら、～だから	Because I&#x27;m busy.	忙しいからです。	B＿＿＿＿＿＿ I&#x27;m busy.	後ろに短い文を続ける	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-033	at	～時に、～に	We meet at 12:30.	私たちは12時30分に会います。	We meet a＿＿ 12:30.	時刻や night の前に使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-034	before	～の前に	We meet before lunch.	昼食の前に会います。	We meet b＿＿＿＿＿ lunch.	時間や予定の前に置く	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-035	after	～の後に	I&#x27;m free after class.	クラスの後に空いています。	I&#x27;m free a＿＿＿＿ class.	時間や予定の前に置く	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-036	early	（時刻が）早い、早く	I&#x27;m early today.	今日は早いです。	I&#x27;m e＿＿＿＿ today.		B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::word
+ad-b05-037	How are you?	お元気ですか、調子はどうですか。	How are you? I&#x27;m good, thank you.	調子はどうですか。元気です、ありがとうございます。	＿＿＿ I&#x27;m good, thank you.	会ったときのひとこと	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::phrase
+ad-b05-038	Sounds good.	いいですね。	How about lunch? Sounds good.	昼食はどうですか。いいですね。	How about lunch? ＿＿＿	相手の案に賛成するときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::phrase
+ad-b05-039	How about you?	あなたはどうですか。	I&#x27;m free. How about you?	私は空いています。あなたはどうですか。	I&#x27;m free. ＿＿＿	同じことを聞き返すときに使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::phrase
+ad-b05-040	Where do you live?	どこに住んでいますか。	Where do you live? I live in Osaka.	どこに住んでいますか。大阪に住んでいます。	＿＿＿ I live in Osaka.	live は動詞なので do を入れる	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-041	What do you need?	何が必要ですか。	What do you need? I need a ticket.	何が必要ですか。切符が必要です。	＿＿＿ I need a ticket.	need は動詞なので do を入れる	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-042	What time do you finish?	何時に終わりますか。	What time do you finish? At 6:00.	何時に終わりますか。6時です。	＿＿＿ At 6:00.	具体的な時刻をたずねる定番の形	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-043	When&#x27;s the party?	パーティーはいつですか。	When&#x27;s the party? It&#x27;s on Saturday.	パーティーはいつですか。土曜日です。	＿＿＿ It&#x27;s on Saturday.	When&#x27;s は When is の短縮形	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-044	How much is it?	それはいくらですか。	How much is it? It&#x27;s ten dollars.	それはいくらですか。10ドルです。	＿＿＿ It&#x27;s ten dollars.	値段をたずねる定番の形	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-045	How many people are there?	何人いますか。	How many people are there? Five people.	何人いますか。5人です。	＿＿＿ Five people.	people は「人々」を表す言葉で、このままの形で数をたずねる	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-046	Why are you late?	なぜ遅れたのですか。	Why are you late? Because the bus is late.	なぜ遅れたのですか。バスが遅れているからです。	＿＿＿ Because the bus is late.	状態を表す late には are を使う	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b05-047	Because I&#x27;m busy.	忙しいからです。	Why are you tired? Because I&#x27;m busy.	なぜ疲れているのですか。忙しいからです。	Why are you tired? ＿＿＿	Why の質問には Because で答える	B05 たずねる（What / Where / When / Who / Why / How）	english-adult::b05 english-adult::sentence
+ad-b06-001	can	〜できる	I can cook fish.	私は魚を料理できます。	I c＿＿ cook fish.	動詞の前に置く	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-002	cook	料理する	David can cook soup.	デイビッドはスープを作れます。	David can c＿＿＿ soup.	動詞	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-003	swim	泳ぐ	I can swim.	私は泳げます。	I can s＿＿＿.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-004	drive	運転する	I can drive a car.	私は車を運転できます。	I can d＿＿＿＿ a car.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-005	sing	歌う	Rosa can sing.	ロサは歌えます。	Rosa can s＿＿＿.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-006	help	手伝う・助ける	Can you help me?	手伝ってもらえますか。	Can you h＿＿＿ me?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-007	open	開ける	Please open the door.	ドアを開けてください。	Please o＿＿＿ the door.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-008	close	閉める	Please close the window.	窓を閉めてください。	Please c＿＿＿＿ the window.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-009	wait	待つ	Please wait here.	ここでお待ちください。	Please w＿＿＿ here.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-010	sit	座る	Can I sit here?	ここに座ってもいいですか。	Can I s＿＿ here?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-011	stand	立つ	Don&#x27;t stand here.	ここに立たないでください。	Don&#x27;t s＿＿＿＿ here.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-012	come	来る	She can&#x27;t come today.	彼女は今日来られません。	She can&#x27;t c＿＿＿ today.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-013	give	渡す・あげる	Please give him the key.	彼に鍵を渡してください。	Please g＿＿＿ him the key.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-014	show	見せる・案内する	Can you show us the menu?	私たちにメニューを見せてもらえますか。	Can you s＿＿＿ us the menu?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-015	tell	教える・伝える	Can you tell me your name?	お名前を教えてもらえますか。	Can you t＿＿＿ me your name?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-016	ask	たずねる・頼む	Please ask them.	彼らにたずねてください。	Please a＿＿ them.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-017	call	電話する・呼ぶ	Can you call him today?	今日彼に電話してもらえますか。	Can you c＿＿＿ him today?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-018	write	書く	Please write your name here.	ここにお名前を書いてください。	Please w＿＿＿＿ your name here.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-019	say	言う	Could you say that again?	もう一度言っていただけますか。	Could you s＿＿ that again?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-020	take	取る・持っていく	Can I take your order?	ご注文をお伺いしてもよろしいですか。	Can I t＿＿＿ your order?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-021	bring	持ってくる	Could you bring the menu?	メニューを持ってきていただけますか。	Could you b＿＿＿＿ the menu?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-022	menu	メニュー	Can I have the menu, please?	メニューをいただけますか。	Can I have the m＿＿＿, please?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-023	fish	魚、魚料理	I&#x27;d like fish, please.	魚料理をお願いします。	I&#x27;d like f＿＿＿, please.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-024	soup	スープ	We don&#x27;t have soup today.	今日はスープがありません。	We don&#x27;t have s＿＿＿ today.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-025	order	注文する・注文	You can order coffee here.	ここでコーヒーを注文できます。	You can o＿＿＿＿ coffee here.	動詞でも名詞でも使う	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-026	pay	支払う	Can we pay by card?	カードで支払えますか。	Can we p＿＿ by card?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-027	card	カード	We can pay by card.	カードで支払えます。	We can pay by c＿＿＿.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-028	cash	現金	You can pay in cash.	現金で支払えます。	You can pay in c＿＿＿.	in cash で「現金で」	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-029	receipt	領収書・レシート	Can I have a receipt, please?	領収書をいただけますか。	Can I have a r＿＿＿＿＿＿, please?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-030	glass	グラス・コップ	I&#x27;d like a glass of water.	水を一杯お願いします。	I&#x27;d like a g＿＿＿＿ of water.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-031	bill	お会計・請求書	Could you bring the bill?	お会計を持ってきていただけますか。	Could you bring the b＿＿＿?		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-032	me	私を・私に	Please come with me.	私と一緒に来てください。	Please come with m＿＿.	動詞や with、for のうしろの形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-033	him	彼を・彼に	Please give him the menu.	彼にメニューを渡してください。	Please give h＿＿ the menu.	動詞のうしろの形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-034	her	彼女を・彼女に	I can help her today.	私は今日彼女を手伝えます。	I can help h＿＿ today.	動詞のうしろの形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-035	us	私たちを・私たちに	Could you bring us the menu?	私たちにメニューを持ってきていただけますか。	Could you bring u＿＿ the menu?	動詞のうしろの形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-036	them	彼らを・それらを	I can call them now.	今すぐ彼らに電話できます。	I can call t＿＿＿ now.	動詞のうしろの形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-037	please	お願いします・どうぞ	Please wait near the door.	ドアの近くでお待ちください。	P＿＿＿＿＿ wait near the door.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-038	sure	もちろんです・かしこまりました	Sure. Here you go.	かしこまりました。どうぞ。	S＿＿＿. Here you go.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-039	again	もう一度	Please say your name again.	お名前をもう一度言ってください。	Please say your name a＿＿＿＿.		B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::word
+ad-b06-040	Just a minute.	少々お待ちください。	Just a minute. Here you go.	少々お待ちください。どうぞ。	＿＿＿ Here you go.	そのまま使う決まり文句	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::phrase
+ad-b06-041	Here you go.	どうぞ。	Here you go. A glass of water.	どうぞ。お水です。	＿＿＿ A glass of water.	ものを渡すとき	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::phrase
+ad-b06-042	That&#x27;s okay.	それで大丈夫です。	Is that okay? Yes, that&#x27;s okay.	それでよろしいですか。はい、大丈夫です。	Is that okay? Yes, ＿＿＿	よいと答えるとき	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::phrase
+ad-b06-043	No problem.	大丈夫です・どういたしまして。	No problem. I can help you.	大丈夫です。手伝えますよ。	＿＿＿ I can help you.	そのまま使う決まり文句	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::phrase
+ad-b06-044	I can drive.	私は運転できます。	I can drive.	私は運転できます。	＿＿＿	できることを言う基本の形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-045	She can&#x27;t come today.	彼女は今日来られません。	She can&#x27;t come today.	彼女は今日来られません。	＿＿＿	can&#x27;t でできないことを言う	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-046	Can you help me?	手伝ってもらえますか。	Can you help me?	手伝ってもらえますか。	＿＿＿	動詞のうしろは me	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-047	Can I sit here?	ここに座ってもいいですか。	Can I sit here?	ここに座ってもいいですか。	＿＿＿	許可をたずねる形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-048	Could you say that again?	もう一度言っていただけますか。	Could you say that again?	もう一度言っていただけますか。	＿＿＿	ていねいにお願いする形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-049	Please wait here.	ここでお待ちください。	Please wait here.	ここでお待ちください。	＿＿＿	Please と動詞の文	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-050	Please don&#x27;t open the window.	窓を開けないでください。	Please don&#x27;t open the window.	窓を開けないでください。	＿＿＿	Don&#x27;t と動詞の文	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
+ad-b06-051	I&#x27;d like some water, please.	お水をお願いします。	I&#x27;d like some water, please.	お水をお願いします。	＿＿＿	お店でていねいに頼む形	B06 できること・お願いを言う（can・Please ~・Could you ~?）	english-adult::b06 english-adult::sentence
 ad-d01-001	What time do you get up?	何時に起きますか。	What time do you get up on weekdays?	平日は何時に起きますか。		get up を start work や get home に変えて使えます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::sentence
 ad-d01-002	I usually ~.	たいてい〜します。	I usually take the train on weekdays.	平日はたいてい電車に乗ります。		usually は動詞のすぐ前に置きます。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::phrase
 ad-d01-003	How do you get to work?	どうやって通勤していますか。	How do you get to work? I usually walk.	どうやって通勤していますか。私はたいてい歩いて行きます。	＿＿＿ I usually walk.	答えは I take the train. / I walk. / I drive. などです。	D01 毎日のことを話す（現在形）	english-adult::d01 english-adult::sentence
