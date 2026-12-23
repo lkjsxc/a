@@ -1,10 +1,74 @@
-# Adult English course: prerequisite map for the next increment
+# Adult English course: plan of the whole path
 
 Owner Post 233400 (2026-12-12): a separate, efficient long-horizon path from zero English toward TOEIC Listening &
 Reading 800, with everyday conversation and independent development of listening, reading, speaking and writing.
 Eiken Grade Pre-1 is a rough reference for the broader skills. Quality decides length. The course is built like the
 school course (`english-tools/build.py english-adult`) but published as its own site room (section 大人の英語), so its page
 turns never chain into the school course. This plan lives in `source/` and is not published.
+
+## The path as one design (2026-12-23)
+
+**Learner.** A Japanese-speaking adult who starts from zero, or who keeps only scraps of school English, studies alone
+in short sessions, and wants to talk with people as well as reach TOEIC L&R 800. The first case was not served until
+now: S01-S03 teach letters and sounds, then A01 opened with a cafe dialogue at natural speed, and no page before D01
+explained a sentence. Stage B (土台, foundation) fills that gap.
+
+**Order.** Sounds and letters (S) → foundation sentences and first words (B) → service scenes (A) → daily life (D) →
+practical errands (E) → conversation and stories (F) → work and public life (G) → timed sets, performance sets, wider
+vocabulary and long sentences (T, K, M, V, R). A check (C) ends each stage and also lets a learner skip it.
+
+**One lesson.** One situation carries everything. The learner recalls earlier material, hears a short dialogue, sees the
+one or two sentence forms that made it work, learns the words it needs, says the lines aloud, practises, then reads,
+listens to, speaks and writes new messages built from the same forms and words. The unscripted spoken task and the written
+task are the goal of the lesson; the exercises before them exist to make them possible.
+
+**Review, on three clocks.**
+1. Inside a lesson: a form is met in the dialogue, explained, practised, then needed again in reading, speech and writing.
+2. Across lessons: every lesson opens with recall of earlier lessons, and from B02 on its last practice set mixes old
+   forms with the new one, so the learner must choose the form and not only fill it in.
+3. Across days: the deck brings cards back at growing intervals. A stage check sends each miss to the lesson that taught it.
+
+**Reused from the school course:** the build, voices, speech check, card format, and the order of the core grammar.
+**Different:** no school year, textbook map or entrance-exam format; adult situations; phrases for repair and politeness
+from the first scenes; speaking and writing tasks scored by rubric; stages that can be skipped by a check.
+
+### What should make it efficient, checked against research
+
+Claim: for the same hours, this order and review should leave more usable English than working through a textbook series
+one topic at a time. **This is a design argument, not a measured result.** No study has compared this course with any
+other, and nobody has calibrated it with real learners. The studies below support the parts, mostly over days or weeks.
+
+| Design choice | Evidence | What it does not show |
+|---|---|---|
+| Explain a form briefly, then use it | Explicit instruction beat implicit instruction in three meta-analyses [1][2][3] | The size of the gain: it depends on the kind of test used [1] |
+| Spread review over days | Spacing had a medium-to-large effect; longer gaps won on delayed tests; equal and expanding gaps did equally well (48 experiments, 3,411 learners) [4] | An ideal interval for this course |
+| Mix old and new forms in practice | 115 Japanese learners, five English structures: mixed practice gave more errors in training and better results a week later [5] | Effects beyond one week, or on speech |
+| Learn words deliberately, then meet them again | Word-focused activities gave about 60% on immediate meaning recall but 39% later [6]; words met only through input: 9-18% at once, 6-17% later [7] | That cards alone are enough: a quarter of forms were recalled on delayed tests |
+| Teach sounds early | Pronunciation teaching had a large average effect (86 reports), larger with feedback [8], clearest for specific sounds in careful speech [9] | Better spontaneous speech overall. This site cannot give feedback |
+| Repeat a speaking task | 32 Japanese learners grew more fluent over repeated tellings, mostly in the first three [10] | Lasting gains, or better accuracy |
+| Cover frequent words on purpose | Japanese senior high school textbooks used mostly frequent words but few of them: most missed part of the first 560, and none covered half of any later 560-word band [11] | Anything about commercial series for adults |
+
+**Vocabulary the goal needs.** One study put 95% coverage of TOEIC texts at about 4,000 words, or 3,000 word families
+(5,500 and 4,500 for Eiken Pre-1) [12]. General reading and listening without help may need 8,000-9,000 and 6,000-7,000
+families at 98% coverage [13]. The authors of the NGSL (2,809 words) and TOEIC Service List (1,250) report 98.5% coverage
+of recent tests for the two together [14]. The deck has 749 cards. **This is the largest hole in the path**, and it is the
+next work after stage B: words taught in lessons and met again across them, not only a longer card list. The lists measure
+coverage; they are not copied into the course.
+
+**Hours.** All pages before stage B add up to about 53 hours. A table attributed to Saegusa (1985) puts 250 → 750 at about
+1,150 hours; it is an old estimate, seen here only through a secondary source [15]. Whatever the true figure, these pages
+alone cannot carry a beginner to 800. Learners also need wide listening, reading and conversation outside the course, and
+the pages must never suggest otherwise. No page promises a duration or a score.
+
+Sources (abstracts read 2026-12-23; full text only for 11 and 15, publisher's page for 14):
+[1] Norris & Ortega 2000, doi:10.1111/0023-8333.00136. [2] Spada & Tomita 2010, doi:10.1111/j.1467-9922.2010.00562.x.
+[3] Goo et al. 2015, doi:10.1075/sibil.48.18goo. [4] Kim & Webb 2022, doi:10.1111/lang.12479.
+[5] Nakata & Suzuki 2019, doi:10.1111/modl.12581. [6] Webb, Yanagisawa & Uchihara 2020, doi:10.1111/modl.12671.
+[7] Webb, Uchihara & Yanagisawa 2023, doi:10.1017/S0261444822000507. [8] Lee, Jang & Plonsky 2015, doi:10.1093/applin/amu040.
+[9] Saito & Plonsky 2019, doi:10.1111/lang.12345. [10] Lambert, Kormos & Minn 2017, doi:10.1017/S0272263116000085.
+[11] Nakayama 2022, doi:10.37546/JALTPCP2021-24. [12] Chujo & Oghigian 2009, The Journal of Asia TEFL.
+[13] Nation 2006, doi:10.3138/cmlr.63.1.59. [14] Browne & Culligan, newgeneralservicelist.com/toeic-service-list.
+[15] Bingham, Miyazaki Municipal University bulletin 23(1), Table 2, miyazaki-mu.repo.nii.ac.jp/record/1107.
 
 ## Ground rules
 
@@ -50,7 +114,8 @@ housing, health). Phrases and collocations are taught as units and recycled by s
 | Stage | Can do at the end | Prerequisites | Reuse from the school course |
 |---|---|---|---|
 | A0 Sounds and letters | Read and spell common words; hear the contrasts Japanese speakers merge | none | U01–U04 explanations and audio patterns, rewritten for adults |
-| A1 Survival | Introduce yourself, numbers, times, prices, ask for things and directions, fill in a form | A0 | Core of U05–U13 grammar (be, do, can, wh-questions, There is) in adult contexts |
+| B Foundation (土台; mapped 2026-12-23, `BLUEPRINT.md`) | Say who you are, what you have and do, what and where things are; ask and answer basic questions; make simple requests, with about 240 first words | A0 | Order of U06-U14 grammar, all new adult material |
+| A1 Survival | Introduce yourself, numbers, times, prices, ask for things and directions, fill in a form | A0 | Core of U05–U13 grammar (be, do, can, wh-questions, There is) in adult contexts, as fixed phrases on top of B |
 | A1+ Daily life | Describe routines and the past, make plans, short messages | A1 | U15–U17 grammar |
 | A2 Practical | Handle services, appointments, travel problems, simple workplace talk and e-mails | A1+ | none planned; new material |
 | B1 Independent | Hold a conversation, tell a story, give opinions with reasons, read longer texts | A2 | none |

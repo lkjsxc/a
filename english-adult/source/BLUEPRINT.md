@@ -8,7 +8,7 @@ editorial integration and educational QA; lead decides publication.
 ## Shared for every stage after A1 (decided 2026-12-13, Opus)
 
 - Same course `english-adult`, same deck 大人の英語 and note type; a unit's subdeck is appended to `deck_offsets` when it
-  first has cards, so no published ID moves. Unit id letters: S = A0 sounds, A = A1 scenes, D = A1+ daily life,
+  first has cards, so no published ID moves. Unit id letters: S = A0 sounds, B = foundation sentences (C00 checks it), A = A1 scenes, D = A1+ daily life,
   E = A2 practical, F = B1 independent, G = B2 work and public life, T / K = timed and performance sets,
   M = making your own practice tasks, C = stage checks (C01 A1, C02 A1+, C03 A2, C04 B1,
   C05 B2).
@@ -24,6 +24,39 @@ editorial integration and educational QA; lead decides publication.
 - Checks per increment: `--verify-asr --verify-anki` with 0 unresolved, a source-built solver packet for a blind key
   check, `npm run verify`, `npm run test:browser`, a page-turn walkthrough with screenshots, a site diff showing only
   english-adult and the shared index files changed.
+
+## B 土台 — route (mapped 2026-12-23, Opus; lead mail-63eb9a80)
+
+Why: a learner from zero went from letters and sounds (S03) straight to A01's cafe dialogue, and nothing before D01 explained
+how a sentence is built. B gives the sentence and the first words; A01 then teaches its phrases to people who can see what is
+inside them. Group `B 土台　文のしくみと最初の言葉`, between S03 and A01. Order follows U06-U14 of the school course; every
+sentence, scene and exercise is new. Third-person -s stays in D01 and the past in D02, so B lines avoid both
+(he / she / it only with is).
+
+| Id | Title | Forms | Words (about 40, taught in themed tables) | Scene |
+|---|---|---|---|---|
+| B01 | 自分のことを言う（I'm ~ / Are you ~?） | I'm / You're, I'm not, Are you ~? Yes, I am. / No, I'm not., a / an + job, from | greetings, jobs, feelings and states, here / now / today / too | first evening of a community English class |
+| B02 | すること・持っているものを言う（I have ~ / Do you ~?） | I / you / we / they + verb + thing, don't, Do you ~?, be or a verb but never both, but | 18 verbs, food and drink, everyday things | break time in the class |
+| B03 | 人や物を紹介する（This is ~ / He's ~ / She's ~） | this / that / it / he / she / we / they + be, isn't / aren't, What's this? Who's this?, my / your / his / her / our | family and people, describing words, things you carry | family photos, then a lost umbrella |
+| B04 | どこに何があるかを言う（a / the / -s・There is ~） | one or more than one, a / an / the / some / any, There is / are, Is there ~?, in / on / under / near / next to | rooms and furniture, places in town | looking at a room to rent |
+| B05 | たずねる（What / Where / When / Who / Why / How） | question word + be, question word + do you, what time, how much / many / long, at / on / in for time, because | days, parts of the day, open / start / finish, plans | planning a class lunch |
+| B06 | できること・お願いを言う（can・Please ~・Could you ~?） | can / can't, Can I ~? Can you ~?, Please ~ / Don't ~, me / him / her / us / them, Could you ~? and I'd like ~ as the polite forms | action verbs, ordering and paying | a first visit to a small restaurant |
+| C00 | 土台のまとめチェック | B01-B06 mixed, unseen sentences and scenes; skip check for the stage | none new | an open day at the community center |
+
+Lesson shape (50 minutes: explain 10, practice 12, listening 8, reading 5, writing 5, speaking 7, check 3): 1 ふりかえり
+(5 recall items on earlier lessons; S01-S03 for B01), 2 会話を聞く (l1, 8-10 lines), 3 文のしくみ (up to 2 patterns, a
+form table, one trap), 4 ことば (3 or 4 themed tables), 5 声に出して繰り返す (s1), 6 練習 (基本 12, 標準 8, and from B02 a
+mixed set of 6 where old and new forms compete), 7 読む (40-70 words, 3 questions), 8 話してみる (rp, unscripted, 5 turns of 6
+seconds, one unexpected; rp2 slower with frames), 9 聞き取りの確認 (l2, `repeat: 2`, 4 questions), 10 書いてみる (3-5
+sentences), 11 確認 (5 unseen items), 12 次に進む, 13 カード. C00: 35 minutes, 24 receptive items (4 per lesson, tagged), one
+role-play, one short message; routes each miss back to its lesson.
+
+- Cards: about 40 a lesson (32 words with an example sentence built only from taught forms, 8 sentences). This is above
+  the usual 15-30 because first words are the point of the stage. Subdecks are appended to `deck_offsets`.
+- Fence: a learner line or an exercise uses only forms from this and earlier B lessons. Other speakers may use one fixed
+  phrase per lesson beyond it, always with its Japanese. New words outside the tables are glossed.
+- Every table word is used at least twice outside its table and card in the same lesson, and once in a later B lesson.
+- Routing: S03 → B01 → … → B06 → C00 → A01. P00 sends 5-9 points to C00 as a skip check once it exists.
 
 ## V 語彙を広げる — route (mapped 2026-12-14, Opus; lead mail-57a6e044 item 2)
 
