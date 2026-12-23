@@ -300,6 +300,51 @@
    "total": 60
   },
   {
+   "id": "v07",
+   "title": "入試の語彙⑦　舞台と表現（24語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 10,
+    "practice": 15,
+    "listening": 6,
+    "reading": 16,
+    "writing": 5,
+    "speaking": 3,
+    "check": 5
+   },
+   "total": 60
+  },
+  {
+   "id": "v08",
+   "title": "入試の語彙⑧　調べる・話し合う・解決する（24語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 10,
+    "practice": 15,
+    "listening": 6,
+    "reading": 16,
+    "writing": 5,
+    "speaking": 3,
+    "check": 5
+   },
+   "total": 60
+  },
+  {
+   "id": "v09",
+   "title": "入試の語彙⑨　旅・自然・食べ物（24語）",
+   "group": "中3 第2部の補い　入試の語彙",
+   "minutes": {
+    "explain": 10,
+    "practice": 15,
+    "listening": 6,
+    "reading": 16,
+    "writing": 5,
+    "speaking": 3,
+    "check": 5
+   },
+   "total": 60
+  },
+  {
    "id": "e01",
    "title": "3年間の文法の総整理①　動詞の形",
    "group": "中3 第3部 入試に向けて",
@@ -447,20 +492,20 @@
   }
  ],
  "counts": {
-  "units": 30,
-  "cards": 749,
-  "ankiCards": 1498,
-  "apkgMedia": 1498,
-  "siteAudio": 163,
-  "siteAudioSeconds": 10389.5,
+  "units": 33,
+  "cards": 821,
+  "ankiCards": 1642,
+  "apkgMedia": 1642,
+  "siteAudio": 178,
+  "siteAudioSeconds": 11518.1,
   "diagrams": 41,
-  "listening_tracks": 71,
-  "practice_basic": 273,
-  "practice_exam": 312,
-  "practice_items": 1293,
-  "practice_standard": 244,
-  "reading_passages": 42,
-  "speaking_tracks": 60
+  "listening_tracks": 74,
+  "practice_basic": 297,
+  "practice_exam": 321,
+  "practice_items": 1401,
+  "practice_standard": 274,
+  "reading_passages": 48,
+  "speaking_tracks": 66
  },
  "audio": [
   {
@@ -1766,6 +1811,126 @@
    "duration": 66.91,
    "key": "98be6333b3f1830af0e9cb49b52f1af8961c2b498604fd767f8776274394f078",
    "transcript": "We discussed the problem for an hour. He always complains about the food. Compare your answer with your friend's. She replied to my message soon. Tell me about the trip in detail. I had difficulty finding the house. Your idea is similar to mine. It is unusual for him to be late. Unfortunately, the game was canceled. It will probably rain tomorrow."
+  },
+  {
+   "id": "v07-l1",
+   "file": "audio/v07-l1.mp3",
+   "kind": "listening",
+   "duration": 120.1,
+   "key": "7e5c578e72e63a3e6c9f8109c16e8084730bf5d45fd21a6b5085487f01e65101",
+   "transcript": "Ken, I received two tickets for a musical from my aunt. I'd like to invite you. Are you free on Saturday? Yes, I am. Thank you! What is it about? It's about a dancer in the Edo period. It's an original drama, and it was made to celebrate our city's birthday. I read about it in a magazine. It said that the actors play the instruments and that the music is very powerful. Yes. My aunt saw the first performance. She was impressed by the actors' expressions in the last scene. She says it's the best musical of the year. I'm looking forward to it. What time does it start? At two. But the actors will perform a short dance for the audience at one thirty. So let's meet at one. OK. But I have a big test on Friday, and I can only concentrate on that now. Can you remind me on Friday night? Sure. I'll send you a message. Ken, I received two tickets for a musical from my aunt. I'd like to invite you. Are you free on Saturday? Yes, I am. Thank you! What is it about? It's about a dancer in the Edo period. It's an original drama, and it was made to celebrate our city's birthday. I read about it in a magazine. It said that the actors play the instruments and that the music is very powerful. Yes. My aunt saw the first performance. She was impressed by the actors' expressions in the last scene. She says it's the best musical of the year. I'm looking forward to it. What time does it start? At two. But the actors will perform a short dance for the audience at one thirty. So let's meet at one. OK. But I have a big test on Friday, and I can only concentrate on that now. Can you remind me on Friday night? Sure. I'll send you a message."
+  },
+  {
+   "id": "v07-r1",
+   "file": "audio/v07-r1.mp3",
+   "kind": "reading",
+   "duration": 85.22,
+   "key": "1341355ddf3412eafc6f226081f02ee0bd796b876e2c38d3e3a3245663b9e3a2",
+   "transcript": "Our school turned fifty this year. To celebrate, the drama club decided to perform an original musical. Ms. Green wrote the story, two dancers from the town helped us, and Ken played three instruments. I was one of the actors. We practiced for three months, and everyone was looking forward to the performance. However, I had a problem. In the last scene, I had to say goodbye to a friend without any words. \"Your face has no expression,\" the other actors told me. I tried to concentrate, but I always paid too much attention to the audience. What would they think of me? One night, I read a magazine about a woman who was a famous dancer in the Showa period. \"Don't pay attention to yourself,\" she said. \"Before I perform, I think about the meaning of the dance. Then my body knows what to do.\" Her words were simple, but they were powerful. On the day of the performance, I was in good condition. I had invited my grandmother, and she was sitting near the stage. When the last scene began, I did not think about the audience. I thought about only one thing: the meaning of saying goodbye to a friend. The hall became quiet. A week later, I received a letter from my grandmother. \"I was so impressed by the last scene,\" she wrote. \"It reminded me of the day when I left my best friend in my hometown.\" I keep the letter in that magazine."
+  },
+  {
+   "id": "v07-r2",
+   "file": "audio/v07-r2.mp3",
+   "kind": "reading",
+   "duration": 74.47,
+   "key": "608b383f16b286890d3ca98e49070faa7628b557f4796165fcf90af6b16ce699",
+   "transcript": "Every August, people in my town perform a dance to celebrate the summer. The most important instrument is a big drum. It was made in the Edo period, and its sound is so powerful that you can feel it in your body. Two years ago, however, the drum was in bad condition. \"We can't use it this year,\" said Mr. Hara, the leader of the dancers. Some people suggested a new drum, but he did not agree. \"The original drum has a special meaning for us,\" he said. He wrote about it in a small magazine, and the story got a lot of attention. Soon he received letters and money from all over Japan. A woman in Kyoto repaired the drum. She was one of the few people who had the ability to do it. She worked in a quiet room for six months because she had to concentrate on the sound. \"It is like a long drama,\" she wrote to Mr. Hara. \"I don't know the last scene yet.\" Last summer, the drum came back in good condition. Mr. Hara invited the woman to the performance, and she stood in the audience. When the drum sounded, everyone became quiet. She looked at the dancers' faces. \"I am impressed by their expression,\" she said. \"It reminds me why I do this job.\" I am going to dance next summer, and I am already looking forward to it."
+  },
+  {
+   "id": "v07-s1",
+   "file": "audio/v07-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.06,
+   "key": "03fad46a601d9284be1925a9b85f792c6f9a5b532c0b23eb4c189e9b8bcd0752",
+   "transcript": "I'm looking forward to seeing you. I was impressed by her speech. This song reminds me of my hometown. They will perform a dance on the stage. She sang in front of a large audience. Can you play an instrument? I can't concentrate on my homework. Pay attention to the signs. What is the meaning of this word? I invited Tom to the party."
+  },
+  {
+   "id": "v07-s1-r",
+   "file": "audio/v07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.91,
+   "key": "60b236754210f0f34416898dda3d5ee176f955994f5bfba70acbf9d67a0b8b5a",
+   "transcript": "I'm looking forward to seeing you. I was impressed by her speech. This song reminds me of my hometown. They will perform a dance on the stage. She sang in front of a large audience. Can you play an instrument? I can't concentrate on my homework. Pay attention to the signs. What is the meaning of this word? I invited Tom to the party."
+  },
+  {
+   "id": "v08-l1",
+   "file": "audio/v08-l1.mp3",
+   "kind": "listening",
+   "duration": 112.44,
+   "key": "eb9e08eaa4d8aedbb6a5857694eea2412e74ac648659ec6e5c9997f771bde958",
+   "transcript": "Mika, have you chosen a topic for our social studies presentation? Not yet. I want to choose a social problem in our city. How about food waste? I found a chart online. Let me see. Oh, our city is above the average for Japan! Yes. So several local businesses are trying to solve the problem. One of them developed a system to sell old bread at a low price in the evening. That's interesting. Let's focus on that business. Can we visit it? Yes, but we have to apply by Friday. There is a form on its website. I'll fill in the form tonight. What is the next step? We need good communication with the other members, so let's have a discussion on Thursday. I have a committee meeting tomorrow. OK. Can you design the first page? Sure. I'll mainly use pictures and make the chart bigger. Mika, have you chosen a topic for our social studies presentation? Not yet. I want to choose a social problem in our city. How about food waste? I found a chart online. Let me see. Oh, our city is above the average for Japan! Yes. So several local businesses are trying to solve the problem. One of them developed a system to sell old bread at a low price in the evening. That's interesting. Let's focus on that business. Can we visit it? Yes, but we have to apply by Friday. There is a form on its website. I'll fill in the form tonight. What is the next step? We need good communication with the other members, so let's have a discussion on Thursday. I have a committee meeting tomorrow. OK. Can you design the first page? Sure. I'll mainly use pictures and make the chart bigger."
+  },
+  {
+   "id": "v08-r1",
+   "file": "audio/v08-r1.mp3",
+   "kind": "reading",
+   "duration": 94.18,
+   "key": "8f3ab2b2a08b2d10f29313054229f88075c2242ad93f5c34ea11e7ee2b82bede",
+   "transcript": "I am a member of the school festival committee. Last year, several guests had problems. A man in a wheelchair could not enter the gym, and many people could not find the right classroom. So the topic of our first discussion was clear: how can we make a festival for everyone? At first, everyone spoke at the same time, and we could not solve anything. \"Let's go step by step,\" said Daniel. As the first step, we made an online form and sent it to two hundred guests. Then we put their answers in a chart. The average score for the food was 4.5, but the average score for the maps was only 2.1. \"The food is above four, so let's focus on the maps,\" Daniel said. We separated into three groups. My group designed a new map. It mainly uses pictures, so small children can read it, too. The second group applied to a local business for help. The business had developed a small electric car with a strong battery for people who cannot walk far, and it lent us two of them. With one battery, the car could run all day. The third group made a separate system for guests who needed help. They could call us with their phones from any place. On the day of the festival, the man in the wheelchair came back. \"This year, I can go everywhere,\" he said. The average score for the maps was 4.6. Our social studies teacher said, \"You didn't only make a map. Your communication was good, and that solved the problem.\""
+  },
+  {
+   "id": "v08-r2",
+   "file": "audio/v08-r2.mp3",
+   "kind": "reading",
+   "duration": 77.4,
+   "key": "83a090355a140f3c2acca8be46642c6a0b19304de9039d696dc8971c05cb3633",
+   "transcript": "Five years ago, the buses in Minami Town stopped because the bus business was losing money. Several villages had no other way to travel. Old people and people in wheelchairs could not go to the hospital or the shops. It was a big social problem. A committee of twelve people met every week to solve it. The discussion was hard at first. Then Aoi, a high school student, showed them a chart. \"Many families have a car that nobody uses in the daytime,\" she said. \"Why don't we use those cars?\" Everyone was impressed by her original idea. The committee applied for money from the city, and a small company developed a new system. When you need a ride, you call or send an online form. Then a driver near you receives a message and comes to your house. The average waiting time is twelve minutes. The company also designed a separate car with a large door for wheelchairs. It runs on a battery, so it is very quiet. Now the cars mainly carry old people, but guests from other towns use them, too. Last month, Aoi was invited to a meeting in Tokyo. \"People always ask me about the system,\" she said. \"But I want them to pay attention to our communication. We focused on one topic, and we listened to everyone above all. It was a small step, but it changed our town.\""
+  },
+  {
+   "id": "v08-s1",
+   "file": "audio/v08-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.3,
+   "key": "0fffcfe219d1ddb25ed9e483d1730878c86af0594d53a912f3a0a0ecada4663d",
+   "transcript": "Let's choose a topic for our speech. We had a discussion about the trip. Look at the chart on page ten. My score was above the average. I have been there several times. We solved the problem together. This is the first step for my dream. Please write your name on this form. I applied for the summer program. Let's focus on the first question."
+  },
+  {
+   "id": "v08-s1-r",
+   "file": "audio/v08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 65.04,
+   "key": "82c0950e039b2f09226b63d516070ff96137fa4bc6fa21e593d1d232d67cbde6",
+   "transcript": "Let's choose a topic for our speech. We had a discussion about the trip. Look at the chart on page ten. My score was above the average. I have been there several times. We solved the problem together. This is the first step for my dream. Please write your name on this form. I applied for the summer program. Let's focus on the first question."
+  },
+  {
+   "id": "v09-l1",
+   "file": "audio/v09-l1.mp3",
+   "kind": "listening",
+   "duration": 123.1,
+   "key": "8732354121d2f301f69d02ad84da561a0855deef6af3b5899152f934fa313960",
+   "transcript": "Daniel, my family is going sightseeing in the east of the island on the next national holiday. Do you want to come? I'd love to! What will we do there? In the morning, we'll go to an amusement park. It has a train that runs at a speed of one hundred kilometers an hour. That doesn't seem fun to me. I took a fast one last year, and it was terrible. Then you can walk in the flower field with my mother. Colorful flowers bloom there in autumn. That sounds better. What about lunch? There is a restaurant near the park, and the chef is my father's friend. The seafood spaghetti comes on a plate in the shape of a fish, and my brother always has beef with cheese. I'll have the seafood spaghetti. Where should we gather? In front of the station. I checked the timetable. The bus leaves at eight forty, so please come at eight thirty. You have to cross the road to get to the bus stop. OK. I'm grateful to you and your family! Daniel, my family is going sightseeing in the east of the island on the next national holiday. Do you want to come? I'd love to! What will we do there? In the morning, we'll go to an amusement park. It has a train that runs at a speed of one hundred kilometers an hour. That doesn't seem fun to me. I took a fast one last year, and it was terrible. Then you can walk in the flower field with my mother. Colorful flowers bloom there in autumn. That sounds better. What about lunch? There is a restaurant near the park, and the chef is my father's friend. The seafood spaghetti comes on a plate in the shape of a fish, and my brother always has beef with cheese. I'll have the seafood spaghetti. Where should we gather? In front of the station. I checked the timetable. The bus leaves at eight forty, so please come at eight thirty. You have to cross the road to get to the bus stop. OK. I'm grateful to you and your family!"
+  },
+  {
+   "id": "v09-r1",
+   "file": "audio/v09-r1.mp3",
+   "kind": "reading",
+   "duration": 71.28,
+   "key": "859fb42e64c946e345b1584d0712713d63868938f1c49543b17ba32ca1777d36",
+   "transcript": "Last autumn, my father and I went sightseeing for a three-day holiday. On the first day, we wanted to visit a national park in the east of the island. My father looked at the timetable, and we got on a train. It ran at a high speed, and everything seemed to be fine. An hour later, I looked at the map on my phone. We were going west! \"This is terrible,\" said my father. \"The park is now eighty kilometers away.\" We got off at a small station. There was nothing around us. We could only see fields and more fields. The wide land seemed to have no end. Then an old woman crossed the road and came to us. \"The next train comes in three hours,\" she said. \"Are you hungry? My son is a chef.\" His restaurant had only four tables. Farmers gathered there every day for lunch. He cooked spaghetti with beef for us and put local cheese on it. The cheese was in the shape of a star. After lunch, a farmer took us to his field. Colorful flowers were blooming there, and nobody else was looking at them. The next day, we went to an amusement park and ate seafood by the sea. It was fun, but when I think of that holiday, I remember the spaghetti and the flowers. My father still says sorry about the train. But I am grateful to him. The wrong train took us to the right place."
+  },
+  {
+   "id": "v09-r2",
+   "file": "audio/v09-r2.mp3",
+   "kind": "reading",
+   "duration": 99.65,
+   "key": "0eedbb47245f47afec56f0db2b91dafbd618b4ecb848ae3d6c0ff06d0662372a",
+   "transcript": "If you stand on the hill in the east of our town, you can see a strange field. In summer, it has the shape of a huge bird. It is not paint. Farmers use several kinds of rice, and each kind has a different color. In autumn, the bird becomes gold. Ten years ago, this land was empty. Young people were leaving, and nobody seemed to need the fields. \"It was a terrible feeling,\" says Mr. Mori, a farmer. The town made a committee to solve the problem. Some people wanted to build an amusement park, but it was too expensive. Then a chef named Rosa said, \"People cross the country to see beautiful things and eat good food. We have land, rice and cheese. Let's focus on them.\" First, high school students designed a picture. The next step was planting. On a national holiday in May, two hundred people gathered and planted the rice by hand. The committee also put flowers that bloom in summer around the field. It was so colorful that people posted many photos online. Now buses come from a city sixty kilometers away, and the town made a new timetable for them. After sightseeing, people eat spaghetti with local beef or seafood at Rosa's restaurant. I plant rice every year, too. At first, I wanted to see the picture soon, and I asked Mr. Mori, \"Why does it grow so slowly?\" He smiled. \"Rice grows at its own speed,\" he said. \"I am grateful to everyone who can wait.\""
+  },
+  {
+   "id": "v09-s1",
+   "file": "audio/v09-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.16,
+   "key": "80daca7acb2cf50e071bfaa2cd5df6ab20f72dc71ba6d17e40109b9921c1a1fd",
+   "transcript": "We went sightseeing in Kyoto. Tomorrow is a national holiday. I checked a timetable at the station. The lake is ten kilometers from here. Be careful when you cross the road. The town is in the east of the island. These flowers bloom in spring. He seems to be happy. I'm grateful to my teachers. We had terrible weather yesterday."
+  },
+  {
+   "id": "v09-s1-r",
+   "file": "audio/v09-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.36,
+   "key": "be45cc4fc4663644c38dc9ed8a0b1aed026bfedf8c08d1a58970839d5d50c5b7",
+   "transcript": "We went sightseeing in Kyoto. Tomorrow is a national holiday. I checked a timetable at the station. The lake is ten kilometers from here. Be careful when you cross the road. The town is in the east of the island. These flowers bloom in spring. He seems to be happy. I'm grateful to my teachers. We had terrible weather yesterday."
   }
  ],
  "spellingUnknown": [],
@@ -2159,6 +2324,45 @@
    "limit": 0.35,
    "longestRun": 1,
    "sequence": "ウイエアウイエアエアイウイアエウエアイウイウエア"
+  },
+  "source/units/v07.md": {
+   "items": 28,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 7
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "エイウイアエウエアウイイエアウエアウイアアイウエウイエア"
+  },
+  "source/units/v08.md": {
+   "items": 28,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 7
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "イエアウウエイアアウイエイアウエアイエウイウアエイアエウ"
+  },
+  "source/units/v09.md": {
+   "items": 28,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 7
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウイエウエイエウイアイエアウウイアエアエアアウイウイアエ"
   }
  },
  "tts": {
