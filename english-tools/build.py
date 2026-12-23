@@ -251,6 +251,10 @@ PRONUNCIATION = [
     # eSpeak gives non-rhotic /ˈɜːn/ for "earn" (heard as "Learn").
     (r"\b[Ee]arn\b", "ˈɜɹn", r"(eg9-)?v05-.*"),
     (r"\b[Ee]arns\b", "ˈɜɹnz", r"(eg9-)?v05-.*"),
+    # eSpeak gives /dʒˈʌn/ (heard as "John"), /lˈuːɪs/ (heard as "Lewis") and /dˈaɪəz/ for these names. english-adult stage B only.
+    (r"\bJun\b", "dʒˈuːn", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
+    (r"\bLuis\b", "luːˈiːs", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
+    (r"\bDiaz\b", "dˈiːæz", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
 ]
 
 
@@ -887,7 +891,8 @@ def spelling(compiler: Compiler) -> list[str]:
 ASR_SPELLING = {"ok": "okay", "cancelled": "canceled", "racquet": "racket", "lunchbox": "lunch box", "goodnight": "good night",
                 "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math",
                 "harborview": "harbor view", "over time": "overtime",
-                "back order": "backorder", "back ordered": "backordered", "intransit": "in transit", "eastside": "east side"}
+                "back order": "backorder", "back ordered": "backordered", "intransit": "in transit", "eastside": "east side",
+                "co worker": "coworker", "emmy": "emi", "morey": "mori", "anna": "ana"}
 
 
 NUM_UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine".split())} | {"oh": 0}

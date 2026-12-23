@@ -51,8 +51,8 @@ other, and nobody has calibrated it with real learners. The studies below suppor
 **Vocabulary the goal needs.** One study put 95% coverage of TOEIC texts at about 4,000 words, or 3,000 word families
 (5,500 and 4,500 for Eiken Pre-1) [12]. General reading and listening without help may need 8,000-9,000 and 6,000-7,000
 families at 98% coverage [13]. The authors of the NGSL (2,809 words) and TOEIC Service List (1,250) report 98.5% coverage
-of recent tests for the two together [14]. The deck has 749 cards. **This is the largest hole in the path**, and it is the
-next work after stage B: words taught in lessons and met again across them, not only a longer card list. The lists measure
+of recent tests for the two together [14]. The deck has 1,032 cards with stage B. **This is the largest hole in the path**, and it is the
+next work after stage B (stage W, mapped in `BLUEPRINT.md`): words taught in lessons and met again across them, not only a longer card list. The lists measure
 coverage; they are not copied into the course.
 
 **Hours.** All pages before stage B add up to about 53 hours. A table attributed to Saegusa (1985) puts 250 → 750 at about

@@ -58,6 +58,52 @@ role-play, one short message; routes each miss back to its lesson.
 - Every table word is used at least twice outside its table and card in the same lesson, and once in a later B lesson.
 - Routing: S03 → B01 → … → B06 → C00 → A01. P00 sends 5-9 points to C00 as a skip check once it exists.
 
+## W ことばを増やす — route (mapped 2026-12-23, Opus; lead mail-63eb9a80)
+
+Why: words are the largest hole in the path. Measured on the sources with B01-B06 (CEFR-J Wordlist 1.5 as a measuring stick only,
+single-word entries, inflections folded, name and instruction words not removed, so the counts flatter the course):
+
+| Level | Entries | On a card | Met in 1+ units | Met in 3+ units |
+|---|---|---|---|---|
+| A1 | 1,061 | 405 | 822 | 682 |
+| A2 | 1,229 | 118 | 583 | 329 |
+| B1 | 2,120 | 156 | 546 | 227 |
+| B2 | 2,454 | 91 | 311 | 99 |
+
+So everyday words are missing too (body, weather, clothes, housework), not only business words, and V01-V08 come too late to help
+with them. PLAN's target for the 800 goal is about 3,000 word families. W adds about 1,840 words in 46 short lessons, which with
+the 1,032 cards already in the deck gives about 2,870 cards; word-family lines carry the rest.
+
+**Place.** Two W lessons go with each D, E, F and G lesson (23 lessons, 46 W), taken after it, so words arrive alongside grammar and
+no learner meets ten word lists in a row. A W lesson uses only forms taught up to its partner lesson. V01-V08 stay as they are.
+
+| Block | With | Topics (working titles) |
+|---|---|---|
+| W01-W10 | D01-D05 | body and daily care; food and kitchen; clothes, colors and shapes; weather, months and seasons; people and character; housework; town and transport; animals and nature; free time and sport; study and school |
+| W11-W22 | E01-E06 | workplace basics; health; shopping and money; saying and thinking verbs; moving and changing verbs; describing things; how much and how often; travel; news and society; plans and problems; people words (-er, -or, -ist); noun forms (-tion, -ment, -ness) |
+| W23-W34 | F01-F06 | feelings and reactions; events in life; culture and media; opinions; cause and result; rules and services; places and buildings; agreement and conditions; adjective forms (-ful, -less, -able, un-, in-); time and order; amounts and change; communication |
+| W35-W46 | G01-G06 | projects; complaints and quality; proposals; meetings; figures and trends; reviews; public life; money and contracts; production; staff and training; science and environment; verb forms (-ize, -en, en-) |
+
+**The lesson (35 minutes: explain 7, practice 10, listening 5, reading 5, writing 2, speaking 3, check 3).** 1 思い出す: 8 items on
+earlier W lessons (first ones: B). 2 ことば: 40 words in four tables of 10, one scene, each with a short phrase that shows its use.
+3 気をつけたいことば: words known from katakana whose sound or meaning differs, or one word-building pattern. 4 声に出して繰り返す: 10
+sentences. 5 練習: 20 items (meaning in context, spelling, words that go together). 6 読む: 90-150 words. 7 聞く: one track, played
+twice. 8 使ってみる: three sentences about the learner's own life, said aloud, then written. 9 確認: 10 unseen items, 6 new and 4 old.
+10 カード: 40.
+
+**Review is a rule the tools check.** Each new word appears at least twice in its own lesson outside table and card, and again in at
+least three later W lessons, planned at 1, 3 and 7 lessons later (equal and expanding gaps did equally well [PLAN 4], so the exact gaps
+are only a convenience). A word ledger lists where each word is taught and met; a lesson fails the check when it misses the words due in
+it. The last lessons of each block pay their debt in the block check.
+
+**Not claimed.** Loanwords get a box, not a stage: Japanese learners recalled the forms of more loanwords than other words, but gains
+were larger for the other words just after study and no different a week later (Rogers, Webb & Nakata 2015, abstract,
+doi:10.1177/1362168814541752). Forty words a lesson is a workload decision, not a finding.
+
+- Targets are chosen by topic, then checked: no headword repeats an existing card; British spellings, grammar terms and names are left out.
+- Subdecks are appended to `deck_offsets`. Existing pages gain one routing row to their W pair and do not change otherwise.
+- First increment: W01-W04 with D01-D02, then measure again.
+
 ## V 語彙を広げる — route (mapped 2026-12-14, Opus; lead mail-57a6e044 item 2)
 
 Why this stage: grammar, the four skill chains and both exam formats are covered through B2 (G01-G06, C05, T01/T02,
