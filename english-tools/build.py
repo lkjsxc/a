@@ -254,6 +254,9 @@ PRONUNCIATION = [
     (r"\b[Ss]hirt\b", "ʃˈɜɹt", r"(s\d\d|a\d\d[a-z]?)-.*|ead-.*"),
     # U08D teaches used to as one word with a silent d; eSpeak voices /jˈuːzd tə/ (heard as "Use to"). None of these pages has the passive "is used to do".
     (r"\b[Uu]sed to\b", "jˈuːstə", r"(eg9-)?(u08d|v\d\d|m0[23])-.*"),
+    # The same in the adult course: F02 teaches it. Every "used to" on these pages is this word or "be used to".
+    (r"\b[Uu]sed to\b", "jˈuːstə", r"(c04|f02|f05|w25|w39|w45|w46)-[lrs].*|c05-l2|g03-rp2?|g05-l4|ead-f02-0(02|10)-[ws]|ead-w43-031-s"),
+    (r"\buse to(?= live)", "jˈuːstə", r"f02-l3|ead-f02-010-s"),
     # eSpeak gives non-rhotic /ˈɜːn/ for "earn" (heard as "Learn").
     (r"\b[Ee]arn\b", "ˈɜɹn", r"(eg9-)?v05-.*"),
     (r"\b[Ee]arns\b", "ˈɜɹnz", r"(eg9-)?v05-.*"),
@@ -271,16 +274,24 @@ PRONUNCIATION = [
     (r"\bclose(?= (?:your|the|at)\b)", "klˈoʊz", r"(ead-)?w\d\d-.*|b06-r1|ead-b06-008-s"),
     (r"(?<!\bI )(?<!\bwill )\b[Uu]se(?= (?:an?|the|our|it)\b)", "jˈuːz", r"(ead-)?w\d\d-.*|c05-l2|e03-rp2?|g01-l2|g06-l2|t01-l[16]|ead-g03-013-s|ead-v05-023-s"),
     (r"(?<!\bI )\blive(?= (?:near|on|there)\b)", "lˈɪv", r"(ead-)?w\d\d-.*"),
-    (r"\bI read\b", "aɪ ɹˈɛd", r"w18-r1|w(27|28|31|34)-l1|ead-(e04-016|f01-011|w16-037|w27-012)-s"),  # past tense
+    (r"\bI read\b", "aɪ ɹˈɛd", r"w18-r1|w42-r1|w(27|28|31|34)-l1|ead-(e04-016|f01-011|w16-037|w27-012)-s"),  # past tense
     (r"\bread(?= only the name| a story aloud)", "ɹˈɛd", r"w34-r1|ead-w34-039-s"),  # past tense
     (r"^permit$", "pɚmˈɪt", r"ead-w28-014-w"),  # the verb
+    (r"^insert$", "ɪnsˈɜːt", r"ead-w43-026-w"),  # the verb
+    (r"\bInsert(?= a coin)", "ɪnsˈɜːt", r"ead-w43-026-s"),
+    (r"^protest$", "pɹətˈɛst", r"ead-w41-022-w"),  # the verb
+    (r"^estimate$", "ˈɛstᵻmˌeɪt", r"ead-w37-016-w"),  # the verb
+    (r"^delegate$", "dˈɛlɪɡət", r"ead-w38-009-w"),  # the noun
+    (r"\bdelegates\b", "dˈɛlɪɡəts", r"w38-r1|ead-w38-009-s"),
+    (r"\blive(?= longer)", "lˈɪv", r"ead-w39-002-s"),
+    (r"\buse(?= less)", "jˈuːz", r"ead-w43-006-s"),
     (r"\band read\b", "ænd ɹˈɛd", r"ead-d02-004-s"),
     (r"^[Tt]ear(?=[.!]?$)", "tˈɛɹ", r"ead-w\d\d-.*"),          # to rip, not the drop from an eye
     (r"^increase$", "ɪŋkɹˈiːs", r"ead-w\d\d-.*"),  # the verb
     (r"^decrease$", "dɪkɹˈiːs", r"ead-g05-013-w"),  # the verb
     (r"\bdecreased\b", "dɪkɹˈiːst", r"ead-g05-013-s"),
     (r"\bgraduate\b", "ɡɹˈædʒuːˌeɪt", r"ead-w24-023-w"),  # the verb
-    (r"\buses\b", "jˈuːzᵻz", r"r01-r1|w33-l1|ead-v03-016-s|ead-w19-036-s"),
+    (r"\buses\b", "jˈuːzᵻz", r"r01-r1|w33-l1|ead-v03-016-s|ead-w45-010-s|ead-w19-036-s"),
     (r"^coordinate$", "koʊˈɔːɹdɪnˌeɪt", r"ead-v05-027-w"),  # the verb
     (r"\brefund\b", "ɹˈiːfʌnd", r"f02-l4|ead-d05-012-w|ead-(f01-016|g02-006)-[ws]"),  # the noun
     (r"\bproject(?= (?:or|are)\b)", "pɹˈɑːdʒɛkt", r"(c05|g01|g06)-rp2?"),        # the noun
