@@ -256,6 +256,8 @@ PRONUNCIATION = [
     (r"\bJun\b", "dʒˈuːn", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
     (r"\bLuis\b", "luːˈiːs", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
     (r"\bDiaz\b", "dˈiːæz", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
+    (r"\bat(?= a university\b)", "ˈæt", r"ead-w24-022-s"),  # unstressed it was lost after "science"
+    (r"\bankle\b", "ˈæŋkl", r"w12-s1.*"),  # eSpeak gives /ˈæŋkəl/, heard as "ankles" in the voice af_kore
     (r"\bElena's\b", "ɛlˈeɪnəz", r"(ead-)?w\d\d-.*"),  # whole: a marked word followed by 's is read "Elena S"
     (r"\bElena\b(?!')", "ɛlˈeɪnə", r"(ead-)?w\d\d-.*"),  # eSpeak gives /ᵻlˈiːnə/ (heard as "Alina" in small.en and medium.en)
     # Words with two readings where eSpeak picks the wrong one. Speech recognition cannot see most of these: found by reading the phonemes of
