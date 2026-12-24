@@ -96,7 +96,7 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     const heads = Array.from(table.querySelectorAll('thead th')).map(th => (th.textContent || '').trim());
     const cells = Array.from(table.querySelectorAll('tbody td'));
     const mean = cells.reduce((sum, td) => sum + (td.textContent || '').trim().length, 0) / Math.max(1, cells.length);
-    const english = source.startsWith('english-'), school = /^english-g\d\//.test(source);
+    const english = source.startsWith('english-');
     // Part-of-speech and question-number cells (形容詞, 第1問) otherwise wrap to one character per line on a phone.
     if (english) table.querySelectorAll('th, td').forEach(cell => {
       if ((cell.textContent || '').trim().length <= 4) cell.classList.add('short');
@@ -104,14 +104,13 @@ export function render(source: string, markdown: string, sources: Set<string>, f
       if (/[!-~]{24,}/.test(cell.textContent || '')) cell.classList.add('long-run'); // a URL may break anywhere
     });
     // Phones (style.css, below 640px): an English table either keeps its columns without a minimum width (table-fit) or, when
-    // the columns cannot fit, shows each row as a labelled card (table-stack). In the school courses this covers every table, so nothing is hidden behind a
-    // sideways scroll; short tables of 4+ columns in the adult course still scroll.
+    // the columns cannot fit, shows each row as a labelled card (table-stack), so nothing is hidden behind a sideways scroll.
     // Sentence tables of 4+ columns (rubrics, sample answers) always stack: they would squeeze to one word per line.
-    const stack = heads.length >= 4 && (mean >= 18 || (school && phoneWidth(table, !!table.closest('.passage')) > 326));
-    if (!stack && (school || (english && heads.length <= 3))) table.classList.add('table-fit');
-    if (!stack && school && heads.length >= 4) table.classList.add('table-dense');
+    const stack = heads.length >= 4 && (mean >= 18 || (english && phoneWidth(table, !!table.closest('.passage')) > 326));
+    if (!stack && english) table.classList.add('table-fit');
+    if (!stack && english && heads.length >= 4) table.classList.add('table-dense');
     if (stack) {
-      if (school && mean < 18) table.classList.add('table-pairs');
+      if (mean < 18) table.classList.add('table-pairs');
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
       table.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role', 'rowgroup'));
       table.querySelectorAll('tr').forEach(tr => tr.setAttribute('role', 'row'));

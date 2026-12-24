@@ -342,8 +342,8 @@ for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 
   }
 });
 
-// Every school page, not a list: a table or other block that scrolls sideways hides its last columns on a phone.
-for (const course of ['english-g7', 'english-g8', 'english-g9']) for (const part of [0, 1, 2]) test(`nothing scrolls sideways on phones: ${course} part ${part + 1}`, async ({ page, request }) => {
+// Every course page, not a list: a table or other block that scrolls sideways hides its last columns on a phone.
+for (const course of ['english-g7', 'english-g8', 'english-g9', 'english-adult']) for (const part of [0, 1, 2]) test(`nothing scrolls sideways on phones: ${course} part ${part + 1}`, async ({ page, request }) => {
   const sitemap = await (await request.get('sitemap.xml')).text();
   const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].split('/a/')[1] || '').filter(r => r.startsWith(course + '/'));
   expect(routes.length).toBeGreaterThan(15);
