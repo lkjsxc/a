@@ -3,7 +3,7 @@
 
 ## 教材の位置づけ
 
-本文、例文、問題、会話、メニュー・掲示、評価基準（ルーブリック）と解答例は、すべてこの教材のために作成したオリジナルです。店名・施設名・会社名（Maple Street Cafe、City Art Museum、Harbor View Hotel、Hillside Clothing、Central Station、City Library、Northpoint Office、Riverside Office、Lakeview Community Center、Blue Door Kitchen など）は架空のものです。P00、S01〜S03、B01〜B06、C00、A01〜A01F、C01、D01〜D03、W01〜W10の解説・問題・会話・解答例の原案は生成AI（Google Gemini）で作成し、編集者（Claude）が答え・別解・難易度・表現の自然さを点検し、編集して掲載しています。リポジトリの[Apache License 2.0](../LICENSE)で公開しています。
+本文、例文、問題、会話、メニュー・掲示、評価基準（ルーブリック）と解答例は、すべてこの教材のために作成したオリジナルです。店名・施設名・会社名（Maple Street Cafe、City Art Museum、Harbor View Hotel、Hillside Clothing、Central Station、City Library、Northpoint Office、Riverside Office、Lakeview Community Center、Blue Door Kitchen など）は架空のものです。P00、S01〜S03、B01〜B06、C00、A01〜A01F、C01、D01〜D03、W01〜W24の解説・問題・会話・解答例の原案は生成AI（Google Gemini）で作成し、編集者（Claude）が答え・別解・難易度・表現の自然さを点検し、編集して掲載しています。リポジトリの[Apache License 2.0](../LICENSE)で公開しています。
 
 個人制作の補助教材です。語学学校や試験団体の公式教材ではなく、外部の教員による査読や難易度の標準化を受けていません。資格試験の点数や、話せるようになるまでの期間を保証するものではありません。
 
