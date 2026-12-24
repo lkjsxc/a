@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
  "files": 2754,
- "exact": 2543,
+ "exact": 2552,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -499,13 +499,6 @@
    "errors": 1,
    "words": 1,
    "review": "Card clip \"write\" is synthesized /ɹˈaɪt/ (phonemes reviewed); homophone of right; both models write \"right\" (2026-12-24)."
-  },
-  "ead-b06-023-w": {
-   "expected": "fish",
-   "heard": "Vish",
-   "errors": 1,
-   "words": 1,
-   "review": "Card clip \"fish\" is synthesized /fˈɪʃ/ (phonemes reviewed); both models voice the first sound (\"Vish\") (2026-12-24)."
   },
   "ead-b06-025-w": {
    "expected": "order",
@@ -1412,19 +1405,13 @@
  "unresolved": {
   "ead-w01-003-w": {
    "expected": "face",
-   "heard": "Vase",
+   "heard": "Faze",
    "errors": 1,
    "words": 1
   },
   "ead-w01-004-w": {
    "expected": "eye",
-   "heard": "Lie.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-005-w": {
-   "expected": "ear",
-   "heard": "Dear",
+   "heard": "Aye.",
    "errors": 1,
    "words": 1
   },
@@ -1434,39 +1421,15 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w01-007-w": {
-   "expected": "mouth",
-   "heard": "mouse",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w01-010-w": {
    "expected": "neck",
    "heard": "Knack",
    "errors": 1,
    "words": 1
   },
-  "ead-w01-012-w": {
-   "expected": "arm",
-   "heard": "Warm.",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w01-013-w": {
    "expected": "hand",
    "heard": "And",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-018-w": {
-   "expected": "knee",
-   "heard": "Snee",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-027-w": {
-   "expected": "sleep",
-   "heard": "Asleep.",
    "errors": 1,
    "words": 1
   },
@@ -1491,12 +1454,6 @@
   "ead-w02-001-w": {
    "expected": "meat",
    "heard": "Meet.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-003-w": {
-   "expected": "egg",
-   "heard": "leg",
    "errors": 1,
    "words": 1
   },
@@ -1536,12 +1493,6 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w02-036-w": {
-   "expected": "add",
-   "heard": "That",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w02-038-w": {
    "expected": "fill",
    "heard": "Phil",
@@ -1562,7 +1513,7 @@
   },
   "ead-w03-018-w": {
    "expected": "thick",
-   "heard": "Zic",
+   "heard": "thicc",
    "errors": 1,
    "words": 1
   },
@@ -1575,12 +1526,6 @@
   "ead-w03-036-w": {
    "expected": "narrow",
    "heard": "Znarrow",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w04-014-w": {
-   "expected": "year",
-   "heard": "Dear",
    "errors": 1,
    "words": 1
   },
