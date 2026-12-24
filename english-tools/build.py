@@ -268,6 +268,7 @@ PRONUNCIATION = [
     (r"^increase$", "ɪŋkɹˈiːs", r"ead-w\d\d-.*"),  # the verb
     (r"^decrease$", "dɪkɹˈiːs", r"ead-g05-013-w"),  # the verb
     (r"\bdecreased\b", "dɪkɹˈiːst", r"ead-g05-013-s"),
+    (r"\bgraduate\b", "ɡɹˈædʒuːˌeɪt", r"ead-w24-023-w"),  # the verb
     (r"\buses\b", "jˈuːzᵻz", r"r01-r1|ead-v03-016-s|ead-w19-036-s"),
     (r"^coordinate$", "koʊˈɔːɹdɪnˌeɪt", r"ead-v05-027-w"),  # the verb
     (r"\brefund\b", "ɹˈiːfʌnd", r"f02-l4|ead-d05-012-w|ead-(f01-016|g02-006)-[ws]"),  # the noun
