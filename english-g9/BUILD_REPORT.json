@@ -475,6 +475,33 @@
    "total": 60
   },
   {
+   "id": "e09",
+   "title": "上位校の長文③　長い物語から推測する",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "explain": 10,
+    "practice": 11,
+    "reading": 32,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
+   "id": "e10",
+   "title": "上位校のリスニング　まとまった話を聞いて要約する",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "explain": 10,
+    "practice": 8,
+    "listening": 24,
+    "writing": 11,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
    "id": "m01",
    "title": "上位校レベルの模試①（60分・100点）",
    "group": "中3 第4部 上位校の入試に向けて（発展）",
@@ -546,20 +573,20 @@
   }
  ],
  "counts": {
-  "units": 37,
-  "cards": 881,
-  "ankiCards": 1762,
-  "apkgMedia": 1762,
-  "siteAudio": 193,
-  "siteAudioSeconds": 12503.9,
+  "units": 39,
+  "cards": 905,
+  "ankiCards": 1810,
+  "apkgMedia": 1810,
+  "siteAudio": 201,
+  "siteAudioSeconds": 13087.0,
   "diagrams": 41,
-  "listening_tracks": 79,
-  "practice_basic": 310,
-  "practice_exam": 344,
-  "practice_items": 1510,
-  "practice_standard": 284,
-  "reading_passages": 56,
-  "speaking_tracks": 74
+  "listening_tracks": 82,
+  "practice_basic": 314,
+  "practice_exam": 349,
+  "practice_items": 1555,
+  "practice_standard": 293,
+  "reading_passages": 57,
+  "speaking_tracks": 78
  },
  "audio": [
   {
@@ -857,6 +884,70 @@
    "duration": 63.02,
    "key": "f79fd24509bf18a5498a641e6d54d85ff67e02c63f50b11c7b6f59b601b4c755",
    "transcript": "Tom, tell us about something that you learned from a mistake. I learned that I should ask for help early. What happened? I tried to make a poster alone, but I couldn't finish it. What did your group do? They came to school early and helped me. We finished it just before the first class. What would you do now? I would ask for help on the first day."
+  },
+  {
+   "id": "e09-r1",
+   "file": "audio/e09-r1.mp3",
+   "kind": "reading",
+   "duration": 142.06,
+   "key": "cf33b52dcdbeabe7fe4cab15fd8a368484637b871f493f3bc0ec7297c929805f",
+   "transcript": "There is an old clock on the wall of the barber shop near our station. It is seven minutes fast. When I was small, my father took me there once a month, and I always asked the barber, \"Why don't you fix your clock?\" He always gave me the same answer. \"It isn't broken.\" I thought that he was just lazy. Last spring, my father started to work in another city, and I began to go to the shop alone. The barber did not talk much, but he asked me one question every time. \"How is your father?\" \"He's fine,\" I always said. My father called us every Sunday evening. The calls were getting shorter and shorter, and I was usually playing a game while he was talking. One rainy Sunday in June, I was the only customer. A woman ran into the shop with a big bag. I did not know her. She looked at the clock and said, \"Oh, no. My train has already left.\" Her voice was very small. \"That clock is seven minutes fast,\" said the barber. He gave her a towel and a cup of hot tea. She sat down, drank it slowly and looked at the rain. Then she thanked him and walked to the station. She did not run. When the door closed, I said, \"You do it on purpose.\" The barber was washing the cup. \"My son worked far away,\" he said after a while. \"He came home on weekends and left on Sunday evening. Every Sunday, he sat in that chair and looked at the clock again and again. So one day, I moved it forward. He jumped up, and then I told him the real time. We had seven more minutes. We didn't do anything special. We just had tea.\" He put the clean cup on the shelf. There was a blue cup behind it. It was white with dust. I paid and opened the door. \"How is your father?\" the barber asked. It was the second time that day. I almost gave him my usual answer, but I stopped. \"I don't really know,\" I said. \"He calls us on Sundays, but I don't listen very well.\" The barber looked at the clock, not at me. \"What day is it today?\" he said. The phone rang at eight that evening. My game was on the table, so I put it in my desk. I told my father about the rain, the woman and the clock. He was quiet for a moment. \"So that was the reason,\" he said. \"When I was a student, I always ran to the station and then waited there for seven minutes. I was so angry at that clock!\" He laughed, and I laughed, too. After that, we did not talk about anything important. When I looked at the time again, it was almost nine. I went to the barber shop again last week. A small boy was waiting next to his mother. He pointed at the wall and said, \"Your clock is wrong. Why don't you fix it?\" The barber did not say anything. He looked at me in the mirror and waited. \"It isn't broken,\" I said."
+  },
+  {
+   "id": "e09-s1",
+   "file": "audio/e09-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.61,
+   "key": "a3937c957007e24a1a2e64393b9d9d44013d745a8a1ced38b68d6a09cb4b9550",
+   "transcript": "Tom, why is the clock in the barber shop fast? The barber wanted a little more time with his son. What did they do with the seven minutes? They just had tea. But I think it was a precious time for him. Did the story change you? Yes. I don't play games during my father's calls anymore."
+  },
+  {
+   "id": "e09-s1-r",
+   "file": "audio/e09-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 51.62,
+   "key": "99f48fb9d086dd6d81dc0f8f4004f6ea08a5ddcc745a5eaf51401d7411a9551b",
+   "transcript": "Tom, why is the clock in the barber shop fast? The barber wanted a little more time with his son. What did they do with the seven minutes? They just had tea. But I think it was a precious time for him. Did the story change you? Yes. I don't play games during my father's calls anymore."
+  },
+  {
+   "id": "e10-l1",
+   "file": "audio/e10-l1.mp3",
+   "kind": "listening",
+   "duration": 95.59,
+   "key": "1e8328131fb31f6d473ca5f1a55aa66983ce8521f2bc0b47ce7f943a0d6f7cf2",
+   "transcript": "Today, I'd like to talk about a supermarket in my hometown. Every Tuesday, from two to three, it has a quiet hour. The workers turn off the music and make the lights a little darker. Why did they start it? One day, a boy covered his ears and sat down on the floor. His mother said that loud sounds and bright lights made him very tired. So the owner decided to try a quiet hour for one month. Some workers were worried. They thought that fewer people would come without music. But the opposite happened. Older people came because they could hear the workers better. Parents came because their babies could sleep. I learned one thing from this story. When we change something for one person, it can help many other people, too. Today, I'd like to talk about a supermarket in my hometown. Every Tuesday, from two to three, it has a quiet hour. The workers turn off the music and make the lights a little darker. Why did they start it? One day, a boy covered his ears and sat down on the floor. His mother said that loud sounds and bright lights made him very tired. So the owner decided to try a quiet hour for one month. Some workers were worried. They thought that fewer people would come without music. But the opposite happened. Older people came because they could hear the workers better. Parents came because their babies could sleep. I learned one thing from this story. When we change something for one person, it can help many other people, too."
+  },
+  {
+   "id": "e10-l2",
+   "file": "audio/e10-l2.mp3",
+   "kind": "listening",
+   "duration": 92.35,
+   "key": "32977846cc8fb5ef33cd2fe5342dd86cd954b8c43034fea5886b19d1e6540c84",
+   "transcript": "Mika, what should our class make for graduation? I want to make a video. A video is fun, but I'd like to make a book. We can write messages by hand. That's nice, but we can't hear our friends' voices in a book. True. But my sister's class made a video ten years ago, and she can't play it on her new computer. Really? I didn't think about that. We can open a book even after twenty years. But you're right about the voices. I want to remember them, too. Then how about this? We make a book, and everyone reads their own message aloud at the party. I like that! When should we start? The party is on March tenth. Let's collect the messages by the end of January. Then we can make the book in February. Mika, what should our class make for graduation? I want to make a video. A video is fun, but I'd like to make a book. We can write messages by hand. That's nice, but we can't hear our friends' voices in a book. True. But my sister's class made a video ten years ago, and she can't play it on her new computer. Really? I didn't think about that. We can open a book even after twenty years. But you're right about the voices. I want to remember them, too. Then how about this? We make a book, and everyone reads their own message aloud at the party. I like that! When should we start? The party is on March tenth. Let's collect the messages by the end of January. Then we can make the book in February."
+  },
+  {
+   "id": "e10-l3",
+   "file": "audio/e10-l3.mp3",
+   "kind": "listening",
+   "duration": 114.72,
+   "key": "6a33125a21f4ed185478b341147b633add6e3076cf87d8422c054b18d9afc0ae",
+   "transcript": "When I came to Japan, I wanted to speak Japanese perfectly. So I prepared every sentence in my head before I opened my mouth. But I was too slow. My friends finished talking before I said anything. One day, I was lost and I was in a hurry. I had no time to prepare. I just said to an old man, Station, where, please? My Japanese was terrible, but he understood me. He walked to the station with me, and we talked all the way. He told me about his garden, and I told him about my hometown. I made a lot of mistakes. That night, I noticed something. In those ten minutes, I learned more Japanese than I usually learned in a month. Some of you don't speak English because you are afraid of mistakes. I understand that very well. But people don't need perfect sentences. They want to know you. So please don't wait. Just start talking. When I came to Japan, I wanted to speak Japanese perfectly. So I prepared every sentence in my head before I opened my mouth. But I was too slow. My friends finished talking before I said anything. One day, I was lost and I was in a hurry. I had no time to prepare. I just said to an old man, Station, where, please? My Japanese was terrible, but he understood me. He walked to the station with me, and we talked all the way. He told me about his garden, and I told him about my hometown. I made a lot of mistakes. That night, I noticed something. In those ten minutes, I learned more Japanese than I usually learned in a month. Some of you don't speak English because you are afraid of mistakes. I understand that very well. But people don't need perfect sentences. They want to know you. So please don't wait. Just start talking."
+  },
+  {
+   "id": "e10-s1",
+   "file": "audio/e10-s1.mp3",
+   "kind": "speaking",
+   "duration": 19.1,
+   "key": "d06ab89917afc4f08eea28f5c3ec6c595a97888bd4443c9a374daaf6bb462c26",
+   "transcript": "Tom, what was my talk about? It was about a supermarket that has a quiet hour every week. Why did the owner start it? Because loud sounds and bright lights made a boy tired. What did I want to say? You said that a change for one person can help many others."
+  },
+  {
+   "id": "e10-s1-r",
+   "file": "audio/e10-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 48.02,
+   "key": "b40577536531009c7a1338ac4000f8641e3b45f7d95e5ec909194669e5d1afa3",
+   "transcript": "Tom, what was my talk about? It was about a supermarket that has a quiet hour every week. Why did the owner start it? Because loud sounds and bright lights made a boy tired. What did I want to say? You said that a change for one person can help many others."
   },
   {
    "id": "m01-l1",
@@ -2212,6 +2303,32 @@
    "limit": 0.39,
    "longestRun": 2,
    "sequence": "エエイウアイウアイウアウ"
+  },
+  "source/units/e09.md": {
+   "items": 19,
+   "keys": {
+    "ア": 6,
+    "イ": 5,
+    "ウ": 5,
+    "エ": 3
+   },
+   "maxShare": 0.32,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "ウアエイイエウアエイウアイウアイアウア"
+  },
+  "source/units/e10.md": {
+   "items": 19,
+   "keys": {
+    "ア": 6,
+    "イ": 5,
+    "ウ": 5,
+    "エ": 3
+   },
+   "maxShare": 0.32,
+   "limit": 0.39,
+   "longestRun": 2,
+   "sequence": "アイウアエエイウイウエアイウアイアウア"
   },
   "source/units/m01.md": {
    "items": 24,

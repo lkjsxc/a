@@ -80,6 +80,8 @@ set can test what a page taught; R03 stays the last test of the standard path an
 | E06 | 上位校の長文　説明文・意見文を読む (67 min) | essay structure (topic → claim → reasons / examples → an opposite opinion and the answer → summary), the eight essay signal words, sentence insertion and the sentence that does not fit, summary completion with one word from the text, questions written all in English, a 40–60-word opinion that answers the other side (Some people may say ～. However, ～.) | E04, E05 | Feb, optional |
 | E07 | 上位校の長文②　文を並べる・2つの空所・言外の意味 (60 min) | sentence order, a pair of words for two blanks, what a story does not say, two true statements with a table | E06 | after E06, optional |
 | E08 | 上位校の英作文　経験や例を使って70〜90語で書く (60 min) | one idea, one reason and an experience or example in 70–90 words; joining sentences; one sentence for a scene | E05, E06 | after E07, optional |
+| E09 | 上位校の長文③　長い物語から推測する (60 min) | question words that ask for an inference, two distant places read together, a comparison, the writer's idea in a new case | E07 | after E08, optional |
+| E10 | 上位校のリスニング　まとまった話を聞いて要約する (60 min) | notes with signs, the main idea of a talk, a decision that changes, a 30–40 word summary | E03, E05, E06 | after E09, optional |
 
 ## Every Grade 9 unit
 
@@ -560,7 +562,7 @@ Grade 9 pages were read as a learner who has only the earlier pages. Holes, in t
 The official word target for junior high is 1,600–1,800 new words on top of elementary school (see CURRICULUM_MAP), so
 vocabulary is the largest remaining hole. CEFR-J 1.5 is a measuring stick here, not a list to copy.
 Route: R02 → U08A–U08D (group 中3 第2部の補い, after the Term 2 test because school tests R01 / R02 do not use these
-forms) → E01 … R03 → E06 → E07 → E08 → M01 …. M01 uses no form of U08A–U08D; M02 and later may.
+forms) → E01 … R03 → E06 → E07 → E08 → E09 → E10 → M01 …. M01 uses no form of U08A–U08D; M02 and later may.
 
 ## M01 上位校レベルの模試① (staged 2026-12-23)
 
@@ -706,3 +708,12 @@ E07: The Value of Making Things (Norton, Mochon and Ariely 2012; 23, 5 and 27 ce
 experiment 3, both read in the paper) and a story, Is Anyone Listening?, whose turns are shown by actions only.
 E08: four parts with a number of words for each, one experience for two questions, two tasks with four 8-point models, and a 5-point answer
 with its rewrite. Learner prose: Gemini Neon on AI Studio from the editor's skeletons; English checked by structural comparison.
+
+## Second blind solve, M05 again, E09 and E10 (2026-12-25)
+
+E07 to E10 were solved blind: every choice item agreed with the key. Only notes, teaching text, one fill-in instruction and one model
+summary changed after that. The weak student sat M05 again with the
+new order advice: 65 instead of 54, essay finished (83 words), Part 5 short of time; 3-4 now has advice for that case. Simulated, not real learners.
+E09: one story of more than 500 words, The Clock in the Barber Shop, whose questions need two distant places; reasons that the story leaves
+open (why the son does not come) stay open in the notes. E10: three talks of 130–165 words and a 30–40 word summary with a four-point table.
+Practice questions keep their own line breaks since this date (build.py lines()).
