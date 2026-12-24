@@ -31,10 +31,12 @@ export function localTarget(href: string, source: string): { path: string; suffi
 // A column needs its longest unbreakable run; unless the table is part of an exam passage, where comparing down a column
 // matters more than short lines, it also gets up to five characters of room so that text does not run one or two per line.
 const textWidth = (text: string) => Array.from(text).reduce((sum, ch) => sum + (ch.charCodeAt(0) > 0x2e7f ? 12.8 : 7.2), 0);
+// Cell text without the readings above it: furigana adds no width to a column.
+const cellText = (cell: Element): string => Array.from(cell.childNodes).map(node => node.nodeType === 3 ? node.textContent : /^(rt|rp)$/i.test(node.nodeName) ? '' : cellText(node as Element)).join('').trim();
 function phoneWidth(table: Element, tokensOnly: boolean) {
   const columns: number[] = [];
   for (const row of table.querySelectorAll('tr')) Array.from(row.children).forEach((cell, i) => {
-    const text = (cell.textContent || '').trim();
+    const text = cellText(cell);
     const runs = text.length <= 4 ? [text] : text.match(/[^\s\u2e80-\uffff]+|[\u2e80-\uffff]/g) || [];
     const need = Math.max(0, ...runs.map(textWidth), tokensOnly ? 0 : Math.min(textWidth(text), 64));
     columns[i] = Math.max(columns[i] || 0, need);
@@ -95,20 +97,22 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     table.querySelectorAll('thead th').forEach(th => th.setAttribute('scope', 'col'));
     const heads = Array.from(table.querySelectorAll('thead th')).map(th => (th.textContent || '').trim());
     const cells = Array.from(table.querySelectorAll('tbody td'));
-    const mean = cells.reduce((sum, td) => sum + (td.textContent || '').trim().length, 0) / Math.max(1, cells.length);
-    const english = source.startsWith('english-');
+    const mean = cells.reduce((sum, td) => sum + cellText(td).length, 0) / Math.max(1, cells.length);
     // Part-of-speech and question-number cells (形容詞, 第1問) otherwise wrap to one character per line on a phone.
-    if (english) table.querySelectorAll('th, td').forEach(cell => {
-      if ((cell.textContent || '').trim().length <= 4) cell.classList.add('short');
-      if ((cell.textContent || '').trim() === '') cell.classList.add('empty');
-      if (/[!-~]{24,}/.test(cell.textContent || '')) cell.classList.add('long-run'); // a URL may break anywhere
+    table.querySelectorAll('th, td').forEach(cell => {
+      const text = cellText(cell);
+      if (text.length <= 4) cell.classList.add('short');
+      if (text === '' && !cell.querySelector('img')) cell.classList.add('empty');
+      // A URL may break anywhere, and so may Japanese text: browsers overlook the breaks beside furigana when they size a column.
+      if (/[!-~]{24,}/.test(text) || (cell.querySelector('ruby') && !/[A-Za-z]{5,}/.test(text))) cell.classList.add('long-run');
     });
-    // Phones (style.css, below 640px): an English table either keeps its columns without a minimum width (table-fit) or, when
-    // the columns cannot fit, shows each row as a labelled card (table-stack), so nothing is hidden behind a sideways scroll.
+    // Phones (style.css, below 640px): a table either keeps its columns or, when they cannot fit, shows each row as a labelled
+    // card (table-stack), so nothing is hidden behind a sideways scroll.
     // Sentence tables of 4+ columns (rubrics, sample answers) always stack: they would squeeze to one word per line.
-    const stack = heads.length >= 4 && (mean >= 18 || (english && phoneWidth(table, !!table.closest('.passage')) > 326));
-    if (!stack && english) table.classList.add('table-fit');
-    if (!stack && english && heads.length >= 4) table.classList.add('table-dense');
+    const stack = heads.length >= 4 && (mean >= 18 || phoneWidth(table, !!table.closest('.passage')) > 326);
+    // A term of 8+ characters under one reading (日米修好通商条約) cannot break, so its table needs the smaller type as well.
+    const longTerm = Array.from(table.querySelectorAll('ruby')).some(ruby => cellText(ruby).length >= 8);
+    if (!stack && (heads.length >= 4 || longTerm)) table.classList.add('table-dense');
     if (stack) {
       if (mean < 18) table.classList.add('table-pairs');
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
@@ -118,6 +122,7 @@ export function render(source: string, markdown: string, sources: Set<string>, f
       table.querySelectorAll('tbody tr').forEach(tr => Array.from(tr.children).forEach((cell, i) => {
         cell.setAttribute('role', cell.localName === 'th' ? 'rowheader' : 'cell');
         if (heads[i]) cell.setAttribute('data-label', heads[i]);
+        if (cellText(cell).length > 40) cell.classList.add('wide'); // a sentence takes the whole row of a two-column card
       }));
     }
   }

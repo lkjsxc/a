@@ -115,3 +115,29 @@ test('unknown pages have a usable route back to the index', async ({ page }) => 
   await expect(page.locator('main h1')).toHaveText('ページが見つかりません');
   await page.locator('main a').click(); await expect(page).toHaveURL(/library\.html$/);
 });
+// Every published page, not a list: a table or other block that scrolls sideways hides its last columns on a phone.
+// The parts keep each test short; the root pages (contents, downloads) are the section ''.
+const sections: Record<string, { parts: number; least: number }> = { '': { parts: 1, least: 3 }, 'social-studies': { parts: 4, least: 85 }, '000005': { parts: 8, least: 175 }, 'english-g7': { parts: 3, least: 25 }, 'english-g8': { parts: 3, least: 15 }, 'english-g9': { parts: 3, least: 30 }, 'english-adult': { parts: 3, least: 60 } };
+test('the phone width tests cover every section', async ({ request }) => {
+  const sitemap = await (await request.get('sitemap.xml')).text();
+  const found = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => (m[1].split('/a/')[1] || '').split('/').slice(0, -1)[0] || ''));
+  expect([...found].sort()).toEqual(Object.keys(sections).sort());
+});
+for (const [section, { parts, least }] of Object.entries(sections)) for (let part = 0; part < parts; part++) test(`nothing scrolls sideways on phones: ${section || 'root'} part ${part + 1}`, async ({ page, request }) => {
+  const sitemap = await (await request.get('sitemap.xml')).text();
+  const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].split('/a/')[1] || '').filter(r => section ? r.startsWith(section + '/') : !r.includes('/'));
+  expect(routes.length).toBeGreaterThanOrEqual(least);
+  await page.route('**/*.mp3', r => r.abort());
+  const wide: string[] = [];
+  for (const route of routes.filter((_, i) => i % parts === part)) {
+    await page.goto(route);
+    await page.evaluate(() => document.querySelectorAll('.prose details').forEach(d => { (d as HTMLDetailsElement).open = true; }));
+    for (const width of [360, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      const found = await page.evaluate(() => [document.documentElement, ...document.querySelectorAll('main .table-scroll, main pre')]
+        .filter(el => el.clientWidth && el.scrollWidth > el.clientWidth + 1).map(el => (el.querySelector('th')?.textContent || el.localName).trim()));
+      if (found.length) wide.push(`${route} ${width}: ${found.length} (${found[0]})`);
+    }
+  }
+  expect(wide).toEqual([]);
+});
