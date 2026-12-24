@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 4602,
- "exact": 4336,
+ "files": 5442,
+ "exact": 5123,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -1031,14 +1031,6 @@
    "words": 1,
    "review": "One-word card: band and banned sound the same; the spelling is the only difference (2026-12-24)."
   },
-  "f02-l3": {
-   "expected": "one what do you enjoy doing on weekends a yes i enjoy it very much b i usually go hiking with friends c last weekend was great two did you use to live in northgate a yes for about five years b no i didn't use it c i am going to northgate tomorrow three why did you decide to take the class a last tuesday evening b yes i decided yesterday c to meet new people four do you want to join the guitar club a yes i joined a club last year b it depends on the day c the guitar is very new five is the photography class full a i am not sure let me ask at the front desk b yes i am full thanks c it is on saturday mornings",
-   "heard": "Number one, what do you enjoy doing on weekends? A. Yes, I enjoy it very much. B. I usually go hiking with friends. C. Last weekend was great. Number two, did you used to live in Northgate? A. Yes, for about five years. B. No, I didn't use it. C. I'm going to Northgate tomorrow. Number three, why did you decide to take the class? A. Last Tuesday evening. B. Yes, I decided yesterday. see to meet new people number four do you want to join the guitar club a yes I joined a club last year be it depends on the day see the guitar is very new number five is the photography class full a I'm not sure let me ask at the front desk be yes I'm full thanks see it's on Saturday mornings",
-   "errors": 6,
-   "words": 136,
-   "note": "second decode (VAD segmentation)",
-   "review": "Quick-reply track: option letters are written as words or run into the next word (A hey/eight, B be, C see/z); small.en writes \"used\" for \"use\" before \"to\". medium.en without VAD hears the whole track exactly (Woman = af_kore, 2026-12-24)."
-  },
   "f06-rp": {
    "expected": "lakeview hotel events office how can i help you sure how many people and what time have you held an event like this before if so how did it go last time i am sorry that day is almost full we only have our large room and it is eight hundred dollars let me see what i can do i can offer you two options the large room on your day for seven hundred dollars or a smaller room the day before for five hundred which would you choose and why alright would you like me to hold the room for you until friday",
    "heard": "Lakeview hotel events office. How can I help you? Sure. How many people in what time? Have you held an event like this before if so, how did it go last time? I'm sorry that day is almost full. We only have our large room and it's $800 Let me see what I can do I can offer you two options the large room on your day for seven hundred dollars or a smaller room the day before for 500 which would you choose and why? Alright, would you like me to hold the room for you until Friday?",
@@ -1225,13 +1217,6 @@
    ],
    "review": "small.en adds one \"Tom\", medium.en writes one \"and\" as \"an\"; no word is wrong in both (2026-12-24)."
   },
-  "w25-s1": {
-   "expected": "i watch this cartoon with my son every saturday have you seen the new episode yet she posted a short video of the festival i enjoy reading novels on the train the hero is my favorite character she used to play the violin in an orchestra he performed the song with a lot of emotion their performance on stage was amazing we saw an exhibition of old paintings the young artist won an important award",
-   "heard": "I watched this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award. forward.",
-   "errors": 2,
-   "words": 75,
-   "review": "An extra word after the last sentence; both models hear the last sentences exactly when the silence after them is cut off. small.en writes one \"watch\" as \"watched\", medium.en does not (2026-12-24)."
-  },
   "w26-l1": {
    "expected": "good evening mr lee that was a long debate yes honestly i have doubts about the mayor's plan is it really necessary have you read mary bell's letter she has clear evidence actually i have and i do not deny the facts but my customers come by car on sundays i see when do they come generally they come after three they buy big tables and sofas then let's consider a compromise no cars from ten to three that sounds realistic my customers can come after that besides many families will see your store that is a big advantage for me great i am going to meet mayor brown tomorrow and i will tell her our idea thank you kate basically it is a good plan i will stop criticizing it good evening mr lee that was a long debate yes honestly i have doubts about the mayor's plan is it really necessary have you read mary bell's letter she has clear evidence actually i have and i do not deny the facts but my customers come by car on sundays i see when do they come generally they come after three they buy big tables and sofas then let's consider a compromise no cars from ten to three that sounds realistic my customers can come after that besides many families will see your store that is a big advantage for me great i am going to meet mayor brown tomorrow and i will tell her our idea thank you kate basically it is a good plan i will stop criticizing it",
    "heard": "Good evening, Mr. Lee. That was a long debate. Yes, honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three. That sounds realistic. My customers can come after that. Besides, many families will see your store. That's a big advantage for me. Great. I'm going to meet Mayor Brown tomorrow and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it. Good evening, Mr. Lee. That was a long debate. Yes, honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three. That sounds realistic. My customers can come after that. Besides, many families will see your store. store. That's a big advantage for me. Great. I'm going to meet Mayor Brown tomorrow and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it.",
@@ -1301,6 +1286,16 @@
     7
    ]
   },
+  "c05-l2": {
+   "expected": "thanks for coming today i'd like to decide whether we should add a chat window to the lakeview hotel booking page sure before we talk about the tool it would help to know how many calls the hotel is still getting i checked with the hotel yesterday calls asking about bookings used to come in at about fifty a day since the page went live the number of those calls has fallen by forty percent to about thirty a day that is a big change what are guests still calling about mostly simple questions about parking and breakfast which a chat window could answer easily if we had added a chat window from the start we would have saved even more calls maybe but we cannot change that now let's think about what we do next the chat tool i looked at costs two hundred dollars a month i suggest that we test it for one month first so that we can see how many guests really use it that sounds sensible when could the test start we could start on monday june first that gives me enough time to set it up good one month should give us clear numbers i agree with a one month test but first could you check with carol west the hotel would have to answer the chats on weekends and they may not have enough staff good point i will email carol this afternoon and ask if her team can cover weekends great once she agrees i will start setting up the tool thanks both of you let's talk again next week thanks for coming today i'd like to decide whether we should add a chat window to the lakeview hotel booking page sure before we talk about the tool it would help to know how many calls the hotel is still getting i checked with the hotel yesterday calls asking about bookings used to come in at about fifty a day since the page went live the number of those calls has fallen by forty percent to about thirty a day that is a big change what are guests still calling about mostly simple questions about parking and breakfast which a chat window could answer easily if we had added a chat window from the start we would have saved even more calls maybe but we cannot change that now let's think about what we do next the chat tool i looked at costs two hundred dollars a month i suggest that we test it for one month first so that we can see how many guests really use it that sounds sensible when could the test start we could start on monday june first that gives me enough time to set it up good one month should give us clear numbers i agree with a one month test but first could you check with carol west the hotel would have to answer the chats on weekends and they may not have enough staff good point i will email carol this afternoon and ask if her team can cover weekends great once she agrees i will start setting up the tool thanks both of you let's talk again next week",
+   "heard": "Thanks for coming. Today I'd like to decide whether we should add a chat window to the Lakeview Hotel booking page. Sure. Before we talk about the tool, it would help to know how many calls the hotel is still getting. I checked with the hotel yesterday. Calls asking about bookings used to come in at about 50 a day. Since the page went live, the number of those calls has fallen by 40% to about 30 a day. That's a big change. What are guests still calling about? Mostly simple questions about parking and breakfast, which a chat window could answer easily. If we had added a chat window from the start, we would have saved even more calls. Maybe, but we can't change that now. Let's think about what we do next. The chat tool, I looked at costs $200 a month. I suggest that we test it for one month first, so that we can see how many guests really use it. it. That sounds sensible. When could the test start? We could start on Monday, June 1st. That gives me enough time to set it up. Good. One month should give us clear numbers. I agree with a one month test. But first, could you check with Carol West? The hotel would have to answer the chats on weekends and they may not have enough staff. Good point. I'll email Carol this afternoon and ask if her team can cover weekends. Great. Once she agrees, I'll start setting up the tool. Thanks both of you. Let's talk again next week. Thanks for coming. Today I'd like to decide whether we should add a chat window to the Lakeview Hotel booking page. Sure. Before we talk about the tool, it would help to know how many calls the hotel is still getting. I checked with the hotel yesterday. Calls asking about bookings used to come in at about 50 a day. Since the page went live, the number of those calls has fallen by 40% to about 30 a day. That's a big change. What are guests still calling about? Mostly simple questions about parking and breakfast, which a chat window could answer easily. If we had added a chat window from the start, we would have saved even more calls. Maybe, but we can't change that now. Let's think about what we do next. The chat tool, I looked at costs $200 a month. I suggest that we test it for one month first, so that we can see how many guests really use it. That sounds sensible. When could the test start? We could start on Monday, June 1st. That gives me enough time to set it up. Good. One month should give us clear numbers. I agree with a one month test, but first, could you check with Carol West? The hotel would have to answer the chats on weekends and they may not have enough staff. Good point. I'll email Carol this afternoon and ask if her team can cover weekends. Great. Once she agrees, I'll start setting up the tool. Thanks both of you. Let's talk again next week.",
+   "errors": 1,
+   "words": 538,
+   "errorsByPass": [
+    1,
+    0
+   ]
+  },
   "c05-rp": {
    "expected": "thanks for making time which project or plan are you going to tell me about great could you take about a minute to tell me where it stands what you'd do differently and what you'd like to do next what did the other people involved say about it i see but some people would say your idea will take too much time why do you think it is worth it oh sorry one more thing the room for tomorrow's meeting is booked twice someone must have made a mistake what do you suggest we do thanks could you send me a short summary when can i have it",
    "heard": "Thanks for making time. Which project or plan are you going to tell me about? Great. Could you take about a minute to tell me where it stands? What you do differently and what you'd like to do next? What did the other people involved say about it? I see but some people would say your idea will take too much time Why do you think it's worth it? Oh, sorry one more thing. The room for tomorrow's meeting is booked twice Someone must have made a mistake. What do you suggest we do? Thanks. Could you send me a short summary? When can I have it?",
@@ -1367,24 +1362,6 @@
    "errors": 2,
    "words": 118
   },
-  "ead-b03-036-w": {
-   "expected": "her",
-   "heard": "Parr!",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-b05-036-w": {
-   "expected": "early",
-   "heard": "Verily.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-b06-034-w": {
-   "expected": "her",
-   "heard": "Parr!",
-   "errors": 1,
-   "words": 1
-  },
   "ead-g05-015-w": {
    "expected": "per month",
    "heard": "per months.",
@@ -1409,6 +1386,270 @@
    "errors": 1,
    "words": 1
   },
+  "ead-w27-006-w": {
+   "expected": "affect",
+   "heard": "A fact.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w27-011-w": {
+   "expected": "lack",
+   "heard": "black",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w27-018-w": {
+   "expected": "heat",
+   "heard": "Hate",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w27-020-w": {
+   "expected": "mess",
+   "heard": "MASS",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w27-021-w": {
+   "expected": "effect",
+   "heard": "A fact.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w27-027-w": {
+   "expected": "achievement",
+   "heard": "Achievment",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w28-005-s": {
+   "expected": "she left her car at the bus stop and got a fifty dollar fine",
+   "heard": "She left her car at the bus stop and got a $50 fine.",
+   "errors": 1,
+   "words": 14
+  },
+  "ead-w28-010-w": {
+   "expected": "fee",
+   "heard": "See",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w28-032-w": {
+   "expected": "legal",
+   "heard": "ILLEGAL",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-007-w": {
+   "expected": "fence",
+   "heard": "Vance",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-013-w": {
+   "expected": "palace",
+   "heard": "PALLUS",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-015-s": {
+   "expected": "the ferry leaves the harbor at nine",
+   "heard": "The fairy leaves the harbor at nine.",
+   "errors": 1,
+   "words": 7
+  },
+  "ead-w29-021-w": {
+   "expected": "countryside",
+   "heard": "Contracide.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-027-w": {
+   "expected": "hill",
+   "heard": "till",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-029-w": {
+   "expected": "border",
+   "heard": "BORDERTH",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w29-033-w": {
+   "expected": "east",
+   "heard": "yeast",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w30-007-w": {
+   "expected": "settle",
+   "heard": "Saddle",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w30-022-w": {
+   "expected": "equal",
+   "heard": "An equal.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w30-033-w": {
+   "expected": "whether",
+   "heard": "Weather",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w30-034-w": {
+   "expected": "except",
+   "heard": "Accept.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w30-038-w": {
+   "expected": "either",
+   "heard": "Neither.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w31-029-w": {
+   "expected": "noticeable",
+   "heard": "Noticable.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w32-028-w": {
+   "expected": "noon",
+   "heard": "It's noon.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w32-029-s": {
+   "expected": "we woke up at four and watched the sunrise from the beach",
+   "heard": "We woke up at 4 and watched the sun rise from the beach.",
+   "errors": 2,
+   "words": 12
+  },
+  "ead-w32-036-s": {
+   "expected": "the printer ran out of paper again",
+   "heard": "The printer ran off paper again.",
+   "errors": 2,
+   "words": 7
+  },
+  "ead-w32-038-w": {
+   "expected": "set",
+   "heard": "Is that",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w33-010-w": {
+   "expected": "sum",
+   "heard": "Some.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w33-019-w": {
+   "expected": "weigh",
+   "heard": "Way",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w33-021-w": {
+   "expected": "extra",
+   "heard": "Next Ray",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w33-028-w": {
+   "expected": "numerous",
+   "heard": "Numerus.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w34-006-s": {
+   "expected": "i sent him three e mails but he never responded",
+   "heard": "I sent him three emails, but he never responded.",
+   "errors": 2,
+   "words": 10
+  },
+  "ead-w34-010-w": {
+   "expected": "warn",
+   "heard": "warned",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w34-021-w": {
+   "expected": "rumor",
+   "heard": "Ruma",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w34-025-s": {
+   "expected": "i attached the file to this email",
+   "heard": "I attach the file to this email.",
+   "errors": 1,
+   "words": 7
+  },
+  "ead-w34-033-w": {
+   "expected": "fluent",
+   "heard": "Affluent",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w34-039-s": {
+   "expected": "my father read a story aloud to us every night",
+   "heard": "My father read a story allowed to us every night.",
+   "errors": 1,
+   "words": 10
+  },
+  "ead-w34-039-w": {
+   "expected": "aloud",
+   "heard": "Allowed",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w35-012-w": {
+   "expected": "assign",
+   "heard": "A sign.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w35-017-w": {
+   "expected": "set up",
+   "heard": "Setup",
+   "errors": 2,
+   "words": 2
+  },
+  "ead-w35-027-w": {
+   "expected": "role",
+   "heard": "Roll",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w36-003-w": {
+   "expected": "flaw",
+   "heard": "Fly",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w36-008-w": {
+   "expected": "error",
+   "heard": "Zara",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w36-009-w": {
+   "expected": "hole",
+   "heard": "whole",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w36-028-w": {
+   "expected": "annoy",
+   "heard": "An eye.",
+   "errors": 2,
+   "words": 1
+  },
   "f01-l3": {
    "expected": "one how did your presentation go a i went by bus b not bad but i was nervous at first c yes it did two why were you late this morning a the train had already left when i got to the station b at nine fifteen c yes i was three had you met ms reed before the meeting a yes it was a big meeting b she is in the meeting room c no that was the first time four what time does the last train leave a it takes about an hour b i am not sure let's check the board c two tickets please five did the movie start on time a i do not know it had already started when we got there b yes it is a good time c at the theater",
    "heard": "1. How did your presentation go? A. I went by bus. B. Not bad, but I was nervous at first. C. Yes, it did. 2. Why were you late this morning? A. The train had already left when I got to the station. B. At 9.15. C. Yes, I was. Number 3. Had you met Ms. Reed before the meeting? A. Yes, it was a big meeting. B. She's in the meeting room. C. No, that was the first time. Number 4. What time does the last train leave? A. It takes about an hour. B. I'm not sure. Let's check the board. the board. Z2 tickets, please. Number 5 Did the movie start on time? A. I don't know. It had already started when we got there. B. Yes, it's a good time. C. At the theater Thanks for watching!",
@@ -1431,6 +1672,24 @@
    "heard": "Well, it didn't start well. I missed my train on Saturday morning. I was waiting for the bus to the station when my sister called. By the time I got to Riverside Station, the train had already left. First I went to the ticket office. Then I had breakfast at a cafe while I was waiting for the next train. No, I used the same ticket. I had bought a flexible ticket before the trip. It was beautiful, but it started to rain after I arrived. In In the end, my friends and I stayed at the hotel and played cards.",
    "errors": 1,
    "words": 100
+  },
+  "f02-l2": {
+   "expected": "hey sam you look really happy today did you do something fun this morning thanks alex i went swimming before work swimming really i thought you played tennis i used to play tennis every weekend but i stopped playing last year oh why did you stop i hurt my knee during a match my doctor said swimming was good for my knee so i decided to try it i am sorry to hear that is your knee better now much better thanks at first i wasn't sure about swimming but now i really enjoy it how often do you go three times a week on monday wednesday and friday mornings before work that is great where do you swim at the riverside community center actually i've decided to join their swimming club next month oh nice why did you decide to join a club i want to swim better and i'd also like to meet new people that sounds like a good plan do you want to come with me sometime they have a lane for beginners well i am not very good at swimming but i'd like to try great how about this saturday morning let's meet at the front desk at nine thirty saturday morning works for me see you then hey sam you look really happy today did you do something fun this morning thanks alex i went swimming before work swimming really i thought you played tennis i used to play tennis every weekend but i stopped playing last year oh why did you stop i hurt my knee during a match my doctor said swimming was good for my knee so i decided to try it i am sorry to hear that is your knee better now much better thanks at first i wasn't sure about swimming but now i really enjoy it how often do you go three times a week on monday wednesday and friday mornings before work that is great where do you swim at the riverside community center actually i've decided to join their swimming club next month oh nice why did you decide to join a club i want to swim better and i'd also like to meet new people that sounds like a good plan do you want to come with me sometime they have a lane for beginners well i am not very good at swimming but i'd like to try great how about this saturday morning let's meet at the front desk at nine thirty saturday morning works for me see you then",
+   "heard": "Hey, Sam, you look really happy today. Did you do something fun this morning? Thanks, Alex. I went swimming before work. Swimming? Really? I thought you played tennis. I used to play tennis every weekend, but I stopped playing last year. Oh, why did you stop? I hurt my knee during a match. My doctor said swimming was good for my knee, so I decided to try it. I'm sorry to hear that. Is your knee better now? Much better, thanks. At first I wasn't sure about swimming, but now I really enjoy it. How often do you go? Three times a week, on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. that sounds like a good plan do you want to come with me sometime they have a lane for beginners well i'm not very good at swimming but i'd like to try great how about this saturday morning let's meet at the front desk at 9 30 saturday morning works for me see you then hey sam you look really happy today did you do something fun this morning thanks alex i went swimming before swimming really I thought you played tennis I used to play tennis every weekend but I stopped playing last year oh why did you stop I hurt my knee during a match my doctor said swimming was good for my knee so I decided to try it I'm sorry to hear that is your knee better now much better thanks at first I wasn't sure about swimming but now I really enjoy it how often do you go Three times a week on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. That sounds like a good plan. Do you want to come with me sometime? They have a lane for beginners. Well, I'm not very good at swimming, but I'd like to try. Great. How about this Saturday morning? Let's meet at the front desk at 9.30. Saturday morning works for me. See you then.",
+   "errors": 1,
+   "words": 426,
+   "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    0,
+    1
+   ]
+  },
+  "f02-l3": {
+   "expected": "one what do you enjoy doing on weekends a yes i enjoy it very much b i usually go hiking with friends c last weekend was great two did you use to live in northgate a yes for about five years b no i didn't use it c i am going to northgate tomorrow three why did you decide to take the class a last tuesday evening b yes i decided yesterday c to meet new people four do you want to join the guitar club a yes i joined a club last year b it depends on the day c the guitar is very new five is the photography class full a i am not sure let me ask at the front desk b yes i am full thanks c it is on saturday mornings",
+   "heard": "Number one, what do you enjoy doing on weekends? A. Yes, I enjoy it very much. B. I usually go hiking with friends. C. Last weekend was great. Number two, did you used to live in Northgate? A. Yes, for about five years. B. No, I didn't use it. C. I'm going to Northgate tomorrow. Number three, why did you decide to take the class? A. Last Tuesday evening. B. Yes, I decided yesterday. see to meet new people number four do you want to join the guitar club yes I joined a club last year be it depends on the day see the guitar is very new number five is the photography class full hey I'm not sure let me ask at the front desk be yes I'm full thanks see it's on Saturday mornings",
+   "errors": 8,
+   "words": 136,
+   "note": "second decode (VAD segmentation)"
   },
   "f03-l1": {
    "expected": "alex have you read ms reed's notice about the year end event yes in my opinion the dinner at lakeview grill is the best option the food is great and it is close to the office i see your point but i do not think a dinner is a good idea for everyone it is the most expensive option and some people cannot stay out late because of their kids that is true what about the day trip to pine lake although the lake is beautiful it is very cold in december i think the cooking class is better why do you think so because everyone can do something together for example the northgate team took a class last year and they still talk about it that sounds interesting how does the class work we could split into small groups and each group could make one dish for a big shared dinner at the end sorry could you say that again each group makes one dish then we eat together oh i agree with you that sounds fun and it is cheaper so more people can come great let's both vote for the cooking class",
@@ -1472,7 +1731,7 @@
   },
   "f05-l1": {
    "expected": "alex do you know the woman who is standing by the window yes that is mia she is the person who organized tonight's event oh so the email that we got last week was from her that is right she works at the community center this is the building where we had our team event last year i remember by the way we need someone who can help with the northgate project for three months do you know anyone actually i do my friend ken is a designer who used to work at a travel company has he had much experience with projects that have short deadlines and a lot of different clients sorry could you say that again is he good at working fast yes he is he made the website i showed you last month the one with the map i really liked it that is the one i will send you his email address great let's talk to mia first though she knows everyone here",
-   "heard": "Alex, do you know the woman who is standing by the window? Yes, that's Mia. She's the person who organized tonight's event. Oh, so the email that we got last week was from her. That's right. She works at the community center. This is the building where we had our team event last year. I remember, by the way, we need someone who can help with the Northgate project for three months. Do you know anyone? Actually, I do. My friend Ken is a designer who used to work at a travel company. Has he had much experience with projects that have short deadlines and a lot of different clients? Sorry, could you say that again? Is he good at working fast? Yes, he is. He made the website I showed you last month. The one with the map, I really liked it. That's the one. I'll send you his email address. Great, let's talk to Mia first though. She knows everyone here. For more information visit www.fema.gov",
+   "heard": "Alex, do you know the woman who is standing by the window? Yes, that's Mia. She's the person who organized tonight's event. Oh, so the email that we got last week was from her. That's right. She works at the community center. This is the building where we had our team event last year. I remember, by the way, we need someone who can help with the Northgate project for three months. Do you know anyone? Actually, I do. My friend Ken is a designer who used to work at a travel company. Has he had much experience with projects that have short deadlines and a lot of different clients? Sorry, could you say that again? Is he good at working fast? Yes, he is. He made the website I showed you last month. The one with the map, I really liked it. That's the one. I'll send you his email address. Great. Let's talk to Mia first, though. She knows everyone here. For more information, visit www.fema.gov",
    "errors": 7,
    "words": 168
   },
@@ -1672,12 +1931,12 @@
   },
   "g05-l4": {
    "expected": "good morning everyone thank you for coming to today's all staff meeting first i want to thank all of you for your hard work over the past two months at last week's management meeting the directors were pleased with the first results of the new customer system which started on december first as many of you know the number of online bookings has tripled since november today i want to share what our customer call figures show and explain our next step please look at the table on your handout which compares customer calls in december and january overall the number of calls fell significantly calls about booking page problems dropped by forty percent as customers got used to the new page even better calls about changing a booking fell by half because customers can now change bookings themselves on the page as a result staff working at the front desk now spend much less time on the phone however not every number went down calls in one area went up by a quarter which tells us that the system is not easy enough there to fix this from monday march second nora's team who built the help pages will add a new step by step guide for that area you will also notice that the number of calls about prices rose a little that is normal after the new prices in january and we expect those calls to fall again soon before we finish i have one request for everyone here we've prepared a short online survey about the new system which takes about two minutes please fill it in by friday february twenty seventh so that we can use your ideas in our march review thank you good morning everyone thank you for coming to today's all staff meeting first i want to thank all of you for your hard work over the past two months at last week's management meeting the directors were pleased with the first results of the new customer system which started on december first as many of you know the number of online bookings has tripled since november today i want to share what our customer call figures show and explain our next step please look at the table on your handout which compares customer calls in december and january overall the number of calls fell significantly calls about booking page problems dropped by forty percent as customers got used to the new page even better calls about changing a booking fell by half because customers can now change bookings themselves on the page as a result staff working at the front desk now spend much less time on the phone however not every number went down calls in one area went up by a quarter which tells us that the system is not easy enough there to fix this from monday march second nora's team who built the help pages will add a new step by step guide for that area you will also notice that the number of calls about prices rose a little that is normal after the new prices in january and we expect those calls to fall again soon before we finish i have one request for everyone here we've prepared a short online survey about the new system which takes about two minutes please fill it in by friday february twenty seventh so that we can use your ideas in our march review thank you",
-   "heard": "Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40% as customers got used to the new page. Even better, calls about changing a booking fell by half because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March 2nd, Nora's team who built the help pages will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27, so that we can use your ideas in our March review. Thank you. Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40% as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this from Monday, March 2, Nora's team who built the help pages will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27, so that we can use your ideas in our March review. Thank you.",
-   "errors": 4,
+   "heard": "Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40 percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March 2, Nora's team who built the help pages will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27, so that we can use your ideas in our March review. Thank you. Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December 1st. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by 40% as customers got used to the new page. Even better, calls about changing a booking fell by half because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this from Monday, March 2nd, Nora's team who built the help pages will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February 27, so that we can use your ideas in our March review. Thank you.",
+   "errors": 3,
    "words": 578,
    "errorsByPass": [
     2,
-    2
+    1
    ]
   },
   "g06-l1": {
@@ -1953,6 +2212,85 @@
     1,
     1
    ]
+  },
+  "w25-s1": {
+   "expected": "i watch this cartoon with my son every saturday have you seen the new episode yet she posted a short video of the festival i enjoy reading novels on the train the hero is my favorite character she used to play the violin in an orchestra he performed the song with a lot of emotion their performance on stage was amazing we saw an exhibition of old paintings the young artist won an important award",
+   "heard": "I watched this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award. For more information, visit www.fema.gov",
+   "errors": 8,
+   "words": 75
+  },
+  "w28-l1": {
+   "expected": "good morning kate i read your notice about the music room good morning david do you have any questions yes two first do you supply a drum set i am sorry we do not but we permit drums before seven so you can bring yours only before seven is that a strict rule yes it is the art class in the next room begins at seven i see second my friend ken is not a member do i need permission to bring him no you do not we allow one guest but you are responsible for him that is fair does my fee include a guest no it does not a guest pass is three dollars a day you can request one here thank you then i'd like to reserve the room for friday at five certainly the limit is two hours so you can use it from five to seven good morning kate i read your notice about the music room good morning david do you have any questions yes two first do you supply a drum set i am sorry we do not but we permit drums before seven so you can bring yours only before seven is that a strict rule yes it is the art class in the next room begins at seven i see second my friend ken is not a member do i need permission to bring him no you do not we allow one guest but you are responsible for him that is fair does my fee include a guest no it does not a guest pass is three dollars a day you can request one here thank you then i'd like to reserve the room for friday at five certainly the limit is two hours so you can use it from five to seven",
+   "heard": "Good morning, Kate. I read your notice about the music room. Good morning, David. Do you have any questions? Yes, too. First, do you supply a drum set? I'm sorry, we don't, but we permit drums before seven so you can bring yours. Only before seven? Is that a strict rule? Yes, it is. The art class in the next room begins at seven. I see. Second, my friend Ken isn't a member. Do I need permission to bring him? No, you don't. We allow one guest, but you're responsible for him. That's fair. Does my fee include a guest? No, it doesn't. A guest pass is three dollars a day. You can request one here. Thank you. Then I'd like to reserve the room for Friday at five. Certainly. The limit is two hours, so you can use it from five to seven. Good morning, Kate. I read your notice about the music room. Good morning, David. Do you have any questions? Yes, too. First, do you supply a drum set? I'm sorry, we don't, but we permit drums before seven so you can bring yours. Only before seven? Is that a strict rule? Yes, it is. The art class in the next room begins at seven. I see. Second, my friend Ken isn't a member. Do I need permission to bring him? No, you don't. We allow one guest, but you're responsible for him. That's fair. Does my fee include a guest? No, it doesn't. A guest pass is three dollars a day. You can request one here. Thank you. Then I'd like to reserve the room for Friday at five. Certainly. The limit is two hours, so you can use it from five to seven.",
+   "errors": 2,
+   "words": 302,
+   "errorsByPass": [
+    1,
+    1
+   ]
+  },
+  "w29-l1": {
+   "expected": "good morning rosa come and see the view from the balcony good morning luis oh i can see the harbor and what is that big building that is the stadium it is very noisy when there's a game and is that a fire station next to it yes it is but basically this is a quiet neighborhood i am not so certain about that so where do you park your car there's a garage on the opposite side of the street i pay a small fee every month i see and where is your washing machine it is in the basement the rules are strict we cannot use it after nine at night so the stadium is noisy but the basement is quiet exactly let's go downstairs i will show you the yard and then we will go downtown great my camera is in the hallway i need some pictures for my article good morning rosa come and see the view from the balcony good morning luis oh i can see the harbor and what is that big building that is the stadium it is very noisy when there's a game and is that a fire station next to it yes it is but basically this is a quiet neighborhood i am not so certain about that so where do you park your car there's a garage on the opposite side of the street i pay a small fee every month i see and where is your washing machine it is in the basement the rules are strict we cannot use it after nine at night so the stadium is noisy but the basement is quiet exactly let's go downstairs i will show you the yard and then we will go downtown great my camera is in the hallway i need some pictures for my article",
+   "heard": "Good morning Rosa come and see the view from the balcony good morning Louise. Oh, I can see the harbor And what's that big building? That's the stadium. It's very noisy when there's a game and is that a fire station next to it? Yes, it is, but basically this is a quiet neighborhood. I'm not so certain about that So where do you park your car? There's a garage on the opposite side of the street. I pay a small fee every month I see. And where's your washing machine? It's in the basement. The rules are strict. We can't use it after nine at night. So the stadium is noisy, but the basement is quiet. Exactly. Let's go downstairs. I'll show you the yard and then we'll go downtown. Great. My camera is in the hallway. I need some pictures for my article. Good morning, Rosa. Come and see the view from the balcony. Good morning, Luis. Oh, I can see the harbor. And what's that big building? That's the stadium. It's very noisy when there's a game. And is that a fire station next to it? Yes, it is. But basically, this is a quiet neighborhood. I'm not so certain about that. So where do you park your car? There's a garage on the opposite side of the street. I pay a small fee every month. I see. And where's your washing machine? It's in the basement. The rules are strict. We can't use it after nine at night. So the stadium is noisy, but the basement is quiet. Exactly. Let's go downstairs. I'll show you the yard and then we'll go downtown. Great. My camera is in the hallway. I need some pictures for my article.",
+   "errors": 1,
+   "words": 306,
+   "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    1,
+    0
+   ]
+  },
+  "w29-r1": {
+   "expected": "i am rosa diaz my friend emi sato a reporter at this newspaper asked me to write about bayport my brother luis lives there and i visited him last weekend bayport is a historic town on the coast two hours south of lakeview by car on saturday we started downtown in the central district near the harbor the palace there is surrounded by a beautiful garden it is used as a museum now and the best paintings are upstairs the cafeteria downstairs is not fancy but the fish soup is delicious after lunch we walked up a hill to the old lighthouse from there we saw the ocean to the east and a green valley to the west it was an amazing experience bayport does not have any skyscrapers or big malls but i think that is an advantage if you like old towns and fresh fish you will love it",
+   "heard": "I'm Rosa Diaz. My friend Emmy Sotto, a reporter at this newspaper, asked me to write about Bayport. My brother, Luis, lives there, and I visited him last weekend. Bayport is a historic town on the coast, two hours south of Lakeview by car. On Saturday, we started downtown, in the central district near the harbor. The palace there is surrounded by a beautiful garden. It's used as a museum now, and the best paintings are upstairs. The cafeteria downstairs isn't fancy, but the fish soup is delicious. After lunch, we walked up a hill to the old lighthouse. From there, we saw the ocean to the east and a green valley to the west. It was an amazing experience. Bayport doesn't have any skyscrapers or big malls, but I think that's an advantage. If you like old towns and fresh fish, you'll love it.",
+   "errors": 1,
+   "words": 151
+  },
+  "w29-s1": {
+   "expected": "the bathroom is upstairs at the end of the hallway take the escalator down to the basement let's go downtown after lunch my parents live in a quiet suburb north of the city there was a lot of excitement at the stadium this fence gives us some privacy in the yard is there a playground in your neighborhood this monument celebrates the birth of our town there was great sadness in the valley after the flood this highway goes to the west coast",
+   "heard": "The bathroom is upstairs at the end of the hallway. Take the escalator down to the basement. Let's go downtown after lunch. My parents live in a quiet suburb north of the city. There was a lot of excitement at the stadium. This fence gives us some privacy in the yard. Is there a playground in your neighborhood? This monument celebrates the birth of our town. There was great sadness in the valley after the flood. grid. This highway goes to the west coast.",
+   "errors": 1,
+   "words": 83
+  },
+  "w30-r1": {
+   "expected": "hello tom this is mary bell your neighbor i enjoy your music and i do not want a conflict with you but we have a problem i am a nurse and i work at night i do not know whether you are aware of that i usually sleep from two in the afternoon until eight even though i close my windows i wake up when your band practices at six i cannot do my job well unless i sleep i do not oppose your practice but i must be firm about one condition please do not play between two and eight except on saturdays i can make an exception then because i do not work on saturday nights even if you are loud all afternoon i will not complain i am willing to be flexible so please do not hesitate to visit me any morning my phone number is on the envelope in case you are busy i am sure we can have both music and peace in our neighborhood",
+   "heard": "Hello, Tom. This is Mary Bell, your neighbor. I enjoy your music and I don't want a conflict with you, but we have a problem. I'm a nurse and I work at night. I don't know whether you're aware of that. I usually sleep from two in the afternoon until eight. Even though I close my windows, I wake up when your band practices at six. I can't do my job well unless I sleep. I don't oppose your practice, but I must be firm about one condition. Please Please don't play between two and eight, except on Saturdays. I can make an exception then because I don't work on Saturday nights. Even if you're loud all afternoon, I won't complain. I'm willing to be flexible, so please don't hesitate to visit me any morning. My phone number is on the envelope in case you're busy. I'm sure we can have both music and peace in our neighborhood.",
+   "errors": 1,
+   "words": 170
+  },
+  "w31-l1": {
+   "expected": "hello emi i read your story about the mountains it was very enjoyable thank you david that night was stressful but now it is a good memory i'd like to stay there next month is it difficult to get there it is a little inconvenient the bus is reliable but it comes only twice a day i see should i take my big camera it is quite valuable no your phone will be fine take a reusable bottle and a warm jacket in case it is cold okay do i need a guidebook no my guidebook was useless because the map was incorrect contact missus hill the owner and ask for her map that is helpful did anything happen that is not in your story yes missus hill has a playful dog it took ken's boots and hid them under my bed oh no was ken unhappy about that not at all he laughed and said good dog those boots are too painful hello emi i read your story about the mountains it was very enjoyable thank you david that night was stressful but now it is a good memory i'd like to stay there next month is it difficult to get there it is a little inconvenient the bus is reliable but it comes only twice a day i see should i take my big camera it is quite valuable no your phone will be fine take a reusable bottle and a warm jacket in case it is cold okay do i need a guidebook no my guidebook was useless because the map was incorrect contact missus hill the owner and ask for her map that is helpful did anything happen that is not in your story yes missus hill has a playful dog it took ken's boots and hid them under my bed oh no was ken unhappy about that not at all he laughed and said good dog those boots are too painful",
+   "heard": "Hello, Emmy. I read your story about the mountains. It was very enjoyable. Thank you, David. That night was stressful, but now it's a good memory. I'd like to stay there next month. Is it difficult to get there? It's a little inconvenient. The bus is reliable, but it comes only twice a day. I see. Should I take my big camera? It's quite valuable. No, your phone will be fine. Take a reusable bottle and a warm jacket in case it's cold. cold. Okay, do I need a guidebook? No, my guidebook was useless because the map was incorrect. Contact Mrs. Hill, the owner, and ask for her map. That's helpful. Did anything happen that isn't in your story? Yes, Mrs. Hill has a playful dog. It took Ken's boots and hid them under my bed. Oh, no. Was Ken unhappy about that? Not at all. He laughed and said, good dog those boots are too painful hello Emmy I read your story about the mountains it was very enjoyable thank you David that night was stressful but now it's a good memory I'd like to stay there next month is it difficult to get there it's a little inconvenient the bus is reliable but it comes only twice a day I see should I take my big camera it's quite valuable No, your phone will be fine. Take a reusable bottle and a warm jacket in case it's cold. Okay, do I need a guidebook? No, my guidebook was useless because the map was incorrect. Contact Mrs. Hill, the owner, and ask for her map. That's helpful. Did anything happen that isn't in your story? Yes, Mrs. Hill has a playful dog. It took Ken's boots and hid them under my bed. Oh no, was Ken unhappy about that? Not at all, he laughed and said, Good dog, those boots are too painful.",
+   "errors": 1,
+   "words": 326,
+   "errorsByPass": [
+    1,
+    0
+   ]
+  },
+  "w31-s1": {
+   "expected": "thank you your advice was very helpful she is always reliable no matter what i was born here and i had a peaceful childhood the plan is acceptable but this step is unnecessary this chair is uncomfortable can i use that one that time is inconvenient for me is there an alternative the concert was enjoyable and the tickets were affordable i am sorry that was a careless mistake the view from the skyscraper was unbelievable my grandfather's violin is priceless to me",
+   "heard": "Thank you. Your advice was very helpful She's always reliable no matter what I was born here, and I had a peaceful childhood The plan is acceptable, but this step is unnecessary This chair is uncomfortable. Can I use that one that time is inconvenient for me? Is there an alternative? The concert was enjoyable and the tickets were affordable. I'm sorry. That was a careless mistake mistake. The view from the skyscraper was unbelievable. My grandfather's violin is priceless to me.",
+   "errors": 1,
+   "words": 83
+  },
+  "w36-r1": {
+   "expected": "hello mr lee this is rosa diaz i am sorry to bother you but there's a problem with my dining table i bought it at your store last saturday and it was delivered yesterday i've bought chairs from you before and their quality was excellent but this table disappointed me it has two flaws and does not meet that standard i thought there was dirt on the top but it was a deep scratch there's also a crack in one leg the delivery workers were polite and waited patiently while i examined the table but the box was badly torn and it had a hole in one side most of the paper inside was missing i do not think the table was packed properly my younger sister is visiting in ten days would it be possible to replace the table before then if you could investigate the cause and reply promptly i'd be grateful",
+   "heard": "Hello, Mr. Lee, this is Rose Adiez. I'm sorry to bother you, but there's a problem with my dining table. I bought it at your store last Saturday, and it was delivered yesterday. I've bought chairs from you before, and their quality was excellent, but this table disappointed me. It has two flaws and doesn't meet that standard. I thought there was dirt on the top, but it was a deep scratch. There's also a crack in one leg. The delivery workers were polite and waited patiently while I examined the table. But the box was badly torn, and it had a hole in one side. Most of the paper inside was missing. I don't think the table was packed properly. My younger sister is visiting in ten days. Would it be possible to replace the table before then? If you could investigate the cause and reply promptly, I'd be grateful.",
+   "errors": 2,
+   "words": 154
+  },
+  "w36-s1": {
+   "expected": "this glass has a small flaw this hotel does not meet our standards the meeting was poorly organized i am terribly sorry about the error this milk has an awful smell is this bag genuine leather thank you for your patience and cooperation our sales were terrible so we need a new strategy i've called them repeatedly but nobody answers she deserves an award for her contribution",
+   "heard": "This glass has a small floor. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution.",
+   "errors": 1,
+   "words": 67
+  },
+  "w36-s1-r": {
+   "expected": "this glass has a small flaw this hotel does not meet our standards the meeting was poorly organized i am terribly sorry about the error this milk has an awful smell is this bag genuine leather thank you for your patience and cooperation our sales were terrible so we need a new strategy i've called them repeatedly but nobody answers she deserves an award for her contribution",
+   "heard": "This glass has a small floor. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution.",
+   "errors": 1,
+   "words": 67
   }
  },
  "passed": false

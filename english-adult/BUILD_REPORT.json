@@ -909,6 +909,36 @@
    "total": 70
   },
   {
+   "id": "w27",
+   "title": "原因と結果",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w28",
+   "title": "規則とサービス",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "f04",
    "title": "お知らせを読んで伝える（受け身・says that・asked us to）",
    "group": "B1 自立",
@@ -922,6 +952,36 @@
     "check": 3
    },
    "total": 70
+  },
+  {
+   "id": "w29",
+   "title": "場所と建物",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w30",
+   "title": "賛成と条件",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "f05",
@@ -939,6 +999,36 @@
    "total": 70
   },
   {
+   "id": "w31",
+   "title": "形容詞の形（-ful・-less・-able・un-・in-）",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w32",
+   "title": "時と順序",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "f06",
    "title": "条件を出して交渉する（if：現実の条件と仮定・Would it be possible to ~?）",
    "group": "B1 自立",
@@ -952,6 +1042,36 @@
     "check": 3
    },
    "total": 70
+  },
+  {
+   "id": "w33",
+   "title": "量と変化",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w34",
+   "title": "伝える・やりとりする",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "c04",
@@ -982,6 +1102,36 @@
     "check": 3
    },
    "total": 80
+  },
+  {
+   "id": "w35",
+   "title": "計画を進める",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w36",
+   "title": "品質と苦情",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "g02",
@@ -1285,19 +1435,19 @@
   }
  ],
  "counts": {
-  "units": 88,
-  "cards": 2072,
-  "ankiCards": 4144,
-  "apkgMedia": 4144,
-  "siteAudio": 458,
-  "siteAudioSeconds": 34733.5,
+  "units": 98,
+  "cards": 2472,
+  "ankiCards": 4944,
+  "apkgMedia": 4944,
+  "siteAudio": 498,
+  "siteAudioSeconds": 37454.4,
   "diagrams": 66,
-  "listening_tracks": 268,
-  "practice_basic": 1171,
-  "practice_items": 3619,
-  "practice_standard": 730,
-  "reading_passages": 114,
-  "speaking_tracks": 146
+  "listening_tracks": 278,
+  "practice_basic": 1371,
+  "practice_items": 4079,
+  "practice_standard": 810,
+  "reading_passages": 124,
+  "speaking_tracks": 166
  },
  "audio": [
   {
@@ -2072,8 +2222,8 @@
    "id": "c04-l1",
    "file": "audio/c04-l1.mp3",
    "kind": "listening",
-   "duration": 120.38,
-   "key": "18c2b059c1d2a97cb3658fce7bc91942cf130af9e9d06e64b6ba33627b3ab664",
+   "duration": 120.67,
+   "key": "c4c0e58121ef1e88b3cc253f65627da0817cc50d4144463e3d879c785eef7825",
    "transcript": "Good morning, Sam. How was the photography workshop in Northgate on Saturday? It was great, although I had a small problem at the start. Oh no. What happened? My bus was twenty minutes late. By the time I got there, the first class had already started. That sounds stressful. What happened next? The teacher was very kind. She found me a seat, and after the class we walked around the town. Did you take a lot of pictures? Yes. I really enjoyed walking around and taking pictures of people at the market. So you're interested in photography? Yes. I used to take photos with a film camera when I was a student, but I stopped after I started working. These days I only use my phone. Are you going to keep taking photos now? Yes. I've decided to join the photography club at the Riverside Community Center. That sounds great. You'll have to show me your pictures sometime. Good morning, Sam. How was the photography workshop in Northgate on Saturday? It was great, although I had a small problem at the start. Oh no. What happened? My bus was twenty minutes late. By the time I got there, the first class had already started. That sounds stressful. What happened next? The teacher was very kind. She found me a seat, and after the class we walked around the town. Did you take a lot of pictures? Yes. I really enjoyed walking around and taking pictures of people at the market. So you're interested in photography? Yes. I used to take photos with a film camera when I was a student, but I stopped after I started working. These days I only use my phone. Are you going to keep taking photos now? Yes. I've decided to join the photography club at the Riverside Community Center. That sounds great. You'll have to show me your pictures sometime."
   },
   {
@@ -2120,8 +2270,8 @@
    "id": "c05-l2",
    "file": "audio/c05-l2.mp3",
    "kind": "listening",
-   "duration": 185.04,
-   "key": "5268b524c5dcc13c62a744a02d9e5ccceb4e2c7b3dd09494a58b99d8f7a40e74",
+   "duration": 184.82,
+   "key": "d3f76c2346d06789f4e1b6275d615bd33a98015a925512593f3771d619317b9e",
    "transcript": "Thanks for coming. Today I'd like to decide whether we should add a chat window to the Lakeview Hotel booking page. Sure. Before we talk about the tool, it would help to know how many calls the hotel is still getting. I checked with the hotel yesterday. Calls asking about bookings used to come in at about fifty a day. Since the page went live, the number of those calls has fallen by forty percent, to about thirty a day. That's a big change. What are guests still calling about? Mostly simple questions about parking and breakfast, which a chat window could answer easily. If we had added a chat window from the start, we would have saved even more calls. Maybe, but we can't change that now. Let's think about what we do next. The chat tool I looked at costs two hundred dollars a month. I suggest that we test it for one month first, so that we can see how many guests really use it. That sounds sensible. When could the test start? We could start on Monday, June first. That gives me enough time to set it up. Good. One month should give us clear numbers. I agree with a one-month test. But first, could you check with Carol West? The hotel would have to answer the chats on weekends, and they may not have enough staff. Good point. I'll e-mail Carol this afternoon and ask if her team can cover weekends. Great. Once she agrees, I'll start setting up the tool. Thanks, both of you. Let's talk again next week. Thanks for coming. Today I'd like to decide whether we should add a chat window to the Lakeview Hotel booking page. Sure. Before we talk about the tool, it would help to know how many calls the hotel is still getting. I checked with the hotel yesterday. Calls asking about bookings used to come in at about fifty a day. Since the page went live, the number of those calls has fallen by forty percent, to about thirty a day. That's a big change. What are guests still calling about? Mostly simple questions about parking and breakfast, which a chat window could answer easily. If we had added a chat window from the start, we would have saved even more calls. Maybe, but we can't change that now. Let's think about what we do next. The chat tool I looked at costs two hundred dollars a month. I suggest that we test it for one month first, so that we can see how many guests really use it. That sounds sensible. When could the test start? We could start on Monday, June first. That gives me enough time to set it up. Good. One month should give us clear numbers. I agree with a one-month test. But first, could you check with Carol West? The hotel would have to answer the chats on weekends, and they may not have enough staff. Good point. I'll e-mail Carol this afternoon and ask if her team can cover weekends. Great. Once she agrees, I'll start setting up the tool. Thanks, both of you. Let's talk again next week."
   },
   {
@@ -2792,16 +2942,16 @@
    "id": "f02-l1",
    "file": "audio/f02-l1.mp3",
    "kind": "listening",
-   "duration": 64.27,
-   "key": "64ea77868cc84fcd3e0659fd4a8f65c9817ed819ad6413b78b338834c8946319",
+   "duration": 64.44,
+   "key": "c6e3b9622b4ade008e43a991bffebf4f955bf729fe33bc5ec87c2a73b976a3ec",
    "transcript": "Hi. How can I help you? Hi. I'm interested in taking a cooking class. Are there any evening classes? Yes. Cooking Basics starts next Tuesday. Have you cooked much before? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I see. So why do you want to take the class now? I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. That's a great reason. What do you enjoy doing in your free time? I enjoy walking by the river, and I'm good at taking photos. Oh, then you might also enjoy our photography walk. It meets on Saturday mornings, and the group takes pictures around the old town. Sorry, could you say that again? We have a photo class on Saturday mornings. Thanks. I've decided to start with cooking, but I'll think about it. Sure. Could you fill out this form? You need to bring an apron to the first class. No problem. I'm looking forward to it."
   },
   {
    "id": "f02-l2",
    "file": "audio/f02-l2.mp3",
    "kind": "listening",
-   "duration": 155.16,
-   "key": "a03889852d43b61cf1a29d64581ce5e047ddcea0edf12afa5ba245ad45e40189",
+   "duration": 155.21,
+   "key": "923a578d571eeba3aecea5b656ac4a6e732c3a56255baed1a1c434acffb6f411",
    "transcript": "Hey, Sam. You look really happy today. Did you do something fun this morning? Thanks, Alex. I went swimming before work. Swimming? Really? I thought you played tennis. I used to play tennis every weekend, but I stopped playing last year. Oh, why did you stop? I hurt my knee during a match. My doctor said swimming was good for my knee, so I decided to try it. I'm sorry to hear that. Is your knee better now? Much better, thanks. At first I wasn't sure about swimming, but now I really enjoy it. How often do you go? Three times a week, on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. That sounds like a good plan. Do you want to come with me sometime? They have a lane for beginners. Well, I'm not very good at swimming, but I'd like to try. Great. How about this Saturday morning? Let's meet at the front desk at nine thirty. Saturday morning works for me. See you then. Hey, Sam. You look really happy today. Did you do something fun this morning? Thanks, Alex. I went swimming before work. Swimming? Really? I thought you played tennis. I used to play tennis every weekend, but I stopped playing last year. Oh, why did you stop? I hurt my knee during a match. My doctor said swimming was good for my knee, so I decided to try it. I'm sorry to hear that. Is your knee better now? Much better, thanks. At first I wasn't sure about swimming, but now I really enjoy it. How often do you go? Three times a week, on Monday, Wednesday, and Friday mornings before work. That's great. Where do you swim? At the Riverside Community Center. Actually, I've decided to join their swimming club next month. Oh, nice. Why did you decide to join a club? I want to swim better, and I'd also like to meet new people. That sounds like a good plan. Do you want to come with me sometime? They have a lane for beginners. Well, I'm not very good at swimming, but I'd like to try. Great. How about this Saturday morning? Let's meet at the front desk at nine thirty. Saturday morning works for me. See you then."
   },
   {
@@ -2809,7 +2959,7 @@
    "file": "audio/f02-l3.mp3",
    "kind": "listening",
    "duration": 70.39,
-   "key": "c6b1bb5b2bdb060b39c9ff5cb98b5e2adb8f03b32928d35321f0b29579467ce0",
+   "key": "3670e154204f69fc44f855c4de0967f782523465158e4d8aa38133f2746d4dec",
    "transcript": "Number one. What do you enjoy doing on weekends? A. Yes, I enjoy it very much. B. I usually go hiking with friends. C. Last weekend was great. Number two. Did you use to live in Northgate? A. Yes, for about five years. B. No, I didn't use it. C. I'm going to Northgate tomorrow. Number three. Why did you decide to take the class? A. Last Tuesday evening. B. Yes, I decided yesterday. C. To meet new people. Number four. Do you want to join the guitar club? A. Yes, I joined a club last year. B. It depends on the day. C. The guitar is very new. Number five. Is the photography class full? A. I'm not sure. Let me ask at the front desk. B. Yes, I'm full, thanks. C. It's on Saturday mornings."
   },
   {
@@ -2840,16 +2990,16 @@
    "id": "f02-s1",
    "file": "audio/f02-s1.mp3",
    "kind": "speaking",
-   "duration": 31.01,
-   "key": "04a8c6e6f74b7d688a6a0cea605f0fac92c53f0d73d1e00a7fd8302b4077d49f",
+   "duration": 31.15,
+   "key": "9e8e0ac6f0b0ad9a85d852246cee5fbba5286a480f2d53b321e2ec8fb94ad531",
    "transcript": "Hi. I'm interested in taking a cooking class. Are there any evening classes? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. I enjoy walking by the river, and I'm good at taking photos. Thanks. I've decided to start with cooking, but I'll think about it. No problem. I'm looking forward to it."
   },
   {
    "id": "f02-s1-r",
    "file": "audio/f02-s1-r.mp3",
    "kind": "repeat",
-   "duration": 83.78,
-   "key": "5b7fe9a970549d37fff6d5847f300ed8e8bc46deb22c3a45f30a4fce988a2fd9",
+   "duration": 83.95,
+   "key": "469ed9720634aa9348a27a9cd126d939dd6068ffe06697b3910d0e540582e83a",
    "transcript": "Hi. I'm interested in taking a cooking class. Are there any evening classes? Not really. I used to cook with my grandmother when I was a child, but I stopped cooking after I started working. I want to eat healthier food, and I'd like to cook for my friends. I also want to join a class to meet new people. I enjoy walking by the river, and I'm good at taking photos. Thanks. I've decided to start with cooking, but I'll think about it. No problem. I'm looking forward to it."
   },
   {
@@ -2984,8 +3134,8 @@
    "id": "f05-l1",
    "file": "audio/f05-l1.mp3",
    "kind": "listening",
-   "duration": 55.66,
-   "key": "7fd4dcff4275bb699892c5da77029de7338185f2c33181dd7e33529a9ad8e36a",
+   "duration": 55.61,
+   "key": "3859f28fd5981fab4063e60c4bf77f6ae871df25d3bec1dd4a4e8917a82566ff",
    "transcript": "Alex, do you know the woman who is standing by the window? Yes, that's Mia. She's the person who organized tonight's event. Oh, so the e-mail that we got last week was from her? That's right. She works at the community center. This is the building where we had our team event last year. I remember. By the way, we need someone who can help with the Northgate project for three months. Do you know anyone? Actually, I do. My friend Ken is a designer who used to work at a travel company. Has he had much experience with projects that have short deadlines and a lot of different clients? Sorry, could you say that again? Is he good at working fast? Yes, he is. He made the website I showed you last month. The one with the map? I really liked it. That's the one. I'll send you his e-mail address. Great. Let's talk to Mia first, though. She knows everyone here."
   },
   {
@@ -3032,16 +3182,16 @@
    "id": "f05-s1",
    "file": "audio/f05-s1.mp3",
    "kind": "speaking",
-   "duration": 26.3,
-   "key": "43448b2f774fd149cdc5b03ec776f38339fdc1412527b916cdb61d2f48a7d1f6",
+   "duration": 26.26,
+   "key": "5345d018dceef945e7283df91faf6b7567fa9a91cea789bff81d97767b907f40",
    "transcript": "Yes, that's Mia. She's the person who organized tonight's event. That's right. She works at the community center. This is the building where we had our team event last year. Actually, I do. My friend Ken is a designer who used to work at a travel company. Sorry, could you say that again? Yes, he is. He made the website I showed you last month. That's the one. I'll send you his e-mail address."
   },
   {
    "id": "f05-s1-r",
    "file": "audio/f05-s1-r.mp3",
    "kind": "repeat",
-   "duration": 70.42,
-   "key": "47b1c950b45381ce9bd1828955e9bb227984246bd29470e40ebe1cd5c33f1bfb",
+   "duration": 70.37,
+   "key": "2a42e5530faf3eb76b7f255d323847eb8e6719c84f10515689f011419e0126d9",
    "transcript": "Yes, that's Mia. She's the person who organized tonight's event. That's right. She works at the community center. This is the building where we had our team event last year. Actually, I do. My friend Ken is a designer who used to work at a travel company. Sorry, could you say that again? Yes, he is. He made the website I showed you last month. That's the one. I'll send you his e-mail address."
   },
   {
@@ -3272,16 +3422,16 @@
    "id": "g03-rp",
    "file": "audio/g03-rp.mp3",
    "kind": "listening",
-   "duration": 143.66,
-   "key": "7475d0432b0c4de715d8c4461a9b6c809aa5469137fbddfe52601e0e475fd303",
+   "duration": 143.81,
+   "key": "74f33e0e496afac63b7868a6be2775b0450a8a5d7118ac8e2e81b76f70b3c0e3",
    "transcript": "Hi, thanks for coming in. So, what would you like to propose? Interesting. Could you explain your idea? What's the problem now, what exactly do you suggest, and how would it help? Take about a minute. And roughly how much would it cost? Honestly, I think people are used to the way things are now. Why should we change anything? If we only had half the money you need, what would you do? Okay. Could you send me a short written proposal? When could you have it ready?"
   },
   {
    "id": "g03-rp2",
    "file": "audio/g03-rp2.mp3",
    "kind": "listening",
-   "duration": 204.46,
-   "key": "3a2945ab2086e808679ab43cc1557a97c9fe9c9bdaec29e132349b20293ce6af",
+   "duration": 204.62,
+   "key": "b286d7c84a696cda2a4a71169deb410c73acf76237c991916b5af8b94eb880c8",
    "transcript": "Hi, thanks for coming in. So, what would you like to propose? Interesting. Could you explain your idea? What's the problem now, what exactly do you suggest, and how would it help? Take about a minute. And roughly how much would it cost? Honestly, I think people are used to the way things are now. Why should we change anything? If we only had half the money you need, what would you do? Okay. Could you send me a short written proposal? When could you have it ready?"
   },
   {
@@ -3392,8 +3542,8 @@
    "id": "g05-l4",
    "file": "audio/g05-l4.mp3",
    "kind": "listening",
-   "duration": 207.89,
-   "key": "6e167f3df7daac7539ea9de2aead257b17bfc0a9a8e8ce9a8f1d8adb562ca28a",
+   "duration": 208.01,
+   "key": "ab238e143a617af045a12c15c1109670c04d8a1af4ad89b08a59b17f2af1cb23",
    "transcript": "Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December first. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show, and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by forty percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March second, Nora's team, who built the help pages, will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February twenty-seventh, so that we can use your ideas in our March review. Thank you. Good morning, everyone. Thank you for coming to today's all-staff meeting. First, I want to thank all of you for your hard work over the past two months. At last week's management meeting, the directors were pleased with the first results of the new customer system, which started on December first. As many of you know, the number of online bookings has tripled since November. Today I want to share what our customer call figures show, and explain our next step. Please look at the table on your handout, which compares customer calls in December and January. Overall, the number of calls fell significantly. Calls about booking page problems dropped by forty percent, as customers got used to the new page. Even better, calls about changing a booking fell by half, because customers can now change bookings themselves on the page. As a result, staff working at the front desk now spend much less time on the phone. However, not every number went down. Calls in one area went up by a quarter, which tells us that the system isn't easy enough there. To fix this, from Monday, March second, Nora's team, who built the help pages, will add a new step-by-step guide for that area. You'll also notice that the number of calls about prices rose a little. That's normal after the new prices in January, and we expect those calls to fall again soon. Before we finish, I have one request for everyone here. We've prepared a short online survey about the new system, which takes about two minutes. Please fill it in by Friday, February twenty-seventh, so that we can use your ideas in our March review. Thank you."
   },
   {
@@ -4920,16 +5070,16 @@
    "id": "w25-s1",
    "file": "audio/w25-s1.mp3",
    "kind": "speaking",
-   "duration": 29.93,
-   "key": "6923603dd19fa118e552879b9a58ab5a483719ed1f1b3834d00bd9833d1d6bf1",
+   "duration": 30.05,
+   "key": "a7ae29631174b011322c973bd47b37fc819a6d4d07ae0c3d89905146473c66b2",
    "transcript": "I watch this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award."
   },
   {
    "id": "w25-s1-r",
    "file": "audio/w25-s1-r.mp3",
    "kind": "repeat",
-   "duration": 75.7,
-   "key": "b3b12f36b108f5c0116b673992e33f42455fcf5492a48c4f08b6bb83a0dd84f1",
+   "duration": 75.82,
+   "key": "8889fdb246e402180bec52b659baed24bf91b524853b4e98b8075f01ec5fb670",
    "transcript": "I watch this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award."
   },
   {
@@ -4963,6 +5113,326 @@
    "duration": 70.54,
    "key": "57d24de1a9a750f83ea58998c9d2c0ab029f4f244da158324e3f8fd565d99440",
    "transcript": "I prefer tea to coffee in the morning. Don't argue with your relatives about money. The cause of the trouble is obvious. Let's compare the two plans. She admitted her mistake and apologized. Honestly, I'm stressed about my new job. Basically, it's a practical idea. Generally, this street is quiet at night. This is a reasonable compromise. Overall, the new method is effective."
+  },
+  {
+   "id": "w27-l1",
+   "file": "audio/w27-l1.mp3",
+   "kind": "listening",
+   "duration": 104.18,
+   "key": "5eba875adff7c59113bb7dea8f9913f8e745432d31fc0d7c3a92baea91f50a31",
+   "transcript": "Good morning, Kate. I read your report. You explained everything very clearly. Thank you, Ken. What happened at your stand? Honestly, it was a shock. My ice cream began to melt! Oh, no! Did the heat ruin all of it? Actually, not all of it. I put one box in cold water, but it melted completely. What did you do with the other boxes? I gave them to the children for free. Their parents bought cold tea, and somehow I sold fifty bottles! So basically, a disaster became a success! Indeed! But there was a lack of lamps. Rosa had only six. That's true. People obviously had difficulty in the dark. Let's put a lamp in every stand next year. I can certainly help with that. How many lamps do we need? It depends on the number of stands. Perhaps twenty. Good morning, Kate. I read your report. You explained everything very clearly. Thank you, Ken. What happened at your stand? Honestly, it was a shock. My ice cream began to melt! Oh, no! Did the heat ruin all of it? Actually, not all of it. I put one box in cold water, but it melted completely. What did you do with the other boxes? I gave them to the children for free. Their parents bought cold tea, and somehow I sold fifty bottles! So basically, a disaster became a success! Indeed! But there was a lack of lamps. Rosa had only six. That's true. People obviously had difficulty in the dark. Let's put a lamp in every stand next year. I can certainly help with that. How many lamps do we need? It depends on the number of stands. Perhaps twenty."
+  },
+  {
+   "id": "w27-r1",
+   "file": "audio/w27-r1.mp3",
+   "kind": "reading",
+   "duration": 54.84,
+   "key": "65e6c770690d51adfbf0248b811ddb80c408cbf019e6ea0553eb5a71b3da4277",
+   "transcript": "Hello, everyone. This is Kate Hill. Thank you for your help at Saturday's night market. Here is my report. At nine, the electricity went off, and it became dark. The failure affected every food stand, and there was some panic. Rosa brought battery lamps, and people gradually became calm. Meanwhile, David turned off all the fans. Eventually, the electricity came back at nine thirty. Overall, the outcome was good. Nobody was hurt. Moreover, most people stayed. That's a great achievement. Why did it happen? Obviously, the heat was a factor. Every stand used a fan and a fridge. But we had only one circuit for all the stands, and that was our mistake. A small failure can lead to a disaster. Next year, we'll have two circuits to prevent this. Otherwise, it will happen again."
+  },
+  {
+   "id": "w27-s1",
+   "file": "audio/w27-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.22,
+   "key": "a52c270ebed959f8ad510d075a6ef8c660bf6ea2556dc336bb7e828b27ad87df",
+   "transcript": "What happened to your car? The sky became dark, and it began to rain. A lack of sleep affects your work. Our trip depends on the weather. The storm ruined our day at the beach. Leave now, otherwise you'll miss your flight. Eventually, she found a better job. My grandparents had a big influence on me. Perhaps the price is a factor. Somehow, we finished before the deadline."
+  },
+  {
+   "id": "w27-s1-r",
+   "file": "audio/w27-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 69.36,
+   "key": "b85de94a973cc043f019d2295cc3cdba13434c5ee854f603499da55f57b4142d",
+   "transcript": "What happened to your car? The sky became dark, and it began to rain. A lack of sleep affects your work. Our trip depends on the weather. The storm ruined our day at the beach. Leave now, otherwise you'll miss your flight. Eventually, she found a better job. My grandparents had a big influence on me. Perhaps the price is a factor. Somehow, we finished before the deadline."
+  },
+  {
+   "id": "w28-l1",
+   "file": "audio/w28-l1.mp3",
+   "kind": "listening",
+   "duration": 101.18,
+   "key": "54629b60facef61f450a5e1de80dd8d7053c15782746de104c52ce78100925f6",
+   "transcript": "Good morning, Kate. I read your notice about the music room. Good morning, David. Do you have any questions? Yes, two. First, do you supply a drum set? I'm sorry, we don't. But we permit drums before seven, so you can bring yours. Only before seven? Is that a strict rule? Yes, it is. The art class in the next room begins at seven. I see. Second, my friend Ken isn't a member. Do I need permission to bring him? No, you don't. We allow one guest, but you're responsible for him. That's fair. Does my fee include a guest? No, it doesn't. A guest pass is three dollars a day. You can request one here. Thank you. Then I'd like to reserve the room for Friday at five. Certainly. The limit is two hours, so you can use it from five to seven. Good morning, Kate. I read your notice about the music room. Good morning, David. Do you have any questions? Yes, two. First, do you supply a drum set? I'm sorry, we don't. But we permit drums before seven, so you can bring yours. Only before seven? Is that a strict rule? Yes, it is. The art class in the next room begins at seven. I see. Second, my friend Ken isn't a member. Do I need permission to bring him? No, you don't. We allow one guest, but you're responsible for him. That's fair. Does my fee include a guest? No, it doesn't. A guest pass is three dollars a day. You can request one here. Thank you. Then I'd like to reserve the room for Friday at five. Certainly. The limit is two hours, so you can use it from five to seven."
+  },
+  {
+   "id": "w28-r1",
+   "file": "audio/w28-r1.mp3",
+   "kind": "reading",
+   "duration": 50.3,
+   "key": "7a4e86a2b86ef1f002d49312bb6947777b64d9daf46b3e1b90b70f1cb64fec72",
+   "transcript": "Hello, everyone. This is Kate Hill. Our new gym and music room are now open. Everyone in Lakeview can use them. First, please register at the front desk. We require an official document, for example, a driver's license. The fee is ten dollars a month, and it includes both rooms. We have three rules. We limit music room reservations to two hours. We allow water, but we prohibit food and other drinks. Please respect everyone's privacy and don't take videos. If you ignore a rule, you'll receive a warning. Are you a beginner? Our staff will assist you. They also provide a free lesson in the gym on Mondays. To reserve the music room, please contact me by e-mail. I always reply on the same day."
+  },
+  {
+   "id": "w28-s1",
+   "file": "audio/w28-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.86,
+   "key": "c7449d709464cd5d1ee620f498d19471882e753b2f6e49bec9d67630bcb54564",
+   "transcript": "Do I need permission to take pictures of the performance? Our company has a strict policy on personal information. Please obey the safety rules in the gym. The fee includes lunch and a guide. Who is on duty at the front desk tonight? I'd like to request a quiet room. Please contact me if you have any questions. Nobody replied to my comment. They serve breakfast from six to ten. Our staff will assist you if you have any difficulty."
+  },
+  {
+   "id": "w28-s1-r",
+   "file": "audio/w28-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 79.61,
+   "key": "9fa664d074ece3ef517059d7d9a6f391affa6e9d48e1b04d1386847290d14023",
+   "transcript": "Do I need permission to take pictures of the performance? Our company has a strict policy on personal information. Please obey the safety rules in the gym. The fee includes lunch and a guide. Who is on duty at the front desk tonight? I'd like to request a quiet room. Please contact me if you have any questions. Nobody replied to my comment. They serve breakfast from six to ten. Our staff will assist you if you have any difficulty."
+  },
+  {
+   "id": "w29-l1",
+   "file": "audio/w29-l1.mp3",
+   "kind": "listening",
+   "duration": 102.05,
+   "key": "152010200ebc57fe7ca80a9b8223ed96c4398a7b9bfd2dc2245b8a99cadffc68",
+   "transcript": "Good morning, Rosa! Come and see the view from the balcony. Good morning, Luis. Oh, I can see the harbor! And what's that big building? That's the stadium. It's very noisy when there's a game. And is that a fire station next to it? Yes, it is. But basically, this is a quiet neighborhood. I'm not so certain about that! So, where do you park your car? There's a garage on the opposite side of the street. I pay a small fee every month. I see. And where's your washing machine? It's in the basement. The rules are strict. We can't use it after nine at night. So the stadium is noisy, but the basement is quiet! Exactly! Let's go downstairs. I'll show you the yard, and then we'll go downtown. Great. My camera is in the hallway. I need some pictures for my article! Good morning, Rosa! Come and see the view from the balcony. Good morning, Luis. Oh, I can see the harbor! And what's that big building? That's the stadium. It's very noisy when there's a game. And is that a fire station next to it? Yes, it is. But basically, this is a quiet neighborhood. I'm not so certain about that! So, where do you park your car? There's a garage on the opposite side of the street. I pay a small fee every month. I see. And where's your washing machine? It's in the basement. The rules are strict. We can't use it after nine at night. So the stadium is noisy, but the basement is quiet! Exactly! Let's go downstairs. I'll show you the yard, and then we'll go downtown. Great. My camera is in the hallway. I need some pictures for my article!"
+  },
+  {
+   "id": "w29-r1",
+   "file": "audio/w29-r1.mp3",
+   "kind": "reading",
+   "duration": 57.17,
+   "key": "51ed596d8b941de1997876e0869099ee960bc00d3df4b051b9fdecb18b25b2ea",
+   "transcript": "I'm Rosa Diaz. My friend Emi Sato, a reporter at this newspaper, asked me to write about Bayport. My brother, Luis, lives there, and I visited him last weekend. Bayport is a historic town on the coast, two hours south of Lakeview by car. On Saturday, we started downtown, in the central district near the harbor. The palace there is surrounded by a beautiful garden. It's used as a museum now, and the best paintings are upstairs. The cafeteria downstairs isn't fancy, but the fish soup is delicious. After lunch, we walked up a hill to the old lighthouse. From there, we saw the ocean to the east and a green valley to the west. It was an amazing experience. Bayport doesn't have any skyscrapers or big malls, but I think that's an advantage. If you like old towns and fresh fish, you'll love it."
+  },
+  {
+   "id": "w29-s1",
+   "file": "audio/w29-s1.mp3",
+   "kind": "speaking",
+   "duration": 30.46,
+   "key": "79a27b9f4c1bf50c83460b052952b244e33a240850342d0f2e69d28ee997c99e",
+   "transcript": "The bathroom is upstairs, at the end of the hallway. Take the escalator down to the basement. Let's go downtown after lunch. My parents live in a quiet suburb north of the city. There was a lot of excitement at the stadium. This fence gives us some privacy in the yard. Is there a playground in your neighborhood? This monument celebrates the birth of our town. There was great sadness in the valley after the flood. This highway goes to the west coast."
+  },
+  {
+   "id": "w29-s1-r",
+   "file": "audio/w29-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 81.31,
+   "key": "6e23c3ed4727e5a899daf0016fae914dd066e94f3e766f8171b788745c907203",
+   "transcript": "The bathroom is upstairs, at the end of the hallway. Take the escalator down to the basement. Let's go downtown after lunch. My parents live in a quiet suburb north of the city. There was a lot of excitement at the stadium. This fence gives us some privacy in the yard. Is there a playground in your neighborhood? This monument celebrates the birth of our town. There was great sadness in the valley after the flood. This highway goes to the west coast."
+  },
+  {
+   "id": "w30-l1",
+   "file": "audio/w30-l1.mp3",
+   "kind": "listening",
+   "duration": 105.96,
+   "key": "1aeaf562ecf2be00cb4a0c7abd0ad745b4c2fb6a3c1d05b2c21d47b657bf2145",
+   "transcript": "Good morning, Mary. I got your letter. I wasn't aware of the problem, and I'm sorry. Good morning, Tom. Please come in. Is my condition acceptable to you? Well, Saturdays are difficult. Neither my older sister nor our drummer is free. I see. Do you have an alternative? Perhaps Wednesday evening. We can start at eight, but we need two hours. I'm doubtful about that. Mr. Lee wants a quiet street after nine. Yes, indeed. And I can't persuade him. He's so stubborn! Then I'll adjust my schedule. On Wednesdays, I can wake up at seven. Really? Thank you! Then we'll finish at nine and close the garage door, even if it's hot. That's great. Can you convince the band? I'm sure I can. We'll stop at nine, no matter what! Then it's a deal, as long as you invite me to your next concert! Good morning, Mary. I got your letter. I wasn't aware of the problem, and I'm sorry. Good morning, Tom. Please come in. Is my condition acceptable to you? Well, Saturdays are difficult. Neither my older sister nor our drummer is free. I see. Do you have an alternative? Perhaps Wednesday evening. We can start at eight, but we need two hours. I'm doubtful about that. Mr. Lee wants a quiet street after nine. Yes, indeed. And I can't persuade him. He's so stubborn! Then I'll adjust my schedule. On Wednesdays, I can wake up at seven. Really? Thank you! Then we'll finish at nine and close the garage door, even if it's hot. That's great. Can you convince the band? I'm sure I can. We'll stop at nine, no matter what! Then it's a deal, as long as you invite me to your next concert!"
+  },
+  {
+   "id": "w30-r1",
+   "file": "audio/w30-r1.mp3",
+   "kind": "reading",
+   "duration": 54.05,
+   "key": "f34124b63d99d2e3b8551205965c2dc8d11e0aeff654d4f209c0a8543fb9a2e4",
+   "transcript": "Hello, Tom. This is Mary Bell, your neighbor. I enjoy your music, and I don't want a conflict with you. But we have a problem. I'm a nurse, and I work at night. I don't know whether you're aware of that. I usually sleep from two in the afternoon until eight. Even though I close my windows, I wake up when your band practices at six. I can't do my job well unless I sleep. I don't oppose your practice, but I must be firm about one condition. Please don't play between two and eight, except on Saturdays. I can make an exception then because I don't work on Saturday nights. Even if you're loud all afternoon, I won't complain. I'm willing to be flexible, so please don't hesitate to visit me any morning. My phone number is on the envelope in case you're busy. I'm sure we can have both music and peace in our neighborhood."
+  },
+  {
+   "id": "w30-s1",
+   "file": "audio/w30-s1.mp3",
+   "kind": "speaking",
+   "duration": 32.83,
+   "key": "26727f1d6272ce9eee44bc5eba85e7390b85462194be97966ab93cae685d670e",
+   "transcript": "I'll come at six unless I have to work late. You can practice downstairs as long as you're quiet. Take a jacket in case it's cold at the harbor. I don't know whether the cafeteria is open. Even though she was nervous, she didn't hesitate. Every store in this district is open except the bakery. My business partner and I are pleased with the deal. We can meet at either the north gate or the playground. I'm willing to help you, no matter what happens. This is our final offer."
+  },
+  {
+   "id": "w30-s1-r",
+   "file": "audio/w30-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 86.3,
+   "key": "65d273d335375515a700a214dffb0ebf02ef6043b05418f795e9f3b66246ab5c",
+   "transcript": "I'll come at six unless I have to work late. You can practice downstairs as long as you're quiet. Take a jacket in case it's cold at the harbor. I don't know whether the cafeteria is open. Even though she was nervous, she didn't hesitate. Every store in this district is open except the bakery. My business partner and I are pleased with the deal. We can meet at either the north gate or the playground. I'm willing to help you, no matter what happens. This is our final offer."
+  },
+  {
+   "id": "w31-l1",
+   "file": "audio/w31-l1.mp3",
+   "kind": "listening",
+   "duration": 117.14,
+   "key": "e876829090150bc87033cf4cd2794949bb403dd416c8e3ae06d940dde1e298d6",
+   "transcript": "Hello, Emi. I read your story about the mountains. It was very enjoyable. Thank you, David. That night was stressful, but now it's a good memory. I'd like to stay there next month. Is it difficult to get there? It's a little inconvenient. The bus is reliable, but it comes only twice a day. I see. Should I take my big camera? It's quite valuable. No, your phone will be fine. Take a reusable bottle, and a warm jacket in case it's cold. OK. Do I need a guidebook? No. My guidebook was useless because the map was incorrect. Contact Mrs. Hill, the owner, and ask for her map. That's helpful. Did anything happen that isn't in your story? Yes! Mrs. Hill has a playful dog. It took Ken's boots and hid them under my bed! Oh, no! Was Ken unhappy about that? Not at all. He laughed and said, \"Good dog! Those boots are too painful!\" Hello, Emi. I read your story about the mountains. It was very enjoyable. Thank you, David. That night was stressful, but now it's a good memory. I'd like to stay there next month. Is it difficult to get there? It's a little inconvenient. The bus is reliable, but it comes only twice a day. I see. Should I take my big camera? It's quite valuable. No, your phone will be fine. Take a reusable bottle, and a warm jacket in case it's cold. OK. Do I need a guidebook? No. My guidebook was useless because the map was incorrect. Contact Mrs. Hill, the owner, and ask for her map. That's helpful. Did anything happen that isn't in your story? Yes! Mrs. Hill has a playful dog. It took Ken's boots and hid them under my bed! Oh, no! Was Ken unhappy about that? Not at all. He laughed and said, \"Good dog! Those boots are too painful!\""
+  },
+  {
+   "id": "w31-r1",
+   "file": "audio/w31-r1.mp3",
+   "kind": "reading",
+   "duration": 51.14,
+   "key": "d79df4b0f4ff4ea631e05b1b7f265ae083c91fe5a9dc371a3ee916a7c69b44ae",
+   "transcript": "This is Emi Sato. Last Saturday, Ken Mori and I walked in the mountains. The morning was peaceful, and the leaves were colorful. At three, an unexpected storm began. Storms are unusual in October, and we were careless. We didn't read the weather report! Our umbrellas were useless in the wind. Ken's new boots were painful, and we couldn't see the road. I felt helpless. Then we saw a light, and we felt hopeful again. It was a small mountain house. The owner, Kate Hill's mother, was helpful. She gave us hot soup, and the room was affordable. The beds were uncomfortable, and the storm felt endless. It was a sleepless night. But in the morning, we saw an unbelievable sunrise. That view was priceless. It was a memorable weekend!"
+  },
+  {
+   "id": "w31-s1",
+   "file": "audio/w31-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.61,
+   "key": "31f615e61841132c396dd0dd628bfccaecf3868536d0d21f0880ff4808f6db48",
+   "transcript": "Thank you. Your advice was very helpful. She's always reliable, no matter what. I was born here, and I had a peaceful childhood. The plan is acceptable, but this step is unnecessary. This chair is uncomfortable. Can I use that one? That time is inconvenient for me. Is there an alternative? The concert was enjoyable, and the tickets were affordable. I'm sorry. That was a careless mistake. The view from the skyscraper was unbelievable. My grandfather's violin is priceless to me."
+  },
+  {
+   "id": "w31-s1-r",
+   "file": "audio/w31-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 88.51,
+   "key": "8f1854c9754898cbfb6f4762afdb0bb1a11c932ab2b40f5c74a864f586cf7cd8",
+   "transcript": "Thank you. Your advice was very helpful. She's always reliable, no matter what. I was born here, and I had a peaceful childhood. The plan is acceptable, but this step is unnecessary. This chair is uncomfortable. Can I use that one? That time is inconvenient for me. Is there an alternative? The concert was enjoyable, and the tickets were affordable. I'm sorry. That was a careless mistake. The view from the skyscraper was unbelievable. My grandfather's violin is priceless to me."
+  },
+  {
+   "id": "w32-l1",
+   "file": "audio/w32-l1.mp3",
+   "kind": "listening",
+   "duration": 101.21,
+   "key": "2f8d46f82e70689adc8806456723f71d6f95b3a832b9ab920ad6768fcc6d63d7",
+   "transcript": "Good morning, Kate. Can we talk about the current program? Sure, Ken. The day will start with a walk at sunrise, at five thirty. Good. How long will the ceremony at noon last? One hour. Then the band will play in the yard at twelve thirty. Wait a moment, Kate. The ceremony will finish at one. Oh, you're right! In the previous program, it was only thirty minutes. Then let's pause for lunch. The band can start at two. That's helpful. They'll play from two to four. Afterward, people can see the exhibition upstairs. Great. What will happen at sunset? We'll turn on a thousand colorful lights. They'll stay on until midnight. That will be a memorable ending! Did you order the lights in advance? Yes, I did. They'll arrive shortly, so we won't run out of time. Good morning, Kate. Can we talk about the current program? Sure, Ken. The day will start with a walk at sunrise, at five thirty. Good. How long will the ceremony at noon last? One hour. Then the band will play in the yard at twelve thirty. Wait a moment, Kate. The ceremony will finish at one. Oh, you're right! In the previous program, it was only thirty minutes. Then let's pause for lunch. The band can start at two. That's helpful. They'll play from two to four. Afterward, people can see the exhibition upstairs. Great. What will happen at sunset? We'll turn on a thousand colorful lights. They'll stay on until midnight. That will be a memorable ending! Did you order the lights in advance? Yes, I did. They'll arrive shortly, so we won't run out of time."
+  },
+  {
+   "id": "w32-r1",
+   "file": "audio/w32-r1.mp3",
+   "kind": "reading",
+   "duration": 55.1,
+   "key": "3404be52bb0ff63eabe5ff6fa8a07c5cfe9ad83328e091ad185ee165ebc48c03",
+   "transcript": "This is Emi Sato. The old Lakeview Station is a century old this year. Originally, it was a small wooden building in a quiet valley. The first important moment came after three decades. A fire destroyed the entire building overnight. The following year, the town built this stone station. The next important moment was in 1995. A new station opened west of town. The final train left here at sunset, and the building remained empty for a decade. In 2005, it opened again as a museum. The former ticket office is currently a restaurant. Tourists love the area! The upcoming celebration will take place on June tenth. It'll last from sunrise to midnight, with a ceremony at noon. For our old station, it isn't an ending. It's a new beginning!"
+  },
+  {
+   "id": "w32-s1",
+   "file": "audio/w32-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.9,
+   "key": "ceb9fbe9fcf72073f4963a8a2332e2a06e0dd533c5ebc8ee2a385d3ccdf16d62",
+   "transcript": "Let's pause here for a moment. I haven't been to the gym lately. I walk at sunrise. The fresh air gives me energy. Nowadays, most people pay with a card. Let's have coffee and catch up. We should set a date for the next meeting. The sunset from this balcony is unbelievable. We're running out of time. Please hurry. The previous rule was unfair, so we changed it. The mayor's speech was brief but meaningful."
+  },
+  {
+   "id": "w32-s1-r",
+   "file": "audio/w32-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 74.78,
+   "key": "080569f61b2de422910c3b36d2b0b77d37781ea893e29be3bb38bd5dd57671ba",
+   "transcript": "Let's pause here for a moment. I haven't been to the gym lately. I walk at sunrise. The fresh air gives me energy. Nowadays, most people pay with a card. Let's have coffee and catch up. We should set a date for the next meeting. The sunset from this balcony is unbelievable. We're running out of time. Please hurry. The previous rule was unfair, so we changed it. The mayor's speech was brief but meaningful."
+  },
+  {
+   "id": "w33-l1",
+   "file": "audio/w33-l1.mp3",
+   "kind": "listening",
+   "duration": 116.47,
+   "key": "f1dd818e43bdda1b8d2c2ea27a2413ca20d54585c3bc9e79da9680c0bba89e37",
+   "transcript": "Good morning, David. Here's the recipe for the cake. It's for ten people. Thanks, Rosa. We need thirty pieces, so let's multiply everything by three. OK. The recipe uses two hundred grams of butter, so we need six hundred. I'll weigh the butter. It also uses four eggs. Could you count the eggs in the fridge? Just a moment. There are only ten, and we need twelve. I'll buy two extra eggs before noon. How much sugar do we need? The recipe says three hundred grams, so nine hundred. That's an enormous amount! You're right. My last cake was extremely sweet. Let's adjust it. Eight hundred is sufficient. Good idea. I'll combine the butter and sugar in this massive bowl. Thank you. After we bake the cake, I'll divide it into thirty pieces. Please be careful. People will notice a slight difference in size! I know. I'll measure every single piece! Good morning, David. Here's the recipe for the cake. It's for ten people. Thanks, Rosa. We need thirty pieces, so let's multiply everything by three. OK. The recipe uses two hundred grams of butter, so we need six hundred. I'll weigh the butter. It also uses four eggs. Could you count the eggs in the fridge? Just a moment. There are only ten, and we need twelve. I'll buy two extra eggs before noon. How much sugar do we need? The recipe says three hundred grams, so nine hundred. That's an enormous amount! You're right. My last cake was extremely sweet. Let's adjust it. Eight hundred is sufficient. Good idea. I'll combine the butter and sugar in this massive bowl. Thank you. After we bake the cake, I'll divide it into thirty pieces. Please be careful. People will notice a slight difference in size! I know. I'll measure every single piece!"
+  },
+  {
+   "id": "w33-r1",
+   "file": "audio/w33-r1.mp3",
+   "kind": "reading",
+   "duration": 59.62,
+   "key": "e9afc8455a4547d8bfa7d694797b1af20826ed57f6d7710e1d7ebec4d825ca50",
+   "transcript": "Hello, everyone. This is Kate Hill. For a period of three months, our kitchen weighed its food waste every single day. Here are the results. In September, the amount was enormous. In twenty working days, we threw away approximately sixty kilos, an average of three kilos a day. Numerous guests left rice or bread, partly because the portions were too big. At the beginning of October, we made two slight changes. The rice portions are smaller now. We also removed the bread baskets, and we give bread only to people who ask. The waste shrank rapidly. It was forty-five kilos in October and thirty in November, half of September's amount. Hardly anyone complained. We also saved a large sum of money, mainly on bread. So Rosa and David are going to bake a cake for Friday's lunch. There will be a maximum of thirty pieces, so please come early!"
+  },
+  {
+   "id": "w33-s1",
+   "file": "audio/w33-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.98,
+   "key": "a82dea4b9d59c05e5b6df77d84e63ae5671dd8b8b142fe4180c9215923d708bb",
+   "transcript": "Could I have a smaller portion, please? The number of tourists rose in the last decade. I've been to Italy numerous times. Let's divide the total by four. How much does this suitcase weigh? I'll bring an extra umbrella for you. There's a slight problem with your reservation. I'm nearly ready. Please wait a moment. It takes roughly an hour by train. You're making rapid progress in English."
+  },
+  {
+   "id": "w33-s1-r",
+   "file": "audio/w33-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 72.0,
+   "key": "64db985552eff18682d8cccfa49f2f99eeff243e86609b37405b618bf46c47a9",
+   "transcript": "Could I have a smaller portion, please? The number of tourists rose in the last decade. I've been to Italy numerous times. Let's divide the total by four. How much does this suitcase weigh? I'll bring an extra umbrella for you. There's a slight problem with your reservation. I'm nearly ready. Please wait a moment. It takes roughly an hour by train. You're making rapid progress in English."
+  },
+  {
+   "id": "w34-l1",
+   "file": "audio/w34-l1.mp3",
+   "kind": "listening",
+   "duration": 116.28,
+   "key": "e0b6790994387c586c1a98cc94320e7eaa6f07da62f8d96b2ff004d690934c8a",
+   "transcript": "Hi, Rosa. I read your e-mail, and I have to admit something. Hi, David. What is it? The gossip was partly my fault. I mentioned the rumor to Ken, and he warned everyone in the factory! Oh, no! Well, thank you for your frank answer. I'll call Ken and explain the misunderstanding. I'm extremely sorry. Can I help you with anything? Actually, yes. I have a video call at three. The customer has a strong accent, and I don't always understand him. You can interrupt him politely. Just say, \"Could you repeat that phrase, please?\" Really? I don't want to be rude. It isn't rude. Use a calm tone and a friendly expression. Then repeat the important numbers aloud. That's helpful. Could you join the call, too? Certainly. It's noisy in here, so let's use the small meeting room. Good idea. The new office will have two quiet rooms for video calls! Hi, Rosa. I read your e-mail, and I have to admit something. Hi, David. What is it? The gossip was partly my fault. I mentioned the rumor to Ken, and he warned everyone in the factory! Oh, no! Well, thank you for your frank answer. I'll call Ken and explain the misunderstanding. I'm extremely sorry. Can I help you with anything? Actually, yes. I have a video call at three. The customer has a strong accent, and I don't always understand him. You can interrupt him politely. Just say, \"Could you repeat that phrase, please?\" Really? I don't want to be rude. It isn't rude. Use a calm tone and a friendly expression. Then repeat the important numbers aloud. That's helpful. Could you join the call, too? Certainly. It's noisy in here, so let's use the small meeting room. Good idea. The new office will have two quiet rooms for video calls!"
+  },
+  {
+   "id": "w34-r1",
+   "file": "audio/w34-r1.mp3",
+   "kind": "reading",
+   "duration": 59.04,
+   "key": "bbc98164b75bb9e15ac1d7b0b0734565bc83f91de87e958a00fc5ebb654ed96a",
+   "transcript": "Hi, everyone. This is Rosa Diaz. Numerous people have asked me about a rumor. It says that our company is going to close. That isn't true, and I'd like to inform you of the facts. It was a slight misunderstanding. On Monday, I created a file and put it on our staff website. Its name was \"Last Day.\" Someone clicked the link, read only the name, and mentioned it to a colleague. The gossip reached nearly everyone in a single day. The real meaning is simple. June thirtieth will be our last day on this floor. In July, we're going to move to a slightly bigger office upstairs. I'll remind everyone of the date next week. To be frank, the name was a careless mistake, and I'm sorry. I've already deleted the file. A small mistake can become an enormous problem. Next time, please don't be silent. Ask me a direct question, and I'll respond immediately."
+  },
+  {
+   "id": "w34-s1",
+   "file": "audio/w34-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.35,
+   "key": "4f1ccd086ba599cdf0b8b022786982076f695642635a089d8c3717034636b77c",
+   "transcript": "Sorry to interrupt, but you have a visitor. How do you pronounce this word? Please remind me to buy stamps. My wife speaks three languages fluently. Thank you for the kind compliment. Could you send me a digital copy of the form? We communicated mainly with gestures. To be frank, I don't like the plan. Don't click strange links. What's the meaning of this phrase?"
+  },
+  {
+   "id": "w34-s1-r",
+   "file": "audio/w34-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 67.51,
+   "key": "8a02fdfc57f7045befe898033e216eca050410ed18f1a88d41536cbf1b80331a",
+   "transcript": "Sorry to interrupt, but you have a visitor. How do you pronounce this word? Please remind me to buy stamps. My wife speaks three languages fluently. Thank you for the kind compliment. Could you send me a digital copy of the form? We communicated mainly with gestures. To be frank, I don't like the plan. Don't click strange links. What's the meaning of this phrase?"
+  },
+  {
+   "id": "w35-l1",
+   "file": "audio/w35-l1.mp3",
+   "kind": "listening",
+   "duration": 115.58,
+   "key": "444485fecd35daf44eff7cb26c2bca823240bc29afb702730c20c9ac84ee116f",
+   "transcript": "Hello, Kate. This is Ken. I've just talked with the factory about the swings. Hi, Ken. Have they solved the technical problem? Yes, they have. But the swings won't arrive until May fifth. That's a week late. Their truck has to park there, so we can't plant the trees before then. Could we start the third phase on May eighth? Good idea. That's only four weeks before the opening. It's ambitious, but we can manage it. We need an efficient strategy. Luckily, ten newcomers have just joined us. That's great! Could you assign them a simple task? Sure. They can paint the fence, and I'll give them clear instructions. Who will plant the trees? The experienced volunteers can focus on the trees. That job needs more skill. OK. Should we mention the new timeline to the mayor? Yes. Ms. Brown's cooperation is essential, so I'll call her now. Afterward, I'll update the website. Hello, Kate. This is Ken. I've just talked with the factory about the swings. Hi, Ken. Have they solved the technical problem? Yes, they have. But the swings won't arrive until May fifth. That's a week late. Their truck has to park there, so we can't plant the trees before then. Could we start the third phase on May eighth? Good idea. That's only four weeks before the opening. It's ambitious, but we can manage it. We need an efficient strategy. Luckily, ten newcomers have just joined us. That's great! Could you assign them a simple task? Sure. They can paint the fence, and I'll give them clear instructions. Who will plant the trees? The experienced volunteers can focus on the trees. That job needs more skill. OK. Should we mention the new timeline to the mayor? Yes. Ms. Brown's cooperation is essential, so I'll call her now. Afterward, I'll update the website."
+  },
+  {
+   "id": "w35-r1",
+   "file": "audio/w35-r1.mp3",
+   "kind": "reading",
+   "duration": 61.01,
+   "key": "6693139f2f614c131ecc184dc8afe73ef4017674789ee0a5cd24a221b600fd5a",
+   "transcript": "Hello, everyone. This is Kate Hill. Here is a brief update on the new playground by the river. At last, the first phase is complete. In March, forty volunteers cleaned the area and managed to build a fence. Thank you for your amazing teamwork and cooperation. The building company is currently carrying out the second phase. It includes a slide and four swings. Safety is our top priority, so an expert monitors the work every day. Unfortunately, the swings haven't arrived yet. The factory has a technical problem. If they don't arrive by April twenty-eighth, we'll have to change our timeline. The third phase begins on Saturday, May first. Volunteers will plant trees and paint the fence. Everyone has an essential role. Our target is an official opening on June fifth. It's ambitious, but we can achieve it. Please click the following link to download the current timeline."
+  },
+  {
+   "id": "w35-s1",
+   "file": "audio/w35-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.54,
+   "key": "8a7d63d410f2421d91cfd123caa1a0852e0d1406e9be0180d170bde27667eb39",
+   "transcript": "Our mission is to help homeless children. What's the main objective of this project? We accomplished a lot this morning. The meeting was short but productive. Let's focus on the urgent tasks first. Our team needs strong leadership. We managed to finish the work before noon. It's a complex problem, but she has a creative solution. We don't have enough resources for both plans. Could you send me an outline of your plan?"
+  },
+  {
+   "id": "w35-s1-r",
+   "file": "audio/w35-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 76.85,
+   "key": "8f7da4f93400751dc933819f8056049fb4151f27abc2d10d8bd4ef537a5a76b2",
+   "transcript": "Our mission is to help homeless children. What's the main objective of this project? We accomplished a lot this morning. The meeting was short but productive. Let's focus on the urgent tasks first. Our team needs strong leadership. We managed to finish the work before noon. It's a complex problem, but she has a creative solution. We don't have enough resources for both plans. Could you send me an outline of your plan?"
+  },
+  {
+   "id": "w36-l1",
+   "file": "audio/w36-l1.mp3",
+   "kind": "listening",
+   "duration": 117.62,
+   "key": "b4adb458355b881dbb55fe9caccf0a0c4ae753e5c651662669ee542b3983178e",
+   "transcript": "Hello, Rosa. This is Mr. Lee. I'm terribly sorry about your table. Hello, Mr. Lee. You replied very promptly. Thank you. Have you found the cause? Yes. The drivers brought the box back, and I inspected it this morning. A newcomer packed your table, and he didn't do it properly. I see. Did anyone help him? No, so it was my error, not his. You deserve a perfect table. I have two solutions. What's the first one? The factory can send you a new table directly, but it'll take two weeks. That's too late. My younger sister is coming in nine days. Then I can deliver the same table from our store tomorrow. It only has a tiny stain under the top. Nobody will see that, so it won't bother me. Tomorrow is perfect. Thank you. I'd like to compensate you for the trouble, too. You'll get fifty dollars back. That's excellent service, Mr. Lee. You really take your customers seriously. Hello, Rosa. This is Mr. Lee. I'm terribly sorry about your table. Hello, Mr. Lee. You replied very promptly. Thank you. Have you found the cause? Yes. The drivers brought the box back, and I inspected it this morning. A newcomer packed your table, and he didn't do it properly. I see. Did anyone help him? No, so it was my error, not his. You deserve a perfect table. I have two solutions. What's the first one? The factory can send you a new table directly, but it'll take two weeks. That's too late. My younger sister is coming in nine days. Then I can deliver the same table from our store tomorrow. It only has a tiny stain under the top. Nobody will see that, so it won't bother me. Tomorrow is perfect. Thank you. I'd like to compensate you for the trouble, too. You'll get fifty dollars back. That's excellent service, Mr. Lee. You really take your customers seriously."
+  },
+  {
+   "id": "w36-r1",
+   "file": "audio/w36-r1.mp3",
+   "kind": "reading",
+   "duration": 55.06,
+   "key": "a6b6792c0b42f2e29cad2d33174686368bab0f78802fcd9c70e13616ed2e34dd",
+   "transcript": "Hello, Mr. Lee. This is Rosa Diaz. I'm sorry to bother you, but there's a problem with my dining table. I bought it at your store last Saturday, and it was delivered yesterday. I've bought chairs from you before, and their quality was excellent. But this table disappointed me. It has two flaws and doesn't meet that standard. I thought there was dirt on the top, but it was a deep scratch. There's also a crack in one leg. The delivery workers were polite and waited patiently while I examined the table. But the box was badly torn, and it had a hole in one side. Most of the paper inside was missing. I don't think the table was packed properly. My younger sister is visiting in ten days. Would it be possible to replace the table before then? If you could investigate the cause and reply promptly, I'd be grateful."
+  },
+  {
+   "id": "w36-s1",
+   "file": "audio/w36-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.18,
+   "key": "2407f0052ad2eaa9697e6f7477adce263dcbc3d7504eebacbd375ffa3be62d44",
+   "transcript": "This glass has a small flaw. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution."
+  },
+  {
+   "id": "w36-s1-r",
+   "file": "audio/w36-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 71.64,
+   "key": "fdac85c5b18b34f429b5cfcd494e64df9c67d5e76798da15f4c8fdbed66b6259",
+   "transcript": "This glass has a small flaw. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution."
   }
  ],
  "spellingUnknown": [],
@@ -5995,6 +6465,126 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "ウアイアイウイウアアウイアイウアイウイウアウイアウアイイアウイアウアウイアイ"
+  },
+  "source/units/w27.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイウウイアウアイアウイウイアアイウウイアイアウアイウアイウウアイウイアウイ"
+  },
+  "source/units/w28.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイイウアウアイアイウウアイイウアウアイイウアウアイイアウアイウウイアウイ"
+  },
+  "source/units/w29.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアアウイイアウウアイイアウイアウアイウイウアウアイウアイイアウウアイアイ"
+  },
+  "source/units/w30.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイウイウアウアイウイアイウアウアイイウアイアウイウアウイアアウイアイウイア"
+  },
+  "source/units/w31.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウイアウイアイウアイアウアイウウイアウイアアイウイアウウアイアイウアウ"
+  },
+  "source/units/w32.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイイウアイウアウイアウアイウイアウアイイアウウアイウアイイアウウアイアイ"
+  },
+  "source/units/w33.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウアウイウイアウアイアイウイウアウイアイアウウイアアウイアイウアウイウア"
+  },
+  "source/units/w34.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイウウアイアウイウアイウイアアウイアイウアイウウイアアイウウイアアイウウイ"
+  },
+  "source/units/w35.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアアウイウイアウアイウイアウアイイアウイウアアイウアイウイウアウイアイア"
+  },
+  "source/units/w36.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアウイウイアアイウイアウイウアアイウアウイイアウアウイアイウイウアイア"
   }
  },
  "tts": {
