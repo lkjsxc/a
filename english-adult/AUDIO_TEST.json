@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 2754,
- "exact": 2553,
+ "files": 3258,
+ "exact": 3042,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -927,6 +927,97 @@
    "words": 1,
    "review": "One-word card: small.en hears \"Wendy\"; medium.en with and without VAD hears \"windy\" exactly (2026-12-24)."
   },
+  "ead-w05-013-w": {
+   "expected": "honest",
+   "heard": "LONEST",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"lonest\"; medium.en with and without VAD hears \"honest\" exactly (2026-12-24)."
+  },
+  "ead-w06-002-w": {
+   "expected": "wall",
+   "heard": "WALF",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"WALF\"; medium.en with and without VAD hears \"wall\" exactly (2026-12-24)."
+  },
+  "ead-w06-010-w": {
+   "expected": "curtain",
+   "heard": "Carton",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"carton\"; medium.en with and without VAD hears \"curtain\" exactly (2026-12-24)."
+  },
+  "ead-w06-036-w": {
+   "expected": "take out",
+   "heard": "Takeout",
+   "errors": 2,
+   "words": 2,
+   "review": "One-word card: small.en hears \"takeout\"; medium.en with and without VAD hears \"take out\" exactly (2026-12-24)."
+  },
+  "ead-w07-038-w": {
+   "expected": "noisy",
+   "heard": "Nicey",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Nicey\"; medium.en with and without VAD hears \"noisy\" exactly (2026-12-24)."
+  },
+  "ead-w08-009-w": {
+   "expected": "bear",
+   "heard": "There.",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"There\"; medium.en with and without VAD hears \"bear\" exactly (2026-12-24)."
+  },
+  "ead-w08-012-w": {
+   "expected": "bee",
+   "heard": "Be",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: bee and be sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w08-023-w": {
+   "expected": "leaf",
+   "heard": "belief",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"belief\"; medium.en with and without VAD hears \"leaf\" exactly (2026-12-24)."
+  },
+  "ead-w09-010-w": {
+   "expected": "gym",
+   "heard": "Jim",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: gym and Jim sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w09-025-w": {
+   "expected": "kick",
+   "heard": "Heck",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Heck\"; medium.en with and without VAD hears \"kick\" exactly (2026-12-24)."
+  },
+  "ead-w10-008-w": {
+   "expected": "grade",
+   "heard": "Great",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Great\"; medium.en with and without VAD hears \"grade\" exactly (2026-12-24)."
+  },
+  "ead-w10-018-w": {
+   "expected": "page",
+   "heard": "Paige",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: page and Paige sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w10-022-w": {
+   "expected": "pen",
+   "heard": "Then",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Then\"; medium.en with and without VAD hears \"pen\" exactly (2026-12-24)."
+  },
   "f01-l3": {
    "expected": "one how did your presentation go a i went by bus b not bad but i was nervous at first c yes it did two why were you late this morning a the train had already left when i got to the station b at nine fifteen c yes i was three had you met ms reed before the meeting a yes it was a big meeting b she is in the meeting room c no that was the first time four what time does the last train leave a it takes about an hour b i am not sure let's check the board c two tickets please five did the movie start on time a i do not know it had already started when we got there b yes it is a good time c at the theater",
    "heard": "Number one, how did your presentation go? A, I went by bus. B, not bad, but I was nervous at first. C, yes, it did. Number two, why were you late this morning? A, the train had already left when I got to the station. B, at 9.15. C, yes, I was. Number three, had you met Ms. Reid before the meeting? A, yes, it was a big meeting. B, she's in the meeting room. See no, that was the first time. Number four, what time does the last train leave? A, it takes about an hour. B, I'm not sure, let's check the board. Z, two tickets please. Number five, did the movie start on time? A, I don't know, it had already started when we got there. B, yes, it's a good time. C, at the theater.",
@@ -1568,6 +1659,24 @@
    "errors": 1,
    "words": 67,
    "review": "small.en drops the first \"I\"; medium.en with and without VAD hears every word exactly (2026-12-24)."
+  },
+  "w07-l1": {
+   "expected": "excuse me where is the museum it is near the library and the post office is it far from this station no it is not far you can walk how long does it take it is about ten minutes on foot good could you show me on this map sure cross this bridge and stop at the second traffic light then follow the blue signs thank you but my bag is very heavy can i take a bus yes get on bus five here and get off at the park is the bus crowded no it is usually empty on sunday excuse me where is the museum it is near the library and the post office is it far from this station no it is not far you can walk how long does it take it is about ten minutes on foot good could you show me on this map sure cross this bridge and stop at the second traffic light then follow the blue signs thank you but my bag is very heavy can i take a bus yes get on bus five here and get off at the park is the bus crowded no it is usually empty on sunday",
+   "heard": "Excuse me, where is the museum? It's near the library and the post office. Is it far from the station? No, it's not far. You can walk. How long does it take? It's about 10 minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light. Then follow the blue signs. Thank you, but my bag is very heavy. Can I take a bus? Yes. Get on bus number five here and get off at the park. park. Is the bus crowded? No, it's usually empty on Sunday. Excuse me, where is the museum? It's near the library and the post office. Is it far from the station? No, it's not far. You can walk. How long does it take? It's about 10 minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light then follow the blue signs thank you but my bag is very heavy can I take a bus yes get on bus number five here and get off at the park is the bus crowded no it's usually empty on Sunday",
+   "errors": 3,
+   "words": 202,
+   "errorsByPass": [
+    2,
+    1
+   ],
+   "review": "small.en skips the middle of the track; medium.en without VAD hears every word exactly (2026-12-24)."
+  },
+  "w10-r1": {
+   "expected": "hello from lakeview this is emi i go to an evening english class every week the class is at the community center kate hill is our teacher our classroom is small and quiet my classmates are ken rosa and david we learn a lot together in every lesson we open our textbook we listen to kate and repeat new sentences she explains difficult words with easy examples last week we had a lot of homework i made a funny mistake my sentence was i sleep on a soft yellow the correct word was pillow kate smiled and my classmates laughed we are going to take a test next week it is very important so i will read my notebook again tonight please write a letter to me",
+   "heard": "Hello, from Lakeview. This is Emmy. I go to an evening English class every week. The class is at the community center. Kate Hill is our teacher. Our classroom is small and quiet. My classmates are Ken, Rosa, and David. We learn a lot together. In every lesson, we open our textbook. We listen to Kate and repeat new sentences. She She explains difficult words with easy examples. Last week we had a lot of homework. I made a funny mistake. My sentence was I sleep on a soft yellow. The correct word was pillow. Kate smiled and my classmates laughed. We are going to take a test next week. It is very important, so I will read my notebook again tonight. Please write a letter to me.",
+   "errors": 1,
+   "words": 127,
+   "review": "small.en adds one \"she\"; medium.en with and without VAD hears every word exactly (2026-12-24)."
   }
  },
  "unresolved": {},

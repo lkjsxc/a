@@ -384,6 +384,36 @@
    "total": 55
   },
   {
+   "id": "w05",
+   "title": "人と人がらと気持ちのことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w06",
+   "title": "家事と家の中のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "d04",
    "title": "電話で予約・連絡をする",
    "group": "A1+ 毎日の暮らし",
@@ -399,6 +429,36 @@
    "total": 55
   },
   {
+   "id": "w07",
+   "title": "町と乗り物のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w08",
+   "title": "動物と自然のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "d05",
    "title": "困ったことを伝える",
    "group": "A1+ 毎日の暮らし",
@@ -412,6 +472,36 @@
     "check": 3
    },
    "total": 55
+  },
+  {
+   "id": "w09",
+   "title": "楽しみとスポーツのことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w10",
+   "title": "学ぶことと学校のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "c02",
@@ -955,19 +1045,19 @@
   }
  ],
  "counts": {
-  "units": 66,
-  "cards": 1192,
-  "ankiCards": 2384,
-  "apkgMedia": 2384,
-  "siteAudio": 370,
-  "siteAudioSeconds": 29590.2,
+  "units": 72,
+  "cards": 1432,
+  "ankiCards": 2864,
+  "apkgMedia": 2864,
+  "siteAudio": 394,
+  "siteAudioSeconds": 30953.0,
   "diagrams": 66,
-  "listening_tracks": 246,
-  "practice_basic": 731,
-  "practice_items": 2607,
-  "practice_standard": 554,
-  "reading_passages": 92,
-  "speaking_tracks": 102
+  "listening_tracks": 252,
+  "practice_basic": 851,
+  "practice_items": 2883,
+  "practice_standard": 602,
+  "reading_passages": 98,
+  "speaking_tracks": 114
  },
  "audio": [
   {
@@ -3929,6 +4019,198 @@
    "duration": 54.98,
    "key": "837c4bb9df3d75ad165152230d1d903169d8f8e423826dec878fe6229d31ee5b",
    "transcript": "It is sunny and warm today. It is cloudy and cool outside. It rains hard in June. It snowed a lot in January. The wind is strong today. There is a big cloud in the sky. The temperature is twenty degrees. Summer is hot and humid here. What is the date today? I like spring and fall."
+  },
+  {
+   "id": "w05-l1",
+   "file": "audio/w05-l1.mp3",
+   "kind": "listening",
+   "duration": 80.28,
+   "key": "88cfeea113464bcdd700ae9b52aca396ce68fb7203a2e7de9aeabe6b52fe2c05",
+   "transcript": "Hi, Rosa. I'm excited about Saturday. Me too, Ken. You're going to meet my family. Yes, but I'm nervous. I'm shy with new people. Don't be nervous. My family is very friendly. Who will be at the party? My parents, my grandmother, and my cousin Leo. Is Leo a serious person? No, he's funny. And he's very smart. He always wears black glasses. Will Emi come too? Yes. She's going to wear her new green skirt. Good. Can I bring some bread and butter? Sure. My grandmother loves bread. And don't forget warm socks. We take off our shoes inside. Hi, Rosa. I'm excited about Saturday. Me too, Ken. You're going to meet my family. Yes, but I'm nervous. I'm shy with new people. Don't be nervous. My family is very friendly. Who will be at the party? My parents, my grandmother, and my cousin Leo. Is Leo a serious person? No, he's funny. And he's very smart. He always wears black glasses. Will Emi come too? Yes. She's going to wear her new green skirt. Good. Can I bring some bread and butter? Sure. My grandmother loves bread. And don't forget warm socks. We take off our shoes inside."
+  },
+  {
+   "id": "w05-r1",
+   "file": "audio/w05-r1.mp3",
+   "kind": "reading",
+   "duration": 47.83,
+   "key": "5a750cb18276a67cf5b28176a31c9187a0304a7615b58d1271afd9d5b4ae54a7",
+   "transcript": "Last Sunday was my grandmother's birthday. My parents and my grandfather came to our house. My cousin Leo came too. Leo came with his baby girl. She wore soft white clothes, and she smiled at me. Leo is a funny man, so we laughed a lot. It was dark and cold outside, so we stayed inside. My grandmother wore a red dress. She loves that color. We ate chicken, potatoes, and spicy soup. The soup was delicious. After dinner, Leo put a round cake on the table. He made it with a lot of eggs and butter. My grandmother was very surprised. She cried, and she thanked us. My grandmother is a brave and honest woman. We are very proud of her. I will always remember that night."
+  },
+  {
+   "id": "w05-s1",
+   "file": "audio/w05-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.74,
+   "key": "fb65c7b8a9d4fcd53c6e1634dd044764f774ec96d176e3cbbb2ab9acc01edf66",
+   "transcript": "My grandmother is eighty, and she is very smart. Leo is funny, so we laugh a lot. That tall man is a very careful driver. Emi is always polite at work. Our neighbor is friendly, and his dog is lazy. I am always nervous before a big meeting. My parents are proud of my brother. I am bored at home on rainy Sundays. We visit my grandfather every spring. Please remember this date. It's my birthday."
+  },
+  {
+   "id": "w05-s1-r",
+   "file": "audio/w05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 74.3,
+   "key": "bb23706ea782b1f5a84ce615d56a24910c9ec2e41c87f9539c1e4dad439e6242",
+   "transcript": "My grandmother is eighty, and she is very smart. Leo is funny, so we laugh a lot. That tall man is a very careful driver. Emi is always polite at work. Our neighbor is friendly, and his dog is lazy. I am always nervous before a big meeting. My parents are proud of my brother. I am bored at home on rainy Sundays. We visit my grandfather every spring. Please remember this date. It's my birthday."
+  },
+  {
+   "id": "w06-l1",
+   "file": "audio/w06-l1.mp3",
+   "kind": "listening",
+   "duration": 78.62,
+   "key": "19896bde8359450a74598be6d52d34ad95d2f4aca0f12210a03db01de35c286f",
+   "transcript": "Hi, Emi. I was lazy last week, so my house is messy. That's okay, David. This room is dark. Please turn on the lamp. Sure. There's a fork on the floor. Can you pick it up? Okay. And please throw away this juice bottle. I'll put it in the trash can in the kitchen. Thanks. I'll put the salt on the top shelf. My arm hurts, so I can't move this heavy sofa. I can help. You push it, and I'll pull it. Thank you, Emi. Now I'll vacuum the floor. Oh, I can't turn on the vacuum. Oh, no. Can you fix it? Let me see. Oh, it has no battery. That's funny. Let's use the broom. Hi, Emi. I was lazy last week, so my house is messy. That's okay, David. This room is dark. Please turn on the lamp. Sure. There's a fork on the floor. Can you pick it up? Okay. And please throw away this juice bottle. I'll put it in the trash can in the kitchen. Thanks. I'll put the salt on the top shelf. My arm hurts, so I can't move this heavy sofa. I can help. You push it, and I'll pull it. Thank you, Emi. Now I'll vacuum the floor. Oh, I can't turn on the vacuum. Oh, no. Can you fix it? Let me see. Oh, it has no battery. That's funny. Let's use the broom."
+  },
+  {
+   "id": "w06-r1",
+   "file": "audio/w06-r1.mp3",
+   "kind": "reading",
+   "duration": 44.9,
+   "key": "3cbb068516d594950504bf5e05d113178f652f725c537380d54fbe148a909e8f",
+   "transcript": "My house is very messy today. We have to do a lot of housework before the party at 7:00. I want to thank you for your help. Emi will clean the living room with me. There is a lot of dust on the top shelf. We will vacuum the floor and move the sofa. Ken is going to do the laundry. He will use the washing machine for the sheets. He will fold the clothes and hang the coats. Kate will put away the plates in the kitchen. She will sweep the floor and take out the trash. Then she will mix fruit and apple juice in a big bowl. I will pick up the paper on my desk and put it in the bottom drawer. I will throw away the old boxes in the closet. Then I will fill a bucket and wash the stairs."
+  },
+  {
+   "id": "w06-s1",
+   "file": "audio/w06-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.57,
+   "key": "71d8e8bfd19b02d3b820c678e63bafcdbe5b45bbf411efa6919427cbbdfdf146",
+   "transcript": "My body is sore after the housework. Please turn off the lamp before bed. The sun is strong, so please close the curtains. This thick blanket is very warm, and the pillow is soft. Please hang your jacket in the closet. I always iron and fold my shirts on Sunday. I dust the shelves every Sunday morning. Please put the paper in the top drawer. There is a lot of snow on the roof. I will sweep the stairs with a new broom."
+  },
+  {
+   "id": "w06-s1-r",
+   "file": "audio/w06-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 76.9,
+   "key": "e7b1d03b36aaa96b259b87780fdf324509ee9f770378a4b317aa8684a8576047",
+   "transcript": "My body is sore after the housework. Please turn off the lamp before bed. The sun is strong, so please close the curtains. This thick blanket is very warm, and the pillow is soft. Please hang your jacket in the closet. I always iron and fold my shirts on Sunday. I dust the shelves every Sunday morning. Please put the paper in the top drawer. There is a lot of snow on the roof. I will sweep the stairs with a new broom."
+  },
+  {
+   "id": "w07-l1",
+   "file": "audio/w07-l1.mp3",
+   "kind": "listening",
+   "duration": 70.61,
+   "key": "1f629b191aa1d2f817f06ceba61a04424f9d865ad6928ea57c9c9c5bdc56bae9",
+   "transcript": "Excuse me. Where is the museum? It's near the library and the post office. Is it far from this station? No, it's not far. You can walk. How long does it take? It's about ten minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light. Then follow the blue signs. Thank you. But my bag is very heavy. Can I take a bus? Yes. Get on bus number five here, and get off at the park. Is the bus crowded? No. It's usually empty on Sunday. Excuse me. Where is the museum? It's near the library and the post office. Is it far from this station? No, it's not far. You can walk. How long does it take? It's about ten minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light. Then follow the blue signs. Thank you. But my bag is very heavy. Can I take a bus? Yes. Get on bus number five here, and get off at the park. Is the bus crowded? No. It's usually empty on Sunday."
+  },
+  {
+   "id": "w07-r1",
+   "file": "audio/w07-r1.mp3",
+   "kind": "reading",
+   "duration": 46.42,
+   "key": "93652fd0b61f49251130ad4c75c2f2f04d60720432853e54ee2a0293c8071b8d",
+   "transcript": "Hello, Ken. Last Saturday, Emi and I went to the city by subway. It was a cool April morning. We got off near an old church and walked to the museum. It is a very tall building. Then we bought fresh bread at a small bakery. In the afternoon, the road was very noisy and the sidewalk was crowded. There was a long line near the zoo entrance. An old woman had a paper map, and she was very worried. She had to go to the library, so we went with her. We crossed a wide bridge and stopped at a traffic light. The library was there. She thanked us and smiled. In the evening, we were tired, so we took a taxi. There was a lot of traffic, so we arrived in Lakeview at 7:30."
+  },
+  {
+   "id": "w07-s1",
+   "file": "audio/w07-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.77,
+   "key": "70ddec2e3a96d9d1c52326f6607dd6bc7382dcc7e15b93620dbacb6ada44da5f",
+   "transcript": "Lakeview is a small, quiet town. We went to the city by subway. Please walk on the sidewalk here. The bakery is near the library. Leo works hard and drives a big truck. I hate crowded trains, so I ride my bicycle. Let's stop at the gas station. The museum is not far from here. On snowy days, the buses are very slow. We arrived at the airport at 8:30."
+  },
+  {
+   "id": "w07-s1-r",
+   "file": "audio/w07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 67.49,
+   "key": "ca6de4ad6f68ae9baf448a47697a6cdb2a4c994f2cbbfcd2f0a3117075708882",
+   "transcript": "Lakeview is a small, quiet town. We went to the city by subway. Please walk on the sidewalk here. The bakery is near the library. Leo works hard and drives a big truck. I hate crowded trains, so I ride my bicycle. Let's stop at the gas station. The museum is not far from here. On snowy days, the buses are very slow. We arrived at the airport at 8:30."
+  },
+  {
+   "id": "w08-l1",
+   "file": "audio/w08-l1.mp3",
+   "kind": "listening",
+   "duration": 67.85,
+   "key": "2ddff990d4b0a2c8429f33910cb425027827970fd12a5fedf8364996fcd90bca",
+   "transcript": "Good morning, Rosa. Come and see the farm. Thank you, Tom. I'm very excited. Would you like to feed the animals? I'd love to. Can I feed the horses? Sure. The apples are in this bucket. I see a big bird in that tree. And two small birds have a nest under our roof. This farm is very beautiful. Can we walk in the forest? No, please don't walk there. Why? Is it dangerous? Yes. Wild bears live there, and snakes hide under the leaves. Okay. Let's walk in the garden. Good morning, Rosa. Come and see the farm. Thank you, Tom. I'm very excited. Would you like to feed the animals? I'd love to. Can I feed the horses? Sure. The apples are in this bucket. I see a big bird in that tree. And two small birds have a nest under our roof. This farm is very beautiful. Can we walk in the forest? No, please don't walk there. Why? Is it dangerous? Yes. Wild bears live there, and snakes hide under the leaves. Okay. Let's walk in the garden."
+  },
+  {
+   "id": "w08-r1",
+   "file": "audio/w08-r1.mp3",
+   "kind": "reading",
+   "duration": 44.88,
+   "key": "61e4c4a743bc668be27ba56b3cb492b86833576d130a19018aba109238567ec7",
+   "transcript": "Last weekend, Kate took us to her parents' farm near Lakeview. The farm is quiet and far from the noisy city. Many animals live on the farm. Her father Tom has horses, cows, pigs, and two white rabbits. Every morning, Tom wakes up early and feeds them. Tom has a big garden near the house. He plants flowers and grows fresh vegetables in spring. We had fresh eggs and warm milk for breakfast. In the afternoon, we walked by the lake. A butterfly was on a green leaf. It had beautiful blue wings. Wild birds had a nest in a tall tree. At night, the sky was very dark. We saw a lot of stars. I love this farm."
+  },
+  {
+   "id": "w08-s1",
+   "file": "audio/w08-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.67,
+   "key": "3d96c0fb57e1ccebe4ae2172223d2c97e94a4abebf1f8a12dce5dbdeb35b1fc5",
+   "transcript": "Tom is a farmer on a big farm. That brown horse has a strong neck. The white cow gives us fresh milk. A small rabbit can jump very far. That monkey has a very long tail. People often laugh at that funny monkey. That small bird is weak and can't fly. Tom grows fresh vegetables in his garden. We can see many stars tonight. The brave boy climbed the tall tree."
+  },
+  {
+   "id": "w08-s1-r",
+   "file": "audio/w08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 68.16,
+   "key": "9467fa87c726436102a83de00317c34cf49724c3efbbafba040275700bff879b",
+   "transcript": "Tom is a farmer on a big farm. That brown horse has a strong neck. The white cow gives us fresh milk. A small rabbit can jump very far. That monkey has a very long tail. People often laugh at that funny monkey. That small bird is weak and can't fly. Tom grows fresh vegetables in his garden. We can see many stars tonight. The brave boy climbed the tall tree."
+  },
+  {
+   "id": "w09-l1",
+   "file": "audio/w09-l1.mp3",
+   "kind": "listening",
+   "duration": 100.82,
+   "key": "22bfd69015895205fa34c6c4a37ea31649bc41064f20849ea8dcd4a280fde43b",
+   "transcript": "Good afternoon, David. Can I help you? Hi, Kate. I want to join a new club. That's nice. Do you like sports? Our soccer team is fun, and the games are exciting. I like sports, but I'm not a good player. And I can't run far. Okay. How about the music club? You can play the guitar and sing songs. That sounds good. When does it meet? It meets on Wednesday evening at 7:00. Oh, I work late on Wednesday. I get home at 9:00. How about the photo and drawing club? It meets on Sunday afternoon. I'm free on Sunday, and I can come by bicycle. Do I need a camera? Yes. Please bring a camera. In summer, we're going to go on a trip to a lake. That sounds fun. I'll join the photo and drawing club. Thank you, Kate. Good afternoon, David. Can I help you? Hi, Kate. I want to join a new club. That's nice. Do you like sports? Our soccer team is fun, and the games are exciting. I like sports, but I'm not a good player. And I can't run far. Okay. How about the music club? You can play the guitar and sing songs. That sounds good. When does it meet? It meets on Wednesday evening at 7:00. Oh, I work late on Wednesday. I get home at 9:00. How about the photo and drawing club? It meets on Sunday afternoon. I'm free on Sunday, and I can come by bicycle. Do I need a camera? Yes. Please bring a camera. In summer, we're going to go on a trip to a lake. That sounds fun. I'll join the photo and drawing club. Thank you, Kate."
+  },
+  {
+   "id": "w09-r1",
+   "file": "audio/w09-r1.mp3",
+   "kind": "reading",
+   "duration": 45.58,
+   "key": "4adf2a8af6f3051679f22030b290373982ac8f3e5cfbaf1e908eb294aabdfdf5",
+   "transcript": "Hello, neighbors. I am Kate Hill from the Lakeview community center. In January, we will start three new clubs in town. Our soccer team practices on Saturday morning at the park near the river. Bring a cap and water. We run, kick the ball, and enjoy the game together. The music club meets on Wednesday evening in the old building next to the museum. You can play the guitar or the piano and sing songs together. In spring, we are going to have a concert. The photo and drawing club meets on Sunday afternoon. Bring a camera and paper. We draw animals and birds, and we will go on a trip in summer. The club is fun and interesting. Please join us."
+  },
+  {
+   "id": "w09-s1",
+   "file": "audio/w09-s1.mp3",
+   "kind": "speaking",
+   "duration": 31.87,
+   "key": "ed6514d56ae21e0de40c1bd3dc191adba04bb2ec02b1117043c4721997592293",
+   "transcript": "We play soccer at the park on Saturday. My shoulder hurts after the baseball game. The gym is noisy, so I exercise at home. I sit on the sofa and read a magazine. I sing my favorite song and fold the laundry. Let's go on a trip to the mountains. I'll bring my camera. I saw a brown horse on my trip. Ken wants to join the music club. Our team will practice together after work. The concert was fun, and the guitar player was famous."
+  },
+  {
+   "id": "w09-s1-r",
+   "file": "audio/w09-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 80.42,
+   "key": "28640b1c8a74caff05925a5dd8e0d9d65b658f2c5b465f65346861c72d3f9584",
+   "transcript": "We play soccer at the park on Saturday. My shoulder hurts after the baseball game. The gym is noisy, so I exercise at home. I sit on the sofa and read a magazine. I sing my favorite song and fold the laundry. Let's go on a trip to the mountains. I'll bring my camera. I saw a brown horse on my trip. Ken wants to join the music club. Our team will practice together after work. The concert was fun, and the guitar player was famous."
+  },
+  {
+   "id": "w10-l1",
+   "file": "audio/w10-l1.mp3",
+   "kind": "listening",
+   "duration": 73.85,
+   "key": "0652f43d4c6064602d25451d37b20e4e91cb85c463361d179965f5c6189fb46f",
+   "transcript": "Hi, Ken. Thank you for your help today. Sure, Rosa. This library is very quiet. I have a question about page twelve in our textbook. Let me see. Yes, this page is very difficult. I don't understand this word. That word is \"subject.\" Math, science, and art are subjects. Oh, I understand now. Thank you, Ken. What is on the test next week? There are twenty words and five short sentences. I have a good idea. What is your idea? Let's write five sentences in our notebooks and read them together. Hi, Ken. Thank you for your help today. Sure, Rosa. This library is very quiet. I have a question about page twelve in our textbook. Let me see. Yes, this page is very difficult. I don't understand this word. That word is \"subject.\" Math, science, and art are subjects. Oh, I understand now. Thank you, Ken. What is on the test next week? There are twenty words and five short sentences. I have a good idea. What is your idea? Let's write five sentences in our notebooks and read them together."
+  },
+  {
+   "id": "w10-r1",
+   "file": "audio/w10-r1.mp3",
+   "kind": "reading",
+   "duration": 49.42,
+   "key": "46c96d9a844b6cc46c71cceb9b553b3da6520a7f8db8ef363ed9da9cbd607617",
+   "transcript": "Hello from Lakeview. This is Emi. I go to an evening English class every week. The class is at the community center. Kate Hill is our teacher. Our classroom is small and quiet. My classmates are Ken, Rosa, and David. We learn a lot together. In every lesson, we open our textbook. We listen to Kate and repeat new sentences. She explains difficult words with easy examples. Last week, we had a lot of homework. I made a funny mistake. My sentence was \"I sleep on a soft yellow.\" The correct word was \"pillow.\" Kate smiled, and my classmates laughed. We are going to take a test next week. It is very important, so I will read my notebook again tonight. Please write a letter to me."
+  },
+  {
+   "id": "w10-s1",
+   "file": "audio/w10-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.94,
+   "key": "8a5611e425f4eef87b6b1c99e9ca50e909cd91cfefe625d6e92daab23ddb2dde",
+   "transcript": "Our evening English lesson starts at 7:30. Kate teaches English at the community center. Please open your textbook to page ten. I always bring a notebook and a pen. Listen to this sentence and repeat it. Excuse me, I don't understand this word. Can you give me an easy example? That is a very good question. We have a short test next week. I have to do my homework tonight."
+  },
+  {
+   "id": "w10-s1-r",
+   "file": "audio/w10-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 69.98,
+   "key": "18206fd9395cd6ed4f34c5ea14681ce598c09b1ea60c3d996c516c5d1043594f",
+   "transcript": "Our evening English lesson starts at 7:30. Kate teaches English at the community center. Please open your textbook to page ten. I always bring a notebook and a pen. Listen to this sentence and repeat it. Excuse me, I don't understand this word. Can you give me an easy example? That is a very good question. We have a short test next week. I have to do my homework tonight."
   }
  ],
  "spellingUnknown": [],
@@ -4697,6 +4979,78 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "ウイアイアウアウイイアウイアウウアイアウイウイアイアウウイアイウアアウイアウ"
+  },
+  "source/units/w05.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアアウイイウアイアウウイアアウイアイウウアイイアウアイウウアイアウイウア"
+  },
+  "source/units/w06.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアイウアウイイアウイアウアウイイアウイウアアウイアイウウイアウイアアイ"
+  },
+  "source/units/w07.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイイウアアウイアイウウイアイウアイウアイアウイアウウアイウイアアウイイウ"
+  },
+  "source/units/w08.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アイウイアウウアイウイアアウイウイアイアウウイアアウイイウアイウアイアウイア"
+  },
+  "source/units/w09.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアイウアイウイアウウイアイアウイウアイアウイアウアウイアウイウアイウア"
+  },
+  "source/units/w10.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイアウイイウアアウイウアイウアイウイアアウイウアイウイアアイウイアウウイ"
   }
  },
  "tts": {

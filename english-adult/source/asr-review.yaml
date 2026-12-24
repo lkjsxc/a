@@ -659,3 +659,48 @@ w01-r1:
 w02-s1:
   heard: usually buy fresh vegetables here. Please cut the potatoes and onions. There is some milk in the fridge. Put the pan on the stove. I often fry two eggs in the morning. Boil some water and add salt. Could you give me a clean spoon? The soup smells very good today. This apple juice tastes sweet and fresh. Please put the dirty plates in the sink.
   reason: small.en drops the first "I"; medium.en with and without VAD hears every word exactly (2026-12-24).
+ead-w05-013-w:
+  heard: LONEST
+  reason: 'One-word card: small.en hears "lonest"; medium.en with and without VAD hears "honest" exactly (2026-12-24).'
+ead-w06-002-w:
+  heard: WALF
+  reason: 'One-word card: small.en hears "WALF"; medium.en with and without VAD hears "wall" exactly (2026-12-24).'
+ead-w06-010-w:
+  heard: Carton
+  reason: 'One-word card: small.en hears "carton"; medium.en with and without VAD hears "curtain" exactly (2026-12-24).'
+ead-w06-036-w:
+  heard: Takeout
+  reason: 'One-word card: small.en hears "takeout"; medium.en with and without VAD hears "take out" exactly (2026-12-24).'
+ead-w07-038-w:
+  heard: Nicey
+  reason: 'One-word card: small.en hears "Nicey"; medium.en with and without VAD hears "noisy" exactly (2026-12-24).'
+ead-w08-009-w:
+  heard: There.
+  reason: 'One-word card: small.en hears "There"; medium.en with and without VAD hears "bear" exactly (2026-12-24).'
+ead-w08-012-w:
+  heard: Be
+  reason: 'One-word card: bee and be sound the same; the spelling is the only difference (2026-12-24).'
+ead-w08-023-w:
+  heard: belief
+  reason: 'One-word card: small.en hears "belief"; medium.en with and without VAD hears "leaf" exactly (2026-12-24).'
+ead-w09-010-w:
+  heard: Jim
+  reason: 'One-word card: gym and Jim sound the same; the spelling is the only difference (2026-12-24).'
+ead-w09-025-w:
+  heard: Heck
+  reason: 'One-word card: small.en hears "Heck"; medium.en with and without VAD hears "kick" exactly (2026-12-24).'
+ead-w10-008-w:
+  heard: Great
+  reason: 'One-word card: small.en hears "Great"; medium.en with and without VAD hears "grade" exactly (2026-12-24).'
+ead-w10-018-w:
+  heard: Paige
+  reason: 'One-word card: page and Paige sound the same; the spelling is the only difference (2026-12-24).'
+ead-w10-022-w:
+  heard: Then
+  reason: 'One-word card: small.en hears "Then"; medium.en with and without VAD hears "pen" exactly (2026-12-24).'
+w07-l1:
+  heard: Excuse me, where is the museum? It's near the library and the post office. Is it far from the station? No, it's not far. You can walk. How long does it take? It's about 10 minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light. Then follow the blue signs. Thank you, but my bag is very heavy. Can I take a bus? Yes. Get on bus number five here and get off at the park. park. Is the bus crowded? No, it's usually empty on Sunday. Excuse me, where is the museum? It's near the library and the post office. Is it far from the station? No, it's not far. You can walk. How long does it take? It's about 10 minutes on foot. Good. Could you show me on this map? Sure. Cross this bridge and stop at the second traffic light then follow the blue signs thank you but my bag is very heavy can I take a bus yes get on bus number five here and get off at the park is the bus crowded no it's usually empty on Sunday
+  reason: small.en skips the middle of the track; medium.en without VAD hears every word exactly (2026-12-24).
+w10-r1:
+  heard: Hello, from Lakeview. This is Emmy. I go to an evening English class every week. The class is at the community center. Kate Hill is our teacher. Our classroom is small and quiet. My classmates are Ken, Rosa, and David. We learn a lot together. In every lesson, we open our textbook. We listen to Kate and repeat new sentences. She She explains difficult words with easy examples. Last week we had a lot of homework. I made a funny mistake. My sentence was I sleep on a soft yellow. The correct word was pillow. Kate smiled and my classmates laughed. We are going to take a test next week. It is very important, so I will read my notebook again tonight. Please write a letter to me.
+  reason: small.en adds one "she"; medium.en with and without VAD hears every word exactly (2026-12-24).

@@ -1195,3 +1195,243 @@ ad-w04-037	cool	涼しい	It is cool in fall.	秋は涼しいです。	It is c�
 ad-w04-038	humid	湿気の多い、蒸し暑い	Summer in Japan is humid.	日本の夏は蒸し暑いです。	Summer in Japan is h＿＿＿＿.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
 ad-w04-039	hard	激しく	It rains hard in June.	6月は雨が激しく降ります。	It rains h＿＿＿ in June.	雨や雪が強く降るときに使う	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
 ad-w04-040	outside	外で・外に	It is cold outside.	外は寒いです。	It is cold o＿＿＿＿＿＿.	前に in や at を置かない	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w05-001	man	男性	That tall man is my neighbor.	あの背の高い男性は近所の人です。	That tall m＿＿ is my neighbor.	複数形は men	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-002	woman	女性	Rosa is a kind woman.	ロサは親切な女性です。	Rosa is a kind w＿＿＿＿.	複数形は women	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-003	boy	男の子	The boy plays in the park every day.	その男の子は毎日公園で遊びます。	The b＿＿ plays in the park every day.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-004	girl	女の子	Leo has a baby girl.	レオには女の子の赤ちゃんがいます。	Leo has a baby g＿＿＿.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-005	baby	赤ちゃん	The baby sleeps every afternoon.	その赤ちゃんは毎日、午後に寝ます。	The b＿＿＿ sleeps every afternoon.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-006	person	人	Ken is a very nice person.	ケンはとてもいい人です。	Ken is a very nice p＿＿＿＿＿.	2人以上はふつう people	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-007	parent	親	My parents live near Lakeview.	私の両親はレイクビューの近くに住んでいます。		parents で「両親」	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-008	grandmother	祖母	My grandmother lives in a quiet house.	私の祖母は静かな家に住んでいます。	My g＿＿＿＿＿＿＿＿＿＿ lives in a quiet house.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-009	grandfather	祖父	My grandfather is eighty years old.	私の祖父は80歳です。	My g＿＿＿＿＿＿＿＿＿＿ is eighty years old.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-010	cousin	いとこ	My cousin Leo is very funny.	いとこのレオはとてもおもしろいです。	My c＿＿＿＿＿ Leo is very funny.	男女どちらのいとこにも使う	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-011	friendly	親しみやすい	Our new neighbor is very friendly.	新しく引っ越してきた近所の人は、とても親しみやすいです。	Our new neighbor is very f＿＿＿＿＿＿＿.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-012	shy	恥ずかしがり屋の	My brother is shy, so he never sings at parties.	私の兄は恥ずかしがり屋なので、パーティーでは決して歌いません。	My brother is s＿＿, so he never sings at parties.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-013	honest	正直な	David is an honest person.	デイビッドは正直な人です。	David is an h＿＿＿＿＿ person.	前に a ではなく an を使う	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-014	funny	おもしろい	We watched a funny movie last night.	昨夜おもしろい映画を見ました。	We watched a f＿＿＿＿ movie last night.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-015	serious	まじめな、真剣な	Our teacher is very serious in class.	私たちの先生は授業中とてもまじめです。	Our teacher is very s＿＿＿＿＿＿ in class.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-016	careful	注意深い	My father is a careful driver.	私の父は注意深い運転手です。	My father is a c＿＿＿＿＿＿ driver.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-017	polite	礼儀正しい、丁寧な	Emi is always polite at work.	エミは職場でいつも礼儀正しいです。	Emi is always p＿＿＿＿＿ at work.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-018	smart	頭がよい	My grandmother is very smart.	私の祖母はとても頭がよいです。	My grandmother is very s＿＿＿＿.	細身ではなく頭のよさを表す	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-019	lazy	なまけ者の	My cat is lazy in winter.	私の猫は冬はなまけ者です。	My cat is l＿＿＿ in winter.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-020	brave	勇敢な	My grandmother is a brave woman.	私の祖母は勇敢な女性です。	My grandmother is a b＿＿＿＿ woman.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-021	angry	怒っている	She was angry with her brother.	彼女は兄に怒っていました。	She was a＿＿＿＿ with her brother.	angry with で「（人）に怒っている」	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-022	sad	悲しい	I watched a sad movie yesterday.	昨日悲しい映画を見ました。	I watched a s＿＿ movie yesterday.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-023	afraid	こわがっている	My sister is afraid of big dogs.	私の妹は大きな犬がこわいです。	My sister is a＿＿＿＿＿ of big dogs.	afraid of で「〜がこわい」	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-024	bored	退屈している	I am bored at home today.	今日は家にいて退屈です。	I am b＿＿＿＿ at home today.	気持ちを持つ人を主語にする	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-025	lonely	さびしい	He is sometimes lonely at night.	彼は夜にときどきさびしくなります。	He is sometimes l＿＿＿＿＿ at night.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-026	nervous	緊張している	I am nervous before a big meeting.	大きな会議の前は緊張します。	I am n＿＿＿＿＿＿ before a big meeting.	ふつう性格ではなくその場の緊張を表す	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-027	worried	心配している	I am worried about my work.	仕事のことが心配です。	I am w＿＿＿＿＿＿ about my work.	worried about で「〜を心配している」	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-028	excited	わくわくしている	We are excited about the party.	私たちはパーティーにわくわくしています。	We are e＿＿＿＿＿＿ about the party.	気持ちを持つ人を主語にする	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-029	surprised	驚いている	Many people came, so my grandmother was surprised.	たくさんの人が来たので、祖母は驚きました。	Many people came, so my grandmother was s＿＿＿＿＿＿＿＿.	気持ちを持つ人を主語にする	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-030	proud	誇りに思っている	We are proud of our daughter.	私たちは娘を誇りに思っています。	We are p＿＿＿＿ of our daughter.	proud of で「〜を誇りに思っている」	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-031	smile	ほほえむ	The baby smiled at me.	赤ちゃんが私にほほえみました。			W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-032	laugh	声を出して笑う	We laughed a lot at dinner.	夕食でたくさん笑いました。			W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-033	cry	泣く	I sometimes cry at sad movies.	悲しい映画でときどき泣きます。	I sometimes c＿＿ at sad movies.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-034	love	大好きだ、愛する	I love my family.	私は家族が大好きです。	I l＿＿＿ my family.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-035	hate	大嫌いだ	I hate cold, rainy days.	寒い雨の日が大嫌いです。	I h＿＿＿ cold, rainy days.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-036	visit	訪れる	We will visit my grandfather next week.	来週、祖父を訪ねます。	We will v＿＿＿＿ my grandfather next week.	うしろに to は入れない	W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-037	thank	感謝する、お礼を言う	I thanked Emi for her help.	手伝ってくれたエミにお礼を言いました。			W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-038	remember	覚えている	I remember your name.	あなたの名前を覚えています。	I r＿＿＿＿＿＿＿ your name.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-039	forget	忘れる	Don&#x27;t forget your warm sweater.	あたたかいセーターを忘れないでください。	Don&#x27;t f＿＿＿＿＿ your warm sweater.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w05-040	birthday	誕生日	Today is my grandmother&#x27;s birthday.	今日は祖母の誕生日です。	Today is my grandmother&#x27;s b＿＿＿＿＿＿＿.		W05 人と人がらと気持ちのことば	english-adult::w05 english-adult::word
+ad-w06-001	floor	床	Please sweep the kitchen floor.	台所の床をはいてください。	Please sweep the kitchen f＿＿＿＿.	sweep the floor で「床をはく」	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-002	wall	壁	There is a picture on the wall.	壁に絵があります。	There is a picture on the w＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-003	ceiling	天井	The walls and the ceiling are white.	壁と天井は白いです。	The walls and the c＿＿＿＿＿＿ are white.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-004	stairs	階段	The stairs are narrow.	その階段は狭いです。	The s＿＿＿＿＿ are narrow.	ふつう複数形 stairs を使います	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-005	roof	屋根	David will fix the roof.	デイビッドは屋根を直します。	David will fix the r＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-006	shelf	棚	Put the books on the top shelf.	本をいちばん上の棚に置いてください。	Put the books on the top s＿＿＿＿.	複数形は shelves	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-007	drawer	引き出し	The key is in the bottom drawer.	鍵はいちばん下の引き出しにあります。	The key is in the bottom d＿＿＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-008	closet	クローゼット	Hang your coat in the closet.	コートをクローゼットに掛けてください。	Hang your coat in the c＿＿＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-009	sofa	ソファ	Let&#x27;s sit on the sofa.	ソファに座りましょう。	Let&#x27;s sit on the s＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-010	curtain	カーテン	Please close the curtains.	カーテンを閉めてください。		アメリカ英語ではふつう複数形 curtains を使います	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-011	sheet	シーツ	I put a clean sheet on the bed.	私はベッドにきれいなシーツを敷きました。	I put a clean s＿＿＿＿ on the bed.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-012	blanket	毛布	This blanket is warm and soft.	この毛布は暖かくてやわらかいです。	This b＿＿＿＿＿＿ is warm and soft.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-013	pillow	まくら	I need a soft pillow.	やわらかいまくらが必要です。	I need a soft p＿＿＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-014	lamp	ランプ、明かり	Please turn on the lamp.	ランプをつけてください。	Please turn on the l＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-015	broom	ほうき	I sweep the floor with a broom.	私はほうきで床をはきます。	I sweep the floor with a b＿＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-016	bucket	バケツ	Fill the bucket with water.	バケツに水を入れてください。	Fill the b＿＿＿＿＿ with water.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-017	vacuum	掃除機、掃除機をかける	I vacuum the floor on Saturday.	私は土曜日に床に掃除機をかけます。	I v＿＿＿＿＿ the floor on Saturday.	道具（名詞）としても動き（動詞）としても使えます	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-018	iron	アイロン、アイロンをかける	I iron my shirt before work.	私は仕事の前にシャツにアイロンをかけます。	I i＿＿＿ my shirt before work.	道具（名詞）としても動き（動詞）としても使えます	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-019	washing machine	洗濯機	Put the dirty clothes in the washing machine.	汚れた服を洗濯機に入れてください。	Put the dirty clothes in the ＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-020	trash can	ごみ箱	The trash can is near the door.	ごみ箱はドアの近くにあります。	The ＿＿＿ is near the door.		W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-021	housework	家事	We do the housework on Saturday.	私たちは土曜日に家事をします。	We do the h＿＿＿＿＿＿＿＿ on Saturday.	ふつう a や -s はつけません	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-022	laundry	洗濯、洗濯物	Emi will do the laundry today.	エミは今日洗濯をします。	Emi will do the l＿＿＿＿＿＿ today.	ふつう a や -s はつけません	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-023	trash	ごみ	Please take out the trash.	ごみを出してください。	Please take out the t＿＿＿＿.	ふつう a や -s はつけません	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-024	paper	紙	There is some paper on the desk.	机の上に紙があります。	There is some p＿＿＿＿ on the desk.	ふつう a や -s はつけません	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-025	dust	ほこり、ほこりを払う	There is a lot of dust here.	ここにはほこりがたくさんあります。	There is a lot of d＿＿＿ here.	ふつう a や -s はつけず、動き（動詞）としても使えます	W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-026	sweep	はく	I will sweep the stairs tomorrow.	明日階段をはきます。	I will s＿＿＿＿ the stairs tomorrow.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-027	fold	たたむ	Please fold these clean shirts.	これらのきれいなシャツをたたんでください。	Please f＿＿＿ these clean shirts.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-028	hang	掛ける、つるす	I hang my jacket in the closet.	私はジャケットをクローゼットに掛けます。	I h＿＿＿ my jacket in the closet.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-029	messy	散らかった	My desk is very messy today.	今日は私の机がとても散らかっています。	My desk is very m＿＿＿＿ today.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-030	battery	電池	This lamp needs a new battery.	このランプは新しい電池が必要です。	This lamp needs a new b＿＿＿＿＿＿.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-031	turn on	つける	The lamp is on the desk. Please turn it on.	ランプは机の上にあります。つけてください。		it を置くときは turn it on の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-032	turn off	消す	Turn off the lamp before bed.	寝る前にランプを消してください。	＿＿＿ the lamp before bed.	it を置くときは turn it off の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-033	pick up	拾う	Please pick up that paper.	その紙を拾ってください。	Please ＿＿＿ that paper.	it を置くときは pick it up の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-034	put away	片づける	Let&#x27;s put away the cups.	コップを片づけましょう。	Let&#x27;s ＿＿＿ the cups.	it を置くときは put it away の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-035	throw away	捨てる	Please throw away this old box.	この古い箱を捨ててください。	Please ＿＿＿ this old box.	it を置くときは throw it away の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-036	take out	出す	Ken will take out the trash.	ケンがごみを出します。	Ken will ＿＿＿ the trash.	it を置くときは take it out の語順にします	W06 家事と家の中のことば	english-adult::w06 english-adult::phrase
+ad-w06-037	fix	直す	Can you fix this chair?	このいすを直せますか。	Can you f＿＿ this chair?		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-038	move	動かす	Let&#x27;s move this heavy table.	この重いテーブルを動かしましょう。	Let&#x27;s m＿＿＿ this heavy table.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-039	push	押す	Please push the door hard.	ドアを強く押してください。	Please p＿＿＿ the door hard.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w06-040	pull	引く	Don&#x27;t push this door. Pull it.	このドアは押さないでください。引いてください。	Don&#x27;t push this door. P＿＿＿ it.		W06 家事と家の中のことば	english-adult::w06 english-adult::word
+ad-w07-001	city	都市、大きな町	Tokyo is a very big city.	東京はとても大きな都市です。	Tokyo is a very big c＿＿＿.	town より大きな町を指します	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-002	town	町	My parents live in a quiet town.	私の両親は静かな町に住んでいます。	My parents live in a quiet t＿＿＿.	city より小さな町によく使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-003	building	建物、ビル	I work in that tall building.	私はあの高いビルで働いています。	I work in that tall b＿＿＿＿＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-004	bridge	橋	We have to cross that bridge.	あの橋を渡らなければなりません。	We have to cross that b＿＿＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-005	road	道路	This road is very wide.	この道路はとても広いです。	This r＿＿＿ is very wide.	street より大きな道や郊外の道にも使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-006	sidewalk	歩道	Children walk on the sidewalk.	子どもたちは歩道を歩きます。	Children walk on the s＿＿＿＿＿＿＿.	アメリカ英語でよく使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-007	sign	標識、看板	Please read that white sign.	あの白い標識を読んでください。	Please read that white s＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-008	traffic light	信号機	Stop at the next traffic light.	次の信号で止まってください。	Stop at the next ＿＿＿.	signal は信号機の意味ではふつう使いません	W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-009	map	地図	David has a map in his bag.	デイビッドはバッグの中に地図を持っています。	David has a m＿＿ in his bag.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-010	entrance	入口	Wait for me near the entrance.	入口の近くで私を待ってください。	Wait for me near the e＿＿＿＿＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-011	library	図書館	I study at the library on Saturdays.	私は土曜日に図書館で勉強します。	I study at the l＿＿＿＿＿＿ on Saturdays.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-012	post office	郵便局	The post office is open today.	その郵便局は今日開いています。	The ＿＿＿ is open today.		W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-013	museum	博物館、美術館	We saw old pictures at the museum.	私たちは美術館で古い絵を見ました。	We saw old pictures at the m＿＿＿＿＿.	博物館にも美術館にも使えます	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-014	church	教会	That old church is very quiet.	あの古い教会はとても静かです。	That old c＿＿＿＿＿ is very quiet.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-015	police station	警察署	The police station is near the bank.	警察署は銀行の近くにあります。	The ＿＿＿ is near the bank.		W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-016	bakery	パン屋	This bakery has delicious bread.	このパン屋にはおいしいパンがあります。	This b＿＿＿＿＿ has delicious bread.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-017	airport	空港	We took a taxi to the airport.	私たちはタクシーで空港へ行きました。	We took a taxi to the a＿＿＿＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-018	gas station	ガソリンスタンド	There is a gas station on this road.	この道路にガソリンスタンドがあります。	There is a ＿＿＿ on this road.	ガソリンスタンドは英語でこう言います	W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-019	parking lot	駐車場	The hotel has a big parking lot.	そのホテルには大きな駐車場があります。	The hotel has a big ＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-020	zoo	動物園	Our family visited the zoo last week.	私たちの家族は先週動物園へ行きました。	Our family visited the z＿＿ last week.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-021	bicycle	自転車	Kate has a red bicycle.	ケイトは赤い自転車を持っています。	Kate has a red b＿＿＿＿＿＿.	短い言い方は bike です	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-022	truck	トラック	A heavy truck stopped near the store.	重いトラックが店の近くで止まりました。	A heavy t＿＿＿＿ stopped near the store.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-023	taxi	タクシー	Let&#x27;s take a taxi home.	タクシーで帰りましょう。	Let&#x27;s take a t＿＿＿ home.	乗る・降りるは get in / get out of を使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-024	subway	地下鉄	The subway is clean and quiet.	その地下鉄はきれいで静かです。	The s＿＿＿＿＿ is clean and quiet.	手段を言うときは by subway にします	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-025	plane	飛行機	I saw a white plane in the sky.	私は空に白い飛行機を見ました。	I saw a white p＿＿＿＿ in the sky.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-026	boat	ボート、船	There are three small boats on the water.	水の上に小さなボートが3そうあります。			W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-027	traffic	交通、交通量	There is a lot of traffic this morning.	今朝は交通量が多いです。	There is a lot of t＿＿＿＿＿＿ this morning.	数えない名詞なので a や s はつけません	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-028	passenger	乗客	The bus had ten passengers.	そのバスには10人の乗客がいました。			W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-029	get on	（乗り物に）乗る	Please get on the bus here.	ここでバスに乗ってください。	Please ＿＿＿ the bus here.	バス・電車・飛行機・船・自転車によく使います	W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-030	get off	（乗り物から）降りる	I got off the subway at 9:00.	私は9時に地下鉄を降りました。		過去形は got off です	W07 町と乗り物のことば	english-adult::w07 english-adult::phrase
+ad-w07-031	ride	乗る	I ride a bicycle every day.	私は毎日自転車に乗ります。	I r＿＿＿ a bicycle every day.	自転車やバス・地下鉄などに使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-032	arrive	着く、到着する	We will arrive at the hotel tonight.	私たちは今夜ホテルに着きます。	We will a＿＿＿＿＿ at the hotel tonight.	建物や駅は at、都市や国は in を使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-033	cross	渡る、横切る	Cross the street at the traffic light.	信号のところで通りを渡ってください。	C＿＿＿＿ the street at the traffic light.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-034	follow	ついて行く、従う	Please follow me to the room.	部屋まで私について来てください。	Please f＿＿＿＿＿ me to the room.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-035	stop	止まる、立ち寄る	This bus stops at the hospital.	このバスは病院で止まります。			W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-036	crowded	混雑した	The restaurant was very crowded.	そのレストランはとても混んでいました。	The restaurant was very c＿＿＿＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-037	empty	空の、人がいない	My water bottle is empty.	私の水筒は空です。	My water bottle is e＿＿＿＿.	部屋や乗り物に人がいないときにも使います	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-038	noisy	うるさい、さわがしい	That street is noisy at night.	あの通りは夜うるさいです。	That street is n＿＿＿＿ at night.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-039	slow	遅い	This old bus is very slow.	この古いバスはとても遅いです。	This old bus is very s＿＿＿.		W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w07-040	far	遠い	The station is not far from home.	駅は家から遠くありません。	The station is not f＿＿ from home.	far from で「〜から遠い」になります	W07 町と乗り物のことば	english-adult::w07 english-adult::word
+ad-w08-001	animal	動物	Many animals live in the forest.	たくさんの動物が森に住んでいます。		複数形は animals です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-002	bird	鳥	There is a small bird in the tree.	小さな鳥が木にいます。	There is a small b＿＿＿ in the tree.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-003	horse	馬	Kate can ride a horse.	ケイトは馬に乗れます。	Kate can ride a h＿＿＿＿.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-004	cow	牛	There are ten cows on the farm.	農場には10頭の牛がいます。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-005	pig	豚	That big pig often sleeps in the sun.	あの大きな豚はよく日なたで眠ります。	That big p＿＿ often sleeps in the sun.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-006	rabbit	ウサギ	My cousin has two white rabbits.	いとこは白いウサギを2羽飼っています。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-007	mouse	ネズミ	There is a mouse under the table!	テーブルの下にネズミがいます！	There is a m＿＿＿＿ under the table!	複数形は mice です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-008	monkey	サル	That smart monkey likes sweet apples.	あの賢いサルは甘いりんごが好きです。	That smart m＿＿＿＿＿ likes sweet apples.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-009	bear	クマ	A big brown bear lives in the mountains.	大きな茶色いクマが山に住んでいます。	A big brown b＿＿＿ lives in the mountains.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-010	elephant	ゾウ	We saw a big elephant at the zoo.	動物園で大きなゾウを見ました。	We saw a big e＿＿＿＿＿＿＿ at the zoo.	母音で始まるので、すぐ前に置くときは an です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-011	insect	昆虫、虫	There is a small insect on my hand.	私の手に小さな虫がいます。	There is a small i＿＿＿＿＿ on my hand.	母音で始まるので、すぐ前に置くときは an です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-012	bee	ハチ	There is a bee on that red flower.	あの赤い花にハチがいます。	There is a b＿＿ on that red flower.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-013	butterfly	チョウ	Rosa took a picture of a butterfly.	ロサはチョウの写真を撮りました。	Rosa took a picture of a b＿＿＿＿＿＿＿＿.	複数形は butterflies です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-014	snake	ヘビ	There is a long snake under the tree.	木の下に長いヘビがいます。	There is a long s＿＿＿＿ under the tree.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-015	wing	翼、羽	This white bird has very long wings.	この白い鳥はとても長い翼を持っています。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-016	tail	しっぽ	My dog has a short brown tail.	私の犬のしっぽは短くて茶色いです。	My dog has a short brown t＿＿＿.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-017	nest	巣	There are three small eggs in the nest.	巣の中に小さな卵が3つあります。	There are three small eggs in the n＿＿＿.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-018	farm	農場	We stayed on a quiet farm last week.	先週、静かな農場に泊まりました。	We stayed on a quiet f＿＿＿ last week.	農場でと言うときは on a farm です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-019	farmer	農家、農場主	That farmer has twenty cows.	あの農家の人は牛を20頭飼っています。	That f＿＿＿＿＿ has twenty cows.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-020	garden	庭、菜園	My mother drinks tea in the garden.	母は庭でお茶を飲みます。	My mother drinks tea in the g＿＿＿＿＿.	庭でと言うときは in the garden です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-021	tree	木	There are many tall trees in the park.	公園には背の高い木がたくさんあります。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-022	flower	花	Ken bought yellow flowers for his mother.	ケンは母に黄色い花を買いました。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-023	leaf	葉	There is a red leaf on the road.	道に赤い葉が1枚落ちています。	There is a red l＿＿＿ on the road.	複数形は leaves です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-024	plant	植物、植える	I put a green plant near the window.	窓の近くに緑の植物を置きました。	I put a green p＿＿＿＿ near the window.	名詞にも動詞にもなります。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-025	forest	森	We walked in a quiet forest.	私たちは静かな森の中を歩きました。	We walked in a quiet f＿＿＿＿＿.	森の中でと言うときは in the forest です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-026	mountain	山	We can see snow on the mountain.	山の上に雪が見えます。	We can see snow on the m＿＿＿＿＿＿＿.	on a mountain や in the mountains と言います。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-027	river	川	There are many fish in this river.	この川には魚がたくさんいます。	There are many fish in this r＿＿＿＿.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-028	lake	湖	We had lunch by the quiet lake.	静かな湖のそばで昼食をとりました。	We had lunch by the quiet l＿＿＿.	湖のそばでと言うときは by the lake です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-029	beach	浜辺、ビーチ	Let&#x27;s go to the beach this summer.	今年の夏は浜辺へ行きましょう。	Let&#x27;s go to the b＿＿＿＿ this summer.	浜辺でと言うときは at the beach です。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-030	star	星	There are many stars in the sky tonight.	今夜は空に星がたくさん出ています。			W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-031	grow	育つ、育てる	My father grows vegetables in his garden.	父は庭で野菜を育てています。		育つと育てるの両方の意味があります。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-032	fly	飛ぶ	This bird is very big, and it can&#x27;t fly.	この鳥はとても大きくて、飛べません。	This bird is very big, and it can&#x27;t f＿＿.	虫のハエを表すこともあります。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-033	jump	跳ぶ、ジャンプする	That cat can jump on the table.	あの猫はテーブルの上に跳び乗れます。	That cat can j＿＿＿ on the table.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-034	climb	登る	Let&#x27;s climb that mountain next week.	来週あの山に登りましょう。	Let&#x27;s c＿＿＿＿ that mountain next week.	最後の b は発音しません。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-035	catch	捕まえる	Tom can catch big fish in this river.	トムはこの川で大きな魚を捕まえられます。	Tom can c＿＿＿＿ big fish in this river.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-036	hide	隠れる、隠す	Small rabbits often hide in the garden.	小さなウサギはよく庭に隠れます。	Small rabbits often h＿＿＿ in the garden.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-037	feed	えさをやる	I feed my dog before breakfast.	私は朝食の前に犬にえさをやります。	I f＿＿＿ my dog before breakfast.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-038	wild	野生の	Wild monkeys live on that mountain.	野生のサルがあの山に住んでいます。	W＿＿＿ monkeys live on that mountain.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-039	beautiful	美しい、きれいな	The lake is beautiful in the morning.	朝の湖は美しいです。	The lake is b＿＿＿＿＿＿＿＿ in the morning.	汚れがないという意味の「きれいな」には clean を使います。	W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w08-040	dangerous	危険な	This narrow road is dangerous at night.	この狭い道は夜になると危険です。	This narrow road is d＿＿＿＿＿＿＿＿ at night.		W08 動物と自然のことば	english-adult::w08 english-adult::word
+ad-w09-001	sport	スポーツ	Tennis is my favorite sport.	テニスは私のお気に入りのスポーツです。	Tennis is my favorite s＿＿＿＿.	複数のスポーツは sports	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-002	soccer	サッカー	My son plays soccer on Saturday.	息子は土曜日にサッカーをします。	My son plays s＿＿＿＿＿ on Saturday.	アメリカ英語では soccer	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-003	baseball	野球	Ken watches baseball on Sunday afternoon.	ケンは日曜日の午後に野球を見ます。	Ken watches b＿＿＿＿＿＿＿ on Sunday afternoon.	play baseball は the をつけない	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-004	tennis	テニス	Let&#x27;s play tennis at the park.	公園でテニスをしましょう。	Let&#x27;s play t＿＿＿＿＿ at the park.	play tennis は the をつけない	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-005	basketball	バスケットボール	Leo plays basketball after work.	レオは仕事のあとにバスケットボールをします。	Leo plays b＿＿＿＿＿＿＿＿＿ after work.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-006	ball	ボール	Please kick the ball to me.	私にボールをけってください。	Please kick the b＿＿＿ to me.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-007	team	チーム	Our team has ten players.	私たちのチームには10人の選手がいます。	Our t＿＿＿ has ten players.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-008	player	選手	She is a good soccer player.	彼女は上手なサッカー選手です。	She is a good soccer p＿＿＿＿＿.	楽器の奏者にも使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-009	game	試合、ゲーム	The Sunday game starts at 2:00.	日曜日の試合は2時に始まります。	The Sunday g＿＿＿ starts at 2:00.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-010	gym	ジム	I go to the gym before work.	私は仕事の前にジムへ行きます。	I go to the g＿＿ before work.	トレーニングジムを指す	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-011	hobby	趣味	Emi has two hobbies, music and tennis.	エミには音楽とテニスという2つの趣味があります。		続ける趣味を指すことが多い	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-012	song	歌	Emi is going to sing a song at the party.	エミはパーティーで歌を歌う予定です。	Emi is going to sing a s＿＿＿ at the party.	sing a song で「歌を歌う」	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-013	guitar	ギター	Can you play the guitar?	ギターを弾けますか。	Can you play the g＿＿＿＿＿?	楽器の前にはふつう the をつける	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-014	piano	ピアノ	My daughter practices the piano every day.	娘は毎日ピアノを練習します。	My daughter practices the p＿＿＿＿ every day.	play the piano の形で使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-015	dance	踊る	We danced at my cousin&#x27;s birthday party.	私たちはいとこの誕生日パーティーで踊りました。		play はつけない	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-016	draw	絵を描く	My son draws animals every day.	息子は毎日、動物の絵を描きます。			W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-017	camera	カメラ	I took many pictures with this camera.	私はこのカメラで写真をたくさん撮りました。	I took many pictures with this c＿＿＿＿＿.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-018	concert	コンサート	We bought two tickets for the concert.	私たちはコンサートのチケットを2枚買いました。	We bought two tickets for the c＿＿＿＿＿＿.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-019	theater	映画館、劇場	We watched a movie at the theater last night.	私たちは昨夜、映画館で映画を見ました。	We watched a movie at the t＿＿＿＿＿＿ last night.	アメリカ英語のつづり	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-020	magazine	雑誌	There is a music magazine on the table.	テーブルの上に音楽雑誌があります。	There is a music m＿＿＿＿＿＿＿ on the table.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-021	win	勝つ	We have a strong team, so we can win.	私たちには強いチームがあるので、勝てます。	We have a strong team, so we can w＿＿.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-022	lose	負ける	Sometimes our team loses a game.	時々、私たちのチームは試合に負けます。		ものを「なくす」意味もある	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-023	run	走る	I run near the river in the morning.	私は朝、川の近くを走ります。	I r＿＿ near the river in the morning.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-024	throw	投げる	Can you throw the ball to David?	デイビッドにボールを投げてくれますか。	Can you t＿＿＿＿ the ball to David?		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-025	kick	ける	Don&#x27;t kick the ball near the window.	窓の近くでボールをけらないでください。	Don&#x27;t k＿＿＿ the ball near the window.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-026	practice	練習する	We practice our songs on Wednesday.	私たちは水曜日に歌を練習します。	We p＿＿＿＿＿＿＿ our songs on Wednesday.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-027	join	参加する、入る	Would you like to join our club?	私たちのクラブに入りませんか。	Would you like to j＿＿＿ our club?	後ろにそのまま名詞を置く	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-028	enjoy	楽しむ	Did you enjoy the concert last night?	昨夜のコンサートは楽しかったですか。	Did you e＿＿＿＿ the concert last night?	後ろには名詞を置く	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-029	collect	集める	My grandfather collects old maps.	祖父は古い地図を集めています。			W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-030	exercise	運動する	I exercise at home on rainy days.	私は雨の日に家で運動します。	I e＿＿＿＿＿＿＿ at home on rainy days.	play はつけない	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-031	fun	楽しい、楽しいこと	The trip to the beach was fun.	海辺への旅行は楽しかったです。	The trip to the beach was f＿＿.	「おかしい」は funny	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-032	interesting	興味深い、おもしろい	This book is interesting, so I read it every night.	この本はおもしろいので、毎晩読んでいます。	This book is i＿＿＿＿＿＿＿＿＿＿, so I read it every night.	ものやことのようすに使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-033	exciting	わくわくする	The baseball game was very exciting.	その野球の試合はとてもわくわくしました。	The baseball game was very e＿＿＿＿＿＿＿.	人の気持ちには excited を使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-034	boring	退屈な	That long meeting was boring.	あの長い会議は退屈でした。	That long meeting was b＿＿＿＿＿.	人の気持ちには bored を使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-035	favorite	お気に入りの	Blue is my favorite color.	青は私のお気に入りの色です。	Blue is my f＿＿＿＿＿＿＿ color.	名詞の前に置いて使う	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-036	famous	有名な	Lakeview has a famous museum.	レイクビューには有名な博物館があります。	Lakeview has a f＿＿＿＿＿ museum.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-037	together	いっしょに	Let&#x27;s eat dinner together tonight.	今夜、いっしょに夕食を食べましょう。	Let&#x27;s eat dinner t＿＿＿＿＿＿＿ tonight.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-038	alone	ひとりで	I live alone in a small house.	私は小さな家にひとりで住んでいます。	I live a＿＿＿＿ in a small house.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-039	club	クラブ	Rosa joined the soccer club in January.	ロサは1月にサッカークラブに入りました。	Rosa joined the soccer c＿＿＿ in January.		W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w09-040	trip	旅行	We will go on a trip next week.	私たちは来週、旅行に行きます。	We will go on a t＿＿＿ next week.	「旅行に行く」は go on a trip	W09 楽しみとスポーツのことば	english-adult::w09 english-adult::word
+ad-w10-001	school	学校	My son walks to school every morning.	私の息子は毎朝、歩いて学校へ行きます。	My son walks to s＿＿＿＿＿ every morning.	「学校へ行く」は go to school と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-002	college	大学	Emi studies science at a college in Lakeview.	エミはレイクビューの大学で科学を勉強しています。	Emi studies science at a c＿＿＿＿＿＿ in Lakeview.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-003	classroom	教室	Our teacher is in the classroom now.	私たちの先生は今、教室にいます。	Our teacher is in the c＿＿＿＿＿＿＿＿ now.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-004	classmate	クラスメート	Rosa is my classmate in the English class.	ロサは英語クラスのクラスメートです。	Rosa is my c＿＿＿＿＿＿＿＿ in the English class.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-005	lesson	授業、レッスン	We have an English lesson every Tuesday evening.	私たちは毎週火曜日の夜に英語の授業があります。	We have an English l＿＿＿＿＿ every Tuesday evening.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-006	homework	宿題	I have a lot of homework this weekend.	私は今週末、たくさんの宿題があります。	I have a lot of h＿＿＿＿＿＿＿ this weekend.	a や s はつけず、do といっしょに使います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-007	test	テスト	Ken will take an English test next Thursday.	ケンは来週の木曜日に英語のテストを受けます。	Ken will take an English t＿＿＿ next Thursday.	「テストを受ける」は take a test と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-008	grade	成績、学年	She studied hard and got a good grade.	彼女は一生懸命勉強して、よい成績を取りました。	She studied hard and got a good g＿＿＿＿.	テストの「成績」と学校の「学年」の両方に使います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-009	subject	科目	My favorite subject is science.	私のお気に入りの科目は理科です。	My favorite s＿＿＿＿＿＿ is science.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-010	textbook	教科書	Please bring your English textbook to class.	英語の教科書をクラスに持ってきてください。	Please bring your English t＿＿＿＿＿＿＿ to class.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-011	math	数学	My daughter studies math after dinner.	私の娘は夕食のあとに数学を勉強します。	My daughter studies m＿＿＿ after dinner.	科目の名前なので、ふつう a はつけません。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-012	science	科学、理科	We learn about plants and animals in science class.	私たちは科学の授業で植物や動物について学びます。	We learn about plants and animals in s＿＿＿＿＿＿ class.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-013	history	歴史	I like books about Japanese history.	私は日本の歴史についての本が好きです。	I like books about Japanese h＿＿＿＿＿＿.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-014	art	美術	We visited a famous art museum last week.	私たちは先週、有名な美術館を訪れました。	We visited a famous a＿＿ museum last week.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-015	language	言語	My cousin can speak three languages.	私のいとこは3つの言語を話せます。			W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-016	word	単語、ことば	I learn five new English words every morning.	私は毎朝、5個の新しい英単語を身につけます。			W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-017	sentence	文	Please write a short sentence with this word.	この単語を使って短い文を書いてください。	Please write a short s＿＿＿＿＿＿＿ with this word.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-018	page	ページ	There is a map on page twenty.	20ページに地図があります。	There is a map on p＿＿＿ twenty.	「10ページに」は on page ten のように言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-019	letter	文字、手紙	I will write a letter to my mother tonight.	私は今夜、母に手紙を書くつもりです。	I will write a l＿＿＿＿＿ to my mother tonight.	「手紙」のほかにアルファベットの「1文字」も表します。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-020	number	数、番号	Please write your phone number on this paper.	この紙にあなたの電話番号を書いてください。	Please write your phone n＿＿＿＿＿ on this paper.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-021	notebook	ノート	Ken writes new English words in his notebook.	ケンは自分のノートに新しい英単語を書きます。	Ken writes new English words in his n＿＿＿＿＿＿＿.	日本語の「ノート」は notebook で、note は短いメモです。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-022	pen	ペン	Can I use your black pen for a minute?	少しの間、あなたの黒いペンを使ってもいいですか。	Can I use your black p＿＿ for a minute?		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-023	pencil	鉛筆	I always draw pictures with a pencil.	私はいつも鉛筆で絵を描きます。	I always draw pictures with a p＿＿＿＿＿.	シャープペンシルは mechanical pencil と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-024	dictionary	辞書	I often use an English dictionary at home.	私は家でよく英語の辞書を使います。	I often use an English d＿＿＿＿＿＿＿＿＿ at home.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-025	computer	コンピューター、パソコン	Rosa writes letters on her computer.	ロサはパソコンで手紙を書きます。	Rosa writes letters on her c＿＿＿＿＿＿＿.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-026	question	質問、問題	Do you have any questions about the homework?	宿題について何か質問はありますか。		「質問をする」は ask a question と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-027	answer	答え、答える	Please tell me the answer to question three.	3番の問題の答えを教えてください。	Please tell me the a＿＿＿＿＿ to question three.	名詞の「答え」としても、動詞の「答える」としても使います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-028	mistake	間違い	I made two mistakes on the test.	私はテストで2つ間違えました。		「間違いをする」は make a mistake と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-029	example	例	Kate gave us a good example in class.	ケイトはクラスで私たちによい例を出してくれました。	Kate gave us a good e＿＿＿＿＿＿ in class.	「たとえば」は for example と言います。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-030	idea	アイデア、考え	Your idea is very good. Let&#x27;s study at the library.	あなたの考えはとてもよいですね。図書館で勉強しましょう。	Your i＿＿＿ is very good. Let&#x27;s study at the library.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-031	learn	学ぶ、身につける	We learn new sentences in every lesson.	私たちは毎回の授業で新しい文を身につけます。	We l＿＿＿＿ new sentences in every lesson.	study は勉強する作業、learn は身について残ることを表します。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-032	teach	教える	Kate teaches English to adults in Lakeview.	ケイトはレイクビューで大人に英語を教えています。			W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-033	understand	理解する、わかる	Now I understand this difficult question.	今、このむずかしい質問がわかりました。	Now I u＿＿＿＿＿＿＿＿＿ this difficult question.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-034	explain	説明する	Can you explain this English sentence to me?	この英語の文を私に説明してくれますか。	Can you e＿＿＿＿＿＿ this English sentence to me?		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-035	repeat	くり返す	Could you repeat your phone number, please?	電話番号をもう一度くり返していただけますか。	Could you r＿＿＿＿＿ your phone number, please?		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-036	listen	聞く	I listen to music every morning.	私は毎朝、音楽を聞きます。	I l＿＿＿＿＿ to music every morning.	うしろに to を置いて listen to ~ とします。	W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-037	easy	かんたんな	The first question on the test was very easy.	テストの最初の問題はとてもかんたんでした。	The first question on the test was very e＿＿＿.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-038	difficult	むずかしい	Page twelve in this textbook is very difficult.	この教科書の12ページはとてもむずかしいです。	Page twelve in this textbook is very d＿＿＿＿＿＿＿＿.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-039	important	大切な、重要な	We have an important meeting on Friday morning.	私たちは金曜日の朝に大切な会議があります。	We have an i＿＿＿＿＿＿＿＿ meeting on Friday morning.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
+ad-w10-040	correct	正しい	Please write the correct answer in your notebook.	正しい答えをノートに書いてください。	Please write the c＿＿＿＿＿＿ answer in your notebook.		W10 学ぶことと学校のことば	english-adult::w10 english-adult::word
