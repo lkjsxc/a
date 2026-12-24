@@ -6,6 +6,9 @@ Edit only `<course>/source/`; `python english-tools/build.py <course>` generates
 no `content error`; every word in `spelling` must be a real proper noun (add it to `source/wordlist-<unit>.txt`, one per line) or fixed.
 A release build is `python english-tools/build.py <course> --verify-asr --verify-anki`; then `npm run verify` and `npm run test:browser`.
 
+Pronunciation: `PRONUNCIATION` in build.py holds the words eSpeak misreads. `rhotic: true` in course.yaml puts the American r into the vowel of nurse,
+work, first, her, which eSpeak writes without it (english-adult; the school courses keep their audio as it is).
+
 Speech check (`--verify-asr`): faster-whisper small.en transcribes every track and card clip; script and transcript are compared as
 canonical words (`asr_canon`: contractions, spelling variants in `ASR_SPELLING`, numbers spelled out). When that leaves errors, a
 second pass compares numbers as digit strings (`digit_runs`), because Whisper writes spoken digits as numerals that cannot be spelled

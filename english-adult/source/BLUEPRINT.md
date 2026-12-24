@@ -102,7 +102,10 @@ doi:10.1177/1362168814541752). Forty words a lesson is a workload decision, not 
 
 - Targets are chosen by topic, then checked: no headword repeats an existing card; British spellings, grammar terms and names are left out.
 - Subdecks are appended to `deck_offsets`. Existing pages gain one routing row to their W pair and do not change otherwise.
-- First increment: W01-W04 with D01-D02, then measure again.
+- Built: W01-W26 (2026-12-24), W27-W36 (2026-12-25). Readings run to about 150 words from W25 on.
+- The word lists of W27-W46 were fixed together: 800 words, none repeated and none already on a card in any lesson.
+- Every sentence with a word of two readings (read, use, permit, estimate) is phonemized and read by the editor before the audio is made:
+  speech recognition writes both readings the same way. A wrong one gets a rule in `PRONUNCIATION` (english-tools/build.py).
 
 ## V 語彙を広げる — route (mapped 2026-12-14, Opus; lead mail-57a6e044 item 2)
 
