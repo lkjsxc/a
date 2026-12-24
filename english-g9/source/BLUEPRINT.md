@@ -548,7 +548,7 @@ Grade 9 pages were read as a learner who has only the earlier pages. Holes, in t
 
 | Hole | Evidence before this work | Closed by |
 |---|---|---|
-| No second full paper after R03 and none at the E06 level | R03 is the only 50-minute exam-shaped paper; E06 has no timing | M01, then M02 and M03 |
+| No second full paper after R03 and none at the E06 level | R03 is the only 50-minute exam-shaped paper; E06 has no timing | M01, then M02 to M05 |
 | Result and degree: too ～ to, enough to, so ～ that, It takes ～ to, spend ～ing | 0 uses of each pattern | U08A |
 | Joining words: while, though, as soon as, until / by, before / after ＋ clause, both ～ and, not only ～ but also, because of | 0 uses, or only unexplained uses in E04–E06 | U08B |
 | ～self, a few / few / a little / little as a set, another / the other, each, tag questions, negative questions and Yes / No | 0 uses, or glossed in E06 only | U08C |
@@ -667,3 +667,17 @@ These are not real learners. Checked against the source, the defects were: 第1�
 help him; now How does Daniel want Ken to help him?), the point deductions for 第6問 stood only in E05 (now on M01–M03), the
 contraction count was not repeated, whether was accepted in the note but not in the answer table, and the 問4 note did not say why the
 first card is Ms. Sato's. Rejected: 要約(2) picture (the last sentence says a camera can keep a picture).
+
+## M04 and M05 上位校レベルの模試④⑤ (staged 2026-12-24)
+
+M01–M03 share one shape. These two use question forms seen in published papers of other prefectures (Saitama, Fukuoka, Shizuoka,
+Aichi, Nagano, Kanagawa for M04; the Osaka advanced paper, C問題, for M05). Only the forms were taken: every passage and question is
+original, and none of the papers is quoted or stored here.
+M04 keeps the time and points of M01–M03: notes with blanks and answers in English (24), verb forms, word order with one unused word
+and a sentence for a situation (20), three short documents (12), three sentences to put back, a table, two true statements and a
+summary (18, Should We Walk on Escalators?, on the 2015 Holborn trial), a story (18, My Grandmother's Map), an opinion (8).
+M05 has every question in English: a long dialogue and a talk (21), phrase choice (18), a report with blank row names (12), two
+explanatory texts (15 and 18: honeyguides, Spottiswoode et al. 2016 and 2023; late parents, Gneezy and Rustichini 2000) with
+sentence order, sentence place and word pairs, and 70–90 words with an experience (16: the E05 rubric, doubled).
+Learner prose: Gemini Neon on AI Studio from the editor's skeletons; English checked by structural comparison.
+Blind solve of the final text (two fresh Sonnet readers, keys removed): M04 33/33, M05 28/28; two more accepted wordings for M04 第2問C 1.

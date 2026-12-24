@@ -27,6 +27,10 @@ title: 出典・音声・検証（中3）
 - 中3 M01 第4問：Mann and Cadman (2014), Creativity Research Journal 26(2)
 - 中3 M02 第4問：Henkel (2014), Psychological Science 25(2)
 - 中3 M03 第4問：Cristol et al. (1997), The Auk 114(2)、Nihei (1995)、Nihei and Higuchi (2001)
+- 中3 M04 第4問：Transport for London「Report on Holborn Station Pilot」（2015年） https://foi.tfl.gov.uk/FOI-2015-1920/2015-1920-Report%20on%20Holborn%20Station%20Pilot_Redacted.pdf 。人数は、1台のエスカレーターの朝1時間の利用者を、3週間の実験の第2週と第3週で比べたおよその値です。埼玉県と名古屋市の条例は、それぞれ2021年10月、2023年10月に施行されました。
+- 中3 M05 Part 4：Spottiswoode, Begg and Begg (2016), Science 353、Spottiswoode and Wood (2023), Science 382。本文の割合は2016年の論文の値です。
+- 中3 M05 Part 5：Gneezy and Rustichini (2000), The Journal of Legal Studies 29(1)。最後の段落の皿洗いの例は、このサイトの書き手が加えたもので、研究の結果ではありません。
+- 中3 M04・M05 の問題の形は、公開されている過去問（埼玉・福岡・静岡・愛知・長野・神奈川・大阪など）の出題形式を参考にしました。過去問の英文や設問は使っていません。
 - 中3 V03 の読解（睡眠とけが）：Milewski et al. (2014), Journal of Pediatric Orthopaedics 34(2) https://pubmed.ncbi.nlm.nih.gov/25028798/ 。112人の生徒へのアンケートで、睡眠とけがの関係を示したものです。睡眠不足がけがの原因だと証明したものではありません。
 - 中3 V04 の読解（ラッコとケルプ）：Estes and Palmisano (1974), Science 185 https://pubs.usgs.gov/publication/1007670
 

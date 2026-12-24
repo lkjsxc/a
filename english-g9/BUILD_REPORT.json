@@ -489,23 +489,51 @@
     "check": 7
    },
    "total": 100
+  },
+  {
+   "id": "m04",
+   "title": "上位校レベルの模試④（60分・100点）",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "listening": 18,
+    "practice": 14,
+    "reading": 43,
+    "writing": 15,
+    "speaking": 3,
+    "check": 7
+   },
+   "total": 100
+  },
+  {
+   "id": "m05",
+   "title": "上位校レベルの模試⑤　設問がすべて英語の型（60分・100点）",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "listening": 17,
+    "practice": 12,
+    "reading": 42,
+    "writing": 22,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 100
   }
  ],
  "counts": {
-  "units": 33,
-  "cards": 821,
-  "ankiCards": 1642,
-  "apkgMedia": 1642,
-  "siteAudio": 178,
-  "siteAudioSeconds": 11518.1,
+  "units": 35,
+  "cards": 853,
+  "ankiCards": 1706,
+  "apkgMedia": 1706,
+  "siteAudio": 188,
+  "siteAudioSeconds": 12226.1,
   "diagrams": 41,
-  "listening_tracks": 74,
+  "listening_tracks": 79,
   "practice_basic": 297,
-  "practice_exam": 321,
-  "practice_items": 1401,
+  "practice_exam": 340,
+  "practice_items": 1462,
   "practice_standard": 274,
-  "reading_passages": 48,
-  "speaking_tracks": 66
+  "reading_passages": 54,
+  "speaking_tracks": 70
  },
  "audio": [
   {
@@ -907,6 +935,86 @@
    "duration": 69.1,
    "key": "1e9679d93d6ebb094c2a11bebd4ae906b111c84c36fab219fbc37ec3eec1d196",
    "transcript": "In the last minute of the big game, Ken's team was losing by one point. The coach called the players to the bench. They will all run to Tom because he is on the right. Daniel, wait on the left. You haven't missed from there today. I'll pass the ball to you. Ten seconds later, Daniel's ball went in, and the game was over. The players did not run to Daniel. They ran to the bench."
+  },
+  {
+   "id": "m04-l1",
+   "file": "audio/m04-l1.mp3",
+   "kind": "listening",
+   "duration": 118.92,
+   "key": "5bcb57cc5f43a970636c420b3e5744a0507199add179864cfdc888581db1fc9b",
+   "transcript": "Number one. Lisa, can you buy some eggs on your way home? Sure, Dad. How many do we need? Six. Oh, wait. I'm going to make a cake, too, so we need four more. OK. I'll go to the shop near the station. Question. How many eggs will Lisa buy? Number two. Mika, have you finished reading my book? Not yet. I've read half of it. Do you need it soon? Yes. My sister wants to read it this weekend. Then I'll finish it tomorrow and bring it to school on Friday. Question. Why does Tom need his book soon? Number three. Excuse me. Does this bus go to Green Park? Yes, but it goes around the town first. It takes forty minutes. The number seven bus takes only fifteen minutes. When does the next number seven bus leave? At ten thirty. You have to wait for twenty minutes. That's still faster. I'll wait for it. Question. What time will Yuki get to Green Park? Number one. Lisa, can you buy some eggs on your way home? Sure, Dad. How many do we need? Six. Oh, wait. I'm going to make a cake, too, so we need four more. OK. I'll go to the shop near the station. Question. How many eggs will Lisa buy? Number two. Mika, have you finished reading my book? Not yet. I've read half of it. Do you need it soon? Yes. My sister wants to read it this weekend. Then I'll finish it tomorrow and bring it to school on Friday. Question. Why does Tom need his book soon? Number three. Excuse me. Does this bus go to Green Park? Yes, but it goes around the town first. It takes forty minutes. The number seven bus takes only fifteen minutes. When does the next number seven bus leave? At ten thirty. You have to wait for twenty minutes. That's still faster. I'll wait for it. Question. What time will Yuki get to Green Park?"
+  },
+  {
+   "id": "m04-l2",
+   "file": "audio/m04-l2.mp3",
+   "kind": "listening",
+   "duration": 91.25,
+   "key": "a03ddfbdb33ae21d575aea426b7207a33f196bb96751de15fd3b5a9f366afcf5",
+   "transcript": "Last Sunday, I went to a toy hospital with my little cousin. It is not a real hospital. It is a room in the city library, and people bring broken toys there. My cousin's robot could not walk. An old man named Mr. Kato looked at it carefully. He did not open it right away. First, he asked my cousin, When did it stop walking? Where were you playing? My cousin said, We were playing by the river. Then Mr. Kato found a small stone in the robot's leg. After that, the robot walked again. My cousin was very happy. It was free, but Mr. Kato asked my cousin to do one thing. He asked him to give the robot a name. He said, People take good care of things that have a name. Last Sunday, I went to a toy hospital with my little cousin. It is not a real hospital. It is a room in the city library, and people bring broken toys there. My cousin's robot could not walk. An old man named Mr. Kato looked at it carefully. He did not open it right away. First, he asked my cousin, When did it stop walking? Where were you playing? My cousin said, We were playing by the river. Then Mr. Kato found a small stone in the robot's leg. After that, the robot walked again. My cousin was very happy. It was free, but Mr. Kato asked my cousin to do one thing. He asked him to give the robot a name. He said, People take good care of things that have a name."
+  },
+  {
+   "id": "m04-l3",
+   "file": "audio/m04-l3.mp3",
+   "kind": "listening",
+   "duration": 41.38,
+   "key": "66310443af828d044c48e0799c23e259958f1317cade4d0c47b57f363ba53d66",
+   "transcript": "Hi, Ken. This is Emma. I'm calling about Saturday. We were going to meet at the station at nine, but I have to help my mother in the morning. Can we meet at one instead? And please bring your camera. I want to take pictures of the old bridge for my report. Call me back tonight. Bye! Hi, Ken. This is Emma. I'm calling about Saturday. We were going to meet at the station at nine, but I have to help my mother in the morning. Can we meet at one instead? And please bring your camera. I want to take pictures of the old bridge for my report. Call me back tonight. Bye!"
+  },
+  {
+   "id": "m04-r3",
+   "file": "audio/m04-r3.mp3",
+   "kind": "reading",
+   "duration": 103.97,
+   "key": "3c9d8496d7ef6c4eb43c9900c6902d12bbf5850aeb515ac96389136dff031e1d",
+   "transcript": "\"Tom, can you take this cake to Mr. Sato?\" my grandmother asked me last Sunday. Mr. Sato is an old friend of hers, and he lives on the other side of the town. My grandmother hurt her leg last winter, so she cannot walk far now. She gave me an old map. She drew it by hand for my father when he was a boy. There were no street names on it. The words on it were strange: \"the dog that is always sleeping,\" \"the shop that smells like bread\" and \"the tree that looks like a hand.\" \"Thank you,\" I said, but I put the map in my bag and used my phone. Ten minutes later, the phone stopped working. I took out the map. I soon found the shop that smelled like bread, but there was no dog. A woman was giving water to her flowers at the corner, so I showed her the map. \"Oh, that dog!\" she said. \"He died a long time ago. Your grandmother gave him some bread every morning. How is she?\" I could not find the tree, either. A man at the bike shop looked at the map and laughed. \"That tree fell in a big storm,\" he said. \"Your grandmother and I planted a new one. Look, it's over there. It's still small.\" Everyone I met knew her, and everyone told me a story about her. When I got to Mr. Sato's house, I was forty minutes late, but I was not tired at all. That night, I told my grandmother about the people I met. She listened and smiled. Then she looked out of the window and said, \"I want to see them again.\" The next day, I walked around the town after school with a pencil and a big piece of paper. I drew the woman with her flowers, the bike shop and the small tree. Next to each picture, I wrote the words I heard there. I put my map on the table in front of my grandmother. She put her finger on our house and moved it slowly along the street. She stopped at the woman and laughed. She stopped at the small tree for a long time. \"You've grown,\" she said. When her finger came back to our house, her tea was cold. \"Thank you, Tom,\" she said. \"That was a wonderful walk.\""
+  },
+  {
+   "id": "m04-s1",
+   "file": "audio/m04-s1.mp3",
+   "kind": "speaking",
+   "duration": 22.46,
+   "key": "64ebe51e279562454b55002d861c7ffcb2530f0ae981f9eb93657a28e1a4e56c",
+   "transcript": "I put my map on the table in front of my grandmother. She put her finger on our house and moved it slowly along the street. She stopped at the woman and laughed. She stopped at the small tree for a long time. You've grown. When her finger came back to our house, her tea was cold. Thank you, Tom. That was a wonderful walk."
+  },
+  {
+   "id": "m04-s1-r",
+   "file": "audio/m04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 58.73,
+   "key": "e6a33b90a62da9c1094bb23f2e8da51d4721329c458548fe8bb88a74108b39c3",
+   "transcript": "I put my map on the table in front of my grandmother. She put her finger on our house and moved it slowly along the street. She stopped at the woman and laughed. She stopped at the small tree for a long time. You've grown. When her finger came back to our house, her tea was cold. Thank you, Tom. That was a wonderful walk."
+  },
+  {
+   "id": "m05-l1",
+   "file": "audio/m05-l1.mp3",
+   "kind": "listening",
+   "duration": 102.67,
+   "key": "fcd5fb1e1ffa728ee06e4c53697fdaa4c87580b72a75dbd4c18586c04769fb25",
+   "transcript": "Ken, did you hear the news? Our library will stop buying newspapers next month. Really? Why? Only five or six students read them every day. We can read the news on our tablets. That's true, but on my tablet, I only open the stories I like. In a newspaper, I often find stories I was not looking for. I see. I never thought about that. But the library can buy thirty new books with the money for the newspapers. Then how about keeping only one newspaper? We can put it near the entrance. Good idea! More students will stop and read it. Let's tell Ms. Green after lunch. Can we go after school? I have to practice for the speech contest after lunch. Sure. I'll wait for you in front of the library. Ken, did you hear the news? Our library will stop buying newspapers next month. Really? Why? Only five or six students read them every day. We can read the news on our tablets. That's true, but on my tablet, I only open the stories I like. In a newspaper, I often find stories I was not looking for. I see. I never thought about that. But the library can buy thirty new books with the money for the newspapers. Then how about keeping only one newspaper? We can put it near the entrance. Good idea! More students will stop and read it. Let's tell Ms. Green after lunch. Can we go after school? I have to practice for the speech contest after lunch. Sure. I'll wait for you in front of the library."
+  },
+  {
+   "id": "m05-l2",
+   "file": "audio/m05-l2.mp3",
+   "kind": "listening",
+   "duration": 71.57,
+   "key": "a61a2e7d5a47eaed1272ffef7724455912458d33fff3794d7deacf84e146e8f9",
+   "transcript": "When I was a student, I worked at a small restaurant. One evening, I dropped ten plates, and all of them broke. I wanted to go home and never come back. Then the owner took me to the kitchen and showed me a wall. There were a lot of small pieces of plates on it. There was a name under each piece. She said, Everyone who works here has broken a plate. The best workers have broken the most because they have worked the most. I wrote my name and put my piece on the wall, too. Now, when I make a mistake, I remember that wall and try again. When I was a student, I worked at a small restaurant. One evening, I dropped ten plates, and all of them broke. I wanted to go home and never come back. Then the owner took me to the kitchen and showed me a wall. There were a lot of small pieces of plates on it. There was a name under each piece. She said, Everyone who works here has broken a plate. The best workers have broken the most because they have worked the most. I wrote my name and put my piece on the wall, too. Now, when I make a mistake, I remember that wall and try again."
+  },
+  {
+   "id": "m05-s1",
+   "file": "audio/m05-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.33,
+   "key": "a74373d4a6bf65959fec0deff57960ff6e276184bd6a80d2cf02ba4dceae82ff",
+   "transcript": "Imagine that you are a teacher at a nursery school. Parents have to come for their children by four o'clock, but some of them are often late. Before the rule, parents who were late felt sorry. After the rule started, some parents began to think in a different way. I'm late, but I will pay, so there is no problem. It is easy to put a price on kindness, but it is hard to take the price off again."
+  },
+  {
+   "id": "m05-s1-r",
+   "file": "audio/m05-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 70.66,
+   "key": "ac2881fc397830bf886e6aca8821272a56e7aace7a9212ca75ace5393c1f4178",
+   "transcript": "Imagine that you are a teacher at a nursery school. Parents have to come for their children by four o'clock, but some of them are often late. Before the rule, parents who were late felt sorry. After the rule started, some parents began to think in a different way. I'm late, but I will pay, so there is no problem. It is easy to put a price on kindness, but it is hard to take the price off again."
   },
   {
    "id": "r01-l1",
@@ -2051,6 +2159,32 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "アウイアイエウイアイアエエウエウイアウイエエアウ"
+  },
+  "source/units/m04.md": {
+   "items": 16,
+   "keys": {
+    "ア": 4,
+    "イ": 4,
+    "ウ": 4,
+    "エ": 4
+   },
+   "maxShare": 0.25,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "ウエウアウエエイアイイウアアエイ"
+  },
+  "source/units/m05.md": {
+   "items": 27,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 6
+   },
+   "maxShare": 0.26,
+   "limit": 0.35,
+   "longestRun": 2,
+   "sequence": "イエイウアイウエアウイエアウアエイエイエアアウウアイウ"
   },
   "source/units/r01.md": {
    "items": 18,

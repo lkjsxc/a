@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1820,
- "exact": 1718,
+ "files": 1894,
+ "exact": 1788,
  "reviewed": {
   "e01-l2": {
    "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
@@ -79,6 +79,20 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /ɡɹˈeɪd/ (phonemes reviewed); medium.en (recheck 2026-12-23) hears \"Great.\" with and without VAD. The example-sentence clip (eg9-m03-004-s) is heard exactly."
+  },
+  "eg9-m04-015-w": {
+   "expected": "look out of the window",
+   "heard": "Look out the window",
+   "errors": 1,
+   "words": 5,
+   "review": "small.en drops the short \"of\" in \"out of the\" (/ˌaʊɾəv ðə/). medium.en (recheck 2026-12-24) hears \"Look out of the window.\" exactly with and without VAD."
+  },
+  "eg9-m05-001-w": {
+   "expected": "guess",
+   "heard": "gas",
+   "errors": 1,
+   "words": 1,
+   "review": "Isolated word with no context; small.en writes \"guess\" (/ɡˈɛs/) as \"gas\". medium.en (recheck 2026-12-24) hears \"Guess\" with and without VAD."
   },
   "eg9-r03-013-w": {
    "expected": "ken decided to do the same thing for the new boy",
@@ -502,6 +516,25 @@
    "errors": 1,
    "words": 399,
    "review": "small.en writes \"Ken smiled\" as \"then smiled\". Every other word is exact. medium.en (recheck 2026-12-23) hears it exactly with and without VAD."
+  },
+  "m04-l2": {
+   "expected": "last sunday i went to a toy hospital with my little cousin it is not a real hospital it is a room in the city library and people bring broken toys there my cousin's robot could not walk an old man named mr kato looked at it carefully he did not open it right away first he asked my cousin when did it stop walking where were you playing my cousin said we were playing by the river then mr kato found a small stone in the robot's leg after that the robot walked again my cousin was very happy it was free but mr kato asked my cousin to do one thing he asked him to give the robot a name he said people take good care of things that have a name last sunday i went to a toy hospital with my little cousin it is not a real hospital it is a room in the city library and people bring broken toys there my cousin's robot could not walk an old man named mr kato looked at it carefully he did not open it right away first he asked my cousin when did it stop walking where were you playing my cousin said we were playing by the river then mr kato found a small stone in the robot's leg after that the robot walked again my cousin was very happy it was free but mr kato asked my cousin to do one thing he asked him to give the robot a name he said people take good care of things that have a name",
+   "heard": "Last Sunday I went to a toy hospital with my little cousin. It is not a real hospital. It is a room in the city library and people bring broken toys there. My cousin's robot could not walk. An old man named Mr. Cotto looked at it carefully. He did not open it right away. First he asked my cousin when did it stop walking? Where were you playing? My cousin said we were playing by the river. Then Mr. Cotto found a small stone in the robot's leg. After that, the robot walked again. My cousin was very happy. It was free, but Mr. Cotto asked my cousin to do one thing. He asked him to give the robot a name. He said, people take good care of things that have a name. Last Sunday, I went to a toy hospital with my little cousin. It is not a real hospital. It is a room in the city library, and people bring broken toys there. My cousin's robot could not walk. An old man named Mr. Cotto looked at it carefully. He did not open it right away. First, he asked my cousin, when did it stop walking? Where were you playing? My cousin said, we were playing by the river. Then Mr. Cotto found a small stone in the robot's leg. After that, the robot walked again. My cousin was very happy. It was free, but Mr. Cotto asked my cousin to do one thing. He asked him to give the robot a name. He said, people take good care of things that have a name.",
+   "errors": 6,
+   "words": 268,
+   "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    3,
+    3
+   ],
+   "review": "small.en writes the name Kato (/kˈɑːɾoʊ/) as \"Cotto\" every time, as it writes Sato as \"Sotto\"; medium.en (recheck 2026-12-24) also misspells the name (\"Cotto\", \"Kado\"). Every other word is exact in both models, with and without VAD."
+  },
+  "m04-r3": {
+   "expected": "tom can you take this cake to mr sato my grandmother asked me last sunday mr sato is an old friend of hers and he lives on the other side of the town my grandmother hurt her leg last winter so she cannot walk far now she gave me an old map she drew it by hand for my father when he was a boy there were no street names on it the words on it were strange the dog that is always sleeping the shop that smells like bread and the tree that looks like a hand thank you i said but i put the map in my bag and used my phone ten minutes later the phone stopped working i took out the map i soon found the shop that smelled like bread but there was no dog a woman was giving water to her flowers at the corner so i showed her the map oh that dog she said he died a long time ago your grandmother gave him some bread every morning how is she i could not find the tree either a man at the bike shop looked at the map and laughed that tree fell in a big storm he said your grandmother and i planted a new one look it is over there it is still small everyone i met knew her and everyone told me a story about her when i got to mr sato's house i was forty minutes late but i was not tired at all that night i told my grandmother about the people i met she listened and smiled then she looked out of the window and said i want to see them again the next day i walked around the town after school with a pencil and a big piece of paper i drew the woman with her flowers the bike shop and the small tree next to each picture i wrote the words i heard there i put my map on the table in front of my grandmother she put her finger on our house and moved it slowly along the street she stopped at the woman and laughed she stopped at the small tree for a long time you've grown she said when her finger came back to our house her tea was cold thank you tom she said that was a wonderful walk",
+   "heard": "Tom, can you take this cake to Mr. Sotto? My grandmother asked me last Sunday. Mr. Sotto is an old friend of hers and he lives on the other side of the town. My grandmother hurt her leg last winter, so she cannot walk far now. She gave me an old map. She drew it by hand for my father when he was a boy. There were no street names on it. The words on it were strange. The dog that is always sleeping. shop that smells like bread, and the tree that looks like a hand.\" Thank you, I said, but I put the map in my bag and used my phone. Ten minutes later, the phone stopped working. I took out the map. I soon found the shop that smelled like bread, but there was no dog. A woman was giving water to her flowers at the corner, so I showed her the map. Oh, that dog, she said. He died a long time ago. Your grandmother gave him some bread every morning. How is she? I could not find the tree either. A man at the bike shop looked at the map and laughed. That tree fell in a big storm, he said. Your grandmother and I planted a new one, look, it's over there, it's still small. Everyone I met knew her, and everyone told me a story about her. When I got to Mr. Sato's house, I was 40 minutes late, but I was not tired at all. That night, I told my grandmother about the people I met. She listened and smiled. Then she looked out of the window and said, I want to see them again. The next day, I walked around the town after school with a pencil and a big piece of paper. I drew the woman with her flowers, the bike shop, and the small tree. Next to each picture, I wrote the words I heard there. I put my map on the table in front of my grandmother. She put her finger on our house and moved it slowly along the street. She stopped at the woman and laughed. She stopped at the small tree for a long time. You've grown, she said. When her finger came back to our house, her tea was cold. Thank you, Tom, she said. That was a wonderful walk.",
+   "errors": 3,
+   "words": 399,
+   "review": "small.en writes the name Sato (/sˈɑːɾoʊ/) as \"Sotto\" twice and skips one \"the\". Every other word is exact. medium.en (recheck 2026-12-24) hears it exactly without VAD."
   },
   "r02-r1": {
    "expected": "i asked thirty students in our class which country they would visit if they could visit one country australia was the most popular country eleven students answered australia and many students who want to visit australia love animals and want to see kangaroos canada was second three of the students who answered canada want to see snow and the others want to see its big lakes english and french are languages spoken in canada america was third and new zealand was fourth the country i want to show my friends is canada because it is my home country if i could go home for a week i would take my friends to my town and show them the beautiful lakes what would you do there",
