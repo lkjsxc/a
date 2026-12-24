@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 4434,
- "exact": 4177,
+ "files": 4602,
+ "exact": 4339,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -1200,6 +1200,27 @@
    "words": 1,
    "review": "One-word card: small.en hears \"passed\"; medium.en with and without VAD hears \"past\" exactly (2026-12-24)."
   },
+  "ead-w25-010-w": {
+   "expected": "post",
+   "heard": "posed",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Posed\"; medium.en with and without VAD hears \"post\" exactly (2026-12-24)."
+  },
+  "ead-w25-016-w": {
+   "expected": "hero",
+   "heard": "T.E.R.O.",
+   "errors": 4,
+   "words": 1,
+   "review": "One-word card: small.en hears \"T.E.R.O.\"; medium.en with and without VAD hears \"hero\" exactly (2026-12-24)."
+  },
+  "ead-w25-021-w": {
+   "expected": "band",
+   "heard": "Banned",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: band and banned sound the same; the spelling is the only difference (2026-12-24)."
+  },
   "f01-l3": {
    "expected": "one how did your presentation go a i went by bus b not bad but i was nervous at first c yes it did two why were you late this morning a the train had already left when i got to the station b at nine fifteen c yes i was three had you met ms reed before the meeting a yes it was a big meeting b she is in the meeting room c no that was the first time four what time does the last train leave a it takes about an hour b i am not sure let's check the board c two tickets please five did the movie start on time a i do not know it had already started when we got there b yes it is a good time c at the theater",
    "heard": "Number one, how did your presentation go? A, I went by bus. B, not bad, but I was nervous at first. C, yes, it did. Number two, why were you late this morning? A, the train had already left when I got to the station. B, at 9.15. C, yes, I was. Number three, had you met Ms. Reid before the meeting? A, yes, it was a big meeting. B, she's in the meeting room. See no, that was the first time. Number four, what time does the last train leave? A, it takes about an hour. B, I'm not sure, let's check the board. Z, two tickets please. Number five, did the movie start on time? A, I don't know, it had already started when we got there. B, yes, it's a good time. C, at the theater.",
@@ -1982,6 +2003,35 @@
     0
    ],
    "review": "Same sound, other spelling: \"they're\" is written \"their\" (both models) and \"grandparents'\" as \"grandparent's\" (small.en); no word is wrong (2026-12-24)."
+  },
+  "w25-l1": {
+   "expected": "hi david i've just read emi's article about the festival and i am curious hi rosa why didn't you come i had a bad headache so i stayed home what did the band do in the darkness everyone was calm one member played the drums and we all cheered that sounds fun did you see the orchestra too yes on sunday morning i bought tom's new album at the festival too what did you do at home i watched a documentary series about world culture i finished three episodes that is an interesting topic yes now i want to see some real sculptures the exhibition at the gallery is open this weekend too great let's meet at the gallery at two on saturday okay i will call tom too he has not seen the paintings yet hi david i've just read emi's article about the festival and i am curious hi rosa why didn't you come i had a bad headache so i stayed home what did the band do in the darkness everyone was calm one member played the drums and we all cheered that sounds fun did you see the orchestra too yes on sunday morning i bought tom's new album at the festival too what did you do at home i watched a documentary series about world culture i finished three episodes that is an interesting topic yes now i want to see some real sculptures the exhibition at the gallery is open this weekend too great let's meet at the gallery at two on saturday okay i will call tom too he has not seen the paintings yet",
+   "heard": "Hi David, I've just read Emmy's article about the festival and I'm curious. Hi Rosa, why didn't you come? I had a bad headache so I stayed home, what did the band do in the darkness? Everyone was calm, one member played the drums and we all cheered. That sounds fun, did you see the orchestra too? Yes on Sunday morning, I bought Tom's new album at the festival too, what did you do at home? I watched a documentary series about world culture. I finished three episodes. That's an interesting topic. Yes, now I want to see some real sculptures. The exhibition at the gallery is open this weekend, too. Great. Let's meet at the gallery at two on Saturday. Okay, I'll call Tom, too. He hasn't seen the paintings yet. Hi, David. I've just read Emmy's article about the festival, and I'm curious. Hi, Rosa. Why didn't you come? I had a bad headache, so I stayed home. What did the band do in the darkness? Everyone was calm. One member played the drums, and we all cheered. That sounds fun. Did you see the orchestra, too? Yes, on Sunday morning. I bought Tom's new album at the festival, too. What did you do at home? I watched a documentary series about world culture. I finished three episodes. That's an interesting topic. Yes. Now I want to see some real sculptures. The exhibition at the gallery is open this weekend too. Great. Let's meet at the gallery at two on Saturday. Okay. I'll call Tom too. He hasn't seen the paintings yet.",
+   "errors": 2,
+   "words": 272,
+   "errorsByPass": [
+    1,
+    1
+   ],
+   "review": "Name spelling only: both models write \"Emmy's\" for \"Emi's\" (same sound) (2026-12-24)."
+  },
+  "w25-s1": {
+   "expected": "i watch this cartoon with my son every saturday have you seen the new episode yet she posted a short video of the festival i enjoy reading novels on the train the hero is my favorite character she used to play the violin in an orchestra he performed the song with a lot of emotion their performance on stage was amazing we saw an exhibition of old paintings the young artist won an important award",
+   "heard": "I watched this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award. forward.",
+   "errors": 2,
+   "words": 75,
+   "review": "An extra word after the last sentence; both models hear the last sentences exactly when the silence after them is cut off. small.en writes one \"watch\" as \"watched\", medium.en does not (2026-12-24)."
+  },
+  "w26-l1": {
+   "expected": "good evening mr lee that was a long debate yes honestly i have doubts about the mayor's plan is it really necessary have you read mary bell's letter she has clear evidence actually i have and i do not deny the facts but my customers come by car on sundays i see when do they come generally they come after three they buy big tables and sofas then let's consider a compromise no cars from ten to three that sounds realistic my customers can come after that besides many families will see your store that is a big advantage for me great i am going to meet mayor brown tomorrow and i will tell her our idea thank you kate basically it is a good plan i will stop criticizing it good evening mr lee that was a long debate yes honestly i have doubts about the mayor's plan is it really necessary have you read mary bell's letter she has clear evidence actually i have and i do not deny the facts but my customers come by car on sundays i see when do they come generally they come after three they buy big tables and sofas then let's consider a compromise no cars from ten to three that sounds realistic my customers can come after that besides many families will see your store that is a big advantage for me great i am going to meet mayor brown tomorrow and i will tell her our idea thank you kate basically it is a good plan i will stop criticizing it",
+   "heard": "Good evening, Mr. Lee. That was a long debate. Yes, honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three. That sounds realistic. My customers can come after that. Besides, many families will see your store. That's a big advantage for me. Great. I'm going to meet Mayor Brown tomorrow and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it. Good evening, Mr. Lee. That was a long debate. Yes, honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three. That sounds realistic. My customers can come after that. Besides, many families will see your store. store. That's a big advantage for me. Great. I'm going to meet Mayor Brown tomorrow and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it.",
+   "errors": 1,
+   "words": 262,
+   "errorsByPass": [
+    0,
+    1
+   ],
+   "review": "small.en writes one \"store\" twice in the second playing; medium.en with and without VAD hears every word exactly (2026-12-24)."
   }
  },
  "unresolved": {},

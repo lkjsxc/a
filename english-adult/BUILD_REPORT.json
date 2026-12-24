@@ -864,6 +864,36 @@
    "total": 70
   },
   {
+   "id": "w25",
+   "title": "文化とメディア",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w26",
+   "title": "意見と判断",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "f03",
    "title": "意見を言う・ていねいに反対する（I think / I don't think・because / so / although）",
    "group": "B1 自立",
@@ -1255,19 +1285,19 @@
   }
  ],
  "counts": {
-  "units": 86,
-  "cards": 1992,
-  "ankiCards": 3984,
-  "apkgMedia": 3984,
-  "siteAudio": 450,
-  "siteAudioSeconds": 34209.6,
+  "units": 88,
+  "cards": 2072,
+  "ankiCards": 4144,
+  "apkgMedia": 4144,
+  "siteAudio": 458,
+  "siteAudioSeconds": 34733.4,
   "diagrams": 66,
-  "listening_tracks": 266,
-  "practice_basic": 1131,
-  "practice_items": 3527,
-  "practice_standard": 714,
-  "reading_passages": 112,
-  "speaking_tracks": 142
+  "listening_tracks": 268,
+  "practice_basic": 1171,
+  "practice_items": 3619,
+  "practice_standard": 730,
+  "reading_passages": 114,
+  "speaking_tracks": 146
  },
  "audio": [
   {
@@ -4869,6 +4899,70 @@
    "duration": 73.37,
    "key": "08b5f61b5f4b36ab7bafe708c673558287ee9f0453ec113bfcc4bfed05ed7efc",
    "transcript": "My grandparents had a long and happy marriage. We're celebrating my niece's birthday today. I have happy memories of my childhood. My ancestors came from this village. She's going to retire in the spring. He quit his job and went back to university. Tomorrow is my parents' wedding anniversary. Congratulations on your graduation! My sister is pregnant with twins. We often talk about the past."
+  },
+  {
+   "id": "w25-l1",
+   "file": "audio/w25-l1.mp3",
+   "kind": "listening",
+   "duration": 101.4,
+   "key": "39a52676066e1dd5cd04ec69b28c87caedda6fac96839708793f3bdd722f52d0",
+   "transcript": "Hi, David. I've just read Emi's article about the festival, and I'm curious. Hi, Rosa. Why didn't you come? I had a bad headache, so I stayed home. What did the band do in the darkness? Everyone was calm. One member played the drums, and we all cheered! That sounds fun! Did you see the orchestra, too? Yes, on Sunday morning. I bought Tom's new album at the festival, too. What did you do at home? I watched a documentary series about world culture. I finished three episodes! That's an interesting topic. Yes. Now I want to see some real sculptures! The exhibition at the gallery is open this weekend, too. Great! Let's meet at the gallery at two on Saturday. OK. I'll call Tom, too. He hasn't seen the paintings yet. Hi, David. I've just read Emi's article about the festival, and I'm curious. Hi, Rosa. Why didn't you come? I had a bad headache, so I stayed home. What did the band do in the darkness? Everyone was calm. One member played the drums, and we all cheered! That sounds fun! Did you see the orchestra, too? Yes, on Sunday morning. I bought Tom's new album at the festival, too. What did you do at home? I watched a documentary series about world culture. I finished three episodes! That's an interesting topic. Yes. Now I want to see some real sculptures! The exhibition at the gallery is open this weekend, too. Great! Let's meet at the gallery at two on Saturday. OK. I'll call Tom, too. He hasn't seen the paintings yet."
+  },
+  {
+   "id": "w25-r1",
+   "file": "audio/w25-r1.mp3",
+   "kind": "reading",
+   "duration": 60.72,
+   "key": "2b3826ac90887e349a8c7acbffcc2b4dcf5a28dca17d68af0a2ef821a6401d49",
+   "transcript": "By Emi Sato. Last weekend, Lakeview had a summer arts festival in the park. On Saturday morning, I went to the exhibition at the Lakeview Gallery. They have a beautiful collection of paintings, but my favorite was a huge stone sculpture. After lunch, local children performed a short comedy in bright costumes. The hero was a very shy bear! The audience laughed and cheered for every character. In the evening, Tom Reed's band played on stage. While they were playing, the electricity went off. Everyone waited in the darkness for ten minutes. Then the electricity came back, and the band finished their performance. On Sunday afternoon, there was a ceremony, and a teenager won the award for young talent. She plays the violin. This festival is an old tradition, and people of every generation enjoy it. Many people have already posted videos and comments about the weekend."
+  },
+  {
+   "id": "w25-s1",
+   "file": "audio/w25-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.93,
+   "key": "6923603dd19fa118e552879b9a58ab5a483719ed1f1b3834d00bd9833d1d6bf1",
+   "transcript": "I watch this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award."
+  },
+  {
+   "id": "w25-s1-r",
+   "file": "audio/w25-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 75.7,
+   "key": "b3b12f36b108f5c0116b673992e33f42455fcf5492a48c4f08b6bb83a0dd84f1",
+   "transcript": "I watch this cartoon with my son every Saturday. Have you seen the new episode yet? She posted a short video of the festival. I enjoy reading novels on the train. The hero is my favorite character. She used to play the violin in an orchestra. He performed the song with a lot of emotion. Their performance on stage was amazing. We saw an exhibition of old paintings. The young artist won an important award."
+  },
+  {
+   "id": "w26-l1",
+   "file": "audio/w26-l1.mp3",
+   "kind": "listening",
+   "duration": 99.05,
+   "key": "1ad1a81bfe81ea4e62d1d9e760aecd895cfc7da0c5bc60c361bc1b39fe53ba80",
+   "transcript": "Good evening, Mr. Lee. That was a long debate! Yes. Honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three! That sounds realistic. My customers can come after that. Besides, many families will see your store. That's a big advantage for me! Great. I'm going to meet Mayor Brown tomorrow, and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it! Good evening, Mr. Lee. That was a long debate! Yes. Honestly, I have doubts about the mayor's plan. Is it really necessary? Have you read Mary Bell's letter? She has clear evidence. Actually, I have, and I don't deny the facts. But my customers come by car on Sundays. I see. When do they come? Generally, they come after three o'clock. They buy big tables and sofas. Then let's consider a compromise. No cars from ten to three! That sounds realistic. My customers can come after that. Besides, many families will see your store. That's a big advantage for me! Great. I'm going to meet Mayor Brown tomorrow, and I'll tell her our idea. Thank you, Kate. Basically, it's a good plan. I'll stop criticizing it!"
+  },
+  {
+   "id": "w26-r1",
+   "file": "audio/w26-r1.mp3",
+   "kind": "reading",
+   "duration": 58.61,
+   "key": "7f29850766be7295cf08e15377566791df669de2dec0a271f00ea717fb03ce63",
+   "transcript": "My name is Mary Bell. I'm a nurse, and I live near Main Street. I'm writing about Mayor Brown's plan: no cars on Main Street on Sundays. Personally, I like it. The plan has a major advantage. The street will be safe for children. Last year, there were twelve accidents on Main Street, and most of them were on Sundays. That's clear evidence. Besides, people want this plan. Three hundred people answered the town's survey. According to the survey, the majority like the plan. On the other hand, I admit one disadvantage. There will be no buses on Main Street on Sundays, and some elderly people are anxious about that. Therefore, we need a practical solution. The buses can use River Street on that day. It's only a minor change. My conclusion is simple. Overall, this is a reasonable plan and a good first step. Let's try it this summer!"
+  },
+  {
+   "id": "w26-s1",
+   "file": "audio/w26-s1.mp3",
+   "kind": "speaking",
+   "duration": 27.91,
+   "key": "e4ed6eb2d7cc00405637e6fffe06639a02b987c27641b000bddf54843944a450",
+   "transcript": "I prefer tea to coffee in the morning. Don't argue with your relatives about money. The cause of the trouble is obvious. Let's compare the two plans. She admitted her mistake and apologized. Honestly, I'm stressed about my new job. Basically, it's a practical idea. Generally, this street is quiet at night. This is a reasonable compromise. Overall, the new method is effective."
+  },
+  {
+   "id": "w26-s1-r",
+   "file": "audio/w26-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 70.51,
+   "key": "12c293a58f6a18201e6cf362d7e6554a89afef8cb3b601b8b02ae8310bdac4a2",
+   "transcript": "I prefer tea to coffee in the morning. Don't argue with your relatives about money. The cause of the trouble is obvious. Let's compare the two plans. She admitted her mistake and apologized. Honestly, I'm stressed about my new job. Basically, it's a practical idea. Generally, this street is quiet at night. This is a reasonable compromise. Overall, the new method is effective."
   }
  ],
  "spellingUnknown": [],
@@ -5877,6 +5971,30 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "アイウイウアアイウイウアウアイウイアアウイアウイウアイアイウアイウウイアウイ"
+  },
+  "source/units/w25.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイウアイアウイアイウウイアイウアアイウウイアアイウウアイウアイアイウイウ"
+  },
+  "source/units/w26.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイアイウイウアアウイアイウアイウイウアウイアウアイイアウイアウアウイアイ"
   }
  },
  "tts": {
