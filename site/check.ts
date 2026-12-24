@@ -36,6 +36,8 @@ for (const file of [...files].filter(f => f.endsWith('.html'))) {
   for (const image of document.querySelectorAll('img')) if (!image.hasAttribute('alt')) errors.push(`${file}: image without alternative text`);
   if (document.querySelector('script,iframe,object,form,input,button,dialog')) errors.push(`${file}: application control or active content`);
   if (/まなびの図書|すこし復習|学習室|つながる理解/.test(text)) errors.push(`${file}: obsolete interface wording`);
+  const prose = document.querySelector('main')!.cloneNode(true) as Element; prose.querySelectorAll('code,pre').forEach(el => el.remove());
+  if (prose.textContent!.includes('**')) errors.push(`${file}: literal ** in the text`);
   for (const el of document.querySelectorAll('*')) for (const attr of el.attributes) if (/^on/i.test(attr.name) || /^(?:javascript|vbscript):/i.test(attr.value)) errors.push(`${file}: event handler or script URL`);
   for (const ruby of document.querySelectorAll('ruby')) {
     const word = stripRuby(ruby.outerHTML);

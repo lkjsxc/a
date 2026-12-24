@@ -6,6 +6,16 @@ import posix from 'node:path/posix';
 import { route, type Page, groups } from './model.ts';
 import { rubyHTML } from './ruby.ts';
 
+// CommonMark leaves **関連語：**発芽 as literal asterisks: a closing ** after punctuation needs a space behind it, which Japanese
+// text does not have. Read every closed **…** pair on one line as strong text, whatever stands beside it.
+marked.use({ extensions: [{
+  name: 'strongBesideJapanese', level: 'inline',
+  start: src => { const at = src.indexOf('**'); return at < 0 ? undefined : at; },
+  tokenizer(src) {
+    const match = /^\*\*(?![\s*])([^*`\n]*[^\s*`])\*\*(?!\*)/.exec(src);
+    return match ? { type: 'strong', raw: match[0], text: match[1], tokens: this.lexer.inlineTokens(match[1]) } : undefined;
+  },
+}] });
 export function clean(html: string): string {
   return sanitize(html, {
     allowedTags: [...sanitize.defaults.allowedTags, 'ruby', 'rt', 'rp', 'details', 'summary', 'img', 'figure', 'figcaption', 'audio'],

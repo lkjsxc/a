@@ -136,6 +136,11 @@ def inline(text) -> str:
     return out
 
 
+def lines(text) -> str:
+    """A question or passage: its own line breaks separate sentences (i), (ii) or a passage from the task, so keep them."""
+    return "<br>".join(inline(x) for x in str(text).strip().split("\n"))
+
+
 def en(text) -> str:
     return f'<span lang="en">{inline(text)}</span>'
 
@@ -442,9 +447,9 @@ class Compiler:
                         self.english.append((loc, p.replace("___", " ")))
             elif kind == "choice":
                 opts = "　".join(f"{KANA[i]}&nbsp;{opt(o)}" for i, o in enumerate(item["options"]))
-                body = f'{inline(q)}<br><span class="options">{opts}</span>'
+                body = f'{lines(q)}<br><span class="options">{opts}</span>'
             elif kind == "order":
-                body = (f'{inline(q)}<br><span class="words" lang="en">［ {" / ".join(esc(w) for w in item["words"])} ］</span>'
+                body = (f'{lines(q)}<br><span class="words" lang="en">［ {" / ".join(esc(w) for w in item["words"])} ］</span>'
                         + ('<span class="extra">（1語不要）</span>' if item.get("extra") == 1 else
                            f'<span class="extra">（{item["extra"]}語不要）</span>' if item.get("extra") else ""))
             elif kind == "correct":
@@ -454,7 +459,7 @@ class Compiler:
             elif kind == "tf":
                 body = en(q) if not re.search(r"[ぁ-んァ-ヶ一-龠]", q) else inline(q)
             else:  # translate, write, short
-                body = inline(q)
+                body = lines(q)
             qs.append(f"<li>{body}</li>")
             # answer
             a = item["a"]

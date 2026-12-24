@@ -71,6 +71,12 @@ test('Markdown preserves formatting, URLs, code fences and repeated section use'
   assert(output.includes('```html\n胚珠\n```'));
   assert.equal(count(output), 3);
 });
+test('bold text ends beside Japanese punctuation, and other asterisks stay as they are', () => {
+  const html = (markdown: string) => render('social-studies/textbook/F01.md', `# Unit\n\n${markdown}`, new Set(), new Set(), new Map(), '/a/').body;
+  assert(html('循環。**関連語：**発芽／開花').includes('<strong>関連語：</strong>発芽'));
+  assert(html('| 表 |\n|---|\n| **標準（1枚）**の`型` |').includes('<strong>標準（1枚）</strong>の<code>型</code>'));
+  assert(html('`a**b**c` と 2 ** 3 ** 4').includes('<code>a**b**c</code> と 2 ** 3 ** 4'));
+});
 test('literal ruby examples in code remain literal', () => {
   const snippet = '<ruby>胚珠<rt>はいしゅ</rt></ruby>';
   assert.equal(rubyMarkdown(`\`\`\`html\n${snippet}\n\`\`\``), `\`\`\`html\n${snippet}\n\`\`\``);
