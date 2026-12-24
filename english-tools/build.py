@@ -252,10 +252,12 @@ PRONUNCIATION = [
     # eSpeak gives non-rhotic /ˈɜːn/ for "earn" (heard as "Learn").
     (r"\b[Ee]arn\b", "ˈɜɹn", r"(eg9-)?v05-.*"),
     (r"\b[Ee]arns\b", "ˈɜɹnz", r"(eg9-)?v05-.*"),
-    # eSpeak gives /dʒˈʌn/ (heard as "John"), /lˈuːɪs/ (heard as "Lewis") and /dˈaɪəz/ for these names. english-adult stage B only.
+    # eSpeak gives /dʒˈʌn/ (heard as "John"), /lˈuːɪs/ (heard as "Lewis") and /dˈaɪəz/ for these names. english-adult stages B and W only.
     (r"\bJun\b", "dʒˈuːn", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
-    (r"\bLuis\b", "luːˈiːs", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
-    (r"\bDiaz\b", "dˈiːæz", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
+    (r"\bLuis\b", "luːˈiːs", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
+    (r"\bDiaz\b", "dˈiːæz", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
+    (r"\bElena's\b", "ɛlˈeɪnəz", r"(ead-)?w\d\d-.*"),  # whole: a marked word followed by 's is read "Elena S"
+    (r"\bElena\b(?!')", "ɛlˈeɪnə", r"(ead-)?w\d\d-.*"),  # eSpeak gives /ᵻlˈiːnə/ (heard as "Alina" in small.en and medium.en)
     # Words with two readings where eSpeak picks the wrong one. Speech recognition cannot see most of these: found by reading the phonemes of
     # every such word in english-adult (2026-12-24). The W lessons get the rule for the whole series, other units only for the clips that were wrong.
     (r"^close$", "klˈoʊz", r"ead-b06-008-w"),
