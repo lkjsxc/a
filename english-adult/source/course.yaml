@@ -9,7 +9,7 @@ anki:  # separate note type and deck: importing the adult deck never touches the
   media_prefix: ead
   note_prefix: ad-  # NoteID / TSV GUID column: keeps ad-a01-001 apart from every school note
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder. P00, A01A and the C checks have no cards.
-  deck_offsets: [a01, a01b, s01, s02, s03, a01c, a01d, a01e, a01f, d01, d02, d03, d04, d05, e01, e02, e03, e04, e05, e06, f01, f02, f03, f04, f05, f06, g01, g02, g03, g04, g05, g06, v01, v02, v03, v04, v05, v06, v07, v08, r01, r02, b01, b02, b03, b04, b05, b06]
+  deck_offsets: [a01, a01b, s01, s02, s03, a01c, a01d, a01e, a01f, d01, d02, d03, d04, d05, e01, e02, e03, e04, e05, e06, f01, f02, f03, f04, f05, f06, g01, g02, g03, g04, g05, g06, v01, v02, v03, v04, v05, v06, v07, v08, r01, r02, b01, b02, b03, b04, b05, b06, w01, w02, w03, w04]
 units:
   - {id: p00, group: 入口チェック}
   - {id: s01, group: A0 文字と音}
@@ -31,7 +31,11 @@ units:
   - {id: a01f, group: A1 サービスの場面}
   - {id: c01, group: A1 まとめ}
   - {id: d01, group: A1+ 毎日の暮らし}
+  - {id: w01, group: W ことばを増やす}
+  - {id: w02, group: W ことばを増やす}
   - {id: d02, group: A1+ 毎日の暮らし}
+  - {id: w03, group: W ことばを増やす}
+  - {id: w04, group: W ことばを増やす}
   - {id: d03, group: A1+ 毎日の暮らし}
   - {id: d04, group: A1+ 毎日の暮らし}
   - {id: d05, group: A1+ 毎日の暮らし}

@@ -286,7 +286,7 @@ class Audio:
         self.jobs: dict[str, dict] = {}
 
     def add(self, aid: str, segments: list[tuple[str, str, float]], transcript: str, kind: str, speed: float, display: str = "",
-            passes: int = 1) -> str:
+            passes: int = 1, cut: int = 0) -> str:
         if not re.fullmatch(r"[a-z0-9-]+", aid):
             raise ContentError(f"bad audio id {aid}")
         if aid in self.jobs:
@@ -295,9 +295,9 @@ class Audio:
             if not text.strip():
                 raise ContentError(f"empty audio segment in {aid}")
         segments = [(v, pronounce(aid, t), p) for v, t, p in segments]
-        key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES], ensure_ascii=False).encode()).hexdigest()
+        key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES] + ([cut] if cut else []), ensure_ascii=False).encode()).hexdigest()
         self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
-                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript, "passes": passes}
+                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript, "passes": passes, "cut": cut}
         return f"audio/{aid}.mp3"
 
 
@@ -733,7 +733,11 @@ def _synth(job: dict) -> dict:
         nz = np.flatnonzero(np.abs(samples) > 0.004)  # trim model padding so pauses are exact
         if len(nz) == 0:
             raise RuntimeError(f"silent TTS output for {job['id']}: {text}")
-        samples = samples[max(0, nz[0] - 1200): nz[-1] + 2400]
+        if job["cut"]:  # a murmur before the first consonant of a lone word ("face" heard as "vase"): drop it, 5 ms fade-in
+            samples = samples[nz[0] + int(sr * job["cut"] / 1000): nz[-1] + 2400].copy()
+            samples[:120] *= np.linspace(0, 1, 120, dtype=np.float32)
+        else:
+            samples = samples[max(0, nz[0] - 1200): nz[-1] + 2400]
         pieces.append(samples)
         pieces.append(np.zeros(int(sr * pause), dtype=np.float32))
     audio = np.concatenate([np.zeros(int(sr * 0.25), dtype=np.float32)] + pieces)
@@ -1182,7 +1186,7 @@ def main():
         return re.sub(r"\s+", " ", text.replace("~", " ")).replace(" ?", "?").replace(" .", ".").strip()
     for c in comp.cards:
         voice = c.get("voice", CARD_VOICE)
-        comp.audio.add(media(c["id"], "w"), [(voice, c.get("say", spoken(c["en"])), 0.2)], c.get("say", spoken(c["en"])), "card", 0.85)  # a card voiced with `say` is checked against what it says
+        comp.audio.add(media(c["id"], "w"), [(voice, c.get("say", spoken(c["en"])), 0.2)], c.get("say", spoken(c["en"])), "card", 0.85, cut=c.get("cut", 0))  # a card voiced with `say` is checked against what it says
         comp.audio.add(media(c["id"], "s"), [(voice, spoken(c["ex"]), 0.2)], spoken(c["ex"]), "card", 0.9)
     card_jobs = {k for k in comp.audio.jobs if k.startswith(COURSE["anki"]["media_prefix"] + "-")}
     for k in card_jobs:

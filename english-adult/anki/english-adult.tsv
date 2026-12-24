@@ -1035,3 +1035,163 @@ ad-v08-027	sustainable	持続可能な、環境に負担をかけない	More loc
 ad-v08-028	dispose of waste	ごみを処分する	Every restaurant must dispose of waste in the correct bins.	どの飲食店も、ごみを正しい容器に分けて処分しなければなりません。	Every restaurant must ＿＿＿ in the correct bins.	dispose はいつも of といっしょに使います。名詞は disposal（処分）です。	V08 地域と暮らし（行政・健康・環境の語彙）	english-adult::v08 english-adult::phrase
 ad-v08-029	landfill	（ごみの）埋め立て地	Composting kitchen scraps keeps food waste out of the landfill.	生ごみを堆肥にすると、食べ物のごみを埋め立て地に送らずにすみます。	Composting kitchen scraps keeps food waste out of the l＿＿＿＿＿＿＿.		V08 地域と暮らし（行政・健康・環境の語彙）	english-adult::v08 english-adult::word
 ad-v08-030	pick up litter	落ちているごみを拾う	Our walking group picks up litter in the park every Sunday.	私たちのウォーキングの会は、毎週日曜日に公園のごみを拾います。		litter は数えられない名詞です。動詞として Please do not litter.（ごみを捨てないでください）とも使います。	V08 地域と暮らし（行政・健康・環境の語彙）	english-adult::v08 english-adult::phrase
+ad-w01-001	body	体	My body is tired today.	今日は体が疲れています。	My b＿＿＿ is tired today.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-002	head	頭	My head hurts.	頭が痛みます。	My h＿＿＿ hurts.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-003	face	顔	I wash my face every morning.	私は毎朝顔を洗います。	I wash my f＿＿＿ every morning.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-004	eye	目	Please close your eyes.	目を閉じてください。		両目は eyes	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-005	ear	耳	My ears are cold.	耳が冷たいです。		両耳は ears	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-006	nose	鼻	My nose is very cold.	鼻がとても冷たいです。	My n＿＿＿ is very cold.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-007	mouth	口	Please open your mouth.	口を開けてください。	Please open your m＿＿＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-008	tooth	歯	I brush my teeth before bed.	寝る前に歯をみがきます。		複数形は teeth	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-009	hair	髪	She has short hair.	彼女は短い髪をしています。	She has short h＿＿＿.	頭全体の髪は数えず s をつけない	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-010	neck	首	My neck is very sore.	首がとてもこっています。	My n＿＿＿ is very sore.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-011	shoulder	肩	Please relax your shoulders.	肩の力を抜いてください。		両肩は shoulders	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-012	arm	腕	His arms are strong.	彼の腕は強いです。			W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-013	hand	手	I wash my hands before lunch.	昼食の前に手を洗います。		自分の手は my hands と言う	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-014	finger	指	My fingers are cold.	指が冷たいです。			W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-015	back	背中、腰	My back hurts after work.	仕事のあと腰が痛みます。	My b＿＿＿ hurts after work.	背中と腰の両方に使う	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-016	stomach	おなか、胃	My stomach hurts today.	今日はおなかが痛みます。	My s＿＿＿＿＿＿ hurts today.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-017	leg	脚	My legs are tired.	脚が疲れています。			W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-018	knee	ひざ	My knees are sore.	ひざが痛いです。			W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-019	foot	足（足首から下）	My feet are very cold.	足がとても冷たいです。		複数形は feet	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-020	hurt	痛む	Does your knee hurt?	ひざが痛みますか。	Does your knee h＿＿＿?	体の部位を主語にして使う	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-021	wake up	目が覚める	I wake up at 6:30.	私は6時半に目が覚めます。	I ＿＿＿ at 6:30.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::phrase
+ad-w01-022	get dressed	服を着る	I get dressed before breakfast.	朝食の前に服を着ます。	I ＿＿＿ before breakfast.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::phrase
+ad-w01-023	take a shower	シャワーを浴びる	I take a shower in the morning.	朝にシャワーを浴びます。	I ＿＿＿ in the morning.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::phrase
+ad-w01-024	take a bath	お風呂に入る	Ken takes a bath after dinner.	ケンは夕食のあとにお風呂に入ります。			W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::phrase
+ad-w01-025	wash	洗う	Please wash your hands.	手を洗ってください。	Please w＿＿＿ your hands.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-026	brush	みがく、（髪を）とかす	I brush my teeth after breakfast.	朝食のあとに歯をみがきます。	I b＿＿＿＿ my teeth after breakfast.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-027	sleep	眠る	I sleep for seven hours.	私は7時間眠ります。	I s＿＿＿＿ for seven hours.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-028	relax	リラックスする、力を抜く	I relax in the bath.	私はお風呂でくつろぎます。	I r＿＿＿＿ in the bath.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-029	soap	せっけん	There is soap in the bathroom.	洗面所にせっけんがあります。	There is s＿＿＿ in the bathroom.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-030	mirror	鏡	I see my face in the mirror.	鏡で自分の顔を見ます。	I see my face in the m＿＿＿＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-031	long	長い	Emi has long hair.	エミは長い髪をしています。	Emi has l＿＿＿ hair.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-032	short	短い	I take a short shower.	私は短いシャワーを浴びます。	I take a s＿＿＿＿ shower.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-033	strong	強い	David has strong arms.	デイビッドは腕が強いです。	David has s＿＿＿＿＿ arms.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-034	weak	弱い	My arms are weak.	私の腕は弱いです。	My arms are w＿＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-035	hot	熱い、暑い	I drink hot tea at night.	夜に熱いお茶を飲みます。	I drink h＿＿ tea at night.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-036	cold	冷たい、寒い	The water is very cold.	水がとても冷たいです。	The water is very c＿＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-037	wet	ぬれた	My hair is wet.	髪がぬれています。	My hair is w＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-038	dry	乾いた	I need a dry towel.	乾いたタオルが必要です。	I need a d＿＿ towel.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-039	dirty	汚れた	His hands are dirty.	彼の手は汚れています。	His hands are d＿＿＿＿.		W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w01-040	sore	痛い、こった	My shoulders are sore today.	今日は肩がこっています。	My shoulders are s＿＿＿ today.	a sore neck のように名詞の前にも置く	W01 からだと毎日の手入れのことば	english-adult::w01 english-adult::word
+ad-w02-001	meat	肉	I don&#x27;t eat meat every day.	私は毎日肉を食べるわけではありません。	I don&#x27;t eat m＿＿＿ every day.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-002	chicken	鶏肉	We often cook chicken on Fridays.	私たちは金曜日に鶏肉をよく料理します。	We often cook c＿＿＿＿＿＿ on Fridays.	食べ物としては数えません。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-003	egg	卵	Please buy six eggs today.	今日、卵を6個買ってください。		1個はan eggと言います。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-004	vegetable	野菜	Emi eats fresh vegetables every day.	エミは毎日新鮮な野菜を食べます。		複数形でよく使います。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-005	potato	じゃがいも	Please cut two big potatoes.	大きなじゃがいもを2個切ってください。		複数形はpotatoesです。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-006	onion	たまねぎ	Please cut this onion.	このたまねぎを切ってください。	Please cut this o＿＿＿＿.	1個はan onionと言います。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-007	fruit	果物	We always eat fruit after dinner.	私たちはいつも夕食のあとに果物を食べます。	We always eat f＿＿＿＿ after dinner.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-008	apple	りんご	This apple is very sweet.	このりんごはとても甘いです。	This a＿＿＿＿ is very sweet.	1個はan appleと言います。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-009	milk	牛乳	There is cold milk in the fridge.	冷蔵庫に冷たい牛乳があります。	There is cold m＿＿＿ in the fridge.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-010	cheese	チーズ	Ken likes bread and cheese.	ケンはパンとチーズが好きです。	Ken likes bread and c＿＿＿＿＿.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-011	sugar	砂糖	Do you want sugar in your tea?	紅茶に砂糖はいりますか。	Do you want s＿＿＿＿ in your tea?	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-012	salt	塩	This soup needs some salt.	このスープには塩が少し必要です。	This soup needs some s＿＿＿.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-013	butter	バター	Put some butter on the bread.	パンにバターを少し塗ってください。	Put some b＿＿＿＿＿ on the bread.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-014	oil	油	We need oil in the pan.	フライパンに油が必要です。	We need o＿＿ in the pan.	数えない名詞です。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-015	juice	果汁・ジュース	I drink apple juice in the morning.	私は朝にりんごジュースを飲みます。	I drink apple j＿＿＿＿ in the morning.	果物の飲み物を指します。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-016	sweet	甘い	This fruit juice is very sweet.	このフルーツジュースはとても甘いです。	This fruit juice is very s＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-017	sour	すっぱい	This apple tastes very sour.	このりんごはとてもすっぱい味がします。	This apple tastes very s＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-018	spicy	辛い	David likes spicy chicken soup.	デイビッドは辛いチキンスープが好きです。	David likes s＿＿＿＿ chicken soup.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-019	fresh	新鮮な	The fish at this store is fresh.	この店の魚は新鮮です。	The fish at this store is f＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-020	delicious	とてもおいしい	Your vegetable soup is delicious.	あなたの野菜スープはとてもおいしいです。	Your vegetable soup is d＿＿＿＿＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-021	knife	ナイフ・包丁	Please give me a clean knife.	きれいな包丁を取ってください。	Please give me a clean k＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-022	fork	フォーク	There is a fork on the table.	テーブルの上にフォークがあります。	There is a f＿＿＿ on the table.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-023	spoon	スプーン	I need a spoon for my soup.	スープ用にスプーンが必要です。	I need a s＿＿＿＿ for my soup.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-024	plate	皿	Put the bread on the plate.	パンを皿の上に置いてください。	Put the bread on the p＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-025	bowl	深い器・ボウル	The hot soup is in the bowl.	熱いスープは深い器に入っています。	The hot soup is in the b＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-026	bottle	ボトル・びん	Please open this water bottle.	この水のボトルを開けてください。	Please open this water b＿＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-027	pan	フライパン・鍋	The pan on the stove is hot.	コンロの上のフライパンは熱いです。	The p＿＿ on the stove is hot.	パン（bread）と区別します。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-028	fridge	冷蔵庫	Put the cheese in the fridge.	チーズを冷蔵庫に入れてください。	Put the cheese in the f＿＿＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-029	stove	コンロ	The soup is on the stove.	スープはコンロの上にあります。	The soup is on the s＿＿＿＿.	ふつうは調理用のコンロを指します。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-030	sink	流し台・シンク	Wash your hands at the sink.	流し台で手を洗ってください。	Wash your hands at the s＿＿＿.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-031	cut	切る	Please cut the apples and onions.	りんごとたまねぎを切ってください。	Please c＿＿ the apples and onions.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-032	boil	ゆでる・沸かす	I boil water before breakfast.	私は朝食の前に水を沸かします。	I b＿＿＿ water before breakfast.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-033	bake	オーブンで焼く	Rosa can bake good bread.	ロサはおいしいパンを焼けます。	Rosa can b＿＿＿ good bread.	オーブンで焼く動きです。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-034	fry	油で炒める・焼く・揚げる	I fry eggs in hot oil.	私は熱い油で卵を焼きます。	I f＿＿ eggs in hot oil.	熱い油で調理する動きです。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-035	mix	混ぜる	Mix the milk and sugar in the cup.	カップの中で牛乳と砂糖を混ぜてください。	M＿＿ the milk and sugar in the cup.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-036	add	加える	Please add some cold water.	冷たい水を少し加えてください。	Please a＿＿ some cold water.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-037	put	置く・入れる	Put the cups on the table.	カップをテーブルの上に置いてください。	P＿＿ the cups on the table.		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-038	fill	いっぱいにする	Could you fill my cup?	私のカップをいっぱいにしていただけますか。	Could you f＿＿＿ my cup?		W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-039	taste	味見する・味がする	This soup tastes very good.	このスープはとてもよい味がします。		後ろに形容詞を置くと「～の味がする」になります。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w02-040	smell	においをかぐ・においがする	The fresh bread smells delicious.	焼きたてのパンはとてもよいにおいがします。		後ろに形容詞を置くと「～のにおいがする」になります。	W02 食べ物と台所のことば	english-adult::w02 english-adult::word
+ad-w03-001	clothes	服	My clean clothes are in this box.	私のきれいな服はこの箱の中にあります。	My clean c＿＿＿＿＿＿ are in this box.	いつも複数扱いで are を使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-002	pants	ズボン	His pants are dark gray.	彼のズボンは濃い灰色です。	His p＿＿＿＿ are dark gray.	いつも複数扱いで、アメリカ英語ではズボン	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-003	skirt	スカート	Rosa often wears a long green skirt.	ロサはよく長い緑のスカートをはきます。	Rosa often wears a long green s＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-004	dress	ワンピース、ドレス	This red dress fits Emi.	この赤いワンピースはサイズがエミに合います。	This red d＿＿＿＿ fits Emi.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-005	sweater	セーター	I bought a soft sweater yesterday.	私は昨日やわらかいセーターを買いました。	I bought a soft s＿＿＿＿＿＿ yesterday.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-006	shoe	靴	This shoe is very tight.	この靴はとてもきついです。	This s＿＿＿ is very tight.	両足では複数形 shoes を使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-007	sock	靴下	I wear thick socks on cold days.	私は寒い日に厚い靴下を履きます。		両足では複数形 socks を使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-008	cap	キャップ、野球帽	Ken has a blue cap.	ケンは青いキャップを持っています。	Ken has a blue c＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-009	glasses	めがね	My glasses are on the desk.	私のめがねは机の上にあります。	My g＿＿＿＿＿＿ are on the desk.	いつも複数扱いで are を使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-010	pocket	ポケット	My key is in my coat pocket.	私の鍵はコートのポケットの中にあります。	My key is in my coat p＿＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-011	put on	身につける、着る	I put on my jacket before work.	私は仕事の前にジャケットを着ます。	I ＿＿＿ my jacket before work.	it と使うときは put it on	W03 服と色と形のことば	english-adult::w03 english-adult::phrase
+ad-w03-012	take off	脱ぐ、外す	Please take off your hat here.	ここで帽子を脱いでください。	Please ＿＿＿ your hat here.	it と使うときは take it off	W03 服と色と形のことば	english-adult::w03 english-adult::phrase
+ad-w03-013	try on	試着する	Can I try on this coat?	このコートを試着できますか。	Can I ＿＿＿ this coat?	it と使うときは try it on	W03 服と色と形のことば	english-adult::w03 english-adult::phrase
+ad-w03-014	fit	サイズが合う	This shirt fits me.	このシャツはサイズが私に合います。		サイズが合うときに使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-015	match	色や柄が合う	Your shoes match your bag.	あなたの靴はかばんに合います。	Your shoes m＿＿＿＿ your bag.	色や組み合わせに使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-016	tight	きつい	This cap is very tight on my head.	このキャップは私の頭にはとてもきついです。	This cap is very t＿＿＿＿ on my head.	反対語は loose	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-017	loose	ゆるい	I wear loose pants at home.	私は家ではゆるいズボンをはきます。	I wear l＿＿＿＿ pants at home.	反対語は tight	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-018	thick	厚い	This coat is thick and heavy.	このコートは厚くて重いです。	This coat is t＿＿＿＿ and heavy.	布や靴下などの厚さに使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-019	thin	薄い、細い	She often wears a thin white shirt.	彼女はよく薄い白いシャツを着ます。	She often wears a t＿＿＿ white shirt.	反対語は thick	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-020	soft	やわらかい	This gray sweater is very soft.	この灰色のセーターはとてもやわらかいです。	This gray sweater is very s＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-021	color	色	What color is your new coat?	あなたの新しいコートは何色ですか。	What c＿＿＿＿ is your new coat?	What color is ...? で色を尋ねる	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-022	red	赤い	Emi has a red bag.	エミは赤いかばんを持っています。	Emi has a r＿＿ bag.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-023	blue	青い	David wears a blue shirt every day.	デイビッドは毎日青いシャツを着ます。	David wears a b＿＿＿ shirt every day.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-024	green	緑の	There is a green cup on the table.	テーブルの上に緑のカップがあります。	There is a g＿＿＿＿ cup on the table.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-025	yellow	黄色い	My umbrella is yellow.	私の傘は黄色です。	My umbrella is y＿＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-026	white	白い	The plates are clean and white.	その皿はきれいで白いです。	The plates are clean and w＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-027	black	黒い	I need black shoes for work.	私は仕事用に黒い靴が必要です。	I need b＿＿＿＿ shoes for work.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-028	brown	茶色の	Kate has a brown coat.	ケイトは茶色のコートを持っています。	Kate has a b＿＿＿＿ coat.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-029	gray	灰色の	My new pants are gray.	私の新しいズボンは灰色です。	My new pants are g＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-030	dark	暗い、濃い	He often wears a dark blue jacket.	彼はよく濃い青のジャケットを着ます。	He often wears a d＿＿＿ blue jacket.	色の濃さには dark / light を使う	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-031	shape	形	This mirror has a nice shape.	この鏡はよい形をしています。	This mirror has a nice s＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-032	round	丸い	We sit at a round table.	私たちは丸いテーブルに座ります。	We sit at a r＿＿＿＿ table.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-033	square	四角い	The books are in a square box.	その本は四角い箱の中にあります。	The books are in a s＿＿＿＿＿ box.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-034	line	線	Please write your name on this line.	この線の上に名前を書いてください。	Please write your name on this l＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-035	wide	幅が広い	The store is on a wide street.	その店は幅の広い通りにあります。	The store is on a w＿＿＿ street.	反対語は narrow	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-036	narrow	幅が狭い	This door is very narrow.	このドアはとても幅が狭いです。	This door is very n＿＿＿＿＿.	反対語は wide	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-037	top	上、上部	The red button is at the top.	赤いボタンはいちばん上にあります。	The red button is at the t＿＿.	at the top で「いちばん上に」	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-038	bottom	下、下部	Your name is at the bottom.	あなたの名前はいちばん下にあります。	Your name is at the b＿＿＿＿＿.	at the bottom で「いちばん下に」	W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-039	inside	内側、中	My phone is inside my bag.	私の電話はかばんの中にあります。	My phone is i＿＿＿＿＿ my bag.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w03-040	button	ボタン	This shirt has a small white button.	このシャツには小さい白いボタンがあります。	This shirt has a small white b＿＿＿＿＿.		W03 服と色と形のことば	english-adult::w03 english-adult::word
+ad-w04-001	January	1月	January is very cold here.	ここの1月はとても寒いです。	J＿＿＿＿＿＿ is very cold here.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-002	February	2月	It snows a lot in February.	2月は雪がたくさん降ります。	It snows a lot in F＿＿＿＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-003	March	3月	Spring starts in March.	春は3月に始まります。	Spring starts in M＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-004	April	4月	We often go to the park in April.	私たちは4月によく公園へ行きます。	We often go to the park in A＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-005	May	5月	Our class starts on May fifth.	私たちのクラスは5月5日に始まります。	Our class starts on M＿＿ fifth.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-006	June	6月	It rains a lot in June.	6月は雨がたくさん降ります。	It rains a lot in J＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-007	July	7月	July is hot in Japan.	日本の7月は暑いです。	J＿＿＿ is hot in Japan.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-008	August	8月	August is a humid month.	8月は蒸し暑い月です。	A＿＿＿＿＿ is a humid month.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-009	September	9月	The class starts in September.	クラスは9月に始まります。	The class starts in S＿＿＿＿＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-010	October	10月	October is cool and dry.	10月は涼しくて乾燥しています。	O＿＿＿＿＿＿ is cool and dry.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-011	November	11月	It is often cloudy in November.	11月はよく曇ります。	It is often cloudy in N＿＿＿＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-012	December	12月	It snows here in December.	ここでは12月に雪が降ります。	It snows here in D＿＿＿＿＿＿＿.	大文字で始める	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-013	month	月	August is a hot month.	8月は暑い月です。	August is a hot m＿＿＿＿.	複数形は months	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-014	year	年	There are twelve months in a year.	1年には12か月あります。	There are twelve months in a y＿＿＿.	毎年は every year	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-015	date	日付	What is the date today?	今日は何月何日ですか。	What is the d＿＿＿ today?	日付の前には on を使う	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-016	season	季節	What season do you like?	どの季節が好きですか。	What s＿＿＿＿＿ do you like?	季節の前には in を使う	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-017	spring	春	It is warm in spring.	春は暖かいです。	It is warm in s＿＿＿＿＿.	文中では小文字で書く	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-018	summer	夏	Summer is very hot here.	ここの夏はとても暑いです。	S＿＿＿＿＿ is very hot here.	文中では小文字で書く	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-019	fall	秋	I like fall in Lakeview.	レイクビューの秋が好きです。	I like f＿＿＿ in Lakeview.	主にアメリカで使われる語	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-020	winter	冬	Winter is long and cold.	冬は長くて寒いです。	W＿＿＿＿＿ is long and cold.	文中では小文字で書く	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-021	weather	天気	How is the weather today?	今日の天気はどうですか。	How is the w＿＿＿＿＿＿ today?	数えない名詞	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-022	sun	太陽	The sun is warm today.	今日は太陽の日差しが暖かいです。	The s＿＿ is warm today.	the sun と使うことが多い	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-023	cloud	雲	There is a big cloud in the sky.	空に大きな雲があります。	There is a big c＿＿＿＿ in the sky.	複数形は clouds	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-024	rain	雨・雨が降る	It rained yesterday.	昨日、雨が降りました。		名詞にも動詞にもなる	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-025	snow	雪・雪が降る	It snowed last week.	先週、雪が降りました。		名詞にも動詞にもなる	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-026	wind	風	The wind is strong today.	今日は風が強いです。	The w＿＿＿ is strong today.	強い風は strong wind	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-027	storm	嵐	There was a big storm last night.	昨夜、大きな嵐がありました。	There was a big s＿＿＿＿ last night.	複数形は storms	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-028	sky	空	The sky is blue today.	今日は空が青いです。	The s＿＿ is blue today.	the sky と使うことが多い	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-029	temperature	気温	What is the temperature outside?	外の気温はどれくらいですか。	What is the t＿＿＿＿＿＿＿＿＿＿ outside?		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-030	degree	度	It is twenty degrees today.	今日は20度です。		1度だけ degree、0度や2度以上は degrees	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-031	sunny	晴れた	It is sunny today.	今日は晴れています。	It is s＿＿＿＿ today.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-032	cloudy	曇った	The sky is cloudy.	空が曇っています。	The sky is c＿＿＿＿＿.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-033	rainy	雨の	It is a rainy afternoon.	雨の午後です。	It is a r＿＿＿＿ afternoon.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-034	snowy	雪の	January is very snowy.	1月はとても雪が多いです。	January is very s＿＿＿＿.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-035	windy	風の強い	It was windy yesterday.	昨日は風が強かったです。	It was w＿＿＿＿ yesterday.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-036	warm	暖かい	It is warm in May.	5月は暖かいです。	It is w＿＿＿ in May.	hot より穏やかな暖かさ	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-037	cool	涼しい	It is cool in fall.	秋は涼しいです。	It is c＿＿＿ in fall.	心地よい涼しさ	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-038	humid	湿気の多い、蒸し暑い	Summer in Japan is humid.	日本の夏は蒸し暑いです。	Summer in Japan is h＿＿＿＿.		W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-039	hard	激しく	It rains hard in June.	6月は雨が激しく降ります。	It rains h＿＿＿ in June.	雨や雪が強く降るときに使う	W04 天気と季節と月のことば	english-adult::w04 english-adult::word
+ad-w04-040	outside	外で・外に	It is cold outside.	外は寒いです。	It is cold o＿＿＿＿＿＿.	前に in や at を置かない	W04 天気と季節と月のことば	english-adult::w04 english-adult::word

@@ -294,6 +294,36 @@
    "total": 55
   },
   {
+   "id": "w01",
+   "title": "からだと毎日の手入れのことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w02",
+   "title": "食べ物と台所のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "d02",
    "title": "週末のことを話す（過去形）",
    "group": "A1+ 毎日の暮らし",
@@ -307,6 +337,36 @@
     "check": 3
    },
    "total": 55
+  },
+  {
+   "id": "w03",
+   "title": "服と色と形のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w04",
+   "title": "天気と季節と月のことば",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "d03",
@@ -895,19 +955,19 @@
   }
  ],
  "counts": {
-  "units": 62,
-  "cards": 1032,
-  "ankiCards": 2064,
-  "apkgMedia": 2064,
-  "siteAudio": 354,
-  "siteAudioSeconds": 28782.9,
+  "units": 66,
+  "cards": 1192,
+  "ankiCards": 2384,
+  "apkgMedia": 2384,
+  "siteAudio": 370,
+  "siteAudioSeconds": 29589.8,
   "diagrams": 66,
-  "listening_tracks": 242,
-  "practice_basic": 651,
-  "practice_items": 2423,
-  "practice_standard": 522,
-  "reading_passages": 88,
-  "speaking_tracks": 94
+  "listening_tracks": 246,
+  "practice_basic": 731,
+  "practice_items": 2607,
+  "practice_standard": 554,
+  "reading_passages": 92,
+  "speaking_tracks": 102
  },
  "audio": [
   {
@@ -3741,6 +3801,134 @@
    "duration": 105.58,
    "key": "4254acd62ba2d5e483b5b378be983c5e3167c53b85073b1e0c4f7aab63600731",
    "transcript": "Every local resident received the new sorting guide by mail. All businesses must comply with the new municipal regulations. You need a parking permit to park near City Hall. Please notify the office of any change in your address. I stopped by the local pharmacy to pick up a prescription. The new plan offers good coverage for a low monthly premium. It took me about a week to recover from the flu. Many people in Lakeview commute by bus to reduce emissions. Our office tries to conserve water and recycle paper every day. Harbor Point Supplies made a donation to the river cleanup."
+  },
+  {
+   "id": "w01-l1",
+   "file": "audio/w01-l1.mp3",
+   "kind": "listening",
+   "duration": 79.3,
+   "key": "f6352375346f3701633f78e2b87325306e580f230806703edd40cf727abae1ff",
+   "transcript": "Good evening, David. How are you today? Good evening, Nora. My head and my back hurt. I'm sorry. Are your knees and legs sore too? No, my knees are strong, but my arms are weak. Do you sleep for seven hours every night? No, I don't. I wake up early and take a short shower. Do you take a long bath after work? No, I'm very busy. And my feet are always cold. Please sit on your chair and relax your body. Sure. Is this okay? Yes. Now open your arms, relax your knees, and close your eyes. That's nice. My neck and shoulders can relax now. Good evening, David. How are you today? Good evening, Nora. My head and my back hurt. I'm sorry. Are your knees and legs sore too? No, my knees are strong, but my arms are weak. Do you sleep for seven hours every night? No, I don't. I wake up early and take a short shower. Do you take a long bath after work? No, I'm very busy. And my feet are always cold. Please sit on your chair and relax your body. Sure. Is this okay? Yes. Now open your arms, relax your knees, and close your eyes. That's nice. My neck and shoulders can relax now."
+  },
+  {
+   "id": "w01-r1",
+   "file": "audio/w01-r1.mp3",
+   "kind": "reading",
+   "duration": 45.53,
+   "key": "8cfad314b13f712bcb6ed679a972eb228bba2189b239dc789673b8fba4b6e288",
+   "transcript": "Ken Mori is an office worker in Lakeview. He sits at his desk for eight hours every day. After work, his neck, shoulders, and back are very sore. Ken goes home at 7:30. He washes his dirty hands and face with soap. He sees his tired eyes in the mirror. Ken eats dinner in the kitchen. He drinks hot tea, not cold water. Sometimes his stomach hurts because he eats late. After dinner, Ken takes a bath. His back and legs relax in the hot water. His hair and feet are wet. He uses a dry towel. Before bed, Ken brushes his teeth. He sleeps for seven hours every night. In the morning, he wakes up early and gets dressed."
+  },
+  {
+   "id": "w01-s1",
+   "file": "audio/w01-s1.mp3",
+   "kind": "speaking",
+   "duration": 22.7,
+   "key": "ef4c2a2cef9d325c3bdc73a6e2397c99bff5dd8a6380f0baf52af59f1b9e32b4",
+   "transcript": "My neck is sore today. My back hurts after work. I wash my hands before dinner. I brush my teeth every morning. She has long hair. I wake up early every day. I take a shower before breakfast. He takes a hot bath at night. My feet are very cold. Please relax your body."
+  },
+  {
+   "id": "w01-s1-r",
+   "file": "audio/w01-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 53.18,
+   "key": "075453d2fd5d26291b2fd5c765f6594291774dab04394f644dc6d8d2b0935138",
+   "transcript": "My neck is sore today. My back hurts after work. I wash my hands before dinner. I brush my teeth every morning. She has long hair. I wake up early every day. I take a shower before breakfast. He takes a hot bath at night. My feet are very cold. Please relax your body."
+  },
+  {
+   "id": "w02-l1",
+   "file": "audio/w02-l1.mp3",
+   "kind": "listening",
+   "duration": 65.11,
+   "key": "c5b912298e50cd15d20ba8b0380be08695e683e9443e59229fd742ae8a1bfb11",
+   "transcript": "Good evening, David. Are you ready? Yes, Rosa. Where is the chicken? It's in the fridge. Thank you. Where are the fresh vegetables? They are next to the sink. Please cut the onions. Is there a clean knife? Yes, it's here. Please put the bowls and forks on the table. The soup on the stove smells very good. Please taste it. Does it need salt? No, it's spicy and delicious. Now we bake the bread and cut the fruit. Okay. The apples are very sweet. Good evening, David. Are you ready? Yes, Rosa. Where is the chicken? It's in the fridge. Thank you. Where are the fresh vegetables? They are next to the sink. Please cut the onions. Is there a clean knife? Yes, it's here. Please put the bowls and forks on the table. The soup on the stove smells very good. Please taste it. Does it need salt? No, it's spicy and delicious. Now we bake the bread and cut the fruit. Okay. The apples are very sweet."
+  },
+  {
+   "id": "w02-r1",
+   "file": "audio/w02-r1.mp3",
+   "kind": "reading",
+   "duration": 41.21,
+   "key": "6328ace9d2a73419b831686f08a9110af2f83e8cd72d99056b30d90793dd5f29",
+   "transcript": "Rosa usually cooks dinner at home on Sundays. She often makes vegetable soup and eggs. First, she washes her hands at the sink. She takes fresh potatoes and onions from the fridge. She cuts them with a big knife. Then she puts oil in a pan on the stove. She fries the onions and adds the potatoes and water. She boils the soup and adds salt. Then she mixes eggs, milk, and cheese in a bowl. She fries them in butter. She puts the eggs on a plate. The kitchen smells delicious. Rosa tastes the soup with a spoon. It is hot and fresh. She eats dinner and drinks apple juice."
+  },
+  {
+   "id": "w02-s1",
+   "file": "audio/w02-s1.mp3",
+   "kind": "speaking",
+   "duration": 25.99,
+   "key": "5e6cd4b2bca639a2cc3aee5a3cc1eb06d6dbbdc2b6382490d01764ee3cf3cda8",
+   "transcript": "I usually buy fresh vegetables here. Please cut the potatoes and onions. There is some milk in the fridge. Put the pan on the stove. I often fry two eggs in the morning. Boil some water and add salt. Could you give me a clean spoon? The soup smells very good today. This apple juice tastes sweet and fresh. Please put the dirty plates in the sink."
+  },
+  {
+   "id": "w02-s1-r",
+   "file": "audio/w02-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 65.16,
+   "key": "de481385904f7b8e2097328487e8d9a1a24ed68ab7f8c7fd423ee382441cfbc2",
+   "transcript": "I usually buy fresh vegetables here. Please cut the potatoes and onions. There is some milk in the fridge. Put the pan on the stove. I often fry two eggs in the morning. Boil some water and add salt. Could you give me a clean spoon? The soup smells very good today. This apple juice tastes sweet and fresh. Please put the dirty plates in the sink."
+  },
+  {
+   "id": "w03-l1",
+   "file": "audio/w03-l1.mp3",
+   "kind": "listening",
+   "duration": 79.03,
+   "key": "21f7c96d4e17641399c238fbf777b3b1830c6bec9487f2a53bb9f8c7c58913a3",
+   "transcript": "Hello, Ken. Can I help you today? Yes, please, Kate. I need a jacket and shoes. How about this gray jacket? It has a nice shape. Can I try it on? Oh, it's tight on my shoulders. Okay. Try on this dark green jacket. This jacket fits me, and it has a big inside pocket. Good. Now please take off your old shoes. Do you have black shoes? My socks are thick. There are wide brown shoes under this table. They fit me. And they're very soft. Brown shoes match your dark green jacket and gray pants. Thank you, Kate. I like the color and the shape. Hello, Ken. Can I help you today? Yes, please, Kate. I need a jacket and shoes. How about this gray jacket? It has a nice shape. Can I try it on? Oh, it's tight on my shoulders. Okay. Try on this dark green jacket. This jacket fits me, and it has a big inside pocket. Good. Now please take off your old shoes. Do you have black shoes? My socks are thick. There are wide brown shoes under this table. They fit me. And they're very soft. Brown shoes match your dark green jacket and gray pants. Thank you, Kate. I like the color and the shape."
+  },
+  {
+   "id": "w03-r1",
+   "file": "audio/w03-r1.mp3",
+   "kind": "reading",
+   "duration": 38.42,
+   "key": "37ce559c284231322b41f4d9bf9249f9a5710ebb35ba9b37f76828d46e2fe45d",
+   "transcript": "Last Saturday, Emi went to the clothes swap at the community center in Lakeview. People bring old clothes there and take clean clothes for free. Emi brought a thin blue skirt and a yellow dress in a square box. They were clean, but they were very tight on her. Kate was next to a big table. There were many pants, sweaters, and caps on it. Emi took a soft red sweater and tried it on near the mirror. It was loose, and the color matched her dark brown hair. The sweater had two pockets and round white buttons at the top. Emi was happy, and she took the sweater home."
+  },
+  {
+   "id": "w03-s1",
+   "file": "audio/w03-s1.mp3",
+   "kind": "speaking",
+   "duration": 26.09,
+   "key": "fd87cf2388ac2d0b838072329ff6c32ad854171c8e77ea67496c240f75a41caa",
+   "transcript": "I put on my red sweater every morning. Please take off your wet shoes here. Can I try on this green skirt? This gray jacket fits me. Your yellow cap matches your blue bag. My black pants are very tight. This white dress is loose and soft. I have thick brown socks at home. My keys are inside my coat pocket. There is a round button at the top."
+  },
+  {
+   "id": "w03-s1-r",
+   "file": "audio/w03-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 64.82,
+   "key": "38f5d316a3926282c9ccdf9212a1732132fc1121e966478ade8788f2c138d3d6",
+   "transcript": "I put on my red sweater every morning. Please take off your wet shoes here. Can I try on this green skirt? This gray jacket fits me. Your yellow cap matches your blue bag. My black pants are very tight. This white dress is loose and soft. I have thick brown socks at home. My keys are inside my coat pocket. There is a round button at the top."
+  },
+  {
+   "id": "w04-l1",
+   "file": "audio/w04-l1.mp3",
+   "kind": "listening",
+   "duration": 76.66,
+   "key": "39b1dc2119559b578cfa905228126eb86581dbad8707feed4fca04a3acbfa8e6",
+   "transcript": "Good morning, Ken. Did you see the storm yesterday? Yes, Rosa. It rained very hard in the afternoon. It was windy, too. My coat was wet. Today is nice. The sky is blue, and it's warm. Yes, I like the sun. What's the date today? It's June third. I like June here. How is the weather in Japan in June? It is very rainy and humid in Japan. In Mexico, it's cloudy and rainy in June, too. What is the temperature in Mexico City in summer? It's often twenty-five degrees. It's warm. That's nice. I like warm weather. Good morning, Ken. Did you see the storm yesterday? Yes, Rosa. It rained very hard in the afternoon. It was windy, too. My coat was wet. Today is nice. The sky is blue, and it's warm. Yes, I like the sun. What's the date today? It's June third. I like June here. How is the weather in Japan in June? It is very rainy and humid in Japan. In Mexico, it's cloudy and rainy in June, too. What is the temperature in Mexico City in summer? It's often twenty-five degrees. It's warm. That's nice. I like warm weather."
+  },
+  {
+   "id": "w04-r1",
+   "file": "audio/w04-r1.mp3",
+   "kind": "reading",
+   "duration": 45.67,
+   "key": "0f3481c79b6f080cb06773c0a56f11c57f6efc0c35a361dfcda7b64697bc3495",
+   "transcript": "My name is Kate Hill. I live in Lakeview. It is a small town in the United States. I like the four seasons here. Winter is long and cold. January and February are very snowy. The temperature is often zero degrees. The wind is strong, and people wear coats outside. Spring starts in March. In April and May, it is warm and sunny. Sometimes there are clouds in the sky, and it rains. Summer is June, July, and August. It is hot and humid. Sometimes we have a big storm, and it rains hard. Fall is September, October, and November. It is cool and dry. I like fall a lot. In December, it snows again."
+  },
+  {
+   "id": "w04-s1",
+   "file": "audio/w04-s1.mp3",
+   "kind": "speaking",
+   "duration": 23.06,
+   "key": "c56e9bbed6e98c8878d213ed55199d979337801be0695689d7c63e9123d8b23a",
+   "transcript": "It is sunny and warm today. It is cloudy and cool outside. It rains hard in June. It snowed a lot in January. The wind is strong today. There is a big cloud in the sky. The temperature is twenty degrees. Summer is hot and humid here. What is the date today? I like spring and fall."
+  },
+  {
+   "id": "w04-s1-r",
+   "file": "audio/w04-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 54.98,
+   "key": "837c4bb9df3d75ad165152230d1d903169d8f8e423826dec878fe6229d31ee5b",
+   "transcript": "It is sunny and warm today. It is cloudy and cool outside. It rains hard in June. It snowed a lot in January. The wind is strong today. There is a big cloud in the sky. The temperature is twenty degrees. Summer is hot and humid here. What is the date today? I like spring and fall."
   }
  ],
  "spellingUnknown": [],
@@ -4461,6 +4649,54 @@
    "limit": 0.35,
    "longestRun": 2,
    "sequence": "ウアエイエアウエイウエアイウエアイエイウイアイエイウアイイエウアイエイウアエ"
+  },
+  "source/units/w01.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイアウイイアウアウイイウアイウアイアウアイウウアイウアイアウイウイアアイ"
+  },
+  "source/units/w02.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウイアイアウイウアウイアウアイイウアイウアアイウウアイアウイウイアイア"
+  },
+  "source/units/w03.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イアウウイアウイアアイウアウイウイアアウイアウイアウイイウアイウアイアウアウ"
+  },
+  "source/units/w04.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアイアウアウイイアウイアウウアイアウイウイアイアウウイアイウアアウイアウ"
   }
  },
  "tts": {
