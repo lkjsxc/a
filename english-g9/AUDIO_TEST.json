@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 1894,
- "exact": 1788,
+ "files": 1955,
+ "exact": 1848,
  "reviewed": {
   "e01-l2": {
    "expected": "one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do one tom have you finished the english homework not yet i started it after dinner but my mother asked me to wash the dishes then let's do it together at lunch time question what did tom's mother ask him to do two mr brown this is a beautiful picture of a mountain did you take it no it was taken by my father he has climbed that mountain many times wow i want to climb it someday question who took the picture of the mountain three yuki your sister is a high school student right yes she studied in australia for two weeks last summer i hope to go there too when i am a high school student that is great question what does yuki hope to do",
@@ -72,6 +72,13 @@
    "errors": 1,
    "words": 1,
    "review": "Isolated word with no context. Synthesized as /lˈɛnd/ (phonemes reviewed, /ɛ/ not /æ/); small.en writes \"Land\", medium.en (recheck 2026-12-20, with and without VAD) hears \"Lend\" exactly. The example-sentence clip (eg9-e06-009-s) is heard exactly."
+  },
+  "eg9-e07-010-w": {
+   "expected": "leave the club",
+   "heard": "Leave the cup",
+   "errors": 1,
+   "words": 3,
+   "review": "Short phrase with no context; small.en writes \"club\" (/klˈʌb/) as \"cup\". medium.en (recheck 2026-12-25) hears \"Leave the club\" with and without VAD."
   },
   "eg9-m03-004-w": {
    "expected": "grade",

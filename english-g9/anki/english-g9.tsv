@@ -143,6 +143,34 @@ g9-e06-016	the main idea	主題、いちばん伝えたいこと	What is the mai
 g9-e06-017	paragraph	段落	Please read the second paragraph again.	第2段落をもう一度読んでください。	p で始まる9文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
 g9-e06-018	rule	きまり、ルール	Our school has a rule about phones.	私たちの学校には電話についてのきまりがあります。	r で始まる4文字		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::word
 g9-e06-019	bring people together	人々を結びつける	Sports can bring people together.	スポーツは人々を結びつけることができます。	b で始まる3語		E06 上位校の長文　説明文・意見文を読む	english-g9::e06 english-g9::phrase
+g9-e07-001	a high price	高い値段	He paid a high price for the old book.	彼はその古い本に高い値段を払いました。	He paid ＿＿＿ for the old book.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-002	fold a piece of paper	1枚の紙を折る	First, fold a piece of paper in half.	まず、1枚の紙を半分に折ってください。	First, ＿＿＿ in half.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-003	throw it away	それを捨てる	Don&#x27;t throw it away.	それを捨てないでください。	Don&#x27;t ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-004	a wooden box	木の箱	My father made a wooden box.	父は木の箱を作りました。	My father made ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-005	the last two steps	最後の2つの手順	I forgot the last two steps.	私は最後の2つの手順を忘れました。	I forgot ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-006	make it yourself	それを自分で作る	Did you make it yourself?	それを自分で作ったのですか。	Did you ＿＿＿?		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-007	twice as much	2倍の量（金額）	He paid twice as much as I did.	彼は私の2倍払いました。	He paid ＿＿＿ as I did.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-008	be tired of the work	その仕事にうんざりしている	She was tired of the work.	彼女はその仕事にうんざりしていました。			E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-009	turn off the microphone	マイクのスイッチを切る	Please turn off the microphone.	マイクのスイッチを切ってください。	Please ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-010	leave the club	部活をやめる	He wanted to leave the club.	彼は部活をやめたいと思いました。	He wanted to ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-011	a piece of paper	1枚の紙	Write your name on a piece of paper.	1枚の紙に名前を書いてください。	Write your name on ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-012	read it three times	それを3回読む	I read it three times.	私はそれを3回読みました。	I ＿＿＿.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-013	in fact	実際には	It looks easy, but in fact it is difficult.	それは簡単そうに見えますが、実際には難しいです。	It looks easy, but ＿＿＿ it is difficult.		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::phrase
+g9-e07-014	Any question is fine.	どんな質問でもいいですよ。	Any question is fine.	どんな質問でもいいですよ。	＿＿＿		E07 上位校の長文②　文を並べる・2つの空所・言外の意味	english-g9::e07 english-g9::sentence
+g9-e08-001	From this experience, I learned that ~.	この経験から、〜ということを学びました。	From this experience, I learned that practice is important.	この経験から、練習は大切だということを学びました。			E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::sentence
+g9-e08-002	try new things	新しいことをやってみる	I like to try new things.	私は新しいことをやってみるのが好きです。	I like to ＿＿＿.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-003	practice slowly	ゆっくり練習する	Practice slowly at first.	最初はゆっくり練習しましょう。	＿＿＿ at first.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-004	make a mistake	まちがえる、失敗する	Everyone makes a mistake sometimes.	だれでもときどき失敗します。			E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-005	without any mistakes	1つもまちがえずに	She played the song without any mistakes.	彼女は1つもまちがえずにその曲を演奏しました。	She played the song ＿＿＿.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-006	thanks to my friend	友だちのおかげで	Thanks to my friend, I finished it.	友だちのおかげで、それを終えました。	＿＿＿, I finished it.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-007	keep a diary	日記をつける	I keep a diary in English.	私は英語で日記をつけています。	I ＿＿＿ in English.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-008	be afraid of speaking	話すことをこわがる	He was afraid of speaking in front of people.	彼は人前で話すのをこわがっていました。			E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-009	burn the cookies	クッキーをこがす	I burned the cookies again.	またクッキーをこがしてしまいました。			E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-010	do it alone	それを1人でする	You don&#x27;t have to do it alone.	それを1人でする必要はありません。	You don&#x27;t have to ＿＿＿.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-011	a small habit	小さな習慣	A small habit can change your life.	小さな習慣が人生を変えることがあります。	＿＿＿ can change your life.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-012	just before the first class	1時間目の直前に	We finished it just before the first class.	私たちは1時間目の直前にそれを終えました。	We finished it ＿＿＿.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-013	work as a volunteer	ボランティアとして働く	I worked as a volunteer at the festival.	私はお祭りでボランティアとして働きました。			E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
+g9-e08-014	try again	もう一度やってみる	Let&#x27;s try again together.	いっしょにもう一度やってみよう。	Let&#x27;s ＿＿＿ together.		E08 上位校の英作文　経験や例を使って70〜90語で書く	english-g9::e08 english-g9::phrase
 g9-m01-001	bored	退屈した	It is important for us to be bored sometimes.	私たちにとって、ときどき退屈することは大切です。	It is important for us to be b＿＿＿＿ sometimes.	`bored` は「人が退屈している」、`boring` は「物事が退屈な」を表します。	M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
 g9-m01-002	boring	退屈な	They did a very boring job.	彼らはとても退屈な作業をしました。	They did a very b＿＿＿＿＿ job.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word
 g9-m01-003	believe	信じる、〜だと強く思う	I believe that free time is important.	私は自由な時間が大切だと強く思っています。	I b＿＿＿＿＿＿ that free time is important.		M01 上位校レベルの模試①（60分・100点）	english-g9::m01 english-g9::word

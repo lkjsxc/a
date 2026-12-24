@@ -27,6 +27,7 @@ title: 出典・音声・検証（中3）
 - 中3 M01 第4問：Mann and Cadman (2014), Creativity Research Journal 26(2)
 - 中3 M02 第4問：Henkel (2014), Psychological Science 25(2)
 - 中3 M03 第4問：Cristol et al. (1997), The Auk 114(2)、Nihei (1995)、Nihei and Higuchi (2001)
+- 中3 E07 7.：Norton, Mochon and Ariely (2012), Journal of Consumer Psychology 22(3)。表の値は実験1B、箱の話は実験3の平均値です。文化祭の例は、このサイトの書き手が加えたもので、研究の結果ではありません。
 - 中3 M04 第4問：Transport for London「Report on Holborn Station Pilot」（2015年） https://foi.tfl.gov.uk/FOI-2015-1920/2015-1920-Report%20on%20Holborn%20Station%20Pilot_Redacted.pdf 。人数は、1台のエスカレーターの朝1時間の利用者を、3週間の実験の第2週と第3週で比べたおよその値です。埼玉県と名古屋市の条例は、それぞれ2021年10月、2023年10月に施行されました。
 - 中3 M05 Part 4：Spottiswoode, Begg and Begg (2016), Science 353、Spottiswoode and Wood (2023), Science 382。本文の割合は2016年の論文の値です。
 - 中3 M05 Part 5：Gneezy and Rustichini (2000), The Journal of Legal Studies 29(1)。最後の段落の皿洗いの例は、このサイトの書き手が加えたもので、研究の結果ではありません。

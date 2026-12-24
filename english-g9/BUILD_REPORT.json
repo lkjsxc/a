@@ -449,6 +449,32 @@
    "total": 67
   },
   {
+   "id": "e07",
+   "title": "上位校の長文②　文を並べる・2つの空所・言外の意味",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "explain": 11,
+    "practice": 12,
+    "reading": 30,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
+   "id": "e08",
+   "title": "上位校の英作文　経験や例を使って70〜90語で書く",
+   "group": "中3 第4部 上位校の入試に向けて（発展）",
+   "minutes": {
+    "explain": 12,
+    "practice": 13,
+    "writing": 28,
+    "speaking": 3,
+    "check": 4
+   },
+   "total": 60
+  },
+  {
    "id": "m01",
    "title": "上位校レベルの模試①（60分・100点）",
    "group": "中3 第4部 上位校の入試に向けて（発展）",
@@ -520,20 +546,20 @@
   }
  ],
  "counts": {
-  "units": 35,
-  "cards": 853,
-  "ankiCards": 1706,
-  "apkgMedia": 1706,
-  "siteAudio": 188,
-  "siteAudioSeconds": 12226.1,
+  "units": 37,
+  "cards": 881,
+  "ankiCards": 1762,
+  "apkgMedia": 1762,
+  "siteAudio": 193,
+  "siteAudioSeconds": 12503.9,
   "diagrams": 41,
   "listening_tracks": 79,
-  "practice_basic": 297,
-  "practice_exam": 340,
-  "practice_items": 1462,
-  "practice_standard": 274,
-  "reading_passages": 54,
-  "speaking_tracks": 70
+  "practice_basic": 310,
+  "practice_exam": 344,
+  "practice_items": 1510,
+  "practice_standard": 284,
+  "reading_passages": 56,
+  "speaking_tracks": 74
  },
  "audio": [
   {
@@ -791,6 +817,46 @@
    "duration": 104.28,
    "key": "335c971b499028c6d33a85fc300102dfc9beceb5d8f14d7618101ffaafc4fe36",
    "transcript": "Ken, what was the article about? It was about a library of things. It lends things, not books. What good points did the writer give? First, people can save money. Second, it is good for the environment. In addition, it brings people together. Did the writer write about other opinions, too? Yes. Some people worry that things will get broken. However, many libraries have rules to protect their things. So what is the main idea? Before we buy something new, we should think about how often we will use it. I agree. Let's look for a library of things in our town."
+  },
+  {
+   "id": "e07-r2",
+   "file": "audio/e07-r2.mp3",
+   "kind": "reading",
+   "duration": 102.77,
+   "key": "83c3ceb1c716fb30805c6bb2c945aaa66b7138509ddde2b83bf2c54f0f6f186e",
+   "transcript": "Every Wednesday at lunchtime, I read the news of our school on the school radio. The program is only five minutes long. I joined the radio club because I loved talking, but after six months, I was tired of it. In the classrooms, everyone was always eating and laughing during my program. One day, I asked Ken, \"What did I talk about today?\" He looked down at his lunch. \"Well, the weather?\" he said. I didn't say a word about the weather that day. After school, I told Ms. Green that I wanted to leave the club. She did not say yes or no. She only said, \"Please do one more program. Next Wednesday, finish it with a question. Any question is fine.\" The next Wednesday, I read the news about the soccer team and the new library books. Then I said, \"Here is today's question. What is the best sound in our school?\" I turned off the microphone, put my notes in my bag and went back to my classroom. I did not even look at the faces of my classmates. On Friday morning, there was a small box in front of the radio room. The words \"For Daniel\" were written on it. I found eleven pieces of paper in it. \"The sound of the last bell.\" \"The brass band practicing far away.\" One was from the man who cleans our school. \"The rain on the roof of the gym,\" it said. The last one was written in very small letters. \"I always eat lunch in the nurse's room. The best sound is your voice on Wednesdays. When I hear it, I feel that I am in the classroom, too.\" I read that one three times. Then I went to see Ms. Green. \"Did you make this box?\" I asked. \"I only put it there,\" she said and smiled. \"I didn't write anything.\" I looked at the papers in my hand. \"Ms. Green,\" I said, \"about next Wednesday. Can I have ten minutes?\""
+  },
+  {
+   "id": "e07-s1",
+   "file": "audio/e07-s1.mp3",
+   "kind": "speaking",
+   "duration": 24.53,
+   "key": "0b663498c89eab1eaf2ad3639fa3590d3b94da856fc95e087b3cbd00ae2028de",
+   "transcript": "Tom, what did the researchers ask people to make? They asked them to make a paper frog or a paper crane. What did they find? The makers gave a high price to their own origami, but other people did not. I understand the makers. I still have a cup that I made in elementary school. Me, too. But we should be careful when we choose a plan for our class."
+  },
+  {
+   "id": "e07-s1-r",
+   "file": "audio/e07-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.7,
+   "key": "9c00598bb1d98318f80b08695c468754f0ccad2d19671d8b60352a0045b35871",
+   "transcript": "Tom, what did the researchers ask people to make? They asked them to make a paper frog or a paper crane. What did they find? The makers gave a high price to their own origami, but other people did not. I understand the makers. I still have a cup that I made in elementary school. Me, too. But we should be careful when we choose a plan for our class."
+  },
+  {
+   "id": "e08-s1",
+   "file": "audio/e08-s1.mp3",
+   "kind": "speaking",
+   "duration": 23.81,
+   "key": "2ff6fed143e50223ee9375e9636e1b4abcffee03d6c95863e41343c4a5791284",
+   "transcript": "Tom, tell us about something that you learned from a mistake. I learned that I should ask for help early. What happened? I tried to make a poster alone, but I couldn't finish it. What did your group do? They came to school early and helped me. We finished it just before the first class. What would you do now? I would ask for help on the first day."
+  },
+  {
+   "id": "e08-s1-r",
+   "file": "audio/e08-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 63.02,
+   "key": "f79fd24509bf18a5498a641e6d54d85ff67e02c63f50b11c7b6f59b601b4c755",
+   "transcript": "Tom, tell us about something that you learned from a mistake. I learned that I should ask for help early. What happened? I tried to make a poster alone, but I couldn't finish it. What did your group do? They came to school early and helped me. We finished it just before the first class. What would you do now? I would ask for help on the first day."
   },
   {
    "id": "m01-l1",
@@ -2120,6 +2186,32 @@
    "limit": 0.36,
    "longestRun": 2,
    "sequence": "アアエエウアイウアエアウエイイエウイウアエイアイエウアイイウウエイウアイア"
+  },
+  "source/units/e07.md": {
+   "items": 26,
+   "keys": {
+    "ア": 7,
+    "イ": 7,
+    "ウ": 7,
+    "エ": 5
+   },
+   "maxShare": 0.27,
+   "limit": 0.37,
+   "longestRun": 2,
+   "sequence": "アアイウイウエエアエウアエイイアイウエウイアウウアイ"
+  },
+  "source/units/e08.md": {
+   "items": 12,
+   "keys": {
+    "ア": 3,
+    "イ": 3,
+    "ウ": 4,
+    "エ": 2
+   },
+   "maxShare": 0.33,
+   "limit": 0.39,
+   "longestRun": 2,
+   "sequence": "エエイウアイウアイウアウ"
   },
   "source/units/m01.md": {
    "items": 24,

@@ -78,6 +78,8 @@ set can test what a page taught; R03 stays the last test of the standard path an
 | Id | Title (working) | Main content | Builds on | Placement |
 |---|---|---|---|---|
 | E06 | 上位校の長文　説明文・意見文を読む (67 min) | essay structure (topic → claim → reasons / examples → an opposite opinion and the answer → summary), the eight essay signal words, sentence insertion and the sentence that does not fit, summary completion with one word from the text, questions written all in English, a 40–60-word opinion that answers the other side (Some people may say ～. However, ～.) | E04, E05 | Feb, optional |
+| E07 | 上位校の長文②　文を並べる・2つの空所・言外の意味 (60 min) | sentence order, a pair of words for two blanks, what a story does not say, two true statements with a table | E06 | after E06, optional |
+| E08 | 上位校の英作文　経験や例を使って70〜90語で書く (60 min) | one idea, one reason and an experience or example in 70–90 words; joining sentences; one sentence for a scene | E05, E06 | after E07, optional |
 
 ## Every Grade 9 unit
 
@@ -558,7 +560,7 @@ Grade 9 pages were read as a learner who has only the earlier pages. Holes, in t
 The official word target for junior high is 1,600–1,800 new words on top of elementary school (see CURRICULUM_MAP), so
 vocabulary is the largest remaining hole. CEFR-J 1.5 is a measuring stick here, not a list to copy.
 Route: R02 → U08A–U08D (group 中3 第2部の補い, after the Term 2 test because school tests R01 / R02 do not use these
-forms) → E01 … R03 → E06 → M01 …. M01 uses no form of U08A–U08D; M02 and later may.
+forms) → E01 … R03 → E06 → E07 → E08 → M01 …. M01 uses no form of U08A–U08D; M02 and later may.
 
 ## M01 上位校レベルの模試① (staged 2026-12-23)
 
@@ -681,3 +683,26 @@ explanatory texts (15 and 18: honeyguides, Spottiswoode et al. 2016 and 2023; la
 sentence order, sentence place and word pairs, and 70–90 words with an experience (16: the E05 rubric, doubled).
 Learner prose: Gemini Neon on AI Studio from the editor's skeletons; English checked by structural comparison.
 Blind solve of the final text (two fresh Sonnet readers, keys removed): M04 33/33, M05 28/28; two more accepted wordings for M04 第2問C 1.
+
+## Two sittings each of M04 and M05 (2026-12-25)
+
+A simulated weak student (65 words a minute) and a simulated strong one (110) sat each paper from the test text without keys, saved
+the answers, and then marked them with the page's own rules (Sonnet; not real learners): M04 65 and 100, M05 54 and 98 of 100.
+Minutes used: M04 weak 60 (第6問 not reached), strong 48; M05 weak 60 (Part 6 cut off at 26 words), strong 45.5.
+No key was wrong and no choice item had a second answer. Changed after checking each flag against the source:
+- 3-1 of both papers now has 記述問題の採点のきまり: other wordings, an answer that does not fit, repeated mistakes, spelling in the
+  notes, half an answer, an unfinished essay, and one deduction only for a missing summary. E05 and M01–M03 now say that content 0
+  counts as 0 in a test total; before, they said not to add up at all, so a paper could not be scored.
+- The test rules tell a learner who did not finish the essay last time to write it right after the grammar part.
+- Notes: built / made (only the once-per-word rule excludes make), eggs dialogue 2, the insertion set, late / kind, those feelings,
+  it after gave me; 手伝おう for the box scene, which also allowed help; chance is 機会、可能性; four more accepted wordings.
+- Kept: the times. The weak student runs out of time on both, which is what the order advice is for; the strong one has 12–15 minutes left.
+
+## E07 and E08 (staged 2026-12-25)
+
+M04 and M05 used question forms that no page taught: sentence order, word pairs, unstated feelings, two true statements, a sentence
+for a scene, and 70–90 words with an experience. E07 and E08 teach them before M01, and the error tables of M04 and M05 point there.
+E07: The Value of Making Things (Norton, Mochon and Ariely 2012; 23, 5 and 27 cents are experiment 1B, more than twice as much is
+experiment 3, both read in the paper) and a story, Is Anyone Listening?, whose turns are shown by actions only.
+E08: four parts with a number of words for each, one experience for two questions, two tasks with four 8-point models, and a 5-point answer
+with its rewrite. Learner prose: Gemini Neon on AI Studio from the editor's skeletons; English checked by structural comparison.
