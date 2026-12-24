@@ -257,10 +257,10 @@ PRONUNCIATION = [
     # eSpeak gives non-rhotic /ˈɜːn/ for "earn" (heard as "Learn").
     (r"\b[Ee]arn\b", "ˈɜɹn", r"(eg9-)?v05-.*"),
     (r"\b[Ee]arns\b", "ˈɜɹnz", r"(eg9-)?v05-.*"),
-    # eSpeak gives /dʒˈʌn/ (heard as "John"), /lˈuːɪs/ (heard as "Lewis") and /dˈaɪəz/ for these names. english-adult stages B and W only.
-    (r"\bJun\b", "dʒˈuːn", r"(b\d\d|c00)-.*|ead-b\d\d-.*"),
-    (r"\bLuis\b", "luːˈiːs", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
-    (r"\bDiaz\b", "dˈiːæz", r"([bw]\d\d|c00)-.*|ead-[bw]\d\d-.*"),
+    # eSpeak gives /dʒˈʌn/ (heard as "John"), /lˈuːɪs/ (heard as "Lewis") and /dˈaɪəz/ for these names. Only english-adult has them.
+    (r"\bJun\b", "dʒˈuːn", None),
+    (r"\bLuis\b", "luːˈiːs", None),
+    (r"\bDiaz\b", "dˈiːæz", None),
     (r"\bat(?= a university\b)", "ˈæt", r"ead-w24-022-s"),  # unstressed it was lost after "science"
     (r"\bankle\b", "ˈæŋkl", r"w12-s1.*"),  # eSpeak gives /ˈæŋkəl/, heard as "ankles" in the voice af_kore
     (r"\bElena's\b", "ɛlˈeɪnəz", r"(ead-)?w\d\d-.*"),  # whole: a marked word followed by 's is read "Elena S"
@@ -295,6 +295,25 @@ def pronounce(aid: str, text: str) -> str:
     return text
 
 
+# eSpeak en-us writes the vowel of nurse, work, first, her as /ɜː/ with no r; Kokoro's American voices were trained on /ɜɹ/.
+# course.yaml `rhotic: true` (english-adult) puts the r in; courses without it keep their audio byte-identical.
+NO_R = re.compile(r"ɜː(?!ɹ)")
+_phonemizer = None
+
+
+def rhotic(phonemes: str) -> str:
+    return NO_R.sub("ɜɹ", phonemes)
+
+
+def lacks_r(text: str) -> bool:
+    global _phonemizer
+    if _phonemizer is None:
+        from types import SimpleNamespace
+        from kokoro_onnx.tokenizer import Tokenizer
+        _phonemizer = SimpleNamespace(tokenizer=Tokenizer())
+    return bool(NO_R.search(to_phonemes(_phonemizer, text)))
+
+
 def to_phonemes(tts, text: str) -> str:
     out = []
     for i, part in enumerate(re.split(r"\[[^\]]+\]\(/([^/]+)/\)", text)):
@@ -321,9 +340,11 @@ class Audio:
             if not text.strip():
                 raise ContentError(f"empty audio segment in {aid}")
         segments = [(v, pronounce(aid, t), p) for v, t, p in segments]
-        key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES] + ([cut] if cut else []), ensure_ascii=False).encode()).hexdigest()
+        add_r = bool(COURSE.get("rhotic")) and any(lacks_r(t) for _, t, _ in segments)  # part of the key: only these clips are made again
+        key = hashlib.sha256(json.dumps([segments, speed, MODEL_FILES] + ([cut] if cut else []) + (["rhotic"] if add_r else []),
+                                        ensure_ascii=False).encode()).hexdigest()
         self.jobs[aid] = {"id": aid, "segments": segments, "transcript": transcript, "kind": kind, "speed": speed,
-                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript, "passes": passes, "cut": cut}
+                          "key": key, "file": f"audio/{aid}.mp3", "display": display or transcript, "passes": passes, "cut": cut, "rhotic": add_r}
         return f"audio/{aid}.mp3"
 
 
@@ -751,8 +772,9 @@ def _synth(job: dict) -> dict:
         _tts = Kokoro.from_session(ort.InferenceSession(str(MODEL_DIR / "kokoro-v1.0.onnx"), opts, providers=["CPUExecutionProvider"]), str(MODEL_DIR / "voices-v1.0.bin"))
     pieces, sr = [], 24000
     for voice, text, pause in job["segments"]:
-        if "](/" in text:
-            samples, sr = _tts.create(to_phonemes(_tts, text), voice=voice, speed=job["speed"], lang="en-us", is_phonemes=True)
+        if "](/" in text or job["rhotic"]:
+            phonemes = to_phonemes(_tts, text)
+            samples, sr = _tts.create(rhotic(phonemes) if job["rhotic"] else phonemes, voice=voice, speed=job["speed"], lang="en-us", is_phonemes=True)
         else:
             samples, sr = _tts.create(text, voice=voice, speed=job["speed"], lang="en-us")
         samples = np.asarray(samples, dtype=np.float32)

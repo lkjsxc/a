@@ -1,5 +1,6 @@
 id: english-adult
 title: 大人の英語（ゼロから）
+rhotic: true  # American r in nurse, work, first, her (english-tools/build.py NO_R)
 label: "大人 "  # titles read 大人 P00 / 大人 A01, distinct from the school course's S00 and U01
 anki:  # separate note type and deck: importing the adult deck never touches the Grade 7 or Grade 8 decks or study records
   model_id: 1733900000703
