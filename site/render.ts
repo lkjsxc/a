@@ -27,6 +27,20 @@ export function localTarget(href: string, source: string): { path: string; suffi
   if (path === '..' || path.startsWith('../') || path.includes('\\')) throw new Error(`Outside-repository URL in ${source}: ${href}`);
   return { path, suffix };
 }
+// Estimated width in px that a table needs on a phone at the table-dense size (12.8px text, 9px padding and border per cell).
+// A column needs its longest unbreakable run; unless the table is part of an exam passage, where comparing down a column
+// matters more than short lines, it also gets up to five characters of room so that text does not run one or two per line.
+const textWidth = (text: string) => Array.from(text).reduce((sum, ch) => sum + (ch.charCodeAt(0) > 0x2e7f ? 12.8 : 7.2), 0);
+function phoneWidth(table: Element, tokensOnly: boolean) {
+  const columns: number[] = [];
+  for (const row of table.querySelectorAll('tr')) Array.from(row.children).forEach((cell, i) => {
+    const text = (cell.textContent || '').trim();
+    const runs = text.length <= 4 ? [text] : text.match(/[^\s\u2e80-\uffff]+|[\u2e80-\uffff]/g) || [];
+    const need = Math.max(0, ...runs.map(textWidth), tokensOnly ? 0 : Math.min(textWidth(text), 64));
+    columns[i] = Math.max(columns[i] || 0, need);
+  });
+  return columns.reduce((sum, width) => sum + width + 9, 0);
+}
 export function render(source: string, markdown: string, sources: Set<string>, files: Set<string>, images: Map<string, string>, base: string): Page {
   const { document } = parseHTML(`<html><body>${rubyHTML(clean(marked.parse(markdown, { async: false }) as string))}</body></html>`);
   const heading = document.querySelector('h1');
@@ -79,20 +93,25 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     wrapper.setAttribute('tabindex', '0'); wrapper.setAttribute('role', 'region'); wrapper.setAttribute('aria-label', '横にスクロールできる表');
     table.replaceWith(wrapper); wrapper.append(table);
     table.querySelectorAll('thead th').forEach(th => th.setAttribute('scope', 'col'));
-    // Wide sentence tables (rubrics, sample answers, sentence frames: 4+ columns, cells averaging 18+ characters) squeeze
-    // to one word per line on a phone, so style.css stacks each row as a labelled card below 640px. Short or numeric
-    // tables keep side-by-side columns and scroll, because comparing across a row is their purpose. Explicit roles keep
-    // the table semantics that display:block would drop.
     const heads = Array.from(table.querySelectorAll('thead th')).map(th => (th.textContent || '').trim());
     const cells = Array.from(table.querySelectorAll('tbody td'));
     const mean = cells.reduce((sum, td) => sum + (td.textContent || '').trim().length, 0) / Math.max(1, cells.length);
+    const english = source.startsWith('english-'), school = /^english-g\d\//.test(source);
     // Part-of-speech and question-number cells (形容詞, 第1問) otherwise wrap to one character per line on a phone.
-    if (source.startsWith('english-')) table.querySelectorAll('th, td').forEach(cell => {
+    if (english) table.querySelectorAll('th, td').forEach(cell => {
       if ((cell.textContent || '').trim().length <= 4) cell.classList.add('short');
+      if ((cell.textContent || '').trim() === '') cell.classList.add('empty');
+      if (/[!-~]{24,}/.test(cell.textContent || '')) cell.classList.add('long-run'); // a URL may break anywhere
     });
-    // Two or three columns fit a phone without scrolling; a minimum width would cut off the example sentences.
-    if (source.startsWith('english-adult/') && heads.length <= 3) table.classList.add('table-fit');
-    if (heads.length >= 4 && mean >= 18) {
+    // Phones (style.css, below 640px): an English table either keeps its columns without a minimum width (table-fit) or, when
+    // the columns cannot fit, shows each row as a labelled card (table-stack). In the school courses this covers every table, so nothing is hidden behind a
+    // sideways scroll; short tables of 4+ columns in the adult course still scroll.
+    // Sentence tables of 4+ columns (rubrics, sample answers) always stack: they would squeeze to one word per line.
+    const stack = heads.length >= 4 && (mean >= 18 || (school && phoneWidth(table, !!table.closest('.passage')) > 326));
+    if (!stack && (school || (english && heads.length <= 3))) table.classList.add('table-fit');
+    if (!stack && school && heads.length >= 4) table.classList.add('table-dense');
+    if (stack) {
+      if (school && mean < 18) table.classList.add('table-pairs');
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
       table.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role', 'rowgroup'));
       table.querySelectorAll('tr').forEach(tr => tr.setAttribute('role', 'row'));

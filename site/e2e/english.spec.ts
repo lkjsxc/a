@@ -335,6 +335,26 @@ for (const route of ['english-g7/units/u06.html', 'english-g7/units/u14a.html', 
   }
 });
 
+// Every school page, not a list: a table or other block that scrolls sideways hides its last columns on a phone.
+for (const course of ['english-g7', 'english-g8', 'english-g9']) for (const part of [0, 1, 2]) test(`nothing scrolls sideways on phones: ${course} part ${part + 1}`, async ({ page, request }) => {
+  const sitemap = await (await request.get('sitemap.xml')).text();
+  const routes = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].split('/a/')[1] || '').filter(r => r.startsWith(course + '/'));
+  expect(routes.length).toBeGreaterThan(15);
+  await page.route('**/*.mp3', r => r.abort());
+  const wide: string[] = [];
+  for (const route of routes.filter((_, i) => i % 3 === part)) {
+    await page.goto(route);
+    await page.evaluate(() => document.querySelectorAll('.prose details').forEach(d => { (d as HTMLDetailsElement).open = true; }));
+    for (const width of [360, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      const found = await page.evaluate(() => [document.documentElement, ...document.querySelectorAll('main .table-scroll, main pre')]
+        .filter(el => el.clientWidth && el.scrollWidth > el.clientWidth + 1).map(el => (el.querySelector('th')?.textContent || el.localName).trim()));
+      if (found.length) wide.push(`${route} ${width}: ${found.length} (${found[0]})`);
+    }
+  }
+  expect(wide).toEqual([]);
+});
+
 test('English downloads resolve to the Anki package and TSV', async ({ page, request }) => {
   await page.goto('downloads.html');
   for (const name of ['english-g7.apkg', 'english-g7.tsv', 'english-g8.apkg', 'english-g8.tsv', 'english-g9.apkg', 'english-g9.tsv', 'english-adult.apkg', 'english-adult.tsv']) {
