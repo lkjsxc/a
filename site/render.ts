@@ -90,8 +90,8 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     if (source.startsWith('english-')) table.querySelectorAll('th, td').forEach(cell => {
       if ((cell.textContent || '').trim().length <= 4) cell.classList.add('short');
     });
-    // Two columns fit a phone without scrolling; a minimum width would hide the Japanese beside an English sentence.
-    if (source.startsWith('english-adult/') && heads.length === 2) table.classList.add('table-fit');
+    // Two or three columns fit a phone without scrolling; a minimum width would cut off the example sentences.
+    if (source.startsWith('english-adult/') && heads.length <= 3) table.classList.add('table-fit');
     if (heads.length >= 4 && mean >= 18) {
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
       table.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role', 'rowgroup'));
