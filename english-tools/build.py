@@ -267,6 +267,8 @@ PRONUNCIATION = [
     (r"^[Tt]ear(?=[.!]?$)", "tˈɛɹ", r"ead-w\d\d-.*"),          # to rip, not the drop from an eye
     (r"^increase$", "ɪŋkɹˈiːs", r"ead-w\d\d-.*"),  # the verb
     (r"^decrease$", "dɪkɹˈiːs", r"ead-g05-013-w"),  # the verb
+    (r"\bdecreased\b", "dɪkɹˈiːst", r"ead-g05-013-s"),
+    (r"\buses\b", "jˈuːzᵻz", r"r01-r1|ead-v03-016-s|ead-w19-036-s"),
     (r"^coordinate$", "koʊˈɔːɹdɪnˌeɪt", r"ead-v05-027-w"),  # the verb
     (r"\brefund\b", "ɹˈiːfʌnd", r"f02-l4|ead-d05-012-w|ead-(f01-016|g02-006)-[ws]"),  # the noun
     (r"\bproject(?= (?:or|are)\b)", "pɹˈɑːdʒɛkt", r"(c05|g01|g06)-rp2?"),        # the noun
