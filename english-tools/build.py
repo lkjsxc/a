@@ -1012,6 +1012,15 @@ def asr_canon(text: str, digits: bool = False) -> list[str]:
     return s.split()
 
 
+def asr_verify_all(jobs: dict, parts: int = 3) -> dict:
+    """Each clip is judged alone, so the clips are shared out: three processes with two threads each, on about as many cores as one with
+    four but in less time. The result does not depend on the split."""
+    shares = [dict(sorted(jobs.items())[i::parts]) for i in range(parts)]
+    with ProcessPoolExecutor(parts) as pool:
+        merged = {k: v for part in pool.map(asr_verify, shares) for k, v in part.items()}
+    return dict(sorted(merged.items()))
+
+
 def asr_verify(jobs: dict) -> dict:
     import numpy as np
     from faster_whisper import WhisperModel
@@ -1028,7 +1037,7 @@ def asr_verify(jobs: dict) -> dict:
             if cached.exists():
                 return cached.read_text(encoding="utf-8")
             if model is None:
-                model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
+                model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=2)
             if audio is None:
                 raw = subprocess.run([ffmpeg(), "-v", "error", "-i", str(ROOT / job["file"]), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
                                      capture_output=True, check=True).stdout
@@ -1324,7 +1333,7 @@ def main():
         print("UNKNOWN ENGLISH WORDS (add to source/wordlist.txt if correct):", ", ".join(misspelled))
 
     if args.verify_asr:
-        res = asr_verify(comp.audio.jobs)
+        res = asr_verify_all(comp.audio.jobs)
         bad = {k: v for k, v in res.items() if v["errors"]}
         waived = yaml.safe_load((SRC / "asr-review.yaml").read_text(encoding="utf-8")) if (SRC / "asr-review.yaml").exists() else {}
         waived = waived or {}
