@@ -958,7 +958,9 @@ ASR_SPELLING = {"ok": "okay", "cancelled": "canceled", "racquet": "racket", "lun
                 "e mail": "email", "wanna": "want to", "m s": "ms", "maths": "math",
                 "harborview": "harbor view", "over time": "overtime",
                 "back order": "backorder", "back ordered": "backordered", "intransit": "in transit", "eastside": "east side",
-                "co worker": "coworker", "emmy": "emi", "morey": "mori", "anna": "ana"}
+                "co worker": "coworker", "emmy": "emi", "morey": "mori", "anna": "ana",
+                "e mails": "emails", "harborfix": "harbor fix", "ridgway": "ridgeway", "meghan": "megan", "work benches": "workbenches",
+                "sun rise": "sunrise", "noticable": "noticeable", "achievment": "achievement", "numerus": "numerous"}
 
 
 NUM_UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine".split())} | {"oh": 0}
