@@ -353,9 +353,6 @@ ead-b06-016-w:
 ead-b06-018-w:
   heard: Right.
   reason: Card clip "write" is synthesized /ɹˈaɪt/ (phonemes reviewed); homophone of right; both models write "right" (2026-12-24).
-ead-b06-023-w:
-  heard: Vish
-  reason: Card clip "fish" is synthesized /fˈɪʃ/ (phonemes reviewed); both models voice the first sound ("Vish") (2026-12-24).
 ead-b06-025-w:
   heard: Lord Earth
   reason: Card clip "order" is synthesized /ˈɔːɹdɚ/ (phonemes reviewed); both models add an l before the isolated vowel ("Lord Earth") (2026-12-24).
@@ -590,3 +587,75 @@ v07-s1-r:
 v08-l1:
   heard: Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster, and I am the Environment Officer for the town. Tonight, I would like to explain three changes that begin on the first of next month, and then tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin and plastic and metal in another, and put food scraps in a third. The town council made these rules because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the East Side Recycling Center from Tuesday through Saturday, between 9 and 4. Small items are free, but large appliances cost $10 each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form on the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution, so that Lakeview stays a sustainable town. Speaking of the river, our river cleanup will take place next Saturday morning, starting at 9.30. Anna Silva's Neighborhood Association is organizing the volunteers, and Harbor Point Supplies has kindly made a donation of $2,000 for gloves, bags, and tools. Before you leave tonight, please take a sorting guide from the table at the back and if you can join us on Saturday, please sign the volunteer sheet. Thank you and I am happy to answer any questions now. Good evening, everyone, and thank you for coming to tonight's information session here at Lakeview City Hall. My name is Emily Foster and I am the Environment Officer for the town. Tonight I would like to explain three changes that begin on the first of next month and then tell you about an event where we need your help. First, under the new municipal regulations, every resident must recycle paper in one bin and plastic and metal in another and put food scraps in a third. The town council made these rules because our landfill is filling up much faster than expected. Second, please do not leave large furniture or old electronics out with your regular trash. Instead, you can dispose of them at the Eastside Recycling Center from Tuesday through Saturday between nine and four. Small items are free, but large appliances cost $10 each for safe handling. Third, if your group plans to hold an event in Riverside Park, you will now need an event permit. You can find the application form the City Hall website, and the local authorities will process it within five business days. These steps will help us all comply with the new rules, reduce litter, and protect the river from pollution so that Lakeview stays a sustainable town. Speaking of the river, our river cleanup will take place next Saturday morning, starting at 9.30. Anna Silva's Neighborhood Association is organizing the volunteers, and Harbor Point supplies has kindly made a donation of $2,000 for gloves, bags, and tools. Before you leave tonight, please take a sorting guide from the table at the back, and if you can join us on Saturday, please sign the volunteer sheet. Thank you, and I am happy to answer any questions now.
   reason: 'Message played twice: small.en drops "on" once; medium.en hears it in both playings with and without VAD (Woman = af_kore, 2026-12-24).'
+ead-w01-004-w:
+  heard: Aye.
+  reason: 'One-word card: eye and aye sound the same; the spelling is the only difference (2026-12-24).'
+ead-w01-006-w:
+  heard: No's
+  reason: 'One-word card: nose and no''s sound the same; the spelling is the only difference (2026-12-24).'
+ead-w01-010-w:
+  heard: Knack
+  reason: 'One-word card: small.en hears "Knack"; medium.en with and without VAD hears "neck" exactly (2026-12-24).'
+ead-w01-013-w:
+  heard: And
+  reason: 'One-word card: small.en hears "And"; medium.en with and without VAD hears "hand" exactly (2026-12-24).'
+ead-w01-030-w:
+  heard: Mira
+  reason: 'One-word card: the weak ending of "mirror" is written "Mira" by both models, in this and five other voices; the example sentence passes (2026-12-24).'
+ead-w01-034-w:
+  heard: Week
+  reason: 'One-word card: weak and week sound the same; the spelling is the only difference (2026-12-24).'
+ead-w01-040-w:
+  heard: Soar
+  reason: 'One-word card: sore and soar sound the same; the spelling is the only difference (2026-12-24).'
+ead-w02-001-w:
+  heard: Meet.
+  reason: 'One-word card: meat and meet sound the same; the spelling is the only difference (2026-12-24).'
+ead-w02-012-w:
+  heard: Assault.
+  reason: 'One-word card: small.en hears "Assault"; medium.en with and without VAD hears "salt" exactly (2026-12-24).'
+ead-w02-014-w:
+  heard: Loyal
+  reason: 'One-word card: small.en hears "Loyal"; medium.en with and without VAD hears "oil" exactly (2026-12-24).'
+ead-w02-021-w:
+  heard: Nice
+  reason: 'One-word card: small.en hears "Nice"; medium.en with and without VAD hears "knife" exactly (2026-12-24).'
+ead-w02-023-s:
+  heard: Need a spoon for my soup
+  reason: small.en drops the first "I"; medium.en with and without VAD hears the whole sentence (2026-12-24).
+ead-w02-027-w:
+  heard: tan
+  reason: 'One-word card: small.en hears "tan"; medium.en with and without VAD hears "pan" exactly (2026-12-24).'
+ead-w02-033-w:
+  heard: Bait
+  reason: 'One-word card: small.en hears "Bait"; medium.en with and without VAD hears "bake" exactly (2026-12-24).'
+ead-w02-038-w:
+  heard: Phil
+  reason: 'One-word card: fill and Phil sound the same; the spelling is the only difference (2026-12-24).'
+ead-w03-006-w:
+  heard: Shoo
+  reason: 'One-word card: shoe and shoo sound the same; the spelling is the only difference (2026-12-24).'
+ead-w03-008-w:
+  heard: Tap
+  reason: 'One-word card: small.en hears "Tap"; medium.en with and without VAD hears "cap" exactly (2026-12-24).'
+ead-w03-018-w:
+  heard: thicc
+  reason: 'One-word card: thick and thicc sound the same; the spelling is the only difference (2026-12-24).'
+ead-w03-019-w:
+  heard: Then
+  reason: 'One-word card: small.en hears "Then"; medium.en with and without VAD hears "thin" exactly (2026-12-24).'
+ead-w03-036-w:
+  heard: Znarrow
+  reason: 'One-word card: small.en hears "Znarrow"; medium.en with and without VAD hears "narrow" exactly (2026-12-24).'
+ead-w04-019-s:
+  heard: I like Fallen Lakeview.
+  reason: small.en joins "fall in" into "Fallen"; medium.en with and without VAD hears the whole sentence (2026-12-24).
+ead-w04-035-w:
+  heard: Wendy
+  reason: 'One-word card: small.en hears "Wendy"; medium.en with and without VAD hears "windy" exactly (2026-12-24).'
+w01-r1:
+  heard: Ken Morey is an office worker in Lakeview. He sits at his desk for eight hours every day. After work, his neck, shoulders, and back are very sore. Ken goes home at 7.30. He washes his dirty hands and face with soap. He sees his tired eyes in the mirror. Ken eats dinner in the kitchen. He drinks hot tea, not cold water. Sometimes his stomach hurts because he eats late. After After dinner, Ken takes a bath. His back and legs relax in the hot water. His hair and feet are wet. He uses a dry towel. Before bed, Ken brushes his teeth. He sleeps for seven hours every night. In the morning, he wakes up early and gets dressed.
+  reason: small.en repeats one "after"; medium.en with and without VAD hears every word exactly (2026-12-24).
+w02-s1:
+  heard: usually buy fresh vegetables here. Please cut the potatoes and onions. There is some milk in the fridge. Put the pan on the stove. I often fry two eggs in the morning. Boil some water and add salt. Could you give me a clean spoon? The soup smells very good today. This apple juice tastes sweet and fresh. Please put the dirty plates in the sink.
+  reason: small.en drops the first "I"; medium.en with and without VAD hears every word exactly (2026-12-24).

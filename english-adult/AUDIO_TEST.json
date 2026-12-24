@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
  "files": 2754,
- "exact": 2552,
+ "exact": 2553,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -773,6 +773,160 @@
    "words": 1,
    "review": "small.en writes \"Lock your pie\"; medium.en hears occupy correctly with a leading insertion (\"I'll occupy\") with and without VAD; synthesized /ˈɑːkjʊpˌaɪ/ (phonemes reviewed, 2026-12-15)"
   },
+  "ead-w01-004-w": {
+   "expected": "eye",
+   "heard": "Aye.",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: eye and aye sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w01-006-w": {
+   "expected": "nose",
+   "heard": "No's",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: nose and no's sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w01-010-w": {
+   "expected": "neck",
+   "heard": "Knack",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Knack\"; medium.en with and without VAD hears \"neck\" exactly (2026-12-24)."
+  },
+  "ead-w01-013-w": {
+   "expected": "hand",
+   "heard": "And",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"And\"; medium.en with and without VAD hears \"hand\" exactly (2026-12-24)."
+  },
+  "ead-w01-030-w": {
+   "expected": "mirror",
+   "heard": "Mira",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: the weak ending of \"mirror\" is written \"Mira\" by both models, in this and five other voices; the example sentence passes (2026-12-24)."
+  },
+  "ead-w01-034-w": {
+   "expected": "weak",
+   "heard": "Week",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: weak and week sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w01-040-w": {
+   "expected": "sore",
+   "heard": "Soar",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: sore and soar sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w02-001-w": {
+   "expected": "meat",
+   "heard": "Meet.",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: meat and meet sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w02-012-w": {
+   "expected": "salt",
+   "heard": "Assault.",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Assault\"; medium.en with and without VAD hears \"salt\" exactly (2026-12-24)."
+  },
+  "ead-w02-014-w": {
+   "expected": "oil",
+   "heard": "Loyal",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Loyal\"; medium.en with and without VAD hears \"oil\" exactly (2026-12-24)."
+  },
+  "ead-w02-021-w": {
+   "expected": "knife",
+   "heard": "Nice",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Nice\"; medium.en with and without VAD hears \"knife\" exactly (2026-12-24)."
+  },
+  "ead-w02-023-s": {
+   "expected": "i need a spoon for my soup",
+   "heard": "Need a spoon for my soup",
+   "errors": 1,
+   "words": 7,
+   "review": "small.en drops the first \"I\"; medium.en with and without VAD hears the whole sentence (2026-12-24)."
+  },
+  "ead-w02-027-w": {
+   "expected": "pan",
+   "heard": "tan",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"tan\"; medium.en with and without VAD hears \"pan\" exactly (2026-12-24)."
+  },
+  "ead-w02-033-w": {
+   "expected": "bake",
+   "heard": "Bait",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Bait\"; medium.en with and without VAD hears \"bake\" exactly (2026-12-24)."
+  },
+  "ead-w02-038-w": {
+   "expected": "fill",
+   "heard": "Phil",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: fill and Phil sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w03-006-w": {
+   "expected": "shoe",
+   "heard": "Shoo",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: shoe and shoo sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w03-008-w": {
+   "expected": "cap",
+   "heard": "Tap",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Tap\"; medium.en with and without VAD hears \"cap\" exactly (2026-12-24)."
+  },
+  "ead-w03-018-w": {
+   "expected": "thick",
+   "heard": "thicc",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: thick and thicc sound the same; the spelling is the only difference (2026-12-24)."
+  },
+  "ead-w03-019-w": {
+   "expected": "thin",
+   "heard": "Then",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Then\"; medium.en with and without VAD hears \"thin\" exactly (2026-12-24)."
+  },
+  "ead-w03-036-w": {
+   "expected": "narrow",
+   "heard": "Znarrow",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Znarrow\"; medium.en with and without VAD hears \"narrow\" exactly (2026-12-24)."
+  },
+  "ead-w04-019-s": {
+   "expected": "i like fall in lakeview",
+   "heard": "I like Fallen Lakeview.",
+   "errors": 2,
+   "words": 5,
+   "review": "small.en joins \"fall in\" into \"Fallen\"; medium.en with and without VAD hears the whole sentence (2026-12-24)."
+  },
+  "ead-w04-035-w": {
+   "expected": "windy",
+   "heard": "Wendy",
+   "errors": 1,
+   "words": 1,
+   "review": "One-word card: small.en hears \"Wendy\"; medium.en with and without VAD hears \"windy\" exactly (2026-12-24)."
+  },
   "f01-l3": {
    "expected": "one how did your presentation go a i went by bus b not bad but i was nervous at first c yes it did two why were you late this morning a the train had already left when i got to the station b at nine fifteen c yes i was three had you met ms reed before the meeting a yes it was a big meeting b she is in the meeting room c no that was the first time four what time does the last train leave a it takes about an hour b i am not sure let's check the board c two tickets please five did the movie start on time a i do not know it had already started when we got there b yes it is a good time c at the theater",
    "heard": "Number one, how did your presentation go? A, I went by bus. B, not bad, but I was nervous at first. C, yes, it did. Number two, why were you late this morning? A, the train had already left when I got to the station. B, at 9.15. C, yes, I was. Number three, had you met Ms. Reid before the meeting? A, yes, it was a big meeting. B, she's in the meeting room. See no, that was the first time. Number four, what time does the last train leave? A, it takes about an hour. B, I'm not sure, let's check the board. Z, two tickets please. Number five, did the movie start on time? A, I don't know, it had already started when we got there. B, yes, it's a good time. C, at the theater.",
@@ -1400,159 +1554,22 @@
    "errors": 2,
    "words": 374,
    "review": "small.en writes \"submit a cleanup plan\" as \"clean up plan\" (spelling variant); medium.en hears \"submit a cleanup plan\" with and without VAD (2026-12-15)."
-  }
- },
- "unresolved": {
-  "ead-w01-003-w": {
-   "expected": "face",
-   "heard": "Faze",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-004-w": {
-   "expected": "eye",
-   "heard": "Aye.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-006-w": {
-   "expected": "nose",
-   "heard": "No's",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-010-w": {
-   "expected": "neck",
-   "heard": "Knack",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-013-w": {
-   "expected": "hand",
-   "heard": "And",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-030-w": {
-   "expected": "mirror",
-   "heard": "Mira",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-034-w": {
-   "expected": "weak",
-   "heard": "Week",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w01-040-w": {
-   "expected": "sore",
-   "heard": "Soar",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-001-w": {
-   "expected": "meat",
-   "heard": "Meet.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-012-w": {
-   "expected": "salt",
-   "heard": "Assault.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-014-w": {
-   "expected": "oil",
-   "heard": "Loyal",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-021-w": {
-   "expected": "knife",
-   "heard": "Nice",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-023-s": {
-   "expected": "i need a spoon for my soup",
-   "heard": "Need a spoon for my soup",
-   "errors": 1,
-   "words": 7
-  },
-  "ead-w02-027-w": {
-   "expected": "pan",
-   "heard": "tan",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-033-w": {
-   "expected": "bake",
-   "heard": "Bait",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w02-038-w": {
-   "expected": "fill",
-   "heard": "Phil",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w03-006-w": {
-   "expected": "shoe",
-   "heard": "Shoo",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w03-008-w": {
-   "expected": "cap",
-   "heard": "Tap",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w03-018-w": {
-   "expected": "thick",
-   "heard": "thicc",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w03-019-w": {
-   "expected": "thin",
-   "heard": "Then",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w03-036-w": {
-   "expected": "narrow",
-   "heard": "Znarrow",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w04-019-s": {
-   "expected": "i like fall in lakeview",
-   "heard": "I like Fallen Lakeview.",
-   "errors": 2,
-   "words": 5
-  },
-  "ead-w04-035-w": {
-   "expected": "windy",
-   "heard": "Wendy",
-   "errors": 1,
-   "words": 1
   },
   "w01-r1": {
    "expected": "ken mori is an office worker in lakeview he sits at his desk for eight hours every day after work his neck shoulders and back are very sore ken goes home at seven thirty he washes his dirty hands and face with soap he sees his tired eyes in the mirror ken eats dinner in the kitchen he drinks hot tea not cold water sometimes his stomach hurts because he eats late after dinner ken takes a bath his back and legs relax in the hot water his hair and feet are wet he uses a dry towel before bed ken brushes his teeth he sleeps for seven hours every night in the morning he wakes up early and gets dressed",
    "heard": "Ken Morey is an office worker in Lakeview. He sits at his desk for eight hours every day. After work, his neck, shoulders, and back are very sore. Ken goes home at 7.30. He washes his dirty hands and face with soap. He sees his tired eyes in the mirror. Ken eats dinner in the kitchen. He drinks hot tea, not cold water. Sometimes his stomach hurts because he eats late. After After dinner, Ken takes a bath. His back and legs relax in the hot water. His hair and feet are wet. He uses a dry towel. Before bed, Ken brushes his teeth. He sleeps for seven hours every night. In the morning, he wakes up early and gets dressed.",
    "errors": 1,
-   "words": 121
+   "words": 121,
+   "review": "small.en repeats one \"after\"; medium.en with and without VAD hears every word exactly (2026-12-24)."
   },
   "w02-s1": {
    "expected": "i usually buy fresh vegetables here please cut the potatoes and onions there is some milk in the fridge put the pan on the stove i often fry two eggs in the morning boil some water and add salt could you give me a clean spoon the soup smells very good today this apple juice tastes sweet and fresh please put the dirty plates in the sink",
    "heard": "usually buy fresh vegetables here. Please cut the potatoes and onions. There is some milk in the fridge. Put the pan on the stove. I often fry two eggs in the morning. Boil some water and add salt. Could you give me a clean spoon? The soup smells very good today. This apple juice tastes sweet and fresh. Please put the dirty plates in the sink.",
    "errors": 1,
-   "words": 67
+   "words": 67,
+   "review": "small.en drops the first \"I\"; medium.en with and without VAD hears every word exactly (2026-12-24)."
   }
  },
- "passed": false
+ "unresolved": {},
+ "passed": true
 }
