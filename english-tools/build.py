@@ -271,14 +271,16 @@ PRONUNCIATION = [
     (r"\bclose(?= (?:your|the|at)\b)", "klˈoʊz", r"(ead-)?w\d\d-.*|b06-r1|ead-b06-008-s"),
     (r"(?<!\bI )(?<!\bwill )\b[Uu]se(?= (?:an?|the|our|it)\b)", "jˈuːz", r"(ead-)?w\d\d-.*|c05-l2|e03-rp2?|g01-l2|g06-l2|t01-l[16]|ead-g03-013-s|ead-v05-023-s"),
     (r"(?<!\bI )\blive(?= (?:near|on|there)\b)", "lˈɪv", r"(ead-)?w\d\d-.*"),
-    (r"\bI read\b", "aɪ ɹˈɛd", r"w18-r1|ead-(e04-016|f01-011|w16-037)-s"),  # past tense
+    (r"\bI read\b", "aɪ ɹˈɛd", r"w18-r1|w(27|28|31|34)-l1|ead-(e04-016|f01-011|w16-037|w27-012)-s"),  # past tense
+    (r"\bread(?= only the name| a story aloud)", "ɹˈɛd", r"w34-r1|ead-w34-039-s"),  # past tense
+    (r"^permit$", "pɚmˈɪt", r"ead-w28-014-w"),  # the verb
     (r"\band read\b", "ænd ɹˈɛd", r"ead-d02-004-s"),
     (r"^[Tt]ear(?=[.!]?$)", "tˈɛɹ", r"ead-w\d\d-.*"),          # to rip, not the drop from an eye
     (r"^increase$", "ɪŋkɹˈiːs", r"ead-w\d\d-.*"),  # the verb
     (r"^decrease$", "dɪkɹˈiːs", r"ead-g05-013-w"),  # the verb
     (r"\bdecreased\b", "dɪkɹˈiːst", r"ead-g05-013-s"),
     (r"\bgraduate\b", "ɡɹˈædʒuːˌeɪt", r"ead-w24-023-w"),  # the verb
-    (r"\buses\b", "jˈuːzᵻz", r"r01-r1|ead-v03-016-s|ead-w19-036-s"),
+    (r"\buses\b", "jˈuːzᵻz", r"r01-r1|w33-l1|ead-v03-016-s|ead-w19-036-s"),
     (r"^coordinate$", "koʊˈɔːɹdɪnˌeɪt", r"ead-v05-027-w"),  # the verb
     (r"\brefund\b", "ɹˈiːfʌnd", r"f02-l4|ead-d05-012-w|ead-(f01-016|g02-006)-[ws]"),  # the noun
     (r"\bproject(?= (?:or|are)\b)", "pɹˈɑːdʒɛkt", r"(c05|g01|g06)-rp2?"),        # the noun
