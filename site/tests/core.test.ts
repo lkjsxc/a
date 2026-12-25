@@ -21,6 +21,10 @@ test('sanitization preserves native documents without active content', () => {
   assert(!value.includes('script')); assert(!value.includes('onerror')); assert(value.includes('<ruby>')); assert(value.includes('<details>'));
   assert.equal(plain('<ruby>胚珠<rp>（</rp><rt>はいしゅ</rt><rp>）</rp></ruby>'), '胚珠');
 });
+test('a three-column table too tight for a phone gets the smaller type', () => {
+  const table = (word: string) => render('english-adult/units/w34.md', `# W\n\n|英語|意味|例文|\n|---|---|---|\n|${word}|誤解と行き違い|We waited because of a ${word}. 私たちは待っていました。|`, new Set(), new Set(), new Map(), '/a/').body;
+  assert(table('misunderstanding').includes('table-dense')); assert(!table('conversation').includes('table-dense'));
+});
 test('renderer retains links, pictures, unique headings, accessible tables', () => {
   const page = render('social-studies/textbook/F01.md', '# Unit\n\n### Intro\n\n## Same\n\n## Same\n\n[Home](../README.md)\n\n![Image](../assets/a.png)\n\n| A | B |\n|---|---|\n|1|2|', new Set(['social-studies/README.md']), new Set(['social-studies/assets/a.png']), new Map([['social-studies/assets/a.png', 'social-studies/assets/a.webp']]), '/a/');
   assert.equal(page.title, 'Unit'); assert.equal(page.lesson, true);

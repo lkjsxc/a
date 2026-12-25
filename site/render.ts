@@ -122,7 +122,9 @@ export function render(source: string, markdown: string, sources: Set<string>, f
     const stack = heads.length >= 4 && (mean >= 18 || phoneWidth(table, !!table.closest('.passage')) > 326);
     // A term of 8+ characters under one reading (日米修好通商条約) cannot break, so its table needs the smaller type as well.
     const longTerm = Array.from(table.querySelectorAll('ruby')).some(ruby => cellText(ruby).length >= 8);
-    if (!stack && (heads.length >= 4 || longTerm)) table.classList.add('table-dense');
+    // Three columns can be too tight as well: a word table with a 16-letter word both in the word and in its example (misunderstanding).
+    const tight = heads.length === 3 && phoneWidth(table, false) > 315;
+    if (!stack && (heads.length >= 4 || longTerm || tight)) table.classList.add('table-dense');
     if (stack) {
       if (mean < 18) table.classList.add('table-pairs');
       table.classList.add('table-stack'); table.setAttribute('role', 'table');
