@@ -1590,7 +1590,7 @@
   "ankiCards": 5744,
   "apkgMedia": 5744,
   "siteAudio": 538,
-  "siteAudioSeconds": 40417.9,
+  "siteAudioSeconds": 40418.3,
   "diagrams": 66,
   "listening_tracks": 288,
   "practice_basic": 1571,
@@ -1996,17 +1996,17 @@
    "id": "b03-l1",
    "file": "audio/b03-l1.mp3",
    "kind": "listening",
-   "duration": 23.33,
-   "key": "35c6744ceed3852f1b0b55c60c6ef12929ef7deea207cd4bbdfac2e42c79f195",
-   "transcript": "Hello, Ken. This is my family. Very nice. Who's this? This is my husband, Luis. He's tall. Is he a doctor? No, he isn't. He's a driver. Who's this? Is she your sister? No, she's not. She's my daughter, Ana. She's very young. Is she a student? Yes, she is. And that's our dog. It's a big dog. Very nice."
+   "duration": 23.5,
+   "key": "c150cc0d4bd8f6d830e7b6fec8c039f8f57355b774fa17bd1e3e374353e9197e",
+   "transcript": "Hello, Ken. This is my family. Very nice. Who's this? This is my husband, Carlos. He's tall. Is he a doctor? No, he isn't. He's a driver. Who's this? Is she your sister? No, she's not. She's my daughter, Ana. She's very young. Is she a student? Yes, she is. And that's our dog. It's a big dog. Very nice."
   },
   {
    "id": "b03-l2",
    "file": "audio/b03-l2.mp3",
    "kind": "listening",
-   "duration": 51.7,
-   "key": "acc833770d6aaa170e0df0d10fb29c2c8c60cb4991fe34e1e3d241674ed42a0e",
-   "transcript": "Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Luis. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too. Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Luis. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too."
+   "duration": 51.89,
+   "key": "56555f022d025f1047d08a1fe9783810900f82415823ae525a8943d905437bb2",
+   "transcript": "Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Carlos. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too. Excuse me, Kate. What's that on that chair? It's a jacket. And that's a key. Is that your jacket? No, it's not. My jacket is small. Oh, who's that near that door? That's Carlos. He's very tall. Is he a student here? No, he isn't. His wife is Rosa. Oh, I know Rosa. Is that his jacket? Yes, it is. And it's his key, too."
   },
   {
    "id": "b03-r1",
