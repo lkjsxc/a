@@ -10,7 +10,7 @@ anki:  # separate note type and deck: importing the adult deck never touches the
   media_prefix: ead
   note_prefix: ad-  # NoteID / TSV GUID column: keeps ad-a01-001 apart from every school note
   # Frozen subdeck offsets: append a unit id when it first gets cards, never reorder. P00, A01A and the C checks have no cards.
-  deck_offsets: [a01, a01b, s01, s02, s03, a01c, a01d, a01e, a01f, d01, d02, d03, d04, d05, e01, e02, e03, e04, e05, e06, f01, f02, f03, f04, f05, f06, g01, g02, g03, g04, g05, g06, v01, v02, v03, v04, v05, v06, v07, v08, r01, r02, b01, b02, b03, b04, b05, b06, w01, w02, w03, w04, w05, w06, w07, w08, w09, w10, w11, w12, w13, w14, w15, w16, w17, w18, w19, w20, w21, w22, w23, w24, w25, w26, w27, w28, w29, w30, w31, w32, w33, w34, w35, w36]
+  deck_offsets: [a01, a01b, s01, s02, s03, a01c, a01d, a01e, a01f, d01, d02, d03, d04, d05, e01, e02, e03, e04, e05, e06, f01, f02, f03, f04, f05, f06, g01, g02, g03, g04, g05, g06, v01, v02, v03, v04, v05, v06, v07, v08, r01, r02, b01, b02, b03, b04, b05, b06, w01, w02, w03, w04, w05, w06, w07, w08, w09, w10, w11, w12, w13, w14, w15, w16, w17, w18, w19, w20, w21, w22, w23, w24, w25, w26, w27, w28, w29, w30, w31, w32, w33, w34, w35, w36, w37, w38, w39, w40, w41, w42, w43, w44, w45, w46]
 units:
   - {id: p00, group: 入口チェック}
   - {id: s01, group: A0 文字と音}
@@ -89,10 +89,20 @@ units:
   - {id: w35, group: W ことばを増やす}
   - {id: w36, group: W ことばを増やす}
   - {id: g02, group: B2 仕事と社会で使う}
+  - {id: w37, group: W ことばを増やす}
+  - {id: w38, group: W ことばを増やす}
   - {id: g03, group: B2 仕事と社会で使う}
+  - {id: w39, group: W ことばを増やす}
+  - {id: w40, group: W ことばを増やす}
   - {id: g04, group: B2 仕事と社会で使う}
+  - {id: w41, group: W ことばを増やす}
+  - {id: w42, group: W ことばを増やす}
   - {id: g05, group: B2 仕事と社会で使う}
+  - {id: w43, group: W ことばを増やす}
+  - {id: w44, group: W ことばを増やす}
   - {id: g06, group: B2 仕事と社会で使う}
+  - {id: w45, group: W ことばを増やす}
+  - {id: w46, group: W ことばを増やす}
   - {id: c05, group: B2 仕事と社会で使う}
   - {id: t01, group: 試験形式の練習}
   - {id: t02, group: 試験形式の練習}
