@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
  "files": 6282,
- "exact": 5936,
+ "exact": 5954,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -2280,12 +2280,6 @@
    "errors": 1,
    "words": 11
   },
-  "ead-w39-001-w": {
-   "expected": "graph",
-   "heard": "GRASS",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w39-006-w": {
    "expected": "peak",
    "heard": "Peek",
@@ -2318,31 +2312,13 @@
   },
   "ead-w40-017-w": {
    "expected": "bore",
-   "heard": "BORTH",
+   "heard": "Boar",
    "errors": 1,
    "words": 1
   },
   "ead-w40-023-w": {
    "expected": "dull",
    "heard": "doll",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w41-007-s": {
-   "expected": "the whole nation watched the final game",
-   "heard": "The whole nation, watch the final game.",
-   "errors": 1,
-   "words": 7
-  },
-  "ead-w41-013-w": {
-   "expected": "equality",
-   "heard": "is equality.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w42-004-w": {
-   "expected": "debt",
-   "heard": "That",
    "errors": 1,
    "words": 1
   },
@@ -2356,18 +2332,6 @@
    "expected": "penalty",
    "heard": "TENALTY",
    "errors": 1,
-   "words": 1
-  },
-  "ead-w42-013-w": {
-   "expected": "expense",
-   "heard": "Expanse",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w42-017-w": {
-   "expected": "asset",
-   "heard": "I said",
-   "errors": 2,
    "words": 1
   },
   "ead-w42-022-w": {
@@ -2384,7 +2348,7 @@
   },
   "ead-w42-023-w": {
    "expected": "earn",
-   "heard": "Learn",
+   "heard": "Earned",
    "errors": 1,
    "words": 1
   },
@@ -2394,18 +2358,6 @@
    "errors": 1,
    "words": 11
   },
-  "ead-w43-037-w": {
-   "expected": "raw",
-   "heard": "Ron",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w44-014-w": {
-   "expected": "leave",
-   "heard": "Believe.",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w44-016-w": {
    "expected": "paperwork",
    "heard": "TAPERWORK",
@@ -2414,43 +2366,13 @@
   },
   "ead-w44-026-w": {
    "expected": "appoint",
-   "heard": "A point.",
+   "heard": "A point",
    "errors": 2,
-   "words": 1
-  },
-  "ead-w44-028-w": {
-   "expected": "assess",
-   "heard": "by SaaS",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w44-029-w": {
-   "expected": "employ",
-   "heard": "EMPLY",
-   "errors": 1,
    "words": 1
   },
   "ead-w44-034-w": {
    "expected": "hardworking",
    "heard": "hard-working",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w45-026-s": {
-   "expected": "only one small store on this street survived the crisis",
-   "heard": "Only one small store on the street survived the crisis.",
-   "errors": 1,
-   "words": 10
-  },
-  "ead-w46-011-w": {
-   "expected": "widen",
-   "heard": "Wyden",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w46-014-w": {
-   "expected": "weaken",
-   "heard": "We can.",
    "errors": 2,
    "words": 1
   },
@@ -2466,39 +2388,9 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w46-022-w": {
-   "expected": "ensure",
-   "heard": "And sure.",
-   "errors": 2,
-   "words": 1
-  },
   "ead-w46-025-w": {
    "expected": "endanger",
-   "heard": "and danger.",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w46-026-w": {
-   "expected": "enforce",
-   "heard": "and force.",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w46-027-w": {
-   "expected": "enclose",
-   "heard": "and close.",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w46-028-w": {
-   "expected": "entitle",
-   "heard": "Entitled.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w46-030-w": {
-   "expected": "entrust",
-   "heard": "and trust.",
+   "heard": "End danger",
    "errors": 2,
    "words": 1
   },
