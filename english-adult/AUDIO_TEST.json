@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
  "files": 5442,
- "exact": 5123,
+ "exact": 5147,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -1078,7 +1078,7 @@
   "r01-s1-r": {
    "expected": "what most of the forty businesses in the harbor fix trial want is a quick repair that keeps their daily work moving whether harbor fix will pay for itself by the end of june remains an open question for our operations director hannah price what surprised our team in april was the number of customers who asked us to repair old chairs instead of throwing them away should you need a loan printer while our technicians work on your machine please call sophie morgan at our maple avenue office had we known that so many waiting room chairs would need new wheels we would have ordered extra parts in march should the repair take longer than five working days we will call you and leave the loan item at your office at no extra cost this week nathan cruz is having the front desk printer and two waiting room chairs repaired at our east side workshop under harbor fix after two phone calls greg walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule",
    "heard": "What most of the 40 businesses in the HarborFix trial want is a quick repair that keeps their daily work moving. Whether HarborFix will pay for itself by the end of June remains an open question for our operations director, Hannah Price. What surprised our team in April was the number of customers who asked us to repair old chairs instead of throwing them away. Should you need a lone printer while our technicians work on your machine, please call Sophie Morgan at our Maple Avenue office. Had we known that so many waiting room chairs would need new wheels, we would have ordered extra parts in March. Should the repair take longer than five working days, we will call you and leave the lone item at your office at no extra cost. This week, Nathan Cruz is having the front desk printer and two waiting room chairs repaired at our Eastside Workshop under HarborFix. After two phone calls, Greg Walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule.",
-   "errors": 8,
+   "errors": 2,
    "words": 181,
    "note": "second decode (VAD segmentation)",
    "review": "The made-up company name Harbor Fix is joined, and loan is written \"lone\" (same sound). Every other word is exact with VAD (Woman = af_kore, 2026-12-24)."
@@ -1109,13 +1109,6 @@
     0
    ],
    "review": "Numbers only: digits read one by one are written as numerals (1040, 555-0192), so the count differs; every number is right in both playings (Woman = af_kore, 2026-12-24)."
-  },
-  "t01-l6": {
-   "expected": "hello victor this is grace calling from the human resources department at summit software thank you again for sending us your portfolio for the project coordinator position our hiring team was very impressed by your recent work and we'd like to invite you for a second interview next tuesday at two the interview will be held at our harbor view office and you will be meeting with mr ortiz and megan from our design team for about forty five minutes please note that our main lobby is being renovated at the moment so the front doors are closed instead please use the north entrance on pine hill avenue and check in at the security desk there i've also sent these details to your email address please call me back or reply to my email by thursday at five to let us know if that time works for you",
-   "heard": "Hello, Victor, this is Grace Calling from the Human Resources Department at Summit Software. Thank you again for sending us your portfolio for the project coordinator position. Our hiring team was very impressed by your recent work and we'd like to invite you for a second interview next Tuesday at 2 o'clock. The interview will be held at our Harborview office and you'll be meeting with Mr. Ortiz and Meghan from our design team for about 45 minutes. Please note that our main lobby is being renovated at the moment so the front doors are closed. Instead, please use the north entrance on Pine Hill Avenue and check in at the security desk there. I've also sent these details to your email address. Please call me back or reply to my email by Thursday at 5 to let us know if that time works for you.",
-   "errors": 1,
-   "words": 148,
-   "review": "The name Megan is spelled \"Meghan\"; medium.en spells it as in the script and drops one weak \"and\" (Woman = af_kore, 2026-12-24)."
   },
   "t02-l2": {
    "expected": "oakridge dental clinic front desk how can i help you hi this is sophie i got a bill from you yesterday and i think i've been charged twice for the same cleaning i am sorry about that let me check your last visit was on march eighth right yes but the bill shows two charges of eighty five dollars for that day the second charge must have been entered by mistake when we switched to our new billing software last week so i only need to pay for one cleaning that is right i will remove the extra charge today and we will email you a corrected bill this afternoon thanks can i pay it online yes there's a payment link at the bottom of the email and since this was our mistake we will take fifteen percent off your next checkup that is very kind of you thank you",
@@ -1277,13 +1270,13 @@
    ]
   },
   "c05-l1": {
-   "expected": "good morning the lakeview hotel booking page has been running for ten days now how is it going pretty well bookings have been coming in steadily we've had about a hundred and forty so far but there's one problem some guests have not been getting their confirmation e mails oh no how did we find out carol west called me this morning she said that six guests had phoned the hotel because they hadn't received a confirmation she asked whether we could fix the problem by this friday may fifteenth hmm the e mails must have gone to the guests spam folders they cannot all have gone to spam two of those six guests are hotel staff and they use the hotel's own email system our messages have never gone to spam there i think the update we put in last tuesday might have changed the email settings that would explain it carol said the complaints started on wednesday may sixth the day after the update you may be right i will check the email settings this morning thanks and what about the six guests they still need their booking details do not worry they've already been sent their confirmations by hand good so the settings will be checked this morning and the six guests already have their confirmations i will call carol back after lunch and tell her where things stand great let's meet again at four and see what you have found sounds good i should know more by then good morning the lakeview hotel booking page has been running for ten days now how is it going pretty well bookings have been coming in steadily we've had about a hundred and forty so far but there's one problem some guests have not been getting their confirmation e mails oh no how did we find out carol west called me this morning she said that six guests had phoned the hotel because they hadn't received a confirmation she asked whether we could fix the problem by this friday may fifteenth hmm the e mails must have gone to the guests spam folders they cannot all have gone to spam two of those six guests are hotel staff and they use the hotel's own email system our messages have never gone to spam there i think the update we put in last tuesday might have changed the email settings that would explain it carol said the complaints started on wednesday may sixth the day after the update you may be right i will check the email settings this morning thanks and what about the six guests they still need their booking details do not worry they've already been sent their confirmations by hand good so the settings will be checked this morning and the six guests already have their confirmations i will call carol back after lunch and tell her where things stand great let's meet again at four and see what you have found sounds good i should know more by then",
+   "expected": "good morning the lakeview hotel booking page has been running for ten days now how is it going pretty well bookings have been coming in steadily we've had about a hundred and forty so far but there's one problem some guests have not been getting their confirmation emails oh no how did we find out carol west called me this morning she said that six guests had phoned the hotel because they hadn't received a confirmation she asked whether we could fix the problem by this friday may fifteenth hmm the emails must have gone to the guests spam folders they cannot all have gone to spam two of those six guests are hotel staff and they use the hotel's own email system our messages have never gone to spam there i think the update we put in last tuesday might have changed the email settings that would explain it carol said the complaints started on wednesday may sixth the day after the update you may be right i will check the email settings this morning thanks and what about the six guests they still need their booking details do not worry they've already been sent their confirmations by hand good so the settings will be checked this morning and the six guests already have their confirmations i will call carol back after lunch and tell her where things stand great let's meet again at four and see what you have found sounds good i should know more by then good morning the lakeview hotel booking page has been running for ten days now how is it going pretty well bookings have been coming in steadily we've had about a hundred and forty so far but there's one problem some guests have not been getting their confirmation emails oh no how did we find out carol west called me this morning she said that six guests had phoned the hotel because they hadn't received a confirmation she asked whether we could fix the problem by this friday may fifteenth hmm the emails must have gone to the guests spam folders they cannot all have gone to spam two of those six guests are hotel staff and they use the hotel's own email system our messages have never gone to spam there i think the update we put in last tuesday might have changed the email settings that would explain it carol said the complaints started on wednesday may sixth the day after the update you may be right i will check the email settings this morning thanks and what about the six guests they still need their booking details do not worry they've already been sent their confirmations by hand good so the settings will be checked this morning and the six guests already have their confirmations i will call carol back after lunch and tell her where things stand great let's meet again at four and see what you have found sounds good i should know more by then",
    "heard": "Good morning. The Lakeview Hotel booking page has been running for 10 days now. How is it going? Pretty well. Bookings have been coming in steadily. We've had about 140 so far. But there's one problem. Some guests haven't been getting their confirmation emails. Oh no, how did we find out? Carol West called me this morning. She said that six guests had phoned the hotel because they hadn't received a confirmation. She asked whether we could fix the problem by this Friday, May 15th. Hum, the emails must have gone to the guest spam folders. They can't all have gone to spam. Two of those six guests are hotel staff and they use the hotel's own email system. Our messages have never gone to spam there. I think the update we put in last Tuesday might have changed the email settings. That would explain it. Carol said the complaint started on Wednesday, May 6th, the day after the update. You may be right. I'll check the email settings this morning. Thanks, and what about the six guests? They still need their booking details. Don't worry. They've already been sent their confirmations by hand. Good, so the settings will be checked this morning, and the six guests already have their confirmations. I'll call Carol back after lunch and tell her where things stand great. Let's meet again at four and see what you have found Sounds good. I should know more by then Good morning. The Lakeview Hotel booking page has been running for 10 days now. How is it going? Pretty well bookings have been coming in steadily. We've had about a hundred and forty so far But there's one problem. Some guests haven't been getting their confirmation emails. Oh no, how did we find out? Carol West called me this morning. She said that six guests had phoned the hotel because they hadn't received a confirmation. She asked whether we could fix the problem by this Friday, May 15th. Hum, the emails must have gone to the guest spam folders. They can't all have gone to spam. Two of those six guests are hotel staff and they use the hotel's own email system. Our messages have never gone to spam there. I think the update we put in last Tuesday might have changed the email settings. That would explain it. Carol said the complaint started on Wednesday, May 6th, the day after the update. You may be right. I'll check the email settings this morning thanks and what about the six guests they still need their booking details don't worry they've already been sent their confirmations by hand good so the settings will be checked this morning and the six guests already have their confirmations I'll call Carol back after lunch and tell her where things stand great let's meet again at four and see what you have found. Sounds good. I should know more by then.",
-   "errors": 15,
-   "words": 504,
+   "errors": 7,
+   "words": 500,
    "errorsByPass": [
-    8,
-    7
+    4,
+    3
    ]
   },
   "c05-l2": {
@@ -1388,8 +1381,8 @@
   },
   "ead-w27-006-w": {
    "expected": "affect",
-   "heard": "A fact.",
-   "errors": 2,
+   "heard": "effect",
+   "errors": 1,
    "words": 1
   },
   "ead-w27-011-w": {
@@ -1404,22 +1397,10 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w27-020-w": {
-   "expected": "mess",
-   "heard": "MASS",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w27-021-w": {
    "expected": "effect",
    "heard": "A fact.",
    "errors": 2,
-   "words": 1
-  },
-  "ead-w27-027-w": {
-   "expected": "achievement",
-   "heard": "Achievment",
-   "errors": 1,
    "words": 1
   },
   "ead-w28-005-s": {
@@ -1428,21 +1409,9 @@
    "errors": 1,
    "words": 14
   },
-  "ead-w28-010-w": {
-   "expected": "fee",
-   "heard": "See",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w28-032-w": {
    "expected": "legal",
    "heard": "ILLEGAL",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w29-007-w": {
-   "expected": "fence",
-   "heard": "Vance",
    "errors": 1,
    "words": 1
   },
@@ -1460,31 +1429,13 @@
   },
   "ead-w29-021-w": {
    "expected": "countryside",
-   "heard": "Contracide.",
+   "heard": "Contraside",
    "errors": 1,
    "words": 1
   },
   "ead-w29-027-w": {
    "expected": "hill",
-   "heard": "till",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w29-029-w": {
-   "expected": "border",
-   "heard": "BORDERTH",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w29-033-w": {
-   "expected": "east",
-   "heard": "yeast",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w30-007-w": {
-   "expected": "settle",
-   "heard": "Saddle",
+   "heard": "kill",
    "errors": 1,
    "words": 1
   },
@@ -1500,47 +1451,17 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w30-034-w": {
-   "expected": "except",
-   "heard": "Accept.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w30-038-w": {
-   "expected": "either",
-   "heard": "Neither.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w31-029-w": {
-   "expected": "noticeable",
-   "heard": "Noticable.",
-   "errors": 1,
-   "words": 1
-  },
   "ead-w32-028-w": {
    "expected": "noon",
    "heard": "It's noon.",
    "errors": 2,
    "words": 1
   },
-  "ead-w32-029-s": {
-   "expected": "we woke up at four and watched the sunrise from the beach",
-   "heard": "We woke up at 4 and watched the sun rise from the beach.",
-   "errors": 2,
-   "words": 12
-  },
   "ead-w32-036-s": {
    "expected": "the printer ran out of paper again",
    "heard": "The printer ran off paper again.",
    "errors": 2,
    "words": 7
-  },
-  "ead-w32-038-w": {
-   "expected": "set",
-   "heard": "Is that",
-   "errors": 2,
-   "words": 1
   },
   "ead-w33-010-w": {
    "expected": "sum",
@@ -1554,24 +1475,6 @@
    "errors": 1,
    "words": 1
   },
-  "ead-w33-021-w": {
-   "expected": "extra",
-   "heard": "Next Ray",
-   "errors": 2,
-   "words": 1
-  },
-  "ead-w33-028-w": {
-   "expected": "numerous",
-   "heard": "Numerus.",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w34-006-s": {
-   "expected": "i sent him three e mails but he never responded",
-   "heard": "I sent him three emails, but he never responded.",
-   "errors": 2,
-   "words": 10
-  },
   "ead-w34-010-w": {
    "expected": "warn",
    "heard": "warned",
@@ -1583,12 +1486,6 @@
    "heard": "Ruma",
    "errors": 1,
    "words": 1
-  },
-  "ead-w34-025-s": {
-   "expected": "i attached the file to this email",
-   "heard": "I attach the file to this email.",
-   "errors": 1,
-   "words": 7
   },
   "ead-w34-033-w": {
    "expected": "fluent",
@@ -1623,24 +1520,6 @@
   "ead-w35-027-w": {
    "expected": "role",
    "heard": "Roll",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w36-003-w": {
-   "expected": "flaw",
-   "heard": "Fly",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w36-008-w": {
-   "expected": "error",
-   "heard": "Zara",
-   "errors": 1,
-   "words": 1
-  },
-  "ead-w36-009-w": {
-   "expected": "hole",
-   "heard": "whole",
    "errors": 1,
    "words": 1
   },
@@ -1712,16 +1591,6 @@
    "heard": "Number one, is breakfast included in the price? A. Yes, I already had breakfast. B. Yes, it's served from 7. C. It's a nice price. Number two, when will the new printer be delivered? A. I'm not sure, let me ask Ms. Reed. B. It was printed yesterday. Z. Next to the front desk. Number three, did Ms. Reed ask us to come in on Saturday? A, yes, she asked a good question. B, her office is on the fourth floor. C, no, she told us to stay home. Number four, was the meeting room cleaned this morning? A, yes, I clean my desk. B, not yet, they'll do it after lunch. C, it's on the second floor. Number five, where can I park my car today? A, the notice says the parking lot is open. B, it was parked by Alex. C, yes, you can.",
    "errors": 2,
    "words": 146
-  },
-  "f04-l4": {
-   "expected": "good afternoon everyone and welcome back to hall b of the northgate business fair before we start i have a few changes to the afternoon program please look at the program in your hand our speaker for the opening talk was delayed by a train problem and she is still on her way here because of that the opening talk and the workshop will be switched the workshop on writing clear e mails will start first at one the opening talk will be given in the workshop's time the coffee break will stay at the same time however coffee will be served in the lobby not in this hall because this hall will be cleaned during the break finally at the end of the day everyone is asked to leave their name tags in the box by the exit thank you for your understanding and enjoy the afternoon good afternoon everyone and welcome back to hall b of the northgate business fair before we start i have a few changes to the afternoon program please look at the program in your hand our speaker for the opening talk was delayed by a train problem and she is still on her way here because of that the opening talk and the workshop will be switched the workshop on writing clear e mails will start first at one the opening talk will be given in the workshop's time the coffee break will stay at the same time however coffee will be served in the lobby not in this hall because this hall will be cleaned during the break finally at the end of the day everyone is asked to leave their name tags in the box by the exit thank you for your understanding and enjoy the afternoon",
-   "heard": "Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem, and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear emails will start first, at 1 o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding and enjoy the afternoon. Good afternoon, everyone, and welcome back to Hall B of the Northgate Business Fair. Before we start, I have a few changes to the afternoon program. Please look at the program in your hand. Our speaker for the opening talk was delayed by a train problem and she is still on her way here. Because of that, the opening talk and the workshop will be switched. The workshop on writing clear emails will start first at one o'clock. The opening talk will be given in the workshop's time. The coffee break will stay at the same time. However, coffee will be served in the lobby, not in this hall, because this hall will be cleaned during the break. Finally, at the end of the day, everyone is asked to leave their name tags in the box by the exit. Thank you for your understanding, and enjoy the afternoon.",
-   "errors": 4,
-   "words": 296,
-   "errorsByPass": [
-    2,
-    2
-   ]
   },
   "f04-s1": {
    "expected": "a few things there's a notice from the building office the elevators will be checked this saturday not from nine to three the notice says that the stairs will stay open the water will be turned off on saturday morning too and ms reed asked us to take our laptops home on friday some windows on our floor will be replaced and the desks near the windows will be moved no we do not she told us not to move anything the desks will be moved by the building staff i do not think so it was sent to the managers i will forward it to you",
@@ -1996,44 +1865,38 @@
     2
    ]
   },
-  "r01-r1": {
-   "expected": "what led harbor point supplies to start the harbor fix trial in april was a clear message from small business customers across lakeview who told us that they wanted to spend less on new equipment and throw away fewer broken items for a fee of seventy five dollars per item a business in the three month trial can have office chairs desks and printers collected by one of our technicians repaired at the workshop in our east side warehouse and returned within five working days in the meantime the customer uses a loan item that forty businesses signed up within the first two weeks of the trial shows how many local offices would rather repair the furniture and machines they already own than buy new ones in april alone the workshop repaired sixty three items thirty eight chairs fourteen printers and eleven desks the average repair took four working days had we expected so many chairs with broken wheels and worn out seats we would have hired a third technician before the trial began instead of asking a workshop team of only two to work late several evenings in a row greg walker our facilities manager also got our main parts supplier to ship extra chair wheels a week ahead of schedule so that no customer had to wait more than five working days operations director hannah price is pleased with the start our customers are saving money and far fewer chairs are ending up in the landfill she told staff at friday's briefing starting in may price will have greg walker train a third technician so that the workshop can handle the growing number of broken chairs without anyone having to work late should a customer need a loan item urgently for example before an important meeting sophie morgan at our maple avenue support desk can now arrange a same day delivery at no extra cost whether harbor fix will continue after the trial ends in june remains unclear because price first wants to compare the full cost of each repair with the results of a customer survey that goes out in late may were the company to offer the service to every business in lakeview next year it would need a larger workshop a second van for pickups and at least two more technicians a final decision is expected in july",
-   "heard": "What led Harbor Point Supplies to start the Harbor Fix trial in April was a clear message from small business customers across Lakeview, who told us that they wanted to spend less on new equipment and throw away fewer broken items. For a fee of $75 per item, a business in the three-month trial can have office chairs, desks and printers collected by one of our technicians, repaired at the workshop in our east side warehouse and returned within five working days. In the meantime, the customer uses a loan item. That 40 businesses signed up within the first two weeks of the trial shows how many local offices would rather repair the furniture and machines they already own than buy new ones. In April alone, the workshop repaired 63 items, 38 chairs, 14 printers, and 11 desks. The average repair took four working days. Had we expected so many chairs with broken wheels and worn out seats, we would have hired a third technician before the trial began, instead of asking a workshop team of only two to work late several evenings in a row. Greg Walker, our facilities manager, also got our main parts supplier to ship extra chair wheels a week ahead of schedule, so that no customer had to wait more than five working days. Operations Director Hannah Price is pleased with the start. Our customers are saving money, and far fewer chairs are ending up in the landfill,\" she told staff at Friday's briefing. Starting in May, Price will have Greg Walker train a third technician so that the workshop can handle the growing number of broken chairs without anyone having to work late. Should a customer need a loan item urgently? For example, before an important meeting, Sophie Morgan at our Maple Avenue support desk can now arrange a same-day delivery at no extra cost. Whether HarborFix will continue after the trial ends in June remains unclear because Price First wants to compare the full cost of each repair with the results of a customer survey that goes out in late May. Were the company to offer the service to every business in Lakeview next year, it would need a larger workshop, a second van for pickups, and at least two more technicians. A final decision is expected in July.",
-   "errors": 2,
-   "words": 393
-  },
   "r01-s1": {
    "expected": "what most of the forty businesses in the harbor fix trial want is a quick repair that keeps their daily work moving whether harbor fix will pay for itself by the end of june remains an open question for our operations director hannah price what surprised our team in april was the number of customers who asked us to repair old chairs instead of throwing them away should you need a loan printer while our technicians work on your machine please call sophie morgan at our maple avenue office had we known that so many waiting room chairs would need new wheels we would have ordered extra parts in march should the repair take longer than five working days we will call you and leave the loan item at your office at no extra cost this week nathan cruz is having the front desk printer and two waiting room chairs repaired at our east side workshop under harbor fix after two phone calls greg walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule",
    "heard": "What most of the 40 businesses in the HarborFix trial want is a quick repair that keeps their daily work moving. Whether HarborFix will pay for itself by the end of June remains an open question for our operations director, Hannah Price. What surprised our team in April was the number of customers who asked us to repair old chairs instead of throwing them away. Should you need a lone printer while our technicians work on your machine, please call Sophie Morgan at our Maple Avenue office. Had we known that so many waiting room chairs would need new wheels, we would have ordered extra parts in March. Should the repair take longer than five working days, we will call you and leave the lone item at your office at no extra cost. This week, Nathan Cruz is having the front desk printer and two waiting room chairs repaired at our Eastside Workshop under HarborFix. After two phone calls, Greg Walker finally got our parts supplier to send the matching chair wheels two days ahead of schedule.",
-   "errors": 8,
+   "errors": 2,
    "words": 181
   },
   "r02-l1": {
    "expected": "good morning both of you and welcome to the workshop i am greg walker and i run this place we are still moving into this room on the north side of the warehouse so please excuse the boxes let me walk you through how an item moves through the workshop every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door we check it in there and write down the problem on a yellow card the chairs and desks we can repair the same day stay on this side of the room near the workbenches any printer waiting for a part from our overseas supplier goes on the gray shelf at the back with the order date on its card the printer parts we use most often are kept in stock in these blue boxes so most printers never have to go on that shelf the parts our regular supplier sends every tuesday arrive at the north entrance at about nine and one of you will unpack them now the most important thing the rule that every item must pass a full test before it goes back to the customer applies to everyone including me items repaired and tested go on the green shelf by the door ready for the van if you are not sure about something ask paul turner who joined us in may or come and find me the decision to open harbor fix to every business in lakeview means we will be a lot busier from october first and the promise to return each item within five working days still stands so let's get started good morning both of you and welcome to the workshop i am greg walker and i run this place we are still moving into this room on the north side of the warehouse so please excuse the boxes let me walk you through how an item moves through the workshop every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door we check it in there and write down the problem on a yellow card the chairs and desks we can repair the same day stay on this side of the room near the workbenches any printer waiting for a part from our overseas supplier goes on the gray shelf at the back with the order date on its card the printer parts we use most often are kept in stock in these blue boxes so most printers never have to go on that shelf the parts our regular supplier sends every tuesday arrive at the north entrance at about nine and one of you will unpack them now the most important thing the rule that every item must pass a full test before it goes back to the customer applies to everyone including me items repaired and tested go on the green shelf by the door ready for the van if you are not sure about something ask paul turner who joined us in may or come and find me the decision to open harbor fix to every business in lakeview means we will be a lot busier from october first and the promise to return each item within five working days still stands so let's get started",
    "heard": "Good morning, both of you, and welcome to the workshop. I'm Greg Walker, and I run this place. We're still moving into this room on the north side of the warehouse, so please excuse the boxes. Let me walk you through how an item moves through the workshop. Every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door. We check it in there and write down the problem on a yellow card. The chairs and desks we can repair the same day stay on this side of the room, near the workbenches. Any printer waiting for a part from our overseas supplier goes on the gray shelf at the back, with the order date on its card. The printer parts we use most often are kept in stock in these blue boxes, so most printers never have to go on that shelf. The parts our regular supplier sends every Tuesday arrive at the north entrance at about 9, and one of you will unpack them. Now, the most important thing, the rule that every item must pass a full test before it goes back to the customer applies to everyone, including me. Items repaired and tested go on the green shelf by the door, ready for the van. If you're not sure about something, ask Paul Turner, who joined us in May or come and find me. The decision to open Harbor Fix to every business in Lakeview means, will be a lot busier from October 1st. And the promise to return each item within five working days still stands. So let's get started. Good morning, both of you, and welcome to the workshop. I'm Greg Walker, and I run this place. We're still moving into this room on the north side of the warehouse, so please excuse the boxes. Let me walk you through how an item moves through the workshop. Every item collected from a customer in the morning comes in through the north entrance and goes onto the long table by the door. We check it in there and write down the problem on a yellow card. The chairs and desks we can repair the same day stay on this side of the room near the work benches. Any printer waiting for a part from our overseas supplier goes on the gray shelf at the back with the order date on its card. The printer parts we use most often are kept in stock in these blue boxes, so most printers never have to go on that shelf. The parts our regular supplier sends every Tuesday arrive at the north entrance at about 9, and one of you will unpack them. Now, the most important thing. The rule that every item must pass a full test before it goes back to the customer applies to everyone, including me. Items repaired and tested go on the green shelf by the door, ready for the van. If you're not sure about something, ask Paul Turner, who joined us in May or come and find me. The decision to open Harbor Fix to every business in Lakeview means, will be a lot busier from October 1st. And the promise to return each item within five working days still stands. So let's get started.",
-   "errors": 4,
+   "errors": 2,
    "words": 564,
    "errorsByPass": [
     1,
-    3
+    1
    ]
   },
   "r02-r1": {
    "expected": "the decision to keep harbor fix as a regular service for every business in lakeview from october first was announced by hannah price at the staff meeting on july fourteenth the fee will stay at seventy five dollars per item the two hundred twelve items repaired at the workshop between april first and june thirtieth included one hundred eighteen chairs fifty three printers and forty one desks with the monthly total rising from sixty three in april to seventy in may and seventy nine in june the average repair time our technicians recorded in june was three working days one day shorter than in april thanks partly to paul turner who joined the workshop as its third technician in may the printers sent to the workshop with faults that needed parts from an overseas supplier took the longest up to eight working days which is why greg walker now keeps the most common printer parts in stock the survey our customer support team sent to all forty businesses in late may received answers from thirty six of them with thirty three saying that they would keep using the service the fact that a repair cost the company sixty one dollars on average in parts and staff time against a fee of seventy five dollars showed that the service can pay for itself several changes will come before october first the plan to move the workshop in september to the old storage room on the north side of the east side warehouse will give the team much more space for repairs and loan items a second van arriving in august and two new technicians starting on september first will help the workshop handle the larger number of pickups expected from businesses across lakeview this fall the number of loan chairs kept for customers waiting for a repair will grow from twenty to fifty so that no business has to go without a chair while its own is at the workshop from september fifteenth sophie morgan's team will take bookings online as well as by phone bayside dental which used the service for four waiting room chairs and a printer during the trial has already signed up the chairs and the printer your team repaired for us look as good as new says office manager nathan cruz the idea that a small office should repair a good chair instead of throwing it away is something our customers clearly share says price",
    "heard": "The decision to keep HarborFix as a regular service for every business in Lakeview from October 1st was announced by Hannah Price at the staff meeting on July 14th. The fee will stay at $75 per item. The 212 items repaired at the workshop between April 1st and June 30th included 118 chairs, 53 printers and 41 desks, with the monthly total rising from 63 in April to 70 in May and 79 in June. The average repair time our technicians recorded in June was three working days, one day shorter than in April, thanks partly to Paul Turner, who joined the workshop as its third technician in May. The printers sent to the workshop, with faults that needed parts from an overseas supplier took the longest, up to eight working days, which is why Greg Walker now keeps the most common printer parts in stock. The survey our customer support team, sent to all 40 businesses in late, may received answers from 36 of them, with 33 saying that they would keep using the service. The fact that a repair cost the company $61 on average in parts and staff time, against a fee of $75 showed that the service can pay for itself. Several changes will come before October 1. The plan to move the workshop in September to the old storage room on the north side of the east side warehouse will give the team much more space for repairs and loan items. A second van arriving in August and two new technicians starting on September 1 will help the workshop handle the larger number of pickups expected from businesses across Lakeview this fall. The number of loan chairs kept for customers waiting for a repair will grow from 20 to 50, so that no business has to go without a chair while its own is at the workshop. From September 15, Sophie Morgan's team will take bookings online as well as by phone. Bayside Dental, which used the service for four waiting room chairs and a printer during the trial, has already signed up. The chairs and the printer your team repaired for us look as good as new, says office manager Nathan Cruz. The idea that a small office should repair a good chair instead of throwing it away is something our customers clearly share, says Price.",
-   "errors": 7,
+   "errors": 5,
    "words": 409
   },
   "r02-s1": {
    "expected": "the office chairs collected from small businesses across lakeview during the trial were the most common repair with one hundred eighteen in three months every printer repaired at the workshop in the east side warehouse gets a full test before our van takes it back to the customer the customer survey sent to every business in the trial in late may received answers from thirty six of the forty companies the four waiting room chairs our technicians repaired for bayside dental during the trial still look almost new in the clinic today the printer parts greg walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs the parts supplier we order chair wheels and seat covers from also supplies most of the printer parts we keep in stock the decision to make harbor fix a regular service for every business in lakeview was announced by hannah price on july fourteenth the fact that a repair cost us sixty one dollars on average against a fee of seventy five dollars shows that the service can pay for itself",
    "heard": "The office chairs collected from small businesses across Lakeview during the trial were the most common repair, with 118 in three months. Every printer repaired at the workshop in the east side warehouse gets a full test before our van takes it back to the customer. The customer survey sent to every business in the trial in late May received answers from 36 of the 40 companies. The four waiting room chairs our technicians repaired for Bayside Dental during the trial still look almost new in the clinic today. The printer parts Greg Walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs. The parts supplier we ordered chair wheels and seat covers from also supplies most of the printer parts we keep in stock. The decision to make HarborFix a regular service for every business in Lakeview was announced by Hannah Price on July 14. The fact that a repair cost us $61 on average, against a fee of $75, shows that the service can pay for itself.",
-   "errors": 5,
+   "errors": 3,
    "words": 185
   },
   "r02-s1-r": {
    "expected": "the office chairs collected from small businesses across lakeview during the trial were the most common repair with one hundred eighteen in three months every printer repaired at the workshop in the east side warehouse gets a full test before our van takes it back to the customer the customer survey sent to every business in the trial in late may received answers from thirty six of the forty companies the four waiting room chairs our technicians repaired for bayside dental during the trial still look almost new in the clinic today the printer parts greg walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs the parts supplier we order chair wheels and seat covers from also supplies most of the printer parts we keep in stock the decision to make harbor fix a regular service for every business in lakeview was announced by hannah price on july fourteenth the fact that a repair cost us sixty one dollars on average against a fee of seventy five dollars shows that the service can pay for itself",
    "heard": "The office chairs collected from small businesses across Lakeview during the trial were the most common repair, with 118 in three months. Every printer repaired at the workshop in the east side warehouse gets a full test before our van takes it back to the customer. The customer survey sent to every business in the trial in late May received answers from 36 of the 40 companies. The four waiting room chairs our technicians repaired for Bayside Dental. During the trial still look almost new in the clinic today. The printer parts Greg Walker decided to keep in stock at the workshop have cut the waiting time for many printer repairs. The parts supplier we ordered chair wheels and seat covers from also supplies most of the printer parts we keep in stock. The decision to make HarborFix a regular service for every business in Lakeview was announced by Hannah Price on July 14. The fact that a repair cost us $61 on average, against a fee of $75, shows that the service can pay for itself.",
-   "errors": 5,
+   "errors": 3,
    "words": 185,
    "note": "second decode (VAD segmentation)"
   },
@@ -2094,7 +1957,7 @@
   "v03-r1": {
    "expected": "two weeks before the autumn term begins harbor point supplies is handling its largest order of the year the lakeview school district has ordered desks chairs and copy paper in bulk for six local schools because every classroom must be ready by september first each item has to meet the district's strict specifications and arrive on time megan doyle the company's logistics coordinator has been reviewing the inventory every morning with luis romero who manages the warehouse on the east side of town most of the desks were already in stock stacked on wooden pallets in the main storage area this week however two problems appeared first northfield paper company the main paper supplier reported a sudden shortage of recycled paper half of the district's paper is now on backorder and the supplier expects new stock at the end of next week second when romero's team opened a delivery from the manufacturer they found that twelve chairs were defective a metal component under the seat had been bent in transit so those chairs were neither safe nor durable enough for daily use in a classroom rather than delay the entire order doyle decided to split the shipment her team will dispatch the desks the undamaged chairs and the available paper first using swift line freight a regional carrier that the company has worked with for years in the warehouse staff are checking the quantity of every item reinforcing the packaging and adding clear labels with each school's name and room number because the glass desk dividers are fragile workers wrap each panel in thick foam before it is loaded onto the freight truck the twelve replacement chairs which still need to be assembled and the backordered paper will follow later meanwhile ben turner a customer service representative has sent each school office an updated schedule with an estimated delivery time and a tracking number for urgent documents and spare parts that cannot wait for the truck the company is using a local courier when the truck reaches each school a recipient chosen by the school office will check the boxes and give a signature before the driver leaves even with the paper shortage doyle expects all six schools to be ready before the first day of classes",
    "heard": "Two weeks before the autumn term begins, Harbor Point Supplies is handling its largest order of the year. The Lakeview School District has ordered desks, chairs, and copy paper in bulk for six local schools. Because every classroom must be ready by September 1, each item has to meet the district's strict specifications and arrive on time. Meghan Doyle, the company's logistics coordinator, has been reviewing the inventory every morning with Luis Romero, who manages the warehouse on the east side of town. Most of the desks were already in stock, stacked on wooden pallets in the main storage area. This week, however, two problems appeared. First, Northfield Paper Company, the main paper supplier, reported a sudden shortage of recycled paper. Half of the district's paper is now on backorder, and the supplier expects new stock at the end of next week. Second, when Romero's team opened a delivery from the manufacturer, they found that 12 chairs were defective. A metal component under the seat had been bent in transit, so those chairs were neither safe nor durable enough for daily use in a classroom. Rather than delay the entire order, Doyle decided to split the shipment. Her team will dispatch the desks, the undamaged chairs, and the available paper first, using swift-line freight, a regional carrier that the company has worked with for years. In the warehouse, staff are checking the quantity of every item, reinforcing the packaging and adding clear labels with each school's name and room number. Because the glass desk dividers are fragile, workers wrap each panel in thick foam before it is loaded onto the freight truck. The 12 replacement chairs, which still need to be assembled, and the backward paper will follow later. Meanwhile, Ben Turner, a customer service representative, has sent each school office an updated schedule with an estimated delivery time and a tracking number. For urgent documents and spare parts that cannot wait for the truck, the company is using a local courier. When the truck reaches each school, a recipient chosen by the school office will check the boxes and give a signature before the driver leaves. Even with the paper shortage, Doyle expects all six schools to be ready before the first day of classes.",
-   "errors": 3,
+   "errors": 2,
    "words": 377
   },
   "v04-r1": {
@@ -2112,19 +1975,18 @@
   },
   "v06-l1": {
    "expected": "ridgeway properties helen ward speaking hi helen this is greg walker at harbor point supplies i am calling to confirm the renovation schedule for our maple avenue premises our contractor is going to start construction on monday morning at eight great and is the vacant second floor in the adjacent building still ready for sandra's team to occupy temporarily yes it is fully furnished and quite spacious our security team set up thirty access cards this morning can i pick them up on friday afternoon sure just stop by the security desk after three thanks i also wanted to check the dates when the utilities will be shut off is it still saturday the sixteenth and saturday the thirtieth yes but there's one change during yesterday's check the plumber found a leak behind the third floor break room so on the sixteenth the water will stay off two hours longer until six in the evening i see what about the power will the electrician finish on time yes the power will come back on at four as planned and the new ventilation equipment will go in the following week that is good to hear will there be a parking lot closure in the second week only on monday the eighteenth until noon while a crane lifts the new heating unit onto the roof okay i will let our staff know and is the city safety inspection still on thursday june eighteenth yes the inspector is coming at one that afternoon before then please keep every hallway clear so there's no tripping hazard understood i will send an email to sandra and the rest of the staff right after this call good and i will send you the plumber's updated report by the end of the day thanks helen talk to you on friday ridgeway properties helen ward speaking hi helen this is greg walker at harbor point supplies i am calling to confirm the renovation schedule for our maple avenue premises our contractor is going to start construction on monday morning at eight great and is the vacant second floor in the adjacent building still ready for sandra's team to occupy temporarily yes it is fully furnished and quite spacious our security team set up thirty access cards this morning can i pick them up on friday afternoon sure just stop by the security desk after three thanks i also wanted to check the dates when the utilities will be shut off is it still saturday the sixteenth and saturday the thirtieth yes but there's one change during yesterday's check the plumber found a leak behind the third floor break room so on the sixteenth the water will stay off two hours longer until six in the evening i see what about the power will the electrician finish on time yes the power will come back on at four as planned and the new ventilation equipment will go in the following week that is good to hear will there be a parking lot closure in the second week only on monday the eighteenth until noon while a crane lifts the new heating unit onto the roof okay i will let our staff know and is the city safety inspection still on thursday june eighteenth yes the inspector is coming at one that afternoon before then please keep every hallway clear so there's no tripping hazard understood i will send an email to sandra and the rest of the staff right after this call good and i will send you the plumber's updated report by the end of the day thanks helen talk to you on friday",
-   "heard": "Ridgway Properties Helen Ward speaking. Hi Helen this is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at 8. Great and is the vacant second floor in the adjacent building still ready for Sandra's team to occupy temporarily. Yes it's fully furnished and quite spacious. Our security team set up 30 access cards this morning. Can I pick them up on Friday afternoon? Sure, just stop by the security desk after three o'clock. Thanks. I also wanted to check the dates when the utilities will be shut off. Is it still Saturday the 16th and Saturday the 30th? Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third floor break room, so on the 16th the water will stay off two hours longer until 6 in the evening. I see, what about the power? Will the electrician finish on time? Yes, the power will come back on at 4 is planned and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week. Only on Monday the 18th until noon while a crane lifts the new heating unit onto the roof. Okay, I'll let our staff know. And is the city safety inspection still on Thursday, June 18th? Yes, the inspector is coming at one o'clock that afternoon. Before then, please keep every hallway clear so there's no tripping hazard. Understood. I'll send an email to Sandra and the rest of the staff right after this call. Good, and I'll send you the plumber's updated report by the end of the day. Thanks, Helen. Talk to you on Friday. Ridgeway Properties Helen Ward Speaking Hi, Helen. This is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at 8. Great, and is the vacant second floor in the adjacent building still ready for Sandra's team to occupy temporarily yes it's fully furnished and quite spacious our security team set up 30 access cards this morning can i pick them up on friday afternoon sure just stop by the security desk after three o'clock thanks i also wanted to check the dates when the utilities will be shut off is it still saturday the 16th and saturday the 30th Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third floor break room, so on the 16th the water will stay off two hours longer until 6 in the evening. I see. What about the power? Will the electrician finish on time? Yes, the power will come back on at 4 is planned, and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week? Only on Monday the 18th, until noon, while a crane lifts the new heating unit onto the roof. Okay, I'll let our staff know. And is the city safety inspection still on Thursday, June 18th? Yes, the inspector is coming at 1 o'clock that afternoon. Before then, please keep every hallway clear so there's no tripping hazard. Understood. I'll send an email to Sandra and the rest of the staff right after this call. Good, and I'll send you the plumber's updated report by the end of the day. Thanks Helen, talk to you on Friday.",
-   "errors": 3,
+   "heard": "Ridgway Properties Helen Ward speaking. Hi Helen this is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at 8. Great and is the vacant second floor in the adjacent building still ready for Sandra's team to occupy temporarily? Yes it's fully furnished and quite spacious. Our security team set up 30 access cards this morning. Can I pick them up on Friday afternoon? Sure, just stop by the security desk after three o'clock. Thanks. I also wanted to check the dates when the utilities will be shut off. Is it still Saturday the 16th and Saturday the 30th? Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third floor break room so on the 16th the water will stay off two hours longer until 6 in the evening. I see, what about the power? Will the electrician finish on time? Yes, the power will come back on at 4 is planned and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week. Only on Monday the 18th until noon while a crane lifts the new heating unit onto the roof. Okay I'll let our staff know and is the city safety inspection still on Thursday June 18th? Yes the inspector is coming at one o'clock that afternoon before then please keep every hallway clear so there's no tripping hazard. Understood I'll send an email to Sandra and the rest of the staff right after this call. Good, and I'll send you the plumber's updated report by the end of the day. Thanks, Helen. Talk to you on Friday. Ridgway Properties, Helen Ward speaking. Hi, Helen. This is Greg Walker at Harbor Point Supplies. I'm calling to confirm the renovation schedule for our Maple Avenue premises. Our contractor is going to start construction on Monday morning at 8. Great, and is the vacant second floor in the adjacent building, still ready for Sandra's team to occupy temporarily? Yes, it's fully furnished and quite spacious. Our security team set up 30 access cards this morning. Can I pick them up on Friday afternoon? Sure, just stop by the security desk after three o'clock. Thanks, I also wanted to check the dates when the utilities will be shut off. Is it still Saturday the 16th and Saturday the 30th. Yes, but there's one change. During yesterday's check, the plumber found a leak behind the third floor break room, so on the 16th the water will stay off two hours longer until six in the evening. I see. What about the power? Will the electrician finish on time? Yes, the power will come back on at four is planned and the new ventilation equipment will go in the following week. That's good to hear. Will there be a parking lot closure in the second week? Only on Monday the 18th, until noon, while a crane lifts the new heating unit onto the roof. Okay, I'll let our staff know. And is the city safety inspection still on Thursday, June 18th? Yes, the inspector is coming at one o'clock that afternoon. Before then, please keep every hallway clear so there's no tripping hazard. Understood. I'll send an email to Sandra and the rest of the staff right after this call. Good, and I'll send you the plumber's updated report by the end of the day. Thanks, Helen. Talk to you on Friday.",
+   "errors": 2,
    "words": 606,
-   "note": "second decode (VAD segmentation)",
    "errorsByPass": [
-    2,
+    1,
     1
    ]
   },
   "v06-r1": {
    "expected": "harbor point supplies will begin a six week renovation of its maple avenue head office next monday the company has been a tenant in the three story property for eight years since it signed a ten year lease with its landlord ridgeway properties because the building is about thirty years old several major systems now need upgrading according to facilities manager greg walker the project will modernize the heating and ventilation replace aging kitchen appliances and install a quieter more energy efficient elevator to keep daily operations running smoothly during construction harbor point supplies has arranged to relocate thirty staff members temporarily to the adjacent office building the second floor there has been vacant since last autumn and is already furnished with desks chairs and meeting tables office manager sandra hill whose customer support team will occupy the spacious floor for six weeks said the short move will spare her staff from constant drilling noise and dust ridgeway properties has hired a local building contractor to carry out the work on the first two days a licensed electrician and a plumber will check the wiring and pipes this matters because a small water leak was recently found behind the third floor break room while heavy equipment is brought onto the premises access to the east staircase and the loading area will be restricted the utilities mainly water and power will also be shut off on two saturdays so that weekday business is not disrupted safety remains the top priority throughout the project security staff will issue temporary access cards for the building next door and check workers badges at the front desk workers have been asked to keep hallways clear of tools and cables so that they do not become a tripping hazard if an alarm sounds employees and workers must evacuate the facility immediately through the north exit there will also be a brief closure of the main parking lot on the second monday while a crane lifts a new heating unit onto the roof when the work is finished a city safety inspection is scheduled for the last thursday of the project walker and helen ward the property manager at ridgeway properties expect the upgraded building to cut energy costs by about fifteen percent and to give all one hundred twenty employees a healthier place to work",
    "heard": "Harbor Point supplies will begin a six-week renovation of its Maple Avenue head office next Monday. The company has been a tenant in the three-story property for eight years, since it signed a 10-year lease with its landlord Ridgway Properties. Because the building is about 30 years old, several major systems now need upgrading. According to Facilities Manager Greg Walker, the project will modernize the heating and ventilation, replace aging kitchen appliances, and install a quieter, more energy-efficient elevator. To keep daily operations running smoothly during construction, Harbor Point Supplies has arranged to relocate 30 staff members temporarily to the adjacent office building. The second floor there has been vacant since last autumn and is already furnished with desks, chairs, and meeting tables. Space manager Sandra Hill, whose customer support team will occupy the spacious floor for six weeks, said the short move will spare her staff from constant drilling noise and dust. Ridgeway Properties has hired a local building contractor to carry out the work. On the first two days, a licensed electrician and a plumber will check the wiring and pipes. This matters because a small water leak was recently found behind the third floor break room, while heavy equipment is brought onto the premises, access to the east staircase and the loading area will be restricted. The utilities, mainly water and power, will also be shut off on two Saturdays so that weekday business is not disrupted. Safety remains the top priority throughout the project. Security staff will issue temporary access cards for the building next door and check workers' badges at the front desk. have been asked to keep hallways clear of tools and cables so that they do not become a tripping hazard. If an alarm sounds, employees and workers must evacuate the facility immediately through the north exit. There will also be a brief closure of the main parking lot on the second Monday, while a crane lifts a new heating unit onto the roof. When the work is finished, a city safety inspection is scheduled for the last Thursday of the project. Walker and Helen Ward, the property manager at Ridgway Properties, expect the upgraded building to cut energy costs by about 15 percent and to give all 120 employees a healthier place to work.",
-   "errors": 5,
+   "errors": 3,
    "words": 389
   },
   "v08-l1": {
@@ -2279,18 +2141,6 @@
    "heard": "Hello, Mr. Lee, this is Rose Adiez. I'm sorry to bother you, but there's a problem with my dining table. I bought it at your store last Saturday, and it was delivered yesterday. I've bought chairs from you before, and their quality was excellent, but this table disappointed me. It has two flaws and doesn't meet that standard. I thought there was dirt on the top, but it was a deep scratch. There's also a crack in one leg. The delivery workers were polite and waited patiently while I examined the table. But the box was badly torn, and it had a hole in one side. Most of the paper inside was missing. I don't think the table was packed properly. My younger sister is visiting in ten days. Would it be possible to replace the table before then? If you could investigate the cause and reply promptly, I'd be grateful.",
    "errors": 2,
    "words": 154
-  },
-  "w36-s1": {
-   "expected": "this glass has a small flaw this hotel does not meet our standards the meeting was poorly organized i am terribly sorry about the error this milk has an awful smell is this bag genuine leather thank you for your patience and cooperation our sales were terrible so we need a new strategy i've called them repeatedly but nobody answers she deserves an award for her contribution",
-   "heard": "This glass has a small floor. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution.",
-   "errors": 1,
-   "words": 67
-  },
-  "w36-s1-r": {
-   "expected": "this glass has a small flaw this hotel does not meet our standards the meeting was poorly organized i am terribly sorry about the error this milk has an awful smell is this bag genuine leather thank you for your patience and cooperation our sales were terrible so we need a new strategy i've called them repeatedly but nobody answers she deserves an award for her contribution",
-   "heard": "This glass has a small floor. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution.",
-   "errors": 1,
-   "words": 67
   }
  },
  "passed": false
