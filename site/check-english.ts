@@ -112,7 +112,7 @@ async function checkCourse(id: string) {
       used.add(name);
       if (!el.hasAttribute('controls') || el.getAttribute('preload') !== 'metadata' || el.hasAttribute('autoplay')) fail(`${file}: ${name} is not a native, non-autoplay player`);
       if (!el.querySelector('a[href]')) fail(`${file}: ${name} has no download fallback link`);
-      for (const sentence of a.transcript.split(/(?<=[.?!])\s+/)) if (!text.includes(words(sentence))) { fail(`${file}: transcript sentence missing from page: ${sentence}`); break; }
+      for (const sentence of a.transcript.split(/(?<=[.?!]"?)\s+/)) if (!text.includes(words(sentence))) { fail(`${file}: transcript sentence missing from page: ${sentence}`); break; }
     }
   }
   for (const a of audio) if (!used.has(`${id}/${a.file}`)) fail(`${a.file}: audio not used on any page`);
