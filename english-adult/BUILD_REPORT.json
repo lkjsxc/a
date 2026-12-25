@@ -1149,6 +1149,36 @@
    "total": 80
   },
   {
+   "id": "w37",
+   "title": "提案する",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w38",
+   "title": "会議",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "g03",
    "title": "提案する（I suggest that we ~・so that / in order to・however / whereas / as a result）",
    "group": "B2 仕事と社会で使う",
@@ -1162,6 +1192,36 @@
     "check": 3
    },
    "total": 80
+  },
+  {
+   "id": "w39",
+   "title": "数字と傾向",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w40",
+   "title": "感想とレビュー",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "g04",
@@ -1179,6 +1239,36 @@
    "total": 80
   },
   {
+   "id": "w41",
+   "title": "社会のしくみ",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w42",
+   "title": "お金と契約",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "g05",
    "title": "データを説明する（分詞の修飾・, which の補足・増減の言い方）",
    "group": "B2 仕事と社会で使う",
@@ -1194,6 +1284,36 @@
    "total": 80
   },
   {
+   "id": "w43",
+   "title": "ものを作る",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w44",
+   "title": "人材と研修",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
    "id": "g06",
    "title": "ふりかえって意見を述べる（if ＋ had ＋過去分詞, would have ~・I wish ~・While it is true that ~）",
    "group": "B2 仕事と社会で使う",
@@ -1207,6 +1327,36 @@
     "check": 3
    },
    "total": 80
+  },
+  {
+   "id": "w45",
+   "title": "科学と環境",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
+  },
+  {
+   "id": "w46",
+   "title": "動詞の形（-ize・-en・en-・-ify）",
+   "group": "W ことばを増やす",
+   "minutes": {
+    "explain": 7,
+    "practice": 10,
+    "listening": 5,
+    "reading": 5,
+    "writing": 2,
+    "speaking": 3,
+    "check": 3
+   },
+   "total": 35
   },
   {
    "id": "c05",
@@ -1435,19 +1585,19 @@
   }
  ],
  "counts": {
-  "units": 98,
-  "cards": 2472,
-  "ankiCards": 4944,
-  "apkgMedia": 4944,
-  "siteAudio": 498,
-  "siteAudioSeconds": 37455.8,
+  "units": 108,
+  "cards": 2872,
+  "ankiCards": 5744,
+  "apkgMedia": 5744,
+  "siteAudio": 538,
+  "siteAudioSeconds": 40417.9,
   "diagrams": 66,
-  "listening_tracks": 278,
-  "practice_basic": 1371,
-  "practice_items": 4079,
-  "practice_standard": 810,
-  "reading_passages": 124,
-  "speaking_tracks": 166
+  "listening_tracks": 288,
+  "practice_basic": 1571,
+  "practice_items": 4539,
+  "practice_standard": 890,
+  "reading_passages": 134,
+  "speaking_tracks": 186
  },
  "audio": [
   {
@@ -5433,9 +5583,332 @@
    "duration": 72.77,
    "key": "665957e75dabd6e1cbba5d8b6cc9b2b3b75eb9685101152b899d897457cfdaca",
    "transcript": "There is a small flaw in this glass. This hotel doesn't meet our standards. The meeting was poorly organized. I'm terribly sorry about the error. This milk has an awful smell. Is this bag genuine leather? Thank you for your patience and cooperation. Our sales were terrible, so we need a new strategy. I've called them repeatedly, but nobody answers. She deserves an award for her contribution."
+  },
+  {
+   "id": "w37-l1",
+   "file": "audio/w37-l1.mp3",
+   "kind": "listening",
+   "duration": 126.91,
+   "key": "f108f3e749bfc9c476c09777f26e6f813728557128f3478c39f1606867c00068",
+   "transcript": "Hello, David. Are you ready for our presentation to Ms. Brown tomorrow? Almost, Emi. I've just finished the handout. The sketch is on the first page. It's excellent, but it has one weak point. The wall is forty meters long, and this sketch is tiny. You're right. We can't assume that she'll imagine the real size. Let's build a model of the street! A model is more persuasive than a picture. Good idea. I have some boxes at home, so I'll make one tonight. Is anything else missing? Yes. The colors are bold, and she might worry about them. We should bring samples of the paint. I got six samples from the store last week. I'll bring them all. Great. What about the stores on Main Street? They don't know about our plan yet. That's a good point. You're a great writer, Emi. Could you design a flyer for them? Sure. If Ms. Brown adopts our plan, I'll take the flyers to every store on Friday. Perfect. It's a promising plan, and I'm sure she'll like it. See you at ten tomorrow! Hello, David. Are you ready for our presentation to Ms. Brown tomorrow? Almost, Emi. I've just finished the handout. The sketch is on the first page. It's excellent, but it has one weak point. The wall is forty meters long, and this sketch is tiny. You're right. We can't assume that she'll imagine the real size. Let's build a model of the street! A model is more persuasive than a picture. Good idea. I have some boxes at home, so I'll make one tonight. Is anything else missing? Yes. The colors are bold, and she might worry about them. We should bring samples of the paint. I got six samples from the store last week. I'll bring them all. Great. What about the stores on Main Street? They don't know about our plan yet. That's a good point. You're a great writer, Emi. Could you design a flyer for them? Sure. If Ms. Brown adopts our plan, I'll take the flyers to every store on Friday. Perfect. It's a promising plan, and I'm sure she'll like it. See you at ten tomorrow!"
+  },
+  {
+   "id": "w37-r1",
+   "file": "audio/w37-r1.mp3",
+   "kind": "reading",
+   "duration": 59.66,
+   "key": "3e38e58496a12d75a15903eebbe70fe0d5ef84a262a638a9d20c5450e222f428",
+   "transcript": "Dear Mayor Brown, my name is David Park. Emi Sato and I have a suggestion for the long gray wall on Main Street. The wall has stains and cracks, and it gives our town a bad image. We want to transform it into one huge painting. Our concept is bold but simple. The theme is the four seasons of Lakeview. A local artist has designed it, and I've attached her sketch. The plan is feasible. Repairing the cracks will cost five hundred dollars. We estimate the cost of the paint at fifteen hundred. If the town adopts our plan, forty volunteers will paint the wall on two weekends in September. We believe this project is worthwhile. We analyzed similar projects in three towns. Each one brought more visitors to the stores. Our vision is a unique, attractive street. Would it be possible to give you a presentation on Thursday, July eighth?"
+  },
+  {
+   "id": "w37-s1",
+   "file": "audio/w37-s1.mp3",
+   "kind": "speaking",
+   "duration": 35.09,
+   "key": "650e74989ec5668651f08db6cbcf632d8de139363a0bf11d1837055c77e554d3",
+   "transcript": "That's a stylish poster. Who designed it? Click here to download our brochure. If you have a suggestion, please send it directly to me. The first prototype frequently had problems, but this one works properly. A simple diagram communicates more than a long report. Her attitude and creativity inspire the whole team. There's a possibility of rain on Saturday. Please don't assume anything. Ask me first. This garden is ideal for a small wedding. It's a bold idea, but is it feasible?"
+  },
+  {
+   "id": "w37-s1-r",
+   "file": "audio/w37-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 89.21,
+   "key": "d2ae060c21a69c6d39b458194f2c940bfee7f5e965e25f3db8b77aa6249a72fe",
+   "transcript": "That's a stylish poster. Who designed it? Click here to download our brochure. If you have a suggestion, please send it directly to me. The first prototype frequently had problems, but this one works properly. A simple diagram communicates more than a long report. Her attitude and creativity inspire the whole team. There's a possibility of rain on Saturday. Please don't assume anything. Ask me first. This garden is ideal for a small wedding. It's a bold idea, but is it feasible?"
+  },
+  {
+   "id": "w38-l1",
+   "file": "audio/w38-l1.mp3",
+   "kind": "listening",
+   "duration": 128.66,
+   "key": "3151b9f0e6ccdd234769009e41abe811836fdda4e62fd8d2f0febc2b39c27a20",
+   "transcript": "Hello, Kate. We have an hour before the meeting. How can I help? Thanks for coming early, Ken. Could you count the chairs? We need seating for fourteen people. There are sixteen, so that's fine. The microphone for the recording is working, too. But where's the projector? It was on that shelf yesterday. Someone must have borrowed it. Now we can't show the sketch on the screen. Don't worry. David is bringing his model of the street. It shows the whole painting. That's even better! And I'll write the two items on the whiteboard. Great. I have my laptop, so I can take notes. Thank you, Ken. There's one more thing. Mr. Lee is going to bring up the colors again. His viewpoint is important, Kate. His store is on Main Street, so he'll see the wall every day. I agree. First, I'll ask him to clarify his objection. Then we can look at the paint samples together. That's a constructive approach. David has some softer colors, too. Perfect. I'm hopeful that we'll reach a consensus tonight. Hello, Kate. We have an hour before the meeting. How can I help? Thanks for coming early, Ken. Could you count the chairs? We need seating for fourteen people. There are sixteen, so that's fine. The microphone for the recording is working, too. But where's the projector? It was on that shelf yesterday. Someone must have borrowed it. Now we can't show the sketch on the screen. Don't worry. David is bringing his model of the street. It shows the whole painting. That's even better! And I'll write the two items on the whiteboard. Great. I have my laptop, so I can take notes. Thank you, Ken. There's one more thing. Mr. Lee is going to bring up the colors again. His viewpoint is important, Kate. His store is on Main Street, so he'll see the wall every day. I agree. First, I'll ask him to clarify his objection. Then we can look at the paint samples together. That's a constructive approach. David has some softer colors, too. Perfect. I'm hopeful that we'll reach a consensus tonight."
+  },
+  {
+   "id": "w38-r1",
+   "file": "audio/w38-r1.mp3",
+   "kind": "reading",
+   "duration": 58.22,
+   "key": "5df47734807eb3ef5bab7ccd38dbf499f265ae1ea777dd2941f2212dfe8c1a27",
+   "transcript": "Hello, everyone. This is Kate Hill, the chairperson of the painting committee. Thank you for participating in our first meeting last Tuesday. To be frank, it was lengthy. We talked for three hours, but many remarks were irrelevant. There was a lot of confusion, and we decided nothing. Our next meeting is on Tuesday, August third, from six to eight. Let's follow three rules. First, be punctual. Second, talk only about the items on our list. Third, be respectful, even if you disagree. Please bring a notepad and the handout from the first meeting. Two delegates from the Main Street stores will join us, so Ken will hand out name tags. There are two items: the colors and the two weekends in September. If you have an objection to the bold colors, please state your reason. We have to reach a consensus on both items before we conclude the meeting."
+  },
+  {
+   "id": "w38-s1",
+   "file": "audio/w38-s1.mp3",
+   "kind": "speaking",
+   "duration": 33.82,
+   "key": "7df3aa472928e4c1aa72e032533fd202d324689bca2efa01be9cc48cc99f6ed2",
+   "transcript": "Could you clarify the second item on the list? I'd like to bring up another possibility. That idea has potential. Let's discuss it face-to-face. Please write your name on the name tag. The projector isn't working, so I'll draw a diagram on the whiteboard. Thank you for your contribution to the committee. Could you speak into the microphone, please? It doesn't matter. We have plenty of time. Your plan is ambitious, but I have one objection. Let's conclude the meeting and carry out the plan."
+  },
+  {
+   "id": "w38-s1-r",
+   "file": "audio/w38-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 89.16,
+   "key": "18cf794d9727e0cf9ecd7a40aeb3c5ec3fdaa4c07f54a72fb3aab0130a9b59b4",
+   "transcript": "Could you clarify the second item on the list? I'd like to bring up another possibility. That idea has potential. Let's discuss it face-to-face. Please write your name on the name tag. The projector isn't working, so I'll draw a diagram on the whiteboard. Thank you for your contribution to the committee. Could you speak into the microphone, please? It doesn't matter. We have plenty of time. Your plan is ambitious, but I have one objection. Let's conclude the meeting and carry out the plan."
+  },
+  {
+   "id": "w39-l1",
+   "file": "audio/w39-l1.mp3",
+   "kind": "listening",
+   "duration": 129.34,
+   "key": "21c4b5b405ca53bcc4ea53df82b90dc62c8e0c413f84c3835934d159a9d922b9",
+   "transcript": "Good morning, Emi. I've read your article, and I'd like to talk about the graph. Good morning, Mr. Lee. Please sit down. The red line represents furniture stores. You know, I doubted this plan at first. Then in June, my Sunday sales plunged by forty percent. That's surprising. Your customers can still come by car after three. There was a lot of confusion. People thought that the street was closed all day. I see. So what did you do? I put a huge sign by the road. After that, my sales climbed steadily. In November, they were back at last year's level. I'm glad to hear that. I wrote only about the average, so my words didn't reflect your recovery. And there's one more thing. This graph shows only Sundays. Last month, thirty people bought furniture on other days. Really? Were any of them new customers? Yes, ten of them. They first noticed my store during a Sunday walk. That's one in three, a significant proportion! I'll add that fact to my next article. Good morning, Emi. I've read your article, and I'd like to talk about the graph. Good morning, Mr. Lee. Please sit down. The red line represents furniture stores. You know, I doubted this plan at first. Then in June, my Sunday sales plunged by forty percent. That's surprising. Your customers can still come by car after three. There was a lot of confusion. People thought that the street was closed all day. I see. So what did you do? I put a huge sign by the road. After that, my sales climbed steadily. In November, they were back at last year's level. I'm glad to hear that. I wrote only about the average, so my words didn't reflect your recovery. And there's one more thing. This graph shows only Sundays. Last month, thirty people bought furniture on other days. Really? Were any of them new customers? Yes, ten of them. They first noticed my store during a Sunday walk. That's one in three, a significant proportion! I'll add that fact to my next article."
+  },
+  {
+   "id": "w39-r1",
+   "file": "audio/w39-r1.mp3",
+   "kind": "reading",
+   "duration": 59.88,
+   "key": "cbb83cb1aa971eb87e59c25801bd6904450d22afff138309d45cdc7ce9f35237",
+   "transcript": "This is Emi Sato. On Sundays, no cars are allowed on Main Street from ten to three. The rule started in June. What can we conclude after six months? The source of my statistics is the town office. The number of visitors has increased dramatically. A typical Sunday used to bring five hundred people. Now the average is one thousand five hundred, so it has tripled. However, sales vary considerably. Sunday sales soared by sixty percent at bakeries, whereas furniture stores lost twenty percent. Bookstore sales rose by a moderate ten percent. Accidents dropped sharply. Last year, there were twelve, an average of one a month. Since June, there have been only two, and neither was on a Sunday. Overall, the figures indicate that the rule is largely good for Lakeview. But they reflect only part of the story. If you work on Main Street, please tell me yours."
+  },
+  {
+   "id": "w39-s1",
+   "file": "audio/w39-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.85,
+   "key": "23d28ce07d29f7c46fd7844135746e5162d0e557257b426176d266d0b724910e",
+   "transcript": "Let's look at the top row of the table. The red line represents this year's sales. What's the source of these statistics? Let's calculate the average first. Our sales rose steadily last year. The number of members has tripled. You don't have to hurry. We're making steady progress. I have considerable experience in sales. The new printer is relatively quiet. Face-to-face meetings are increasingly rare."
+  },
+  {
+   "id": "w39-s1-r",
+   "file": "audio/w39-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 74.3,
+   "key": "776558bff5a87dac43f9f9e5bb8e384119dba48def78d0db928375a8f0f3c234",
+   "transcript": "Let's look at the top row of the table. The red line represents this year's sales. What's the source of these statistics? Let's calculate the average first. Our sales rose steadily last year. The number of members has tripled. You don't have to hurry. We're making steady progress. I have considerable experience in sales. The new printer is relatively quiet. Face-to-face meetings are increasingly rare."
+  },
+  {
+   "id": "w40-l1",
+   "file": "audio/w40-l1.mp3",
+   "kind": "listening",
+   "duration": 110.18,
+   "key": "ec5258d6139bebfccf1ef51111d906b8daf870c68948eddefd167ca8660e64e1",
+   "transcript": "Mary, that movie was absolutely brilliant! Did you like it? Honestly, Tom, it bored me. It was a typical crime story. Really? The ending was a big surprise for me. It was totally predictable. After ten minutes, I was sure that the brother was the thief. But the mountain scenery was gorgeous. Those views fascinated me. That's true. I particularly liked the snow at sunrise. See? The critics say that it's a masterpiece. They're exaggerating. It's a fairly ordinary movie with beautiful mountains! We'll never agree! Are you hungry? I've just read Emi's review of the Harbor Table. The new restaurant in Bayport? Did it impress her? Yes, particularly the fish soup. But a lot of people go there, and she waited for forty minutes. Then let's leave right now and get there early. I definitely want to try that soup! Mary, that movie was absolutely brilliant! Did you like it? Honestly, Tom, it bored me. It was a typical crime story. Really? The ending was a big surprise for me. It was totally predictable. After ten minutes, I was sure that the brother was the thief. But the mountain scenery was gorgeous. Those views fascinated me. That's true. I particularly liked the snow at sunrise. See? The critics say that it's a masterpiece. They're exaggerating. It's a fairly ordinary movie with beautiful mountains! We'll never agree! Are you hungry? I've just read Emi's review of the Harbor Table. The new restaurant in Bayport? Did it impress her? Yes, particularly the fish soup. But a lot of people go there, and she waited for forty minutes. Then let's leave right now and get there early. I definitely want to try that soup!"
+  },
+  {
+   "id": "w40-r1",
+   "file": "audio/w40-r1.mp3",
+   "kind": "reading",
+   "duration": 55.99,
+   "key": "18622e93bb687d8d0d4fd6bc619d3c50ca877d5bb93a83326de68667fd400510",
+   "transcript": "This is Emi Sato. A new restaurant, the Harbor Table, opened in Bayport last month. On Friday evening, I had dinner there with a friend. My first impression was good. The room is rather ordinary, but the huge windows are attractive. The harbor scenery is gorgeous at sunset, and the atmosphere is lively. The highlight was the fish soup. Its flavor was simply terrific. The baked chicken, however, was a little tasteless, so I asked for salt. The service was friendly. Dinner for two cost forty dollars, considerably less than at other harbor restaurants. That's a bargain! The restaurant has one weakness. It doesn't take reservations, and we waited for forty minutes. My rating is four stars out of five. I highly recommend the soup. I'll definitely go back, but next time, I'll arrive before six."
+  },
+  {
+   "id": "w40-s1",
+   "file": "audio/w40-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.08,
+   "key": "8b89f1ce88b7a4cb22b02efcc83f09a6c29a49e8afd52a999decb25da6d5d203",
+   "transcript": "This restaurant has a warm atmosphere. We had a terrific time at the festival. The plot was totally predictable. The gift delighted my grandmother. The hotel is rather old, but it's charming. I'll definitely go there again. The band entertained us until midnight. The flavor was simply amazing. My first impression of him was fairly good. Thanks for your advice. I truly appreciate it."
+  },
+  {
+   "id": "w40-s1-r",
+   "file": "audio/w40-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 71.42,
+   "key": "7e08f83a2c6d725003e813527f869a37810d8e7f7ee808ab7541d7e1e803c3f4",
+   "transcript": "This restaurant has a warm atmosphere. We had a terrific time at the festival. The plot was totally predictable. The gift delighted my grandmother. The hotel is rather old, but it's charming. I'll definitely go there again. The band entertained us until midnight. The flavor was simply amazing. My first impression of him was fairly good. Thanks for your advice. I truly appreciate it."
+  },
+  {
+   "id": "w41-l1",
+   "file": "audio/w41-l1.mp3",
+   "kind": "listening",
+   "duration": 107.09,
+   "key": "b9d88462186619bf99583d6f5e6d19b41e1bad09f94fbbf2051d0fa78e1b6c99",
+   "transcript": "Hi, Mia. I've just started your report about Norvia. It's truly brilliant. Thanks, Dad. I appreciate it. Do you have any questions? Yes, about the trial. Who was the victim? The owner of the boat. He was an immigrant, and he needed it for his job. I see. And why did the police accuse the young man? They saw him near the harbor that night. But his lawyer found a witness. What did the witness say in court? She simply said that he was eating in her restaurant when the boat disappeared. So he was innocent. Did they ever find the guilty person? Yes. He went to prison for a year. Dad, I have some news. I'm going to run in the election for student body president. That's terrific, Mia! I'd definitely vote for you. Who else is running? Two popular students. It won't be easy, but I have some good ideas. Hi, Mia. I've just started your report about Norvia. It's truly brilliant. Thanks, Dad. I appreciate it. Do you have any questions? Yes, about the trial. Who was the victim? The owner of the boat. He was an immigrant, and he needed it for his job. I see. And why did the police accuse the young man? They saw him near the harbor that night. But his lawyer found a witness. What did the witness say in court? She simply said that he was eating in her restaurant when the boat disappeared. So he was innocent. Did they ever find the guilty person? Yes. He went to prison for a year. Dad, I have some news. I'm going to run in the election for student body president. That's terrific, Mia! I'd definitely vote for you. Who else is running? Two popular students. It won't be easy, but I have some good ideas."
+  },
+  {
+   "id": "w41-r1",
+   "file": "audio/w41-r1.mp3",
+   "kind": "reading",
+   "duration": 62.71,
+   "key": "a2ffcc70373f84fb5c5326b52014878447f1d35f8b158c3f44f339c79a84b6cc",
+   "transcript": "My name is Mia Reed. Norvia isn't a real country. I invented it to explain how a nation works. Norvia is a democratic country. Every four years, there's a national election, and the citizens elect a president. The president and ten ministers govern the country. For example, one minister is responsible for welfare. If someone is accused of a crime, there's a trial in court. Last year, a young man was accused of stealing a boat. However, his lawyer proved that he was innocent. The government had a political problem, too. It planned to close a hospital on a small island to save money. The plan was controversial. Thousands of citizens protested, but nobody was violent. In the end, the president changed the plan. The hospital now closes at night, but it's open every day. In a democracy, people don't always agree. However, they can settle a conflict in a peaceful way."
+  },
+  {
+   "id": "w41-s1",
+   "file": "audio/w41-s1.mp3",
+   "kind": "speaking",
+   "duration": 29.21,
+   "key": "e13e19b745909a3c1788eb5439da40ff1cbcb23bf8119d4981df08c17db89078",
+   "transcript": "The next election will be held in October. Several politicians criticized the president. The minister has promised to improve welfare. She was a witness at the trial. He works for a global company. I'm sure that he's innocent. Many people protested because the rule was unfair. His new book is rather controversial. This charity helps families who live in poverty. The victim's family wants justice."
+  },
+  {
+   "id": "w41-s1-r",
+   "file": "audio/w41-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 74.11,
+   "key": "c600e66ac46b196a94e0f11929920dea76a683e20f3d221aee9557e4620b4a0d",
+   "transcript": "The next election will be held in October. Several politicians criticized the president. The minister has promised to improve welfare. She was a witness at the trial. He works for a global company. I'm sure that he's innocent. Many people protested because the rule was unfair. His new book is rather controversial. This charity helps families who live in poverty. The victim's family wants justice."
+  },
+  {
+   "id": "w42-l1",
+   "file": "audio/w42-l1.mp3",
+   "kind": "listening",
+   "duration": 127.56,
+   "key": "be010c5361c7a3a0547b58af2b03c7b77950d5003030fe81ef8f4a7399f55eef",
+   "transcript": "Hi, Luis! Rosa told me about your bakery. That's terrific! Thanks, Mary. But I need fifty thousand dollars to start. That's a lot of money. How much do you have in savings? Twenty-eight thousand dollars. Rosa can lend me two thousand. I need a loan for the other twenty thousand. My husband works in a bank. He says that they finance a lot of small stores. That's good news, but I don't like debt. How much interest do they charge? For that loan, you'd repay five hundred dollars a month for four years. Can you manage that? I think so. That's twenty-four thousand in total, so the interest is four thousand. That's right. And how much will the bakery earn? About nine thousand dollars a month. With the rent and the loan, my monthly expenses will be about six thousand. So you can keep about three thousand. You won't be wealthy, Luis, but you won't be broke! Exactly! And the owner said that he would guarantee the same rent for four years. I feel more secure now. Hi, Luis! Rosa told me about your bakery. That's terrific! Thanks, Mary. But I need fifty thousand dollars to start. That's a lot of money. How much do you have in savings? Twenty-eight thousand dollars. Rosa can lend me two thousand. I need a loan for the other twenty thousand. My husband works in a bank. He says that they finance a lot of small stores. That's good news, but I don't like debt. How much interest do they charge? For that loan, you'd repay five hundred dollars a month for four years. Can you manage that? I think so. That's twenty-four thousand in total, so the interest is four thousand. That's right. And how much will the bakery earn? About nine thousand dollars a month. With the rent and the loan, my monthly expenses will be about six thousand. So you can keep about three thousand. You won't be wealthy, Luis, but you won't be broke! Exactly! And the owner said that he would guarantee the same rent for four years. I feel more secure now."
+  },
+  {
+   "id": "w42-r1",
+   "file": "audio/w42-r1.mp3",
+   "kind": "reading",
+   "duration": 56.5,
+   "key": "be4631c47bf7cfcefc4747211b455a25a72c276ece69d332d61d1cff51619f5d",
+   "transcript": "Hi Luis, this is Rosa. You're quitting your newspaper job and investing all your savings in this bakery. I was worried, so I read every clause of the contract. The monthly rent is two thousand dollars, and the contract lasts four years. After that, you can extend it. However, if you terminate it early, there's a penalty of three months' rent. That's six thousand dollars. You also have one obligation. If the fridge or any other machine breaks, you pay for the repairs. That can be a costly expense. If I were you, I'd ask the owner to change one thing. He can raise the rent annually, and there's no limit. If he guarantees the same rent for four years, you'll feel more secure. I'm not wealthy, but I can lend you two thousand dollars. Please repay me when the bakery starts to earn money. I won't charge any interest!"
+  },
+  {
+   "id": "w42-s1",
+   "file": "audio/w42-s1.mp3",
+   "kind": "speaking",
+   "duration": 32.18,
+   "key": "ba3568f15861fff149936224a2b27acb1ae2b55012bbafae7649cb24539a4027",
+   "transcript": "What's the exchange rate today? My rent increased dramatically this year. Could you lend me ten dollars? I'll repay you tomorrow. The store charged me twice for one shirt. I don't want to invest all my savings in one company's stock. We're still paying the mortgage on our house. She inherited a large farm from her grandfather. The two companies finally settled the dispute. We've decided to extend the contract for a year. I can't go out tonight. I'm broke."
+  },
+  {
+   "id": "w42-s1-r",
+   "file": "audio/w42-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 83.69,
+   "key": "e8f3acde6ec27a5f16eb2ef876b223353c0b17c293b78ef6b76e545a3b1bcb03",
+   "transcript": "What's the exchange rate today? My rent increased dramatically this year. Could you lend me ten dollars? I'll repay you tomorrow. The store charged me twice for one shirt. I don't want to invest all my savings in one company's stock. We're still paying the mortgage on our house. She inherited a large farm from her grandfather. The two companies finally settled the dispute. We've decided to extend the contract for a year. I can't go out tonight. I'm broke."
+  },
+  {
+   "id": "w43-l1",
+   "file": "audio/w43-l1.mp3",
+   "kind": "listening",
+   "duration": 128.52,
+   "key": "a093f249c9b3d5abc24addb86fc395ec7bf8dbf0ba111d0fe3da5b0294fe734a",
+   "transcript": "Welcome back, Rosa! Please put on this safety helmet. Our bicycle helmets are made on this assembly line. Thanks, Ken. It's really light! I haven't been here for a year. What's that yellow machine? That's our new robot. It drills small holes in the helmets and inserts these metal pieces. It's so fast and precise. The design is brilliant! But I heard that there was a problem last week. Yes. On Tuesday morning, it suddenly stopped. It was a mechanical problem, so we called the manufacturer. Did they find the cause? Yes. A mechanic dismantled the robot's arm and found a lot of white powder inside. It came from the holes. I see. So you have to clean the arm frequently. Exactly. We've changed the procedure, and now an operator cleans it every evening. Did the whole line stop on Tuesday? No. We drilled the holes with our old tools. Our output was lower, but only for one day. Then those old tools are a real asset, Ken. Don't throw them away! Welcome back, Rosa! Please put on this safety helmet. Our bicycle helmets are made on this assembly line. Thanks, Ken. It's really light! I haven't been here for a year. What's that yellow machine? That's our new robot. It drills small holes in the helmets and inserts these metal pieces. It's so fast and precise. The design is brilliant! But I heard that there was a problem last week. Yes. On Tuesday morning, it suddenly stopped. It was a mechanical problem, so we called the manufacturer. Did they find the cause? Yes. A mechanic dismantled the robot's arm and found a lot of white powder inside. It came from the holes. I see. So you have to clean the arm frequently. Exactly. We've changed the procedure, and now an operator cleans it every evening. Did the whole line stop on Tuesday? No. We drilled the holes with our old tools. Our output was lower, but only for one day. Then those old tools are a real asset, Ken. Don't throw them away!"
+  },
+  {
+   "id": "w43-r1",
+   "file": "audio/w43-r1.mp3",
+   "kind": "reading",
+   "duration": 63.82,
+   "key": "def743abf4dbc6f805c556b28bed3c9605bd42b706977ba43be6442ce1d0c0df",
+   "transcript": "Welcome to our factory! I'm Ken Mori. We're a manufacturer of sporting goods. Today, you'll see the entire process for our waterproof jackets. First, we inspect the raw material, large rolls of cloth, for flaws and holes. Next, a machine puts a liquid chemical on one side. As a result, rain can't get through it. After that, a robot cuts twenty pieces for each jacket. It's extremely precise, and an operator monitors it. Then workers on the assembly line sew the pieces together. This is manual work, because people handle soft cloth better than robots. Finally, they insert a guarantee card into the pocket and pack the jacket. Another robot stacks the boxes. Our usual output is three hundred jackets a day. In the fall, we operate at full capacity and make four hundred. Please remember one safety rule. All visitors must wear a helmet, even if the machines aren't moving."
+  },
+  {
+   "id": "w43-s1",
+   "file": "audio/w43-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.25,
+   "key": "a11e2d5bf6ab86b57a7d23ac1b6afe055d6782bd1b201d6899f405cd05bd5b20",
+   "transcript": "This bag is handmade, and it was a real bargain. We're running out of fuel. Let's find a gas station. We have plenty of rubber gloves in stock. The town doesn't have enough funds to construct a bridge. I'm broke, so I'll polish my old shoes and wear them again. Don't mix these two chemicals. It's dangerous. An electronic lock is more secure than a key. The brick walls give the room a warm atmosphere. The material is cheap, and the quality is poor. The engine sounds strange. Please turn it off."
+  },
+  {
+   "id": "w43-s1-r",
+   "file": "audio/w43-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 90.05,
+   "key": "76ba4e318f7abdbb17fc39cc54952a81ba5274b9cc11521c0f1034d4bca0bd55",
+   "transcript": "This bag is handmade, and it was a real bargain. We're running out of fuel. Let's find a gas station. We have plenty of rubber gloves in stock. The town doesn't have enough funds to construct a bridge. I'm broke, so I'll polish my old shoes and wear them again. Don't mix these two chemicals. It's dangerous. An electronic lock is more secure than a key. The brick walls give the room a warm atmosphere. The material is cheap, and the quality is poor. The engine sounds strange. Please turn it off."
+  },
+  {
+   "id": "w44-l1",
+   "file": "audio/w44-l1.mp3",
+   "kind": "listening",
+   "duration": 126.48,
+   "key": "6b126c915cdda2ca92d24796bd53ad5a4d358f393bc4226afee974fb4731e382",
+   "transcript": "Hi, Rosa. You've finished your first week as an instructor! How's the training going? Quite well, David. The interns are motivated and hardworking. They learned our routine in three days. That's great! Did you have any trouble? Well, Mia was too quiet. She never asked a question, and she just kept looking at the handbook. She's only seventeen. This is probably her first time in a workplace. Yes, she's inexperienced, so she was nervous. On Wednesday, I tried something new. The interns work in pairs now. That's a smart change. Did it help Mia? Definitely! She talks a lot with her partner, and yesterday they asked me ten questions. A good teammate can really motivate people. That's true. David, could you advise me on the performance reviews? I've never assessed anyone. Sure. Every Friday, write a few sentences about each intern. Then you won't forget their progress. That's practical advice. Today is Friday, so I'll start right now! Hi, Rosa. You've finished your first week as an instructor! How's the training going? Quite well, David. The interns are motivated and hardworking. They learned our routine in three days. That's great! Did you have any trouble? Well, Mia was too quiet. She never asked a question, and she just kept looking at the handbook. She's only seventeen. This is probably her first time in a workplace. Yes, she's inexperienced, so she was nervous. On Wednesday, I tried something new. The interns work in pairs now. That's a smart change. Did it help Mia? Definitely! She talks a lot with her partner, and yesterday they asked me ten questions. A good teammate can really motivate people. That's true. David, could you advise me on the performance reviews? I've never assessed anyone. Sure. Every Friday, write a few sentences about each intern. Then you won't forget their progress. That's practical advice. Today is Friday, so I'll start right now!"
+  },
+  {
+   "id": "w44-r1",
+   "file": "audio/w44-r1.mp3",
+   "kind": "reading",
+   "duration": 58.82,
+   "key": "e1b3c5cb825ad91b671063c4a51575c57aa0452ac9e89472cac68f3d7c941914",
+   "transcript": "Welcome to your summer internship! I'm Rosa Diaz, and I'll supervise your training for six weeks. This is my first time as an instructor, so we'll learn together. In the first week, you'll learn the daily routine of our workplace. After that, you'll join a team and make a flyer for our helmets. You'll also visit the assembly line and meet our skilled operators. This is a part-time internship, from nine to one, Monday to Friday. If you need time off, please tell me a day in advance. If you have a question, ask a teammate first. Your teammates are dedicated and knowledgeable. If your workload is too heavy, talk to me. In the last week, you'll have a performance review. I'll assess your results, your effort, and your progress. Finally, some advice. Everyone is inexperienced at first. We want motivated interns, not perfect ones, so don't hide your mistakes!"
+  },
+  {
+   "id": "w44-s1",
+   "file": "audio/w44-s1.mp3",
+   "kind": "speaking",
+   "duration": 32.76,
+   "key": "43d1cad33741e45cff16b9de247f5691ee207c2d02be8032979293a0c2361e0e",
+   "transcript": "We use electronic forms now, so there's less paperwork. The training materials are on our website. I'm taking three days' leave next week. I hope I'll get a promotion next spring. The store employs extra staff in December. Robots can't replace a competent nurse. They'll need a large workforce to construct the steel bridge. My daughter is independent now. She pays her own rent. Nursing is a hard profession, but I love it. The doctor advised me to rest for a week."
+  },
+  {
+   "id": "w44-s1-r",
+   "file": "audio/w44-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 85.03,
+   "key": "d815d8264aeb1d29955a17a1e9d42944f6e8544d6b437d7519a4af29001ec5ac",
+   "transcript": "We use electronic forms now, so there's less paperwork. The training materials are on our website. I'm taking three days' leave next week. I hope I'll get a promotion next spring. The store employs extra staff in December. Robots can't replace a competent nurse. They'll need a large workforce to construct the steel bridge. My daughter is independent now. She pays her own rent. Nursing is a hard profession, but I love it. The doctor advised me to rest for a week."
+  },
+  {
+   "id": "w45-l1",
+   "file": "audio/w45-l1.mp3",
+   "kind": "listening",
+   "duration": 117.72,
+   "key": "efc68a9cd769d05f3b98cda739d1a61e2d52888e9d2ffd8665aac41a9129df78",
+   "transcript": "Hello, Dr. Kim. It's been a week since my article. How do you feel now? Hello, Emi. I'm still amazed. I was doing my routine work when I discovered that fish! Everyone believed it was extinct. How did it survive the drought? We don't know yet. My theory is that a few fish adapted to the deepest part of the lake. I see. What are you doing in your laboratory this week? We're doing an experiment with water from the lake. We're measuring its oxygen level at different temperatures. What have you learned from it? Warm water holds less oxygen than cool water. So a very hot summer could threaten this species. In hindsight, is there anything you wish you had done differently? Yes. If we had started this research ten years ago, we would have discovered the fish sooner. Finally, what can our readers do this weekend? Come and observe the wildlife, but please don't feed the fish. Old bread pollutes the water. Hello, Dr. Kim. It's been a week since my article. How do you feel now? Hello, Emi. I'm still amazed. I was doing my routine work when I discovered that fish! Everyone believed it was extinct. How did it survive the drought? We don't know yet. My theory is that a few fish adapted to the deepest part of the lake. I see. What are you doing in your laboratory this week? We're doing an experiment with water from the lake. We're measuring its oxygen level at different temperatures. What have you learned from it? Warm water holds less oxygen than cool water. So a very hot summer could threaten this species. In hindsight, is there anything you wish you had done differently? Yes. If we had started this research ten years ago, we would have discovered the fish sooner. Finally, what can our readers do this weekend? Come and observe the wildlife, but please don't feed the fish. Old bread pollutes the water."
+  },
+  {
+   "id": "w45-r1",
+   "file": "audio/w45-r1.mp3",
+   "kind": "reading",
+   "duration": 61.22,
+   "key": "293b3780b53a4c3b4173107a4a720767f7d861987b27f598a026f2fe31c9b545",
+   "transcript": "This is Emi Sato. Last Tuesday, Dr. Alan Kim made a surprising discovery in the lake near Lakeview. The scientist was observing wildlife on the north side when a tiny fish came to the surface. It was as long as a finger, with a bright blue body and a yellow tail. He knew the species from old books. After a long drought forty years ago, nobody saw it again. People believed it was extinct. It isn't extinct, but it's endangered. Global warming is raising the temperature of the lake. Also, when it rains, dirty water from the roads pollutes the fish's habitat. Both problems threaten its future. What can the town do? The scientist has three suggestions. First, keep toxic chemicals out of the lake. Second, preserve the natural forest around it. Third, support scientific research. This fish has survived for forty years without our help. Now it needs us."
+  },
+  {
+   "id": "w45-s1",
+   "file": "audio/w45-s1.mp3",
+   "kind": "speaking",
+   "duration": 34.56,
+   "key": "c08f1d8d632779812c3f0205261c52abde3eba363da39096981195e32b29eb70",
+   "transcript": "She's been doing research on bees for ten years. That's only my theory. I have no scientific evidence. This bird isn't extinct, but it's endangered. Global warming is a serious matter for every country. Many professional chefs prefer organic vegetables. A satellite took this picture of our planet. The washing machine is my favorite invention. Factories used to pollute this river. This natural lake is a valuable asset to our town. Solar energy is clean and renewable."
+  },
+  {
+   "id": "w45-s1-r",
+   "file": "audio/w45-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 87.26,
+   "key": "e9d3c138709db84522e0978a2359ba7b0919a4424e63db0c6e3815e14990a089",
+   "transcript": "She's been doing research on bees for ten years. That's only my theory. I have no scientific evidence. This bird isn't extinct, but it's endangered. Global warming is a serious matter for every country. Many professional chefs prefer organic vegetables. A satellite took this picture of our planet. The washing machine is my favorite invention. Factories used to pollute this river. This natural lake is a valuable asset to our town. Solar energy is clean and renewable."
+  },
+  {
+   "id": "w46-l1",
+   "file": "audio/w46-l1.mp3",
+   "kind": "listening",
+   "duration": 129.14,
+   "key": "90c170a48e1b965b5ba15fd66ce6dbe52f5598d09279bcca693314428b3a44f8",
+   "transcript": "Hello, Kate. The lobby is so bright! I hardly recognized it. Welcome, Ken. Our plans evolved during the year, but we've modernized the whole building. What's this small room? It used to be an office. We made some changes, and now it's a children's library. Mia organized all the books by topic. Did you give the whole job to a student? Yes, and she did terrific work. Projects like this empower young people. How about the roof? There were bad storms in May, and I was worried. It rained for a week, so the second floor was closed for three weeks. But the roof is strong now. Do you have any regrets about this year? Only one. We prioritized the building. I wish we had simplified the form first. Eighty people have joined classes since we changed it. At the opening, Mayor Brown said that this project had unified the town. I think she's right. I think so, too, Ken. Now let's have some tea by the big window and watch the sunset. Hello, Kate. The lobby is so bright! I hardly recognized it. Welcome, Ken. Our plans evolved during the year, but we've modernized the whole building. What's this small room? It used to be an office. We made some changes, and now it's a children's library. Mia organized all the books by topic. Did you give the whole job to a student? Yes, and she did terrific work. Projects like this empower young people. How about the roof? There were bad storms in May, and I was worried. It rained for a week, so the second floor was closed for three weeks. But the roof is strong now. Do you have any regrets about this year? Only one. We prioritized the building. I wish we had simplified the form first. Eighty people have joined classes since we changed it. At the opening, Mayor Brown said that this project had unified the town. I think she's right. I think so, too, Ken. Now let's have some tea by the big window and watch the sunset."
+  },
+  {
+   "id": "w46-r1",
+   "file": "audio/w46-r1.mp3",
+   "kind": "reading",
+   "duration": 60.79,
+   "key": "4568f3df7eea7c608c3b1037823db8f4ddf133ea3f043746dd3fb61e99d3c950",
+   "transcript": "Dear members, this is Kate Hill from the community center. Last year, with your help, we identified two problems. The building was dark, and the doors were too narrow. So we decided to modernize the center. The first phase is complete. We've widened the front doors and enlarged the lobby. This enables visitors in wheelchairs to enter easily. New windows brighten the hallway. You won't recognize it! In May, workers will strengthen the old roof. To ensure your safety, the second floor will be closed for two weeks. I'll send you the exact dates after we finalize them. We've also simplified the form for our classes from five pages to one. Just specify the class and the day. Members over sixty-five qualify for a discount. Finally, I'd like to emphasize one thing. Forty volunteers painted the walls to minimize the cost. Thank you all. You've enriched our town."
+  },
+  {
+   "id": "w46-s1",
+   "file": "audio/w46-s1.mp3",
+   "kind": "speaking",
+   "duration": 28.37,
+   "key": "ea7bc24cfeec7c17915676a08467631189a671c9c622ea4bb3e035f204dce14d",
+   "transcript": "Please memorize your new password. Let's finalize the agenda by noon. This organic soap softens your skin. Use a dry cloth to loosen the top on this bottle. I'd like to emphasize this point. We modified the robot on the assembly line. These solar lights brighten the yard at night. Let's maximize the space in this room. You're entitled to a refund. The storm will intensify tonight."
+  },
+  {
+   "id": "w46-s1-r",
+   "file": "audio/w46-s1-r.mp3",
+   "kind": "repeat",
+   "duration": 71.52,
+   "key": "845fcec58855cc8d37c90336e42f3fa7884f051b89ee7ab96d5a90babca5871f",
+   "transcript": "Please memorize your new password. Let's finalize the agenda by noon. This organic soap softens your skin. Use a dry cloth to loosen the top on this bottle. I'd like to emphasize this point. We modified the robot on the assembly line. These solar lights brighten the yard at night. Let's maximize the space in this room. You're entitled to a refund. The storm will intensify tonight."
   }
  ],
- "spellingUnknown": [],
+ "spellingUnknown": [
+  "Norvia (source/units/w41.md:reading)",
+  "smartphone (source/units/w43.md:practice item 1)"
+ ],
  "choiceKeyBalance": {
   "source/units/a01.md": {
    "items": 13,
@@ -6585,6 +7058,126 @@
    "limit": 0.43,
    "longestRun": 2,
    "sequence": "イウアアウイウイアアイウイアウイウアアイウアウイイアウアウイアイウイウアイア"
+  },
+  "source/units/w37.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイアイウアウイウイアイアウイウアアイウウアイウイアアウイアイウウアイウア"
+  },
+  "source/units/w38.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアアイウアイウアイウウイアイアウウアイウアイアイウウアイウアイアウイイア"
+  },
+  "source/units/w39.md": {
+   "items": 38,
+   "keys": {
+    "ア": 12,
+    "イ": 13,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイイアウウアイイアウアイウアイウイウアイアウアウイウアイウイアアイウイウ"
+  },
+  "source/units/w40.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウイアアウイウイアウアイアイウイウアアウイウアイアイウイウアイアウウアイイア"
+  },
+  "source/units/w41.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイアウイアイウアウイアイウウアイイウアアウイイアウイアウアイウアイウアウ"
+  },
+  "source/units/w42.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアウアイウアイウアイウアイイウアアイウイアウアイウウイアアウイウイアイア"
+  },
+  "source/units/w43.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "ウアイウアイイアウウイアウアイアイウアウイウアイウアイウイアイウアウアイイア"
+  },
+  "source/units/w44.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 12,
+    "ウ": 13
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイウイアイウアイアウイウアイウアイウアアウイイウアイアウアウイイアウアウ"
+  },
+  "source/units/w45.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "アウイイアウウイアウアイアイウウイアウイアウアイイウアイウアイウアアウイイア"
+  },
+  "source/units/w46.md": {
+   "items": 38,
+   "keys": {
+    "ア": 13,
+    "イ": 13,
+    "ウ": 12
+   },
+   "maxShare": 0.34,
+   "limit": 0.43,
+   "longestRun": 2,
+   "sequence": "イウアアウイアイウアウイイアウアウイイアウウイアアイウイアウウイアウイアイア"
   }
  },
  "tts": {

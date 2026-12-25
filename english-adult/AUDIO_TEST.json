@@ -1,7 +1,7 @@
 {
  "model": "faster-whisper small.en int8",
- "files": 5442,
- "exact": 5147,
+ "files": 6282,
+ "exact": 5936,
  "reviewed": {
   "a01c-rp": {
    "expected": "hi welcome to hillside clothing can i help you sure what size are you looking for okay we have it in blue and gray which color would you like oh i am sorry that color is sold out in your size we have the other color in your size is that okay here you go the fitting room is over there so how does it fit all right cash or card",
@@ -2267,6 +2267,334 @@
    "review": "small.en misses or adds a word; medium.en hears every word exactly (2026-12-25)."
   }
  },
- "unresolved": {},
- "passed": true
+ "unresolved": {
+  "ead-w37-037-w": {
+   "expected": "handout",
+   "heard": "Hand out.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w38-009-s": {
+   "expected": "our school sent two delegates to the student meeting in boston",
+   "heard": "Our schools sent two delegates to the student meeting in Boston.",
+   "errors": 1,
+   "words": 11
+  },
+  "ead-w39-001-w": {
+   "expected": "graph",
+   "heard": "GRASS",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w39-006-w": {
+   "expected": "peak",
+   "heard": "Peek",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w39-010-w": {
+   "expected": "source",
+   "heard": "The Sores",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w39-020-w": {
+   "expected": "vary",
+   "heard": "very",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w39-024-s": {
+   "expected": "we spent a considerable amount of time on this design",
+   "heard": "We spend a considerable amount of time on this design.",
+   "errors": 1,
+   "words": 10
+  },
+  "ead-w40-014-w": {
+   "expected": "amuse",
+   "heard": "I'm used.",
+   "errors": 3,
+   "words": 1
+  },
+  "ead-w40-017-w": {
+   "expected": "bore",
+   "heard": "BORTH",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w40-023-w": {
+   "expected": "dull",
+   "heard": "doll",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w41-007-s": {
+   "expected": "the whole nation watched the final game",
+   "heard": "The whole nation, watch the final game.",
+   "errors": 1,
+   "words": 7
+  },
+  "ead-w41-013-w": {
+   "expected": "equality",
+   "heard": "is equality.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-004-w": {
+   "expected": "debt",
+   "heard": "That",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-011-w": {
+   "expected": "clause",
+   "heard": "Claws",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-012-w": {
+   "expected": "penalty",
+   "heard": "TENALTY",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-013-w": {
+   "expected": "expense",
+   "heard": "Expanse",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-017-w": {
+   "expected": "asset",
+   "heard": "I said",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w42-022-w": {
+   "expected": "lend",
+   "heard": "Land",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w42-023-s": {
+   "expected": "she earns a hundred dollars a day as a tour guide",
+   "heard": "She earns $100 a day as a tour guide.",
+   "errors": 1,
+   "words": 11
+  },
+  "ead-w42-023-w": {
+   "expected": "earn",
+   "heard": "Learn",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w43-017-s": {
+   "expected": "our output increased from fifty chairs a day to a hundred",
+   "heard": "Our output increased from 50 chairs a day to 100.",
+   "errors": 1,
+   "words": 11
+  },
+  "ead-w43-037-w": {
+   "expected": "raw",
+   "heard": "Ron",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w44-014-w": {
+   "expected": "leave",
+   "heard": "Believe.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w44-016-w": {
+   "expected": "paperwork",
+   "heard": "TAPERWORK",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w44-026-w": {
+   "expected": "appoint",
+   "heard": "A point.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w44-028-w": {
+   "expected": "assess",
+   "heard": "by SaaS",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w44-029-w": {
+   "expected": "employ",
+   "heard": "EMPLY",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w44-034-w": {
+   "expected": "hardworking",
+   "heard": "hard-working",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w45-026-s": {
+   "expected": "only one small store on this street survived the crisis",
+   "heard": "Only one small store on the street survived the crisis.",
+   "errors": 1,
+   "words": 10
+  },
+  "ead-w46-011-w": {
+   "expected": "widen",
+   "heard": "Wyden",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w46-014-w": {
+   "expected": "weaken",
+   "heard": "We can.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w46-015-w": {
+   "expected": "brighten",
+   "heard": "Brighton",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w46-018-w": {
+   "expected": "tighten",
+   "heard": "Titan",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w46-022-w": {
+   "expected": "ensure",
+   "heard": "And sure.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w46-025-w": {
+   "expected": "endanger",
+   "heard": "and danger.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w46-026-w": {
+   "expected": "enforce",
+   "heard": "and force.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w46-027-w": {
+   "expected": "enclose",
+   "heard": "and close.",
+   "errors": 2,
+   "words": 1
+  },
+  "ead-w46-028-w": {
+   "expected": "entitle",
+   "heard": "Entitled.",
+   "errors": 1,
+   "words": 1
+  },
+  "ead-w46-030-w": {
+   "expected": "entrust",
+   "heard": "and trust.",
+   "errors": 2,
+   "words": 1
+  },
+  "w37-l1": {
+   "expected": "hello david are you ready for our presentation to ms brown tomorrow almost emi i've just finished the handout the sketch is on the first page it is excellent but it has one weak point the wall is forty meters long and this sketch is tiny you are right we cannot assume that she will imagine the real size let's build a model of the street a model is more persuasive than a picture good idea i have some boxes at home so i will make one tonight is anything else missing yes the colors are bold and she might worry about them we should bring samples of the paint i got six samples from the store last week i will bring them all great what about the stores on main street they do not know about our plan yet that is a good point you are a great writer emi could you design a flyer for them sure if ms brown adopts our plan i will take the flyers to every store on friday perfect it is a promising plan and i am sure she will like it see you at ten tomorrow hello david are you ready for our presentation to ms brown tomorrow almost emi i've just finished the handout the sketch is on the first page it is excellent but it has one weak point the wall is forty meters long and this sketch is tiny you are right we cannot assume that she will imagine the real size let's build a model of the street a model is more persuasive than a picture good idea i have some boxes at home so i will make one tonight is anything else missing yes the colors are bold and she might worry about them we should bring samples of the paint i got six samples from the store last week i will bring them all great what about the stores on main street they do not know about our plan yet that is a good point you are a great writer emi could you design a flyer for them sure if ms brown adopts our plan i will take the flyers to every store on friday perfect it is a promising plan and i am sure she will like it see you at ten tomorrow",
+   "heard": "Hello, David. Are you ready for our presentation to Miss Brown tomorrow? Almost, Emmy. I've just finished the handout. The sketch is on the first page. It's excellent, but it has one weak point. The wall is 40 meters long and this sketch is tiny. You're right. We can't assume that she'll imagine the real size. Let's build a model of the street. A model is more persuasive than a picture. Good idea. I have some boxes at home, so I'll make one tonight. Is anything else missing? Yes, the colors are bold, and she might worry about them. We should bring samples of the paint. I got six samples from the store last week. I'll bring them all. Great. What about the stores on Main Street? They don't know about our plan yet. That's a good point. You're a great writer, Emmy. Could you design a flyer for them? Sure, if Ms. Brown adopts our plan, I'll take the flyers to every store on Friday. Perfect. It's a promising plan, and I'm sure she'll like it. See you at 10 tomorrow. Hello, David. Are you ready for our presentation to Ms. Brown tomorrow? Almost, Emmy. I've just finished the handout. The sketch is on the first page. It's excellent, but it has one weak point. The wall is 40 meters long, and this sketch is tiny. You're right. We can't assume that she'll imagine the real size. Let's build a model of the street. A model is more persuasive than a picture. Good idea. I have some boxes at home, so I'll make one tonight. Is anything else missing? Yes, the colors are bold and she might worry about them. We should bring samples of the paint. I got six samples from the store last week. I'll bring them all. Great. What about the stores on Main Street? They don't know about our plan yet. That's a good point. You're a great writer, Emmy. Could you design a flyer for them? Sure. If Ms. Brown adopts our plan, I'll take the flyers to every store on Friday. Perfect. It's a promising plan, and I'm sure she'll like it. See you at 10 tomorrow.",
+   "errors": 1,
+   "words": 388,
+   "errorsByPass": [
+    1,
+    0
+   ]
+  },
+  "w37-r1": {
+   "expected": "dear mayor brown my name is david park emi sato and i have a suggestion for the long gray wall on main street the wall has stains and cracks and it gives our town a bad image we want to transform it into one huge painting our concept is bold but simple the theme is the four seasons of lakeview a local artist has designed it and i've attached her sketch the plan is feasible repairing the cracks will cost five hundred dollars we estimate the cost of the paint at fifteen hundred if the town adopts our plan forty volunteers will paint the wall on two weekends in september we believe this project is worthwhile we analyzed similar projects in three towns each one brought more visitors to the stores our vision is a unique attractive street would it be possible to give you a presentation on thursday july eighth",
+   "heard": "Dear Mayor Brown, my name is David Park, Emmy Sotto, and I have a suggestion for the long gray wall on Main Street. The wall has stains and cracks, and it gives our town a bad image. We want to transform it into one huge painting. Our concept is bold but simple. The theme is the Four Seasons of Lakeview. A local artist has designed it, and I've attached or sketch. The plan is feasible. Repairing the cracks will cost $500. We estimate the cost of the paint at $1,500. If the town adopts our plan, 40 volunteers will paint the wall on two weekends in September. We believe this project is worthwhile. We analyzed similar projects in three towns. Each one brought more visitors to the stores. Our vision is unique, attractive street. Would it be possible to give you a presentation on Thursday, July 8th?",
+   "errors": 7,
+   "words": 151
+  },
+  "w38-l1": {
+   "expected": "hello kate we have an hour before the meeting how can i help thanks for coming early ken could you count the chairs we need seating for fourteen people there are sixteen so that is fine the microphone for the recording is working too but where is the projector it was on that shelf yesterday someone must have borrowed it now we cannot show the sketch on the screen do not worry david is bringing his model of the street it shows the whole painting that is even better and i will write the two items on the whiteboard great i have my laptop so i can take notes thank you ken there's one more thing mr lee is going to bring up the colors again his viewpoint is important kate his store is on main street so he will see the wall every day i agree first i will ask him to clarify his objection then we can look at the paint samples together that is a constructive approach david has some softer colors too perfect i am hopeful that we will reach a consensus tonight hello kate we have an hour before the meeting how can i help thanks for coming early ken could you count the chairs we need seating for fourteen people there are sixteen so that is fine the microphone for the recording is working too but where is the projector it was on that shelf yesterday someone must have borrowed it now we cannot show the sketch on the screen do not worry david is bringing his model of the street it shows the whole painting that is even better and i will write the two items on the whiteboard great i have my laptop so i can take notes thank you ken there's one more thing mr lee is going to bring up the colors again his viewpoint is important kate his store is on main street so he will see the wall every day i agree first i will ask him to clarify his objection then we can look at the paint samples together that is a constructive approach david has some softer colors too perfect i am hopeful that we will reach a consensus tonight",
+   "heard": "Hello, Kate, we have an hour before the meeting. How can I help? Thanks for coming early, Ken. Could you count the chairs? We need seating for 14 people. There are 16, so that's fine. The microphone for the recording is working, too. But where's the projector? It was on that shelf yesterday. Someone must have borrowed it. Now we can't show the sketch on the screen. Don't worry. David is bringing his model of the street. It shows the whole painting. That's even better, and I'll write the two items on the white board. Great, I have my laptop so I can take notes. Thank you, Ken. There's one more thing. Mr. Lee is going to bring up the colors again. His viewpoint is important, Kate. His store is on Main Street, so he'll see the wall every day. I agree. First, I'll ask him to clarify his objection. Then we can look at the paint samples together. That's a constructive approach. David has some softer colors too. Perfect, I'm hopeful that we'll reach a consensus tonight. Hello Kate, we have an hour before the meeting. How can I help? Thanks for coming early, Ken. Could you count the chairs? We need seating for 14 people. There are 16, so that's fine. The microphone for the recording is working too, but where's the projector? It was on that shelf yesterday. Someone must have borrowed it. Now we can't show the sketch on the screen. Don't worry, David is bringing his model of the street. It shows the whole painting. That's even better, and I'll write the two items on the whiteboard. Great, I have my laptop so I can take notes. Thank you, Ken, there's one more thing. Mr. Lee is going to bring up the colors again. His viewpoint is important, Kate. His store is on Main Street, so he'll see the wall every day. I agree. First, I'll ask him to clarify his objection. Then we can look at the paint samples together. That's a constructive approach. David has some softer colors, too. Perfect. I'm hopeful that we'll reach a consensus tonight.",
+   "errors": 2,
+   "words": 374,
+   "errorsByPass": [
+    2,
+    0
+   ]
+  },
+  "w39-r1": {
+   "expected": "this is emi sato on sundays no cars are allowed on main street from ten to three the rule started in june what can we conclude after six months the source of my statistics is the town office the number of visitors has increased dramatically a typical sunday used to bring five hundred people now the average is one thousand five hundred so it has tripled however sales vary considerably sunday sales soared by sixty percent at bakeries whereas furniture stores lost twenty percent bookstore sales rose by a moderate ten percent accidents dropped sharply last year there were twelve an average of one a month since june there have been only two and neither was on a sunday overall the figures indicate that the rule is largely good for lakeview but they reflect only part of the story if you work on main street please tell me yours",
+   "heard": "This is Emmy Sotto. On Sundays, no cars are allowed on Main Street from 10 to 3. The rule started in June. What can we conclude after six months? The source of my statistics is the town office. The number of visitors has increased dramatically. A typical Sunday yusta bring 500 people. Now the average is 1,500, so it has tripled. However, sales vary considerably. Sunday sales soared by 60 percent at bakeries, whereas furniture stores lost 20 percent. Bookstore sales rose by a moderate 10 percent. Accidents dropped sharply. Last year, there were 12, an average of one a month. Since June, there have been only two, and neither was on a Sunday. Overall, the figures indicate that the rule is largely good for Lakeview, but they reflect only part of the story. If you work on Main Street, please tell me yours.",
+   "errors": 3,
+   "words": 149
+  },
+  "w40-l1": {
+   "expected": "mary that movie was absolutely brilliant did you like it honestly tom it bored me it was a typical crime story really the ending was a big surprise for me it was totally predictable after ten minutes i was sure that the brother was the thief but the mountain scenery was gorgeous those views fascinated me that is true i particularly liked the snow at sunrise see the critics say that it is a masterpiece they are exaggerating it is a fairly ordinary movie with beautiful mountains we will never agree are you hungry i've just read emi's review of the harbor table the new restaurant in bayport did it impress her yes particularly the fish soup but a lot of people go there and she waited for forty minutes then let's leave right now and get there early i definitely want to try that soup mary that movie was absolutely brilliant did you like it honestly tom it bored me it was a typical crime story really the ending was a big surprise for me it was totally predictable after ten minutes i was sure that the brother was the thief but the mountain scenery was gorgeous those views fascinated me that is true i particularly liked the snow at sunrise see the critics say that it is a masterpiece they are exaggerating it is a fairly ordinary movie with beautiful mountains we will never agree are you hungry i've just read emi's review of the harbor table the new restaurant in bayport did it impress her yes particularly the fish soup but a lot of people go there and she waited for forty minutes then let's leave right now and get there early i definitely want to try that soup",
+   "heard": "Mary that movie was absolutely brilliant. Did you like it? Honestly, Tom, it bored me. It was a typical crime story Really the ending was a big surprise for me. It was totally predictable after 10 minutes I was sure that the brother was the thief but the mountain scenery was gorgeous those views fascinated me That's true. I particularly like the snow at sunrise rise. See the critics say that it's a masterpiece. They're exaggerating. It's a fairly ordinary movie with beautiful mountains. We'll never agree. Are you hungry? I've just read Emmy's review of the harbor table. The new restaurant in Bayport. Did it impress her? Yes, particularly the fish soup, but a lot of people go there and she waited for 40 minutes. Then let's leave right now and get there early, I definitely want to try that soup. Mary, that movie was absolutely brilliant. Did you like it? Honestly, Tom, it bored me. It was a typical crime story. Really, the ending was a big surprise for me. It was totally predictable. After 10 minutes, I was sure that the brother was the thief. But the mountain scenery was gorgeous. Those views fascinated me. That's true. I particularly like the snow at sunrise. See, the critics say that it's a masterpiece. They're exaggerating. It's a fairly ordinary movie with beautiful mountains. We'll never agree. Are you hungry? I've just read Emi's review of the harbor table. The new restaurant in Bayport, did it impress her? Yes, particularly the fish soup. But a lot of people go there and she waited for 40 minutes. Then let's leave right now and get there early. I definitely want to try that soup.",
+   "errors": 4,
+   "words": 292,
+   "errorsByPass": [
+    3,
+    1
+   ]
+  },
+  "w42-l1": {
+   "expected": "hi luis rosa told me about your bakery that is terrific thanks mary but i need fifty thousand dollars to start that is a lot of money how much do you have in savings twenty eight thousand dollars rosa can lend me two thousand i need a loan for the other twenty thousand my husband works in a bank he says that they finance a lot of small stores that is good news but i do not like debt how much interest do they charge for that loan you'd repay five hundred dollars a month for four years can you manage that i think so that is twenty four thousand in total so the interest is four thousand that is right and how much will the bakery earn about nine thousand dollars a month with the rent and the loan my monthly expenses will be about six thousand so you can keep about three thousand you will not be wealthy luis but you will not be broke exactly and the owner said that he would guarantee the same rent for four years i feel more secure now hi luis rosa told me about your bakery that is terrific thanks mary but i need fifty thousand dollars to start that is a lot of money how much do you have in savings twenty eight thousand dollars rosa can lend me two thousand i need a loan for the other twenty thousand my husband works in a bank he says that they finance a lot of small stores that is good news but i do not like debt how much interest do they charge for that loan you'd repay five hundred dollars a month for four years can you manage that i think so that is twenty four thousand in total so the interest is four thousand that is right and how much will the bakery earn about nine thousand dollars a month with the rent and the loan my monthly expenses will be about six thousand so you can keep about three thousand you will not be wealthy luis but you will not be broke exactly and the owner said that he would guarantee the same rent for four years i feel more secure now",
+   "heard": "Hi, Luis. Rosa told me about your bakery. That's terrific. Thanks, Mary. But I need $50,000 to start. That's a lot of money. How much do you have in savings? $28,000. Rosa can lend me $2,000. I need a loan for the other $20,000. My husband works in a bank. He says that they finance a lot of small stores. That's good news, but I don't like debt. How much interest do they charge? For that loan, you'd repay $500 a month for four years. Can you manage that? I think so. That's $24,000 in total, so the interest is $4,000. That's right. And how much will the bakery earn? About $9,000 a month. With the rent and the loan, my monthly expenses will be about $6,000. So you can keep about $3,000. You won't be wealthy, Luis, but you won't be broke. Exactly. and the owner said that he would guarantee the same rent for four years. I feel more secure now. Hi, Luis, Rosa told me about your bakery. That's terrific. Thanks, Mary, but I need $50,000 to start. That's a lot of money. How much do you have in savings? $28,000. Rosa can lend me 2,000. I need a loan for the other 20,000. My husband works in a bank. He says that they finance a lot of small stores. That's good news, but I don't like debt. How much interest do they charge? For that loan, you'd repay $500 a month for four years. Can you manage that? I think so. That's 24,000 in total, so the interest is 4,000. That's right. And how much will the bakery earn? About $9,000 a month. With the rent and the loan, my monthly expenses will be about 6,000. So you can keep about 3,000. You won't be wealthy, Luis, but you won't be broke. Exactly, and the owner said that he would guarantee the same rent for four years. I feel more secure now.",
+   "errors": 6,
+   "words": 374,
+   "note": "second decode (VAD segmentation)",
+   "errorsByPass": [
+    6,
+    0
+   ]
+  },
+  "w42-r1": {
+   "expected": "hi luis this is rosa you are quitting your newspaper job and investing all your savings in this bakery i was worried so i read every clause of the contract the monthly rent is two thousand dollars and the contract lasts four years after that you can extend it however if you terminate it early there's a penalty of three months rent that is six thousand dollars you also have one obligation if the fridge or any other machine breaks you pay for the repairs that can be a costly expense if i were you i'd ask the owner to change one thing he can raise the rent annually and there's no limit if he guarantees the same rent for four years you will feel more secure i am not wealthy but i can lend you two thousand dollars please repay me when the bakery starts to earn money i will not charge any interest",
+   "heard": "Hi, Luis. This is Rosa. You're quitting your newspaper job and investing all your savings in this bakery. I was worried, so I read every clause of the contract. The monthly rent is $2,000 and the contract lasts four years. After that, you can extend it. However, if you terminated early, there's a penalty of three months rent. That's $6,000. You also have one obligation. If the fridge or any other machine breaks, you pay for the repairs. That can be a costly expense. If I were you, I'd ask the owner to change one thing. He can raise the rent annually, and there's no limit. If he guarantees the same rent for four years, you'll feel more secure. I'm not wealthy, but I can lend you $2,000. Please repay me when the bakery starts to earn money, I won't charge any interest.",
+   "errors": 2,
+   "words": 155
+  },
+  "w44-l1": {
+   "expected": "hi rosa you've finished your first week as an instructor how is the training going quite well david the interns are motivated and hardworking they learned our routine in three days that is great did you have any trouble well mia was too quiet she never asked a question and she just kept looking at the handbook she is only seventeen this is probably her first time in a workplace yes she is inexperienced so she was nervous on wednesday i tried something new the interns work in pairs now that is a smart change did it help mia definitely she talks a lot with her partner and yesterday they asked me ten questions a good teammate can really motivate people that is true david could you advise me on the performance reviews i've never assessed anyone sure every friday write a few sentences about each intern then you will not forget their progress that is practical advice today is friday so i will start right now hi rosa you've finished your first week as an instructor how is the training going quite well david the interns are motivated and hardworking they learned our routine in three days that is great did you have any trouble well mia was too quiet she never asked a question and she just kept looking at the handbook she is only seventeen this is probably her first time in a workplace yes she is inexperienced so she was nervous on wednesday i tried something new the interns work in pairs now that is a smart change did it help mia definitely she talks a lot with her partner and yesterday they asked me ten questions a good teammate can really motivate people that is true david could you advise me on the performance reviews i've never assessed anyone sure every friday write a few sentences about each intern then you will not forget their progress that is practical advice today is friday so i will start right now",
+   "heard": "Hi Rosa, you finished your first week as an instructor. How's the training going? Quite well, David. The interns are motivated and hard-working. They learned our routine in three days That's great. Did you have any trouble? Well Mia was too quiet. She never asked a question and she just kept looking at the handbook She's only 17. This is probably her first time in a workplace place. Yes, she's inexperienced, so she was nervous. On Wednesday, I tried something new, the interns work in pairs now. That's a smart change. Did it help Mia? Definitely. She talks a lot with her partner, and yesterday they asked me 10 questions. A good teammate can really motivate people. That's true. David, could you advise me on the performance reviews? I've never assessed anyone. Sure. Every Friday, write a few sentences about each intern. Then you won't forget their progress. That's practical advice. Today is Friday, so I'll start right now. Hi, Rosa. You finished your first week as an instructor. How's the training going? Quite well, David. The interns are motivated and hardworking. They learned our routine in three days. That's great. Did you have any trouble? Well, Mia was too quiet. She never asked a question and she just kept looking at the handbook she's only 17 this is probably her first time in a workplace yes she's inexperienced so she was nervous on Wednesday I tried something new the interns work in pairs now that's a smart change did it help Mia definitely she talks a lot with her partner and yesterday they asked me 10 questions a good teammate can really motivate people. That's true, David. Could you advise me on the performance reviews? I've never assessed anyone. Sure, every Friday, write a few sentences about each intern. Then you won't forget their progress. That's practical advice. Today is Friday, so I'll start right now.",
+   "errors": 5,
+   "words": 334,
+   "errorsByPass": [
+    4,
+    1
+   ]
+  },
+  "w44-r1": {
+   "expected": "welcome to your summer internship i am rosa diaz and i will supervise your training for six weeks this is my first time as an instructor so we will learn together in the first week you will learn the daily routine of our workplace after that you will join a team and make a flyer for our helmets you will also visit the assembly line and meet our skilled operators this is a part time internship from nine to one monday to friday if you need time off please tell me a day in advance if you have a question ask a teammate first your teammates are dedicated and knowledgeable if your workload is too heavy talk to me in the last week you will have a performance review i will assess your results your effort and your progress finally some advice everyone is inexperienced at first we want motivated interns not perfect ones so do not hide your mistakes",
+   "heard": "Welcome to your summer internship. I'm Rosa Diaz and I'll supervise your training for six weeks. This is my first time as an instructor, so we'll learn together. In the first week you'll learn the daily routine of our workplace. After that, you'll join a team and make a flyer for our helmets. You'll also visit the assembly line and meet our skilled operators. This is a part-time internship from 9-1 Monday to Friday. If you need time off, please tell me a day in advance. If you have a question, ask a teammate first. Your teammates are dedicated and knowledgeable. If your workload is too heavy, talk to me. In the last week, you'll have a performance review. I'll assess your results, your effort, and your progress. Finally, some advice. Everyone is inexperienced at first. We want motivated interns, not perfect ones, so don't hide your mistakes.",
+   "errors": 1,
+   "words": 160
+  },
+  "w45-r1": {
+   "expected": "this is emi sato last tuesday dr alan kim made a surprising discovery in the lake near lakeview the scientist was observing wildlife on the north side when a tiny fish came to the surface it was as long as a finger with a bright blue body and a yellow tail he knew the species from old books after a long drought forty years ago nobody saw it again people believed it was extinct it is not extinct but it is endangered global warming is raising the temperature of the lake also when it rains dirty water from the roads pollutes the fish's habitat both problems threaten its future what can the town do the scientist has three suggestions first keep toxic chemicals out of the lake second preserve the natural forest around it third support scientific research this fish has survived for forty years without our help now it needs us",
+   "heard": "This is Emmy Sotto. Last Tuesday, Dr. Alan Kim made a surprising discovery in the lake near Lakeview. The scientist was observing wildlife on the north side when a tiny fish came to the surface. It was as long as a finger, with a bright blue body and a yellow tail. He knew the species from old books. After a long drought 40 years ago, nobody saw it again. People believed it was extinct. It isn't extinct, but it's endangered. Global warming is raising the temperature of the lake. Also, when it rains, dirty water from the roads pollutes the fish's habitat. Both problems threaten its future. What can the town do? The scientist has three suggestions. First, keep toxic chemicals out of the lake. Second, preserve the natural forest around it. Third, support scientific research. This fish has survived for 40 years without our help. Now it needs us.",
+   "errors": 1,
+   "words": 152
+  },
+  "w45-s1": {
+   "expected": "she is been doing research on bees for ten years that is only my theory i have no scientific evidence this bird is not extinct but it is endangered global warming is a serious matter for every country many professional chefs prefer organic vegetables a satellite took this picture of our planet the washing machine is my favorite invention factories used to pollute this river this natural lake is a valuable asset to our town solar energy is clean and renewable",
+   "heard": "She's been doing research on bees for 10 years. That's only my theory. I have no scientific evidence. This bird is an extinct, but it's endangered. Global warming is a serious matter for every country. Many professional chefs prefer organic vegetables. A satellite took this picture of our planet. The washing machine is my favorite invention. Factories used to pollute this river. This natural lake is a valuable asset to our town. Solar energy is clean and renewable.",
+   "errors": 1,
+   "words": 81
+  },
+  "w46-r1": {
+   "expected": "dear members this is kate hill from the community center last year with your help we identified two problems the building was dark and the doors were too narrow so we decided to modernize the center the first phase is complete we've widened the front doors and enlarged the lobby this enables visitors in wheelchairs to enter easily new windows brighten the hallway you will not recognize it in may workers will strengthen the old roof to ensure your safety the second floor will be closed for two weeks i will send you the exact dates after we finalize them we've also simplified the form for our classes from five pages to one just specify the class and the day members over sixty five qualify for a discount finally i'd like to emphasize one thing forty volunteers painted the walls to minimize the cost thank you all you've enriched our town",
+   "heard": "Dear members, this is Kate Hill from the Community Center. Last year, with your help, we identified two problems. The building was dark and the doors were too narrow, so we decided to modernize the center. The first phase is complete. We've widened the front doors and enlarged the lobby. This enables visitors in wheelchairs to enter easily. New windows bright in the hallway. You won't recognize it. In May, workers will strengthen the old roof. To ensure your safety, the second floor will be closed for two weeks. I'll send you the exact dates after we finalize them. We've also simplified the form for our classes from five pages to one. Just specify the class and the day. Members over 65 qualify for a discount. Finally, I'd like to emphasize one thing. Forty volunteers painted the walls to minimize the cost. Thank you all. You've enriched our town.",
+   "errors": 2,
+   "words": 151
+  }
+ },
+ "passed": false
 }

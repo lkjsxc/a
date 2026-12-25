@@ -5,7 +5,7 @@
 
 |ファイル|内容|すすめる人|
 |---|---|---|
-|[english-adult.apkg](english-adult.apkg)|2472ノート、レッスン別のサブデッキ、表現と例文の音声付き|ほとんどの人|
+|[english-adult.apkg](english-adult.apkg)|2872ノート、レッスン別のサブデッキ、表現と例文の音声付き|ほとんどの人|
 |[english-adult.tsv](english-adult.tsv)|同じノートの文字だけの表（UTF-8、タブ区切り）|自分でカードの形を作りたい人|
 
 ## カードの形
